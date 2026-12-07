@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0140/evm0140_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c3cf2aa9a8174ef27b765d86ced36aed2288889ec1b5e2f38a335710c00d5ff6",
+  "bytes": 624
+ },
+ "beta": {
+  "sha256": "f0d0b924a3130e80635d27f402570e1d67a47cf43a01a97dd2e27806781f260d",
+  "bytes": 624
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba!\\nEsse bichão me parece familiar pra vaca!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071770839151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Ah, não!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071921379630:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "A Cowlipha também?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071921379630:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

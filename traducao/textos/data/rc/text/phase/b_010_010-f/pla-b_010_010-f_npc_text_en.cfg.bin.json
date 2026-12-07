@@ -1,0 +1,155 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/b_010_010-f/pla-b_010_010-f_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2667380c0b02919aa7ecd286d87bf12f60fc8aad4c3f6f0749ec35f2afb158ed",
+  "bytes": 2624
+ },
+ "beta": {
+  "sha256": "6c2deca808450bb9e0c0faa04012051739106601f82910f5497d9a8b3526cb66",
+  "bytes": 2592
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Não é lindo, Ollie!?\\nAh, que bom estar de volta...",
+   "refs": [
+    "TEXT_INFO:1394479532:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ah, é! Toma. É só uma coisinha. Considera um presente do Grão-Senhor das Fadas!",
+   "refs": [
+    "TEXT_INFO:1241850093:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hã... obrigado. Mas o que eu faço com isso?",
+   "refs": [
+    "TEXT_INFO:1630040878:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "É só mastigar um quando estiver meio mal que você fica novinho em folha, rapaz!",
+   "refs": [
+    "TEXT_INFO:372196280:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mas nem só de pão vive um mago, Ollie! Ele precisa de uma varinha de verdade também, e esse troço nodoso na sua mão tá me dando nos nervos, raios!",
+   "refs": [
+    "TEXT_INFO:372196280:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Tá vendo aquele castelão ao norte?\\nAquilo é <color:#1>Ding Dong Dell</color>.",
+   "refs": [
+    "TEXT_INFO:372196280:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Acho que a gente arranja uma varinha por lá.\\nEntão, vamos andando, que tal!",
+   "refs": [
+    "TEXT_INFO:372196280:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Tá bom!",
+   "refs": [
+    "TEXT_INFO:18446744071816221186:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Ah, droga! Tem uma coisa que esqueci de te contar...",
+   "refs": [
+    "TEXT_INFO:18446744072123369841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "O-O que é isso, Sr. Drippy?",
+   "refs": [
+    "TEXT_INFO:18446744073012509159:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Dá pra ligar e desligar a <color:#8>vibração</color> ali também, né?",
+   "refs": [
+    "TEXT_INFO:18446744073105784116:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Eu, pessoalmente, deixaria ligada. Uma tremedeira não é tremedeira sem um pouco de tremedeira, né?",
+   "refs": [
+    "TEXT_INFO:18446744073105784116:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Bom, sei que é muita coisa pra absorver, Ollie, mas tenho certeza de que você vai se acostumar!",
+   "refs": [
+    "TEXT_INFO:18446744073105784116:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "A-Acho que sim!",
+   "refs": [
+    "TEXT_INFO:18446744072283753890:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

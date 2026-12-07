@@ -1,0 +1,195 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0091/evc0091_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8e6fad9d614c09586643ab15972db321ac05e7b4309d4b8b0a5c47059d93e833",
+  "bytes": 2864
+ },
+ "beta": {
+  "sha256": "b763c3ccb01c1be4f67a04ad4cf0c3c96d8377ec58f006f06145047e75119d44",
+  "bytes": 2816
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Querido!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Ngh... Betty...\\nFique longe de mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O coração dele ainda está partido...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Claro que está. A gente só se livrou do Pesadelo, rapaz! Consertar o coração dele é outra história.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hã, Sr. Drippy... Esses Pesadelos...\\nO que eles são, afinal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Bom, são tipo uns bichos, só que nascem de corações partidos, grudam neles e meio que tomam conta, entende?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E o Shadar também está por trás dos Pesadelos?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Olha só pra ele, Ollie! Ele e o Rashaad são a cara um do outro, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "O que o Shadar fez foi derrotar o Rashaad lá no nosso mundo atacando a alma gêmea dele aqui no seu.",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Isso é horrível...\\nAgora ele está atacando pessoas no meu mundo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Parece que sim, né? E, se a gente não consertar o coração dele, ele pode ser dominado por outro Pesadelo. Precisamos resolver isso, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Você viu como ele estava, né? Está na cara que o que falta nele é uma porção bem generosa\\nde <color:#1>bondade</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Bondade... Puxa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Isso aí. Te vem à cabeça alguém transbordando de bondade, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Alguém muito bondoso, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Querido! Ah, querido! Você está bem?\\nFale comigo! Por favor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ora, ora, ora! Às vezes o que você procura aparece bem na sua porta! Que sorte!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Acho que sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

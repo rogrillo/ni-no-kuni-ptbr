@@ -1,0 +1,331 @@
+{
+ "spread": "LR0076",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Familiares e outras criaturas; O que é um familiar? / Lições para Aspirantes a Mago 9 (Serenata; Retiro dos Familiares)",
+ "atlasOwn": false,
+ "skeleton": "0eea2eac0a478d9c",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    128,
+    98,
+    245,
+    15
+   ],
+   "motivo": "fio do cabeçalho corrido (arte)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    732,
+    1000,
+    28,
+    28
+   ],
+   "motivo": "detalhe da ilustração (arte)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    129,
+    1075,
+    355,
+    35
+   ],
+   "motivo": "título \"Key Points\" com volutas (texto em @x121, só as palavras)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1428,
+    856,
+    148,
+    16
+   ],
+   "motivo": "borda superior da faixa (arte)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    138,
+    70,
+    240,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.5,
+   "unit": "book:LR0076:ab:r1"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    279,
+    159,
+    456,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0076:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    136,
+    265,
+    744,
+    159
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0076:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    408,
+    64,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0076:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    355,
+    515,
+    305,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0076:ab:r6"
+  },
+  {
+   "id": "r7-8",
+   "rect": [
+    136,
+    620,
+    743,
+    146
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0076:ab:r7-8"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    136,
+    765,
+    742,
+    224
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     5,
+     8
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0076:ab:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    40,
+    696,
+    64,
+    512
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0076:ab:r10"
+  },
+  {
+   "id": "rx121",
+   "rect": [
+    236,
+    1074,
+    112,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12.3,
+   "unit": "book:LR0076:ab:rx121"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    163,
+    1152,
+    292,
+    214
+   ],
+   "family": "texto",
+   "unit": "book:LR0076:ab:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    1361,
+    130,
+    392,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0076:ab:r14"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1464,
+    271,
+    177,
+    64
+   ],
+   "family": "titulo",
+   "align": "center",
+   "residuoOk": "borda da faixa (y 270) encostada na caixa; arte, sem tinta inglesa",
+   "unit": "book:LR0076:ab:r15"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1266,
+    380,
+    578,
+    436
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     4,
+     16
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0076:ab:r16"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0076:ab:r17"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    1960,
+    696,
+    64,
+    416
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0076:ab:r18"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1386,
+    862,
+    344,
+    67
+   ],
+   "family": "titulo",
+   "align": "center",
+   "residuoOk": "borda superior da faixa (y 857–877) encostada na caixa; arte, sem tinta inglesa",
+   "unit": "book:LR0076:ab:r20"
+  },
+  {
+   "id": "r21-22",
+   "rect": [
+    1266,
+    979,
+    578,
+    304
+   ],
+   "family": "texto",
+   "align": "justify",
+   "shape": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0076:ab:r21-22"
+  }
+ ]
+}

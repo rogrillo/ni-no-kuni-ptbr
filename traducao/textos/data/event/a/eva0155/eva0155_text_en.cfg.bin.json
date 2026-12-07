@@ -1,0 +1,165 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0155/eva0155_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a0cd03ca189b33496a0d96de21d8144dedbef8d6c10ec084914b68cb88b16eef",
+  "bytes": 2688
+ },
+ "beta": {
+  "sha256": "7f0f639ac62a3dac4189d8efc587cad31e25cf267fabdf34de66897264f86072",
+  "bytes": 2768
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Certo! Hora de acharmos uma varinha mágica!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Quer dizer que tem uma escondida por aqui, tipo o livro de feitiços?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Rá! Você só pode estar brincando se acha que vou deixar tão fácil, garoto! O que você acha que eu sou?\\nFeito de equipamento de mago!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Não, essa vai ser um pouco mais difícil. Mas a nossa jornada até o meu mundo é uma caçada à Armadilha de Almas, entre outras coisas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Então, por que não encara isso como um aquecimento? Uma caça aos ovos de Páscoa antes da caça ao tesouro de verdade, digamos assim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "O...hã?...\\nÉ, tudo bem. Acho que...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "...Tá bom, eu menti. A verdade é que eu não trouxe varinha nenhuma.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Quer dizer, olha pra mim! O preço de ser tão fofo é ser pequenininho, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Mal consegui carregar aquele livro danado, garoto!\\nUm pouco mais e eu teria sido esmagado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073289505235:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Então até fadas mentem, hein...",
+   "refs": [
+    "EVENT_TEXT_INFO:2147469417:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Claro que mentem! Nós, fadas, somos mentirosas incorrigíveis! Enfim, não adianta chorar pelo leite derramado—vamos achar um substituto, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073199640010:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Um substituto? Como pode existir um substituto para uma\\nvarinha mágica?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Bem, se você achar algo <color:#1>marrom e fininho</color>—tipo um graveto—talvez a gente consiga se virar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Hã, tá bom...\\nVocê tem certeza de que um graveto vai funcionar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Acha que estou te enrolando ou algo assim? Tá bom! Vou te dar uma mãozinha. Me segue, chorão!",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

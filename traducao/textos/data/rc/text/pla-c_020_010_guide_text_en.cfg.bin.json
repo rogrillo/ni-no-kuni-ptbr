@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a4cf93b20e25e5c22134530b30228805f4275c0692327f98a79892f7f2fac87f",
+  "bytes": 784
+ },
+ "beta": {
+  "sha256": "e40d48bf69358acf684dd4fa5c0185fd98ef58fc46e3dfe2d1ae037c5ef087b3",
+  "bytes": 768
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Passe pelo Bosque Dourado e siga até Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:2071580957:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Use uma magia para devolver à Fonte da Vida seu antigo esplendor!",
+   "refs": [
+    "TEXT_INFO:18446744073213608103:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

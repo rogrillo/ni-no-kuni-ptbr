@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0075/eva0075_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4f4baed5e41e7e2f730b68d3a35de7af1034b7f35ac26e3f02f3d4de87fa9d9a",
+  "bytes": 2288
+ },
+ "beta": {
+  "sha256": "0e384d7c49fd827f68d75316cdc4c639b5ce888b5809855c1a192cca5da45983",
+  "bytes": 2304
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "\"O garoto que salvará o mundo...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073597165406:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 2,
+   "pt": "Mas, infelizmente para ele, sua luz ainda é\\napenas uma vela na escuridão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073597165406:2/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "De fato.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073178328607:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 5,
+   "pt": "Ele pode ser a criança das profecias,\\nmas ainda é uma criança.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073178328607:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 6,
+   "pt": "Ainda assim, esses humanos podem ser... assustadoramente poderosos.",
+   "refs": [
+    "EVENT_TEXT_INFO:811007841:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 7,
+   "pt": "A escuridão do outro não cobriu toda a terra?\\nE se este se mostrar igualmente... persistente?",
+   "refs": [
+    "EVENT_TEXT_INFO:811007841:3/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 9,
+   "pt": "Não podemos permitir que esses brotos cresçam.",
+   "refs": [
+    "EVENT_TEXT_INFO:39886307:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 11,
+   "pt": "Aquele que pretende salvar este mundo condenado...",
+   "refs": [
+    "EVENT_TEXT_INFO:1413102181:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 12,
+   "pt": "...deve morrer!",
+   "refs": [
+    "EVENT_TEXT_INFO:1413102181:2/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

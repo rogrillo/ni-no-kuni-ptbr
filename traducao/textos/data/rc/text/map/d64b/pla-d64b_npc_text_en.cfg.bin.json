@@ -1,0 +1,250 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d64b/pla-d64b_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9f9ed8af072766aa8afe2bb6570b834b670b8a3e991581451251e698292efcb8",
+  "bytes": 4416
+ },
+ "beta": {
+  "sha256": "9fe995b715bcfc812adb7744be2313d0d5c067386d344b2c886c0f11a87e6863",
+  "bytes": 4368
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Todo mundo foi. Caçar.\\nEu fica. Guardar.",
+   "refs": [
+    "TEXT_INFO:18446744072848472551:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Sozinho é... triste.\\nAntes, muita fada aqui.\\nAgora, nenhuma fada...",
+   "refs": [
+    "TEXT_INFO:18446744072848472551:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Com licença... Você é uma fada do Bosque Dourado?",
+   "refs": [
+    "TEXT_INFO:975852297:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Caramba! Como é que você sabe!?",
+   "refs": [
+    "TEXT_INFO:18446744072151564979:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Estivemos lá faz pouco tempo, e a boa notícia é que está em paz de novo!",
+   "refs": [
+    "TEXT_INFO:18446744072973726245:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Sério? Bom, que beleza e tal, mas, hã... acho que meu lugar é aqui. Tô pensando em me assentar por estas bandas.",
+   "refs": [
+    "TEXT_INFO:1245751174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hã!? Você não quer voltar para o Bosque Dourado?",
+   "refs": [
+    "TEXT_INFO:1028101904:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Nah, rapaz. Esses moradores da floresta são bem camaradas, sabe. E depois de um tempo a gente se acostuma com o frio.",
+   "refs": [
+    "TEXT_INFO:18446744072171210410:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Tá de brincadeira, rapaz!\\nSeus amigos estão doidos de preocupação com você!",
+   "refs": [
+    "TEXT_INFO:18446744072959424060:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Meus amigos... Raios, rapaz. Agora que você falou,\\nsinto uma falta danada deles...",
+   "refs": [
+    "TEXT_INFO:1140255661:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Acho melhor eu voltar pro Bosque Dourado, então, né? Valeu!",
+   "refs": [
+    "TEXT_INFO:1140255661:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Você vai... voltar sua floresta?\\nEu... um pouco sozinho.",
+   "refs": [
+    "TEXT_INFO:888265531:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Não se preocupa, rapaz! Eu venho visitar e tal, né? Você nem vai ter tempo de ficar sozinho!",
+   "refs": [
+    "TEXT_INFO:1412846302:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Sim! Você vem!\\nEu espera!",
+   "refs": [
+    "TEXT_INFO:590438984:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Certo, já se despediu.\\nAcho que é hora de levar você pra casa.",
+   "refs": [
+    "TEXT_INFO:18446744072538829810:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Sabe, acho que agora foram todas as fadas, Sr. Drippy!",
+   "refs": [
+    "TEXT_INFO:18446744072858043236:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Beleza! Hora de nos aquecer no brilho da gratidão das fadas!\\nPara o Bosque Dourado, Ollie!",
+   "refs": [
+    "TEXT_INFO:1398511303:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Fada é... bonita!\\nEu gosta!",
+   "refs": [
+    "TEXT_INFO:18446744073118119608:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "A coitada parece bem sozinha. Vai lá, Ollie, seja gentil e bate um papo com ela, vai.",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2",
+    "TEXT_INFO:759267192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "A menina deve ter pelo por dentro, só pode! Tá um frio de rachar aqui, rapaz!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2",
+    "TEXT_INFO:1514557422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Tá vendo? Bem ali, ó? Pra mim, aquilo é um baú verde, Ollie!",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2",
+    "TEXT_INFO:18446744072819921535:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Uoooooou!!! Puxa, quase escorreguei e caí bem em cima da lanterna! Cuidado onde pisa, Ollie!",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2",
+    "TEXT_INFO:18446744072602149609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ver um baú num lugar tão esquisito me lembra dos meus tempos de intrépido caçador de tesouros... Era um trabalho divertido...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2",
+    "TEXT_INFO:18446744073126144780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

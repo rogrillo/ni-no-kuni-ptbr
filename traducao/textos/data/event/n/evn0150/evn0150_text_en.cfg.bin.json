@@ -1,0 +1,365 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0150/evn0150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3e9ec15f3104ec57c075b6e8d00e403c4d992a5a70327365b52d3fe4b663074b",
+  "bytes": 4944
+ },
+ "beta": {
+  "sha256": "5b54b3cce0ff05a691ae514dc63a35b63ed810580972459f750cb4ba7f9a163d",
+  "bytes": 5008
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "...Excelente.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Parece que meu fantasma não é páreo para vocês.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hã... Seu fantasma...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "O Doodle-Doo não está mais vivo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "O Doodle-Doo é uma varinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Uma varinha? Quer dizer... aquela varinha?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "De fato.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Sou uma alma. A alma que habita a varinha conhecida como Astra.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Uma alma dentro de uma varinha?\\nEntão essa varinha é parecida com a Mornstar?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Exato. A Astra é a gêmea da Mornstar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Fiz a Mornstar chegar a você para que encontrasse o caminho até mim. A criança... também.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Como assim, \"também\"?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "A Rainha baniu a Pea para o seu mundo, Oliver. Fiz com que ela encontrasse você lá, para lhe mostrar o \"Portal\" para o nosso. ",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ela lhe deu uma varinha feita de um ramo da Nazcaän Sky Tree, concedendo a você seu considerável poder...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Uma varinha feita da Sky Tree...?\\nQuer dizer—? Aquele graveto que eu achei!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Isso! Hi hi!\\nO Doodle-Doo me deu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "A Pea trouxe você a este mundo. E continuou guiando você até aqui...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Mas por que você está fazendo isso? Não serve à Bruxa Branca? Não é membro do conselho dela?",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Ha! Não sirvo a ninguém. Esta máscara, este \"Gallus\", é um disfarce necessário, nada mais.",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Assim pude me aproximar dela. Cuidar dela...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Proteger minha filha...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Sua filha?\\nQuer dizer que... a Bruxa Branca é...!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Caramba!\\nVocê é o pai da Cassiopeia!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Depois que parti, Cassiopeia... se perdeu. Ela invocou o maná com as melhores intenções...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "E o desespero foi sua recompensa. Só então ela se tornou a \"Bruxa Branca\" que vocês conhecem...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Agora minha amada filha nada enxerga em meio à escuridão que a envolve... Está perdida e sozinha em um mundo criado por ela mesma...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "O próprio... mundo dela?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Dói-me que tenha chegado a esse ponto. Eu esperava fazê-la enxergar seu erro... Mas a tarefa se mostrou grande demais para um simples espírito...",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Agora é com vocês.\\nVocês precisam salvar a minha Cassiopeia!",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Usem esta varinha para esmagar o mal que envolveu o coração dela. Arranquem sua máscara e revelem a princesa inocente que ela esconde!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071753845866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Então ele fez tudo isso pela filha...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072524148456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "O Doodle-Doo pediu sua ajuda, Oliver...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072103337897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Sim. E é exatamente isso que vamos fazer.\\nAgora temos a Astra. Nada vai nos deter!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073424505198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Temos que salvar a Bruxa Bran—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073543465007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "...Não! Temos que salvar a Cassiopeia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073125817324:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

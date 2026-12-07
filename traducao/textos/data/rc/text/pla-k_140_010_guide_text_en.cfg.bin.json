@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_140_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "cce5efbb192e150231bdf5af9296e627518fe1e149564e7cba1a76161a4839a3",
+  "bytes": 624
+ },
+ "beta": {
+  "sha256": "785ff8df8f64721b4589e34f644c5ca6eee4d8ab5a46213871f1164f9156ea21",
+  "bytes": 624
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá falar com o Swaine.",
+   "refs": [
+    "TEXT_INFO:18446744071714775857:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,685 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/g/evg0100/evg0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "42b8005ba4e7156b3347a2fdd0873303089468df331c05641b82441059122d10",
+  "bytes": 9488
+ },
+ "beta": {
+  "sha256": "b8aae6423345037dd06c13b06a1c603486d7fcacd741fdc9429e3a84d6919574",
+  "bytes": 9728
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Grrr! Por que vocês não me escutam!?\\nQuantas vezes vou ter que repetir?\\nMeu dono... ele está em apuros!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Caramba! Parece sério...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Grrruh?\\nAh, agora estão me ouvindo, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "E consegue ver a gente?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Claro que consigo! Vocês não são nada discretos!\\nPor que de repente começaram a me ouvir?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Claro! Ele vê a gente porque os animais são todos sensíveis e tal, né? Ah, e a gente estava ouvindo, Cara de Cão, só não entendia até o Ollie lançar o feitiço, né.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Bem, você parecia tão aflito que a gente precisava achar um jeito de falar com você... Tem alguma coisa que quer contar pra gente, não tem, Genghis, fofinho?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Grrrrrrrrr!!!\\nFofinho...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ah! Desculpa!\\nEu quis dizer \"Senhor Genghis, senhor\"!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Grrrmph. Humanos idiotas...\\nEnfim, vou dizer de novo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Meu dono, o Denny, é o maior atleta que esta cidade já viu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "E eu sou o melhor amigo dele, o Rei dos Cães!\\nPodem me chamar de Genghis...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Juro que conheço alguém que fala igualzinho a você...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Eu estava pensando a mesma coisa...\\nNa verdade...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "O Genghis também não parece com alguém que a gente conhece?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "É Senhor Genghis, Oliver!\\nMas sim, tive a mesma sensação...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Quem será dessa vez...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Como a gente não percebeu antes?\\nÉ só olhar a cara dele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Ha! Parece a cabeça do velho Cara de Pirata em outro corpo, agora que olhei direito! Que olho bom, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "E fala igual a ele também. Meio... grosso. Engraçado, né? No mundo de vocês, o Kublai cria dragões, mas aqui ele é bicho de estimação de alguém.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ei!\\nSerá que...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "O quê, rapaz?\\nDesembucha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "A alma gêmea do Tengri... será que é o Denny?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Por que você acha isso?\\nEle parece um dragão, por acaso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "...Ah, saquei! O Kublai e o Tengri são bem chegados, né? Então faz sentido o Genghis aqui ser chegado na alma gêmea do Tengri!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Exatamente!",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Mas isso quer dizer que o bichinho do Kublai no nosso mundo é o dono dele neste aqui...",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "A velha troca de papéis, né?\\nUm clássico!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071753845866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Grrr! Parem de latir e me escutem, pode ser?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071871757611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Ah. Desculpa, Senhor Genghis, senhor.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072524148456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Estão ouvindo agora? Ótimo. Até pouco tempo atrás, eu e meu dono passávamos o tempo todo treinando.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072103337897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Passavam mesmo. Eu sempre via vocês correndo pela cidade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073424505198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Claro que via! A gente estava lutando pelo nosso sonho! O sonho do meu dono de chegar ao campeonato estadual!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073543465007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Você ajudava ele a treinar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073125817324:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Grrr! Acabei de dizer isso, não acabei?\\nEnfim, ele não entrou na equipe de atletismo.\\nNinguém nunca disse que a vida era fácil...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072706054829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Nem me fale...",
+   "refs": [
+    "EVENT_TEXT_INFO:1136117346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Mas ele não desistiu! Não o meu dono!\\nEle só treinou mais do que nunca!",
+   "refs": [
+    "EVENT_TEXT_INFO:1521284899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "É assim que se fala! Bem o que eu imaginaria de alguém com um amigo como você!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071799134959:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Mas então... aconteceu. Grrr... Talvez ele tenha treinado demais... Talvez eu não tenha cuidado bem dele...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071951772590:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Ele se machucou, é?\\nÉ por isso que não tem saído ultimamente?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072570222701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Não achei que fosse nada sério... Achei que ele ia ficar bem... E, quando percebi, já era tarde.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072183613740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Então é isso que está por trás de tudo, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073345540075:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Grrr... Ele perdeu a confiança. Tinha tanta certeza de que entraria na equipe da próxima vez, e então, de repente...\\nele mudou.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073497128618:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Ei! Aposto que ele está...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073046588777:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "De coração partido?\\nPode ser, Ollie, pode muito bem ser!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072658930728:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Isso também explicaria por que o Tengri não consegue voar, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1190711527:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Então temos que ajudar!\\nSenhor Genghis, senhor, pode levar a gente até o seu dono?",
+   "refs": [
+    "EVENT_TEXT_INFO:1608769958:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Grrr! Acham que podem dar um jeito nele? Tolos!\\nEle já foi aos melhores médicos, e nenhum ajudou.\\nO que vocês têm de tão especial?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071828615384:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Isso não é coisa de médico, rapaz! É o coração dele, sabe,\\nestá partido. E, por acaso, a gente é especialista em consertar coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071947420057:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Senhor Genghis, senhor, você precisa confiar na gente!\\nAcho que podemos ajudar o Denny!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072599458394:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Grrr... Tudo bem. Mas, se machucarem ele, enterro os ossos de vocês no nosso quintal. Vocês sabem onde é a nossa casa, não sabem? Espero lá.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072179573531:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Heh. A mesma história de sempre, né? Bom, não faz mal o Kublai ficar devendo uma pra gente neste mundo também.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073366664668:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Ainda está aqui, Oliver?\\nO Genghis te deu alguma pista?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073484420253:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Deu, sim! A notícia é ruim, Myrtle!\\nO Denny está machucado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073067403102:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Sério? Ah, que horror! Eu não fazia ideia!\\nEspera... Você falou mesmo... com o Genghis?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072646469151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Eu, não... Eu só... deduzi... E é pior que isso...\\nAcho que o coração dele também pode estar partido!",
+   "refs": [
+    "EVENT_TEXT_INFO:1195031248:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Eu preciso ajudar!\\nPreciso curar ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:1579256721:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "D-Desculpa, Myrtle...\\nVocê não faz ideia do que estou falando, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071791021697:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "...Talvez não, mas eu acredito em você.\\nVocê usou... magia para me curar, não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071910113216:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 63,
+   "pt": "...Sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072628726787:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 64,
+   "pt": "Ei, Oliver. Posso ir com você?\\nO Denny e eu já fomos bons amigos...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072208571714:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "E, quando eu não podia sair... você me ajudou tanto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073336867717:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Talvez desta vez eu possa ajudar você...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073454910148:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Puxa, Myrtle...\\nObrigado...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073105516807:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Tudo bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072684312646:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 69,
+   "pt": "Ela é uma menina legal, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1165755529:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Hi hi! Claro que é!\\nEla é minha alma gêmea!",
+   "refs": [
+    "EVENT_TEXT_INFO:1550267848:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

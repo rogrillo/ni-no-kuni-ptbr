@@ -1,0 +1,85 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/j/evj0010/evj0010_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5c84e2e8e8d2ec35f8457b7c3af04d0d5ccab5e146c15e53bc2cd63440b5a7bd",
+  "bytes": 1248
+ },
+ "beta": {
+  "sha256": "93d032c0331283907a09643390015cd1871cd8037683d453f10701c4938a3a3c",
+  "bytes": 1200
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Uau! Esse lugar é incrível!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Com certeza! Olha as luzes entrando pela neve...\\nÉ lindo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "E olha aquelas coisas grandes e fofas! Nunca vi nada assim! O que são?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Aqueles? Ah, se chamam tomtes, né. Só tem deles aqui nas Ilhas Invernais. Em qualquer outro lugar é quente demais pra eles, sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Sério? Uau! São tão fofos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "É, é, são lindos, mas dá pra falar disso lá dentro? Acho que meu sangue tá virando gelo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Apoiado! Tô congelando até os ossos!\\nBrrrrrrrrrrrr!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/colosseum/colosseum.0.39b_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/colosseum/text/bin/cl01_en.cfg.bin",
+ "original": {
+  "sha256": "52361d077eebcb015ab3b57ee482d5f5d93aa7f5071208926017e053d12cb9c4",
+  "bytes": 2753104,
+  "membroSha256": "21d912e1d3a7691abea493f045abcb62d9947476049f3b2f76534b7a90deb530"
+ },
+ "beta": {
+  "sha256": "977fc380d629b291cce2c1b20979666e5f11cc6d664cc97946f9a7e7493c5b4a",
+  "bytes": 2753136
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Série Solosseum",
+   "refs": [
+    "TEXT_INFO:18446744073160990113:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Lute até chegar ao topo!",
+   "refs": [
+    "TEXT_INFO:1007941510:0/2",
+    "TEXT_INFO:18446744072184571452:0/2",
+    "TEXT_INFO:18446744072939738794:0/2",
+    "TEXT_INFO:1282999049:0/2",
+    "TEXT_INFO:998126495:0/2",
+    "TEXT_INFO:18446744072140317221:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Entrar",
+   "refs": [
+    "TEXT_INFO:18446744073249795836:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Rodada 1",
+   "refs": [
+    "TEXT_INFO:18446744073075212976:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Rodada 2",
+   "refs": [
+    "TEXT_INFO:1127846666:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Rodada 3",
+   "refs": [
+    "TEXT_INFO:876520348:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Rodada Final",
+   "refs": [
+    "TEXT_INFO:18446744072272623167:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Você ainda não pode entrar neste rank.",
+   "refs": [
+    "TEXT_INFO:18446744071712199055:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Agora você pode entrar no Rank <PANDORA_RANK>!",
+   "refs": [
+    "TEXT_INFO:301695029:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Entrar no Rank <PANDORA_RANK>?",
+   "refs": [
+    "TEXT_INFO:1727836323:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

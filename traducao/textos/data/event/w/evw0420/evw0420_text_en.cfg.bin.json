@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0420/evw0420_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "34890746c6127f855dd7bf1b09ad9eeb10efcc32042ad55cca34ecf8b79bf225",
+  "bytes": 448
+ },
+ "beta": {
+  "sha256": "8457f4d024e77486da47af26de16a4d7b840230856f99647a0bf2c0c57959028",
+  "bytes": 448
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Parece que o seu tempo de piada falhou aí, Drippy. Espera! Você não está... de arte partida, está!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

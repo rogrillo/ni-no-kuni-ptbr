@@ -1,0 +1,195 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/g/evg0210/evg0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f0ca0e529a0e5ed699e4bdd95017f3efa83c38c72e4917edd52d5abab8a59613",
+  "bytes": 2992
+ },
+ "beta": {
+  "sha256": "dd32c05175aa9089e38f9ddfd64493edf4436ca8d245ffc28b38430edacbc073",
+  "bytes": 2960
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Beleza!\\nTiramos a sorte grande, danado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Então elas foram escondidas separadamente... Eu já desconfiava. Afinal, são três pedras. Escondê-las em um só lugar parecia... imprudente.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Espera, não sei se entendi: o que fez todas essas marcas aparecerem no mapa?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Foi o feitiço que usei, <color:#8>Visão do Passado</color>. Ele mostra as memórias das pessoas que já foram donas de um objeto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Entendi. Então ele te mostrou os lugares que quem fez o mapa queria manter em segredo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "É... As memórias simplesmente invadiram minha mente de uma vez... E também havia uma mensagem...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "E aí? O que era? Desembucha, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hã, deixa eu ver...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "\"A varinha é a arma do coração...\\nAs pedras apenas refletem sua superfície...\\nO verdadeiro poder reside nas profundezas...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "...Foi só o que dizia.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "E o que diabos isso quer dizer, afinal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hum. Com certeza vamos descobrir uma hora. Vamos pensar nisso enquanto procuramos as pedras, pode ser?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Justo. Ei, Cara de Pirata, empresta o mapa pra gente? Vai ser um baita trabalho voltar aqui toda hora pra olhar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "As pedras são problema de vocês. Não preciso do mapa. Levem: vai sobrar mais espaço para o bom e\\nhonesto saque!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Muito obrigado, Capitão! Vamos ver o que encontramos nos <color:#1>três lugares marcados no mapa</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Então parece que vamos passar bastante tempo nas nuvens com o Tengri! Mal posso esperar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Heh. É, vamos dar bastante trabalho pra ele.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Beleza! Hora de começar o próximo capítulo de As Aventuras do Intrépido Mago Ollie:\\nA Busca pelas Pedras Mágicas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

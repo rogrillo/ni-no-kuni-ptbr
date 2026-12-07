@@ -1,0 +1,517 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/system_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8ce9acf7bd79a96283abede742ffe86b32d3d4cbd31206925898988de19b5779",
+  "bytes": 9120
+ },
+ "beta": {
+  "sha256": "20f1502dde7ebd624bf8170c0701dacd74e4ee8c9387cd4a9ac9f5a204441779",
+  "bytes": 8960
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Calma aí, Ollie! Você já tem\\num pouco disso no seu Medalhão, né?",
+   "refs": [
+    "TEXT_INFO:292469648:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Não pode guardar tudo só pra você!\\nVai dividir o que já tem com\\nquem precisa primeiro, vai, rapaz.",
+   "refs": [
+    "TEXT_INFO:292469648:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "E pra onde exatamente você acha que vai?\\nA gente acabou de chegar, pelo amor de Deus!",
+   "refs": [
+    "TEXT_INFO:18446744073211998795:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Temos que levar o <color:#1>arenque\\nvermelho</color> para o guarda do palácio!",
+   "refs": [
+    "TEXT_INFO:18446744073387517679:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Oliver! Pra onde você vai?\\nO gatinho está por aqui!",
+   "refs": [
+    "TEXT_INFO:18446744072557620062:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Temos que levar o Timmy de volta para a\\n<color:#1>loja da Miss Leila</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072137595423:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Não vá!\\nVou abrir a porta pra você!",
+   "refs": [
+    "TEXT_INFO:275000775:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "O Solomon ainda não terminou de te explicar\\ncomo é que funciona, seu pateta! Volta lá e\\naprende a <color:#1>domar familiares</color>, rapaz!",
+   "refs": [
+    "TEXT_INFO:1707219749:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "O Solomon ainda não terminou de te explicar\\ncomo é que funciona, seu pateta! Volta lá e\\naprende sobre <color:#1>metamorfose</color>, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072238696360:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Temos que levar o pote de volta para o\\n<color:#1>vendedor</color> perto da entrada da cidade.",
+   "refs": [
+    "TEXT_INFO:494793572:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Todo esse vai e vem, pra lá e pra cá,\\nme deixou um trapo, rapaz. Preciso do meu\\nsono de beleza. Vamos, todo mundo pra Pousada.",
+   "refs": [
+    "TEXT_INFO:793481702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ei! Aquele <color:#1>baú verde</color> fica aqui, rapaz!\\nO que você está fazendo, tentando ir\\npra bendita Motorville, hein?",
+   "refs": [
+    "TEXT_INFO:1256537813:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Você aí, é, você mesmo, rapaz! Eu conheço você,\\nnão conheço? Ah, que chatice! Com todas essas nuvens\\ne sem os meus óculos, não enxergo um palmo!",
+   "refs": [
+    "TEXT_INFO:304855126:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Não vá, rapaz! Vem bater um papo comigo,\\nseja um bom menino! É só seguir a estrela\\nno seu mapa! Não tem como errar!",
+   "refs": [
+    "TEXT_INFO:1567239825:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Drippy!? Drippy! Aonde você pensa que vai,\\nhein? Esses pequeninos não vão nascer\\nsozinhos, sabia? Vem cá! Agora!",
+   "refs": [
+    "TEXT_INFO:1868319763:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ah ha ha ha ha ha ha ha ha ha!\\nOh ho ho ho ho ho ho hoooooo!\\nHihi hihi hihi!",
+   "refs": [
+    "TEXT_INFO:952402338:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Aonde você pensa que vai?\\nTentando fugir da minha cidade natal\\npra voltar pra sua, é?",
+   "refs": [
+    "TEXT_INFO:183690016:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Temos que encontrar o Sr. Drippy.\\nOnde ele pode estar...?",
+   "refs": [
+    "TEXT_INFO:981614587:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "A gente teve um trabalhão pra entrar aqui escondido, rapaz! Não dá pra ir embora sem ver o Grande Sábio, né?",
+   "refs": [
+    "TEXT_INFO:2123836404:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Espera aí! A gente não devia devolver a\\n<color:#1>fé</color> daquele principezinho bonitão?",
+   "refs": [
+    "TEXT_INFO:18446744073288008849:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "O que você está tentando fazer, rapaz? É pra acender as coisas, não derreter tudo numa bendita poça!",
+   "refs": [
+    "TEXT_INFO:884005366:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Vai deixar a coitada da Myrtle na mão, é?\\nQue gentileza a sua, Ollie.\\nPuro de coração mesmo...",
+   "refs": [
+    "TEXT_INFO:1107612354:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "A Myrtle parecia bem aflita, rapaz!\\nMelhor a gente ir lá ver\\nse ela está bem, né?",
+   "refs": [
+    "TEXT_INFO:1064511111:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Desistiu de salvar aquele coitado do sapo,\\né? Comigo não, meu chapa!\\nVolta lá e ajuda ele!",
+   "refs": [
+    "TEXT_INFO:18446744071811086819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Não podemos abandonar o coitado do príncipe,\\nnão é, rapaz? Isso não é bem o que se espera\\nde um \"Salvador\", né?",
+   "refs": [
+    "TEXT_INFO:156214572:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "E agora, rapaz?\\nVamos dar uma voltinha e pensar um pouco?",
+   "refs": [
+    "TEXT_INFO:18446744072434497398:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Seria uma pena desperdiçar uma festa boa, rapaz.\\nVamos lá, vamos pintar o sete nesta cidade!",
+   "refs": [
+    "TEXT_INFO:94650120:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Você não pode ir embora ainda, rapaz! Tem\\numas um milhão de pessoas querendo se\\ndespedir! Francamente! Essas crianças de hoje!",
+   "refs": [
+    "TEXT_INFO:18446744072246564977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Você não pode sair correndo sem se despedir\\ndo Rei, rapaz! Ele é da bendita realeza!\\nO que você é? Algum bárbaro!?",
+   "refs": [
+    "TEXT_INFO:835045835:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Isso, vai embora enquanto cai cinza de zumbi\\npor todo lado, por que não?\\nMuito obrigado, Sr. Herói!",
+   "refs": [
+    "TEXT_INFO:1830446416:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Oliver!\\nVem! Vamos andar no dragão!",
+   "refs": [
+    "TEXT_INFO:952374968:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Tá rolando uma festa, rapaz!\\nVamos dar uma olhada!",
+   "refs": [
+    "TEXT_INFO:18446744072455896961:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Olha só! Que útil!\\nCom sorte, um dia você vai poder usar isso...",
+   "refs": [
+    "TEXT_INFO:18446744072256939533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Ei! O Solomon ainda tem coisa pra te contar,\\nrapaz! Cadê os seus modos?",
+   "refs": [
+    "TEXT_INFO:1413768097:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Ora, isso não é nada educado!\\nAonde você pensa que vai?",
+   "refs": [
+    "TEXT_INFO:18446744071992439821:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Olá, olá, olá, jovem Oliver!\\nAqui é do Retiro dos Familiares,\\nsempre às ordens! Um prazer, sem dúvida!",
+   "refs": [
+    "TEXT_INFO:18446744071669881701:0/2",
+    "TEXT_INFO:18446744073341599881:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Se algum dos seus familiares estiver dando trabalho, é só avisar! Podemos cuidar de até 400 dessas pestinhas!",
+   "refs": [
+    "TEXT_INFO:18446744071669881701:1/2",
+    "TEXT_INFO:146010336:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Também cuidamos de todo o seu conteúdo para download! Temos uma conexão discada ultrarrápida direto com o outro mundo!",
+   "refs": [
+    "TEXT_INFO:18446744071669881701:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "E hoje, como é sua primeira visita, você tem direito a tudo o que já foi lançado, seu sortudo! Aproveite, aproveite, aproveite!",
+   "refs": [
+    "TEXT_INFO:18446744071669881701:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Conseguimos todo o conteúdo para download que você perdeu até agora, seu sortudo! Aproveite, aproveite, aproveite!",
+   "refs": [
+    "TEXT_INFO:18446744073341599881:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Olá, olá, olá!\\nComo posso ajudar você hoje?",
+   "refs": [
+    "TEXT_INFO:2098929269:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 43,
+   "pt": "Olá, olá, olá!\\nAqui é do Retiro dos Familiares,\\nsempre às ordens! Um prazer, sem dúvida!",
+   "refs": [
+    "TEXT_INFO:146010336:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Hoje, como é sua primeira visita, você tem direito a um presente de boas-vindas muito especial, seu sortudo! Aproveite, aproveite, aproveite!",
+   "refs": [
+    "TEXT_INFO:146010336:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Olá, olá, olá, jovem Oliver!\\nVocê derrotou o Shadar, não foi? Parabéns!",
+   "refs": [
+    "TEXT_INFO:18446744071859511642:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 46,
+   "pt": "Você deixou a porta entreaberta ao entrar na sala do trono, então dei uma espiadinha do corredor. Que batalha! Quase morri de emoção!",
+   "refs": [
+    "TEXT_INFO:18446744071859511642:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Preparamos um presentinho dos seus amigos aqui do Retiro dos Familiares para comemorar!\\nParabéns, parabéns, parabéns!",
+   "refs": [
+    "TEXT_INFO:18446744071859511642:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Olá, olá, olá, jovem Oliver!\\nVocê derrotou a Bruxa Branca, não foi!\\nQuem diria!",
+   "refs": [
+    "TEXT_INFO:18446744073285767628:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Você deixou a porta entreaberta ao entrar na câmara do conselho, então dei uma espiadinha do corredor. Minha nossa! Meus olhos quase saltaram das órbitas!",
+   "refs": [
+    "TEXT_INFO:18446744073285767628:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Que espetáculo espetacular! Nós, do Retiro dos Familiares, queremos homenagear você com um presente!\\nParabéns, parabéns, parabéns!",
+   "refs": [
+    "TEXT_INFO:18446744073285767628:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Representante do Retiro",
+   "refs": [
+    "NOUN_INFO:750436164:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

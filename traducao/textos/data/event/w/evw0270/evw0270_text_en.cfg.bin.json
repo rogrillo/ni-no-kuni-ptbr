@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0270/evw0270_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1c98c2c034643274aef7e58e7d7d08aab6ae8b6094519814aa62f10af87ffa71",
+  "bytes": 416
+ },
+ "beta": {
+  "sha256": "11c8b91973d93b6c4db791db74f422b2dab5d97440fb466a93e24593fb1bb429",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "É isso que dá obrigar fabricantes de fogos de artifício a ir para o campo de batalha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

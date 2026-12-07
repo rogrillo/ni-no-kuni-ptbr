@@ -1,0 +1,543 @@
+{
+ "spread": "LR0098",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Minima): Rabbot e Tyke",
+ "atlasOwn": false,
+ "skeleton": "5523a47412f196c1",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    283,
+    121,
+    12,
+    12
+   ],
+   "motivo": "ponto do i do cabeçalho Minima (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    266,
+    128,
+    66,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    648,
+    213,
+    130,
+    41
+   ],
+   "motivo": "nome da espécie Rabbot (preservado)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    492,
+    279,
+    448,
+    73
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    508,
+    394,
+    357,
+    186
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    493,
+    530,
+    86,
+    24
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Minima (preservada)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    186,
+    942,
+    126,
+    36
+   ],
+   "motivo": "nome da forma Jackrabbot (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    452,
+    942,
+    156,
+    29
+   ],
+   "motivo": "nome da forma Whackrabbot (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    740,
+    942,
+    136,
+    29
+   ],
+   "motivo": "nome da forma Hackrabbot (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    122,
+    996,
+    819,
+    98
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    136,
+    1154,
+    205,
+    182
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    429,
+    1154,
+    181,
+    185
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    696,
+    1154,
+    226,
+    185
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1730,
+    120,
+    103,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1299,
+    214,
+    96,
+    40
+   ],
+   "motivo": "nome da espécie Tyke (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    279,
+    449,
+    223
+   ],
+   "motivo": "(texto em @x111, @x112, @x113)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1284,
+    508,
+    88,
+    17
+   ],
+   "motivo": "(texto em @x113)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1122,
+    529,
+    342,
+    50
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1122,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Minima (preservada)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1185,
+    942,
+    134,
+    36
+   ],
+   "motivo": "nome da forma Spike Tyke (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1462,
+    942,
+    139,
+    36
+   ],
+   "motivo": "nome da forma Psych Tyke (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1747,
+    942,
+    121,
+    36
+   ],
+   "motivo": "nome da forma Pike Tyke (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1122,
+    996,
+    819,
+    122
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1150,
+    1154,
+    198,
+    186
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1416,
+    1155,
+    199,
+    181
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1681,
+    1154,
+    220,
+    185
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r6",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0098:ab:r6"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0098:ab:r21"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0098:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0098:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0098:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0098:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0098:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0098:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0098:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0098:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0098:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    271,
+    452,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0098:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0098:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0098:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0098:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0098:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0098:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0098:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0098:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0098:ab:rx119"
+  }
+ ]
+}

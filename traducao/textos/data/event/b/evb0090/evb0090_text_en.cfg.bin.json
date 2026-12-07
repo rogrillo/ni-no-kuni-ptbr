@@ -1,0 +1,285 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0090/evb0090_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6ddd64af2aa887191fcc530e43008acebf9c03b1dc35cc263946377d9e0663e0",
+  "bytes": 4144
+ },
+ "beta": {
+  "sha256": "5a9d4f2542b5458e187f63ee63a574291bdbaf6166900804a5a741f208aa3d3c",
+  "bytes": 4112
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Agora você já sabe lutar com um familiar, né, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:713196262:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Pra ser um lutador de verdade, você precisa aprender quando deixar seu familiar à solta e quando assumir o controle.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Vou dar o meu melhor, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:1707283489:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Ah, e, quando não estiver lutando, o pequeno fica descansando na <color:#1>Jaula de Criaturas</color>.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "A Jaula de Criaturas. Entendi. Prometo cuidar muito bem dele, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ah, quase esqueci. A gente queria te perguntar uma coisa, Vossa Troncosidade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Tem um guarda lá em Ding Dong Dell que está de coração partido, sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hmm... De coração partido, você diz?\\nO mal de Shadar se espalha ainda mais...\\nEntão vocês vão precisar...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Isso mesmo, Vossa Carvalhidade! Que rapidez a sua! ...Ainda tem aquilo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ho ho ho! Paciência, jovem Drippy. Claro que tenho!\\nDeixe-me ver...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Hmm...\\nSei que está aqui em algum lugar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Caramba! Não vai me dizer que perdeu!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Hm! Perdi? Que insolência! Guardei em segurança entre meus galhos mais altos... Só está um pouco enroscado lá em cima, nada mais...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ah. Enquanto procuro, tenho um favor a lhes pedir.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "O q— Eu avisei que a gente está com pressa, não avisei?\\nNão temos tempo de—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Sr. Drippy! A gente devia ajudar o Velho Pai Carvalho!\\nEle nos deu aquelas magias, não deu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ahh, que alegria encontrar um rapaz tão responsável e honesto!",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Tá bom, tá bom, já entendi!\\nFala—o que você precisa que a gente faça?",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Bem... é o guardião desta floresta, sabe...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "O guardião, é? O que deu no velhote?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Receio que ele tenha ficado um tanto... rebelde ultimamente.\\nE está negligenciando seus deveres.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Ora, ora, ora, isso não é bom, né?\\nÉ melhor a gente ajudar a dar um jeito nele, então.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "O guardião? Ele parece meio forte...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "E é mesmo! É bem mais forte que um bicho comum! Mas agora você tem um familiar do seu lado, garoto! Vai dar tudo certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "E, além disso, se você pretende derrubar o Shadar, não pode fugir de uma surrinha num guardião,\\npode?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "...Tá bom. Eu vou!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Quanta gentileza. O guardião fica na parte mais profunda da floresta, depois das <color:#1>Cachoeiras Sussurrantes</color>. Desejo-lhes boa sorte.",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

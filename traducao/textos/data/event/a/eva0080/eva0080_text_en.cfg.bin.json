@@ -1,0 +1,95 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0080/eva0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "53c6c68ac8826b5a319135a2155498ac1e9cee3982b33a96b4779a7a5928f133",
+  "bytes": 1552
+ },
+ "beta": {
+  "sha256": "cd7b2693bb8038ad4160fc3a98e6ef2d3851221fe433c5764a6cefbadeedb796",
+  "bytes": 1568
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Mãe! Me ajuda!",
+   "refs": [
+    "EVENT_TEXT_INFO:31738253:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 1,
+   "pt": "Hã!? (suspiro)",
+   "refs": [
+    "EVENT_TEXT_INFO:419395788:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 3,
+   "pt": "Querido...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1319493450:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "Onde você está!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1703447689:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 7,
+   "pt": "Você vai estar ocupada amanhã, né...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073207320646:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 8,
+   "pt": "Bom, agora que você falou,\\ntenho que ensaiar para o concerto amanhã de manhã.",
+   "refs": [
+    "EVENT_TEXT_INFO:916274570:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 10,
+   "pt": "Ah, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:797314251:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 11,
+   "pt": "...Então você vai dormir cedo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:797314251:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

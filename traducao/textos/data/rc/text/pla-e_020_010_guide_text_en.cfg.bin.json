@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-e_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "bda78575de94fa377b2229dedf7edf9ee140567ed7863f00a7e8762646a17798",
+  "bytes": 880
+ },
+ "beta": {
+  "sha256": "212bb973034f3bc85d8ebffa54d05f2103a6588d88873c5fdad298f32e474467",
+  "bytes": 864
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Explore a ilha enquanto o navio é reparado!",
+   "refs": [
+    "TEXT_INFO:1501758959:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Vá até o local marcado no seu mapa!",
+   "refs": [
+    "TEXT_INFO:18446744072644875349:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Siga o Drippy e as outras fadas floresta adentro!",
+   "refs": [
+    "TEXT_INFO:18446744072494081219:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

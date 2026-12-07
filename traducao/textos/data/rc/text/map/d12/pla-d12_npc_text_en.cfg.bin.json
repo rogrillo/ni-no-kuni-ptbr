@@ -1,0 +1,810 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d12/pla-d12_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9488b9f0651cfc13d82d02deafe4966d4f8a905e7471b1c65b58698ce9d29de5",
+  "bytes": 12720
+ },
+ "beta": {
+  "sha256": "73f0fae35149f2b965dd9956ac8b84736fd0e28d2fb8a81657d697626898e3bf",
+  "bytes": 12592
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Caçada concluída!\\nVá à Soluções Andorinha para receber sua recompensa!",
+   "refs": [
+    "TEXT_INFO:18446744073680720127:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Droga! Outra!?\\nCom essa, já são catorze na minha conta. Ca-tor-ze, raios!",
+   "refs": [
+    "TEXT_INFO:18446744072707887876:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Os Pântanos do Miasma e Nevermore voltaram a ser horríveis como antes... Que diabos tá acontecendo?",
+   "refs": [
+    "TEXT_INFO:18446744072707887876:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Não sei. Mas sei que não podemos fugir disso.",
+   "refs": [
+    "TEXT_INFO:1564639934:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Cuidado, Ollie!",
+   "refs": [
+    "TEXT_INFO:1866039635:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Peraí, você não acabou de dizer que a gente não podia fugir disso? Decide logo, raios!",
+   "refs": [
+    "TEXT_INFO:1822482221:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Examinar a esfera negra?",
+   "refs": [
+    "TEXT_INFO:1435946326:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Vamos dar um aperto no Marcassin, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Pra Hamelin, rapidinho! Voando, hein!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "O que você acha que está acontecendo com aquele soldado de Xanadu na frente do palácio de Hamelin, hein?",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Acho que é hora de dar uma voltinha no velho Tengri!",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Perdida é o lugar, e a Khulan vamos achar!\\nVamos procurar, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Aquela cerimônia em Perdida já vai começar, rapaz.\\nMelhor a gente se apressar!",
+   "refs": [
+    "TEXT_INFO:759267192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "O velho Olhos de Cachorrinho tem amor de sobra.\\nAcho que pode ceder um pouquinho pra gente!",
+   "refs": [
+    "TEXT_INFO:1514557422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "A Khulan precisa de uma dose de amor, né?",
+   "refs": [
+    "TEXT_INFO:18446744072819921535:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Acho que a gente devia pedir pra Khulan dar um jeito na Mornstar, não acha?",
+   "refs": [
+    "TEXT_INFO:18446744072602149609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Para Al Mamoon! É madeira sagrada ou nada!",
+   "refs": [
+    "TEXT_INFO:18446744073126144780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Olha só, toda brilhante e reluzente!\\nIsso não é um pedaço de madeira qualquer, né?",
+   "refs": [
+    "TEXT_INFO:18446744072270830490:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "A madeira sagrada foi roubada em Ding Dong Dell.\\nVamos perder o rastro se ficarmos enrolando aqui.",
+   "refs": [
+    "TEXT_INFO:859277856:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "O ladrão deve estar escondido em Ding Dong Dell, aquele safado!",
+   "refs": [
+    "TEXT_INFO:1144044214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Vamos ver o Phil em Motorville!\\nÉ... nada mal!",
+   "refs": [
+    "TEXT_INFO:18446744073077534485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Anda, Ollie! O Phil é seu amigo, né?\\nA gente precisa ajudar o coitado!",
+   "refs": [
+    "TEXT_INFO:18446744072322490243:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Vamos atrás daquele pirralho, o Pip, que tal?\\nVer se ele mudou de algum jeito.",
+   "refs": [
+    "TEXT_INFO:878333497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "A gente precisa pegar a madeira sagrada de volta daquele pestinha abusado.",
+   "refs": [
+    "TEXT_INFO:1130200751:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Certo, vamos até o Marcassin pra terminar esse Clarion, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072969413438:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Então a gente precisa ir aos Pântanos do Miasma e tocar o Clarion, né? Daí é só mais um passo até Nevermore...",
+   "refs": [
+    "TEXT_INFO:18446744072181076904:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Só falta atravessar os Pântanos do Miasma, rapaz! Depois é Nevermore, e sem olhar pra trás!",
+   "refs": [
+    "TEXT_INFO:18446744073543137487:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Então a Alicia era sua mãe, afinal...\\nQuem diria...",
+   "refs": [
+    "TEXT_INFO:18446744071580125273:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Olha só a sua cara, Ollie! Tá radiante!",
+   "refs": [
+    "TEXT_INFO:404412899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Essa Mornstar bate forte, hein? Beleza!",
+   "refs": [
+    "TEXT_INFO:1864231285:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Bom, enfim chegamos, Ollie.",
+   "refs": [
+    "TEXT_INFO:18446744073465855190:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Nevermore... Até que enfim... Caramba, parece que faz uma eternidade que a gente começou essa jornada. Não que não tenha sido uma experiência mágica, claro...",
+   "refs": [
+    "TEXT_INFO:18446744071671008320:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Então isto é Nevermore, é?\\nQue sinistro...",
+   "refs": [
+    "TEXT_INFO:527900154:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Parece que acabamos de acionar algum tipo de mecanismo, né?",
+   "refs": [
+    "TEXT_INFO:1752182124:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "Então é só tocar nesses cristais que aparece escada, é? Que raio de sistema é esse!?",
+   "refs": [
+    "TEXT_INFO:18446744073588912381:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Tá quieto, rapaz. Quieto demais. Cuidado onde pisa, Ollie...",
+   "refs": [
+    "TEXT_INFO:18446744071826833515:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Para de cambalear pra todo lado, rapaz! Tá me deixando enjoado!",
+   "refs": [
+    "TEXT_INFO:18446744073425357198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Parece que ainda falta um bom pedaço, Ollie. Tem certeza de que não prefere voltar?",
+   "refs": [
+    "TEXT_INFO:18446744071965292824:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Não banca o herói, Ollie. Não é vergonha nenhuma lançar Evacuar se a coisa apertar.",
+   "refs": [
+    "TEXT_INFO:16902306:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Olha só o meu Bunting! Quem diria que você ia crescer tão grande e forte, hein? Que maravilha!",
+   "refs": [
+    "TEXT_INFO:1980160052:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Você é o Puro de Coração, Ollie.\\nEu soube assim que pus os olhos em você.\\nCaramba, como eu sou bom!",
+   "refs": [
+    "TEXT_INFO:18446744073313340823:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Raios, rapaz! Tem um poder mágico bem sério por aqui em algum lugar. Tô sentindo na minha lanterna...",
+   "refs": [
+    "TEXT_INFO:18446744072088812801:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Pensa em tudo que a gente passou, rapaz...\\nVocê consegue vencer ele, Ollie. Eu sei que consegue.",
+   "refs": [
+    "TEXT_INFO:107752635:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Olha, só tô contando porque já chegamos até aqui, tá? A verdade é que... o Smiley e o Surly nunca me mandaram nenhuma informação útil. ...Aqueles dois idiotas.",
+   "refs": [
+    "TEXT_INFO:1902844973:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Não se preocupe, Ollie: a Esther, o Swaine e, claro, este que vos fala, estamos todos com você!",
+   "refs": [
+    "TEXT_INFO:18446744073203351996:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Vamos contar a situação pro velho Rei Tom, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744071945007402:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Dizem que vai ter festança em Ding Dong Dell. Vamos ver o velho Rei Tom, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072104058697:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Você não precisa voltar pro seu mundo e achar aquela Pea? Eu mesmo não consigo ver ela, mas sinto que ela é importante...",
+   "refs": [
+    "TEXT_INFO:18446744073026482143:0/2",
+    "TEXT_INFO:1312849509:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Cadê aquela Pea, hein?",
+   "refs": [
+    "TEXT_INFO:960974579:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "A gente tem que salvar os três reinos, né?\\nPrecisamos achar aqueles cristais negros, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072218729296:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Agora só falta salvar Al Mamoon e Hamelin, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072906664902:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Agora só falta salvar Ding Dong Dell e Hamelin, rapaz!",
+   "refs": [
+    "TEXT_INFO:1227733628:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Agora só falta salvar Ding Dong Dell e Al Mamoon, rapaz!",
+   "refs": [
+    "TEXT_INFO:1042975466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Agora só falta salvar Hamelin, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072343623547:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Agora só falta salvar Al Mamoon, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744073064851437:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Agora só falta salvar Ding Dong Dell, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072523951624:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Ainda tem algum lugar do nosso mundo que você não visitou? Que tal um pouco de turismo?",
+   "refs": [
+    "TEXT_INFO:18446744072876072606:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Qual é o problema, rapaz? Tá se sentindo meio sem rumo, é?\\nRelaxa, acho que ainda tem muita coisa pra fazer...",
+   "refs": [
+    "TEXT_INFO:1465601828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Acha que já encontrou tudo o que tinha pra encontrar neste mundo, é? Pois não tenha tanta certeza! Por que não dá uma olhada no seu Compêndio do Mago?",
+   "refs": [
+    "TEXT_INFO:542932914:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Vamos subir no lombo largo do velho Tengri e procurar Nazcaä, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072605985297:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Tem uma pista em algum canto daquele lugar, Nazcaä, rapaz. Tenho certeza.",
+   "refs": [
+    "TEXT_INFO:18446744072790989447:0/2",
+    "TEXT_INFO:1345751869:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Todos a bordo do Iron Wyvern!\\nÉ hora de dar uma lição naquela Bruxa Branca!",
+   "refs": [
+    "TEXT_INFO:657570731:0/2",
+    "TEXT_INFO:18446744072494163514:0/2",
+    "TEXT_INFO:18446744072644826796:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Você precisa ir atrás daquela Cassiopeia lá no castelo dela, rapaz.",
+   "refs": [
+    "TEXT_INFO:18446744071871954379:0/2",
+    "TEXT_INFO:18446744073264909661:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Acho que já está na hora de a gente fazer uma visitinha à Bruxa Branca no castelo dela, né?",
+   "refs": [
+    "TEXT_INFO:2088115431:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Ah...! Oh...! Ngggh! Caramba, minha barriga...!\\nDesculpa, Ollie, me dá um minutinho?\\nE é melhor ficar contra o vento...",
+   "refs": [
+    "TEXT_INFO:191966321:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Avante e para o alto, Ollie! E depois mais um pouco avante, e mais um pouco pro alto, e assim por diante, pra todo o sempre...",
+   "refs": [
+    "TEXT_INFO:18446744071915813330:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Ui, este lugar dá medo mesmo, né?\\nMais medo até que o cesto de roupa suja da minha mãe!\\nE aquilo dá medo de verdade, pode acreditar...",
+   "refs": [
+    "TEXT_INFO:18446744073207449924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Por que será que se chama \"Nevermore\"? Acho que é porque nunca mais vai existir um lugar tão deprimente. Que tristeza...",
+   "refs": [
+    "TEXT_INFO:2065422590:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Puxa. Enfim aqui, né? Quem diria que eu e o pequeno Bunting chegaríamos tão longe... Bom, eu diria, é claro. Ahem.",
+   "refs": [
+    "TEXT_INFO:203221096:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Não tema, o Drippy chegou!\\nQuer ele queira, quer não...",
+   "refs": [
+    "TEXT_INFO:18446744072042575353:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Você não está... Ha ha! Está, né?\\nVocê se perdeu, raios! Boa, campeão!",
+   "refs": [
+    "TEXT_INFO:18446744073368028527:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Tem alguma coisa grudada na minha cara?\\nAlém da lanterna, quero dizer,\\nseu abusado!",
+   "refs": [
+    "TEXT_INFO:18446744071753125002:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Não sei o que você quer que eu diga, rapaz, mas receio não poder ajudar.",
+   "refs": [
+    "TEXT_INFO:18446744073649028124:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "O que era mesmo...? Tinha certeza de que eu tinha uma coisa pra contar. E era bem engraçada... Droga!",
+   "refs": [
+    "TEXT_INFO:1701653926:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Qual é o seu problema, hein?",
+   "refs": [
+    "TEXT_INFO:308944176:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Quer que eu diga alguma coisa, é? Desculpa, rapaz, não tenho nada pra você. Nadinha. Neca. Patavinas. Zero. É... necas de pitibiriba.",
+   "refs": [
+    "TEXT_INFO:18446744071764347027:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Para com isso, rapaz! Para de me olhar desse jeito!\\nTá me dando arrepios!",
+   "refs": [
+    "TEXT_INFO:18446744073626302469:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Dá um tempo, tá? Até nós, fadas, precisamos ficar um pouco na nossa de vez em quando...",
+   "refs": [
+    "TEXT_INFO:1644227007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "O que foi? Queria me perguntar alguma coisa? Desembucha, rapaz! Sou péssimo em adivinhação!",
+   "refs": [
+    "TEXT_INFO:352835881:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

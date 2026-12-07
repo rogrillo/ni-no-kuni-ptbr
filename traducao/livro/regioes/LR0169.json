@@ -1,0 +1,242 @@
+{
+ "spread": "LR0169",
+ "plane": "b",
+ "planes": [
+  "b",
+  "a"
+ ],
+ "unitPlane": "b",
+ "secao": "Capítulo 7 — Regiões do Mundo: Lições para Aspirantes a Mago 17 (O Outro Mundo) / O Continente Perdido",
+ "manter": [
+  {
+   "rect": [
+    494,
+    166,
+    34,
+    24
+   ],
+   "motivo": "numeral \"17\" do título (arte)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "dfc7d0cc1766838d",
+ "preservadas": [
+  {
+   "id": "b2",
+   "rect": [
+    492,
+    167,
+    32,
+    17
+   ],
+   "motivo": "numeral \"17\" do título (arte)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    372,
+    264,
+    212,
+    12
+   ],
+   "motivo": "borda superior da faixa curva do título (arte)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    224,
+    388,
+    567,
+    76
+   ],
+   "motivo": "subtítulo e primeira linha do texto juntos (texto em @x101 e @x102)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    224,
+    465,
+    566,
+    517
+   ],
+   "motivo": "corpo esquerdo parte 1 (texto em @x102)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    223,
+    991,
+    569,
+    296
+   ],
+   "motivo": "corpo esquerdo parte 2 (texto em @x102)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1576,
+    922,
+    60,
+    13
+   ],
+   "motivo": "borda inferior da faixa curva do título (arte)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    316,
+    130,
+    388,
+    40
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0169:b:r1"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    304,
+    272,
+    380,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 15.5,
+   "firstBase": 308,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0169:b:r4"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0169:b:r8"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    44,
+    746,
+    52,
+    368
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda inferior do selo 17 (arte); sem tinta inglesa",
+   "unit": "book:LR0169:b:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0169:b:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1964,
+    700,
+    40,
+    300
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0169:b:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1350,
+    864,
+    390,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 15.5,
+   "firstBase": 900,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0169:b:r12"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    1244,
+    976,
+    632,
+    258
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0169:b:r14"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    210,
+    384,
+    596,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "synth": "Q",
+   "unit": "book:LR0169:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    220,
+    428,
+    576,
+    866
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     11,
+     24
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0169:b:rx102"
+  }
+ ]
+}

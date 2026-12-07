@@ -1,0 +1,385 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0270/evb0270_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "59f6dcdb608fb8e719c3faa86c628fce5fded1fa028dc4fcc17d7458f610bc5a",
+  "bytes": 5536
+ },
+ "beta": {
+  "sha256": "702ec1c48da03b817635ee49f411067c65b2cd7ad54c81ac8a5f4f2d170d8cd8",
+  "bytes": 5520
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "E agora, como a gente pega a varinha?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073552328981:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Tem algo errado com nosso amigo real. Ele está de coração partido, ou eu estou de cabeça partida.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073436645460:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "O Rei está—?",
+   "refs": [
+    "EVENT_TEXT_INFO:1747178651:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Sem <color:#1>entusiasmo</color>, pelo jeito.",
+   "refs": [
+    "EVENT_TEXT_INFO:1899554266:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "E como ele está de coração partido, o reino inteiro\\nestá sendo arrastado junto...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072294373806:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "O que estamos esperando?\\nVamos achar o pedaço de coração que falta nele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072413325551:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Caramba, você não precisa de muito incentivo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071990967084:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "O guarda fora da cidade também estava sem\\n<color:#1>entusiasmo</color>, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Estava mesmo, Ollie! Como eu disse, acho que o coração partido do Rei está arrastando todo mundo junto\\ncom ele.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Mas o outro guarda deu um pouco do <color:#1>entusiasmo</color> dele pra ajudar o amigo. A gente devia pedir mais pra ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Não, não, não, rapaz! Nem pense nisso! Tem uma regra muito importante sobre pegar pedaços de coração emprestados.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072988299622:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Tem? Qual é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1275838684:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Bem, você não pode pegar o mesmo pedaço de coração da mesma pessoa duas vezes, viu? Só é seguro pegar emprestada uma colheradinha de cima.",
+   "refs": [
+    "EVENT_TEXT_INFO:990703690:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Nossa, eu não sabia disso...\\nVou tomar muito cuidado daqui pra frente.\\nE agora, o que a gente faz, Sr. Drippy?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072189666793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "A gente vasculha a cidade atrás de alguém com disposição de sobra, né! É um lugar bem sonolento, mas deve ter alguém em algum canto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072945096063:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "O único problema é: onde? Ding Dong Dell não é\\nexatamente uma vilinha, afinal. Dá até pra dizer\\nque é enorme de verdade.",
+   "refs": [
+    "EVENT_TEXT_INFO:1264977093:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Acho que é mesmo, né...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Estamos num dilema, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Caramba, rapaz! Não me assusta assim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Oi, Sr. Pedra Falante!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Vocês pareciam perplexos, meus jovens amigos. Achei que uma dose do meu vasto conhecimento lhes faria bem!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Obrigado! Que legal da sua parte!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Sabe, precisamos pegar emprestado um pedaço do coração de alguém, mas não sabemos como encontrar um...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Hum! Elementar, meu caro Oliver! Em momentos assim,\\nbasta <color:#1>olhar para o seu Medalhão</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Hum... como assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Bem, o <color:#1>Medalhão</color> não só carrega pedaços de coração como também é extremamente sensível à proximidade deles. Ele brilha quando há algum por perto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Beleza! Então dá pra usar ele pra achar um pouco de <color:#1>entusiasmo</color>, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Aliás, quem tem pedaços de coração de sobra também brilha em verde vivo no minimapa, no canto superior direito da tela.",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Que legal!",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Ele não dirá qual virtude a pessoa tem em excesso, mas ainda assim lhes será extremamente útil.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Tenho certeza que sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Agora, avante, em busca do seu pedaço de coração,\\njovem aventureiro!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Muito obrigado, Sr. Pedra Falante, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "E, se voltarem a precisar de conhecimento, estarei inteiramente ao seu dispor! Até breve, amigos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Certo, Ollie! Vamos dar uma olhada por aí atrás de alguém com uma gotinha de <color:#1>entusiasmo</color> de sobra, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072416296972:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Se o seu <color:#1>Medalhão brilhar</color> de repente, a gente sabe que está no caminho certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:736350646:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Entendi! Vamos, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

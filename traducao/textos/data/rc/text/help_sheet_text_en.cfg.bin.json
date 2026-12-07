@@ -1,0 +1,5426 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/help_sheet_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b5c9baf8ce28e6d970641428b0f2919ba09e4e4819bd5180228e86950a36596e",
+  "bytes": 97104
+ },
+ "beta": {
+  "sha256": "75e55d97e2d787a518504e1745e57d4bc0b0817ac0d1247e779c0b17b7395b97",
+  "bytes": 93664
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Andando e Conversando",
+   "refs": [
+    "TEXT_INFO:18446744072378910978:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Pontos de Vista",
+   "refs": [
+    "TEXT_INFO:700012728:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Minimapas e Mapas Locais",
+   "refs": [
+    "TEXT_INFO:1589536814:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Salve-se Quem Puder",
+   "refs": [
+    "TEXT_INFO:18446744072650161549:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "O Caminho da Pedra-Guia",
+   "refs": [
+    "TEXT_INFO:18446744072499350811:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Encontrando Monstros",
+   "refs": [
+    "TEXT_INFO:785685665:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Doar Coração, Colher Coração",
+   "refs": [
+    "TEXT_INFO:1507044407:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Quando o Medalhão Brilha",
+   "refs": [
+    "TEXT_INFO:18446744072793928102:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "A Pistola do Punguista",
+   "refs": [
+    "TEXT_INFO:18446744072609300784:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Sobre o Menu Principal",
+   "refs": [
+    "TEXT_INFO:18446744073150400725:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "A Bolsa sem Fundo",
+   "refs": [
+    "TEXT_INFO:18446744072261154883:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Habilidades do Grupo",
+   "refs": [
+    "TEXT_INFO:815950329:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Equipando o grupo",
+   "refs": [
+    "TEXT_INFO:1202018671:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "O Chamado do Caldeirão",
+   "refs": [
+    "TEXT_INFO:18446744073067941068:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "O Compêndio de Criaturas",
+   "refs": [
+    "TEXT_INFO:18446744072346860634:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Lugares Perigosos",
+   "refs": [
+    "TEXT_INFO:936357344:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Dominando a Magia",
+   "refs": [
+    "TEXT_INFO:1086889334:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "O Compêndio do Mago",
+   "refs": [
+    "TEXT_INFO:18446744072912077031:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Treinando seus Familiares",
+   "refs": [
+    "TEXT_INFO:18446744072223764593:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Signos dos Familiares",
+   "refs": [
+    "TEXT_INFO:18446744073533479702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Truques e Comandos",
+   "refs": [
+    "TEXT_INFO:18446744071604431744:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Reunindo seus Aliados",
+   "refs": [
+    "TEXT_INFO:462371386:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "O Retiro dos Familiares",
+   "refs": [
+    "TEXT_INFO:1820854956:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Fazendo Amizade com Familiares",
+   "refs": [
+    "TEXT_INFO:18446744073490177807:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Metamorfose",
+   "refs": [
+    "TEXT_INFO:18446744071661399961:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Noções Básicas de Batalha",
+   "refs": [
+    "TEXT_INFO:484638243:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Em Busca de Glims",
+   "refs": [
+    "TEXT_INFO:1810222773:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Movimentos Milagrosos",
+   "refs": [
+    "TEXT_INFO:18446744073631617828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Como Fugir",
+   "refs": [
+    "TEXT_INFO:18446744071769547698:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Encarando a Derrota",
+   "refs": [
+    "TEXT_INFO:18446744073384127063:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Força de Combate dos Familiares",
+   "refs": [
+    "TEXT_INFO:18446744072025365185:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Trocando de Lugar",
+   "refs": [
+    "TEXT_INFO:43256699:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Trocando de Líder",
+   "refs": [
+    "TEXT_INFO:1972583405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Sobre os Efeitos Negativos",
+   "refs": [
+    "TEXT_INFO:18446744073373462094:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Afinidades e Resistências",
+   "refs": [
+    "TEXT_INFO:18446744072047599320:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "Táticas e Ordens",
+   "refs": [
+    "TEXT_INFO:100257634:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "Cumprindo Tarefas",
+   "refs": [
+    "TEXT_INFO:1929314292:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Cartões de Carimbos de Mérito",
+   "refs": [
+    "TEXT_INFO:18446744073210552933:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Pilotando o Navio",
+   "refs": [
+    "TEXT_INFO:18446744071919031027:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Montando o Dragão",
+   "refs": [
+    "TEXT_INFO:18446744072163687568:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Ao Volante",
+   "refs": [
+    "TEXT_INFO:18446744072985824262:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Caça-Níqueis à Vontade",
+   "refs": [
+    "TEXT_INFO:1305845180:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "A Alegria do Blackjack",
+   "refs": [
+    "TEXT_INFO:986885418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Noções de Pelotão",
+   "refs": [
+    "TEXT_INFO:18446744072177989769:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Mandando Bem no Double Cross",
+   "refs": [
+    "TEXT_INFO:18446744072966178847:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Use [gameplay][stk_l] para <color:#1>andar</color> até onde o Philip está.",
+   "refs": [
+    "TEXT_INFO:18446744072886121136:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "<REACTION>Aproxime-se do Philip e [ico_tlk] aparecerá. Pressione [gameplay][btn_ok] para falar com ele.",
+   "refs": [
+    "TEXT_INFO:18446744072886121136:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Aqui no meu mundo, você pode usar [gameplay][stk_r] para mudar o seu <color:#1>ponto de vista</color>!",
+   "refs": [
+    "TEXT_INFO:1474437898:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Se estiver com problemas nos controles, vá até <color:#1>Configurações</color> no Menu Principal e mexa neles à vontade.",
+   "refs": [
+    "TEXT_INFO:1474437898:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "O <color:#1>minimapa</color> aparece no canto superior direito da tela enquanto você viaja.",
+   "refs": [
+    "TEXT_INFO:551883676:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Este mapa mostra o que tem ao seu redor.",
+   "refs": [
+    "TEXT_INFO:551883676:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "Pressione [gameplay][btn_r1] para mudar para o <color:#1>mapa local</color>, que mostra uma visão geral de toda a cidade.",
+   "refs": [
+    "TEXT_INFO:551883676:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "[ico_nxt] mostra para onde você precisa ir. Sua primeira parada é a casa do Oliver.",
+   "refs": [
+    "TEXT_INFO:551883676:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Abra o <color:#1>Menu Principal</color> e pressione [menu][btn_sta] para <color:#1>salvar</color> seu jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072610743871:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "Depois de salvar, selecione <color:#1>Continuar</color> na tela inicial para retomar de onde parou.",
+   "refs": [
+    "TEXT_INFO:18446744072610743871:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Deixa eu explicar um pouquinho mais: toque numa <color:#1>pedra-guia</color>, e seus <color:#1>HP e MP serão totalmente restaurados</color>!\\nNada mal, né?",
+   "refs": [
+    "TEXT_INFO:18446744072795633321:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "E não é só isso, rapaz! Essas belezinhas também deixam você <color:#1>salvar</color> o seu progresso. São as melhores amigas de quem viaja!",
+   "refs": [
+    "TEXT_INFO:18446744072795633321:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "O nosso mundo está infestado de <color:#1>monstros</color>!",
+   "refs": [
+    "TEXT_INFO:1351608083:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Se um deles vir você, um grande [ico_hit] aparece sobre a cabeça dele, e ele parte pra cima. Quando chegar bem perto, vai ter briga!",
+   "refs": [
+    "TEXT_INFO:1351608083:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Se seu HP acabar no meio de uma batalha, você vai a nocaute, então cuidado, né!",
+   "refs": [
+    "TEXT_INFO:1351608083:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Ah, e aqui vai uma técnica bacana! Se chegar por trás dos monstros sem eles perceberem, você ataca primeiro e fica em vantagem!",
+   "refs": [
+    "TEXT_INFO:1351608083:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "O problema é que funciona ao contrário também. Se um monstro chegar de fininho por trás de você, ele ataca primeiro, o safado!",
+   "refs": [
+    "TEXT_INFO:1351608083:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Deixe-me contar um pouco mais sobre esse seu <color:#1>Medalhão</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072488471060:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Você vai ver que ele tem o hábito de <color:#1>brilhar bem forte</color> de vez em quando.",
+   "refs": [
+    "TEXT_INFO:18446744072488471060:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 66,
+   "pt": "É assim que ele reage na presença de quem tem uma das virtudes do coração em abundância.",
+   "refs": [
+    "TEXT_INFO:18446744072488471060:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 67,
+   "pt": "Agora, preste atenção.\\nVê como estou longe daquele baú?",
+   "refs": [
+    "TEXT_INFO:18446744072639019650:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Bem longe, né? Você nem imaginaria que eu pudesse alcançá-lo, não é? Pois é aí que entra a minha <color:#1>pistola do punguista</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072639019650:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "É só usar [gameplay][stk_r] para travar no alvo e pressionar [gameplay][btn_ok] para atirar. Simples, né?",
+   "refs": [
+    "TEXT_INFO:18446744072639019650:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "O bom dos baús de tesouro é que eles nunca fogem. São o que, no ramo, chamamos de alvos fáceis!",
+   "refs": [
+    "TEXT_INFO:18446744072639019650:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Muito bem! Lá vai...",
+   "refs": [
+    "TEXT_INFO:18446744072639019650:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Pressione [gameplay][btn_tri] para abrir o <color:#1>Menu Principal</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072115155815:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 73,
+   "pt": "Em seguida, você verá uma série de opções.",
+   "refs": [
+    "TEXT_INFO:18446744072115155815:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 74,
+   "pt": "Use [menu][key_all] para selecionar uma opção e pressione [menu][btn_ok]. Depois de escolher, você pode voltar ao Menu Principal pressionando [menu][btn_can]. Pressione novamente para retornar ao jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072115155815:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 75,
+   "pt": "Novas opções de menu ficarão disponíveis conforme você avança no jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072115155815:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 76,
+   "pt": "Olhe para o canto superior esquerdo do <color:#1>Menu Principal</color> e você verá a sua <color:#1>Bolsa sem Fundo</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073037431793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Lá dentro, você vai encontrar todos os seus itens bem organizados em categorias. Que mão na roda!",
+   "refs": [
+    "TEXT_INFO:18446744073037431793:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Use [menu][btn_l1] e [menu][btn_r1] para alternar entre as categorias. Claro que agora não tem muita coisa pra ver, mas quando você tiver um monte de coisas, vai agradecer por essa ordem, né? ",
+   "refs": [
+    "TEXT_INFO:18446744073037431793:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Enfim, da próxima vez que pegar um item bacana, dê uma boa olhada nele na sua Bolsa sem Fundo!",
+   "refs": [
+    "TEXT_INFO:18446744073037431793:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Se você olhar no <color:#1>Menu Principal</color>, verá a opção <color:#1>Amigos e Familiares</color>.",
+   "refs": [
+    "TEXT_INFO:1324945995:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 81,
+   "pt": "É lá que você encontra todo tipo de detalhe sobre as suas habilidades e as dos seus familiares.",
+   "refs": [
+    "TEXT_INFO:1324945995:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Parece meio complicado, e tem bastante opção lá dentro, pra falar a verdade, mas você logo pega o jeito, rapaz!",
+   "refs": [
+    "TEXT_INFO:1324945995:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Se quiser ver quais truques seus familiares têm na manga, escolha <color:#1>Amigos e Familiares</color> no Menu Principal.",
+   "refs": [
+    "TEXT_INFO:18446744073656930354:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Truques são um pouco diferentes de magias. Cada truque ocupa um único espaço de comando, sabe?",
+   "refs": [
+    "TEXT_INFO:18446744073656930354:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Pressione [menu][btn_tri] quando estiver em Amigos e Familiares para <color:#1>mudar os espaços de comando usados pelos truques</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073656930354:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Aliás, um familiar só consegue lembrar de no máximo <color:#1>oito truques</color> de cada vez.",
+   "refs": [
+    "TEXT_INFO:18446744073656930354:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Ou seja, se quiser que ele aprenda um novo, vai ter que fazê-lo esquecer um dos antigos. Meio chato, mas pelo menos dá pra ensinar truques novos a um familiar velho!",
+   "refs": [
+    "TEXT_INFO:18446744073656930354:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Claro! Basta <color:#1>trocar seus familiares de lugar</color>!",
+   "refs": [
+    "TEXT_INFO:1708409224:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Basta selecionar <color:#1>Amigos e Familiares</color> no Menu Principal.",
+   "refs": [
+    "TEXT_INFO:1708409224:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Pode confiar, é bem fácil. Selecione um familiar, pressione [menu][btn_squ] e escolha para onde ele deve ir.",
+   "refs": [
+    "TEXT_INFO:1708409224:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "Para seus familiares não ficarem na mão, dê uma força a eles <color:#1>equipando</color> certos itens!",
+   "refs": [
+    "TEXT_INFO:972956381:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Não quero me gabar, mas você vai achar muitos itens para seus familiares entre as minhas mercadorias.",
+   "refs": [
+    "TEXT_INFO:972956381:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Existem três tipos: <color:#1>armas, armaduras e acessórios</color>.",
+   "refs": [
+    "TEXT_INFO:972956381:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 94,
+   "pt": "Lembre-se só de que os itens que um familiar pode equipar variam conforme o gênero dele.",
+   "refs": [
+    "TEXT_INFO:972956381:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Não é complicado, então não se agite! O melhor jeito de aprender é tentar equipar seus familiares.",
+   "refs": [
+    "TEXT_INFO:972956381:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "<REACTION>Mas não se sinta de fora, hein? Humanos também podem, é claro, <color:#1>equipar</color> itens.",
+   "refs": [
+    "TEXT_INFO:972956381:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Selecione <color:#1>Amigos e Familiares</color> e pressione [menu][btn_ok] para alterar os itens equipados.",
+   "refs": [
+    "TEXT_INFO:972956381:6/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 98,
+   "pt": "Caw! Que tal um belo conjunto de itens combinando para você e seus familiares? Afinal, aves da mesma pena\\nandam juntas!",
+   "refs": [
+    "TEXT_INFO:972956381:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "Agora, Mestre, parece que você ainda precisa de instruções sobre o uso do <color:#1>caldeirão</color>. Há duas formas\\nde fazer alquimia.",
+   "refs": [
+    "TEXT_INFO:18446744072226518910:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "<REACTION>Quando tiver a fórmula alquímica do item desejado, basta selecionar <color:#1>Seguir a Fórmula</color> e ele ficará pronto num instante!",
+   "refs": [
+    "TEXT_INFO:18446744072226518910:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "<REACTION>Mas, se não tiver a fórmula,\\npode selecionar <color:#1>Misturar e Combinar</color> para juntar ingredientes\\nà vontade!",
+   "refs": [
+    "TEXT_INFO:18446744072226518910:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "Que você obtenha os resultados mais maravilhosos e mágicos, Mestre!",
+   "refs": [
+    "TEXT_INFO:18446744072226518910:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Para seus primeiros passos no caminho do alquimista, recomendo que siga uma fórmula. Não corra antes de saber andar, Mestre!",
+   "refs": [
+    "TEXT_INFO:18446744072226518910:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 104,
+   "pt": "Agora, garoto, pressione [gameplay][btn_squ] a qualquer momento para abrir seu <color:#1>Menu de Magias</color>.",
+   "refs": [
+    "TEXT_INFO:1049880260:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Uma magia como <color:#8>Toque Curativo</color> pode ser usada a qualquer momento, mas <color:#8>Bola de Fogo</color> é feita principalmente para batalhas.",
+   "refs": [
+    "TEXT_INFO:1049880260:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Dito isso, a magia mais inesperada pode ser incrivelmente útil na situação certa. Afinal, problemas novos exigem soluções novas.",
+   "refs": [
+    "TEXT_INFO:1049880260:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Se você se sentir sem saída, recomendo repassar seu repertório mágico. Nunca se sabe qual magia pode salvar o dia!",
+   "refs": [
+    "TEXT_INFO:1049880260:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Agora presta atenção! Vou te ensinar tudo sobre esse seu <color:#1>Compêndio do Mago</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "Se quiser dar uma lida nele, pressione [gameplay][btn_tri] para abrir o <color:#1>Menu Principal</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 110,
+   "pt": "Você deve vê-lo ali, no canto inferior direito. Depois é só escolher com [menu][btn_ok] e folhear o Compêndio do Mago à vontade!",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "Tira um minutinho pra dar uma olhada em algumas páginas, tá? Você parece um rapaz esperto, então logo vai pegar o jeito.",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Ah, quase esqueci! A primeira coisa a fazer quando você pega o Compêndio do Mago é um juramento!",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "Você precisa jurar que vai fazer de tudo para ser digno de ser um mago.",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "Não fica com essa cara de preocupado! Não é difícil! É só <color:#1>escrever seu nome no livro</color> com o coração aberto e sincero!",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 115,
+   "pt": "E nem precisa escrever \"Oliver\" se não quiser. Pode ser \"De Carteirinha\", \"Chorão\" ou o que você preferir. O importante é ser de coração.",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "Vai! Escreve o seu nome aí!",
+   "refs": [
+    "TEXT_INFO:18446744072336767829:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Na Jaula de Criaturas, você pode encher seus fiéis familiares de deliciosas <color:#1>guloseimas</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073058110403:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 118,
+   "pt": "Tem todo tipo de guloseima. Algumas <color:#1>melhoram as habilidades</color>, e outras até <color:#1>ensinam truques novos</color>! Beleza!",
+   "refs": [
+    "TEXT_INFO:18446744073058110403:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Dê bastante do que essas pestinhas gostam, e o laço de <color:#1>familiaridade</color> entre vocês vai crescer, deixando as habilidades delas ainda melhores!",
+   "refs": [
+    "TEXT_INFO:18446744073058110403:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 120,
+   "pt": "Só cuidado pra não empanturrar eles de doce, senão vão acabar <color:#1>cheios</color>. Carinho com moderação, esse é o segredo!",
+   "refs": [
+    "TEXT_INFO:18446744073058110403:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 121,
+   "pt": "Provavelmente é muita coisa pra guardar, mas lembre-se de que a Jaula de Criaturas é onde você cuida dos seus familiares, e o resto vem depois, né?",
+   "refs": [
+    "TEXT_INFO:18446744073058110403:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 122,
+   "pt": "Não seja bobo! É o <color:#1>representante do Retiro dos Familiares</color>!",
+   "refs": [
+    "TEXT_INFO:315846942:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 123,
+   "pt": "\\nEle cuida de qualquer familiar de que você não precise e o mantém em segurança lá no Retiro.",
+   "refs": [
+    "TEXT_INFO:315846942:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 124,
+   "pt": "Quando os familiares passam por <color:#1>metamorfose</color>, ficam mais fortes, mudam de aparência e aprendem truques melhores.",
+   "refs": [
+    "TEXT_INFO:18446744073637254187:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 125,
+   "pt": "Eles também conseguem devorar mais gemas, ou seja, você pode ensinar ainda mais truques!",
+   "refs": [
+    "TEXT_INFO:18446744073637254187:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 126,
+   "pt": "A <color:#1>guloseima</color> que faz um familiar se metamorfosear depende do signo dele, algo que você nunca descobriria sozinho. ",
+   "refs": [
+    "TEXT_INFO:18446744073637254187:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 127,
+   "pt": "Ah, e aqui vai mais uma sabedoria valiosa que você não merece: <color:#1>quando os familiares se metamorfoseiam, voltam ao nível um</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073637254187:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 128,
+   "pt": "Mas isso não quer dizer que você voltou à estaca zero. Depois de treinados, eles ficam bem mais poderosos do que antes.",
+   "refs": [
+    "TEXT_INFO:18446744073637254187:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 129,
+   "pt": "Metamorfosear ou não seus familiares é com você. Alguns idiotas preferem ficar com o que têm. Faça o que quiser. Não tô nem aí.",
+   "refs": [
+    "TEXT_INFO:18446744073637254187:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 130,
+   "pt": "Quem precisa de ajuda vem até mim, na esperança de achar alguém disposto a cumprir suas <color:#1>tarefas</color>.",
+   "refs": [
+    "TEXT_INFO:212173894:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 131,
+   "pt": "Nas suas viagens, você certamente vai encontrar pessoas precisando de ajuda.",
+   "refs": [
+    "TEXT_INFO:212173894:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 132,
+   "pt": "E vai ter que decidir se acalma esses corações aflitos aceitando as tarefas que elas pedem.",
+   "refs": [
+    "TEXT_INFO:212173894:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 133,
+   "pt": "Dê uma olhada no <color:#1>Quadro de Tarefas</color> ali.\\nNele, você vê a lista de tarefas que pode aceitar.",
+   "refs": [
+    "TEXT_INFO:212173894:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 134,
+   "pt": "<REACTION>Na Soluções Andorinha, você também pode aceitar missões para eliminar monstros específicos.\\nElas se chamam <color:#1>caçadas</color>.",
+   "refs": [
+    "TEXT_INFO:212173894:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 135,
+   "pt": "Se quiser saber mais, acesse o Menu Principal e dê uma olhada no seu <color:#1>Diário</color>.",
+   "refs": [
+    "TEXT_INFO:212173894:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 136,
+   "pt": "Guarde bem este <color:#1>cartão de carimbos de mérito</color>. Você vai precisar dele para juntar carimbos ao concluir tarefas.",
+   "refs": [
+    "TEXT_INFO:18446744072033573335:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 137,
+   "pt": "Depois de encher alguns cartões, você pode trocá-los por <color:#1>prêmios de mérito</color>, que com certeza serão úteis nas suas viagens.",
+   "refs": [
+    "TEXT_INFO:18446744072033573335:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 138,
+   "pt": "É só ir à filial mais próxima da <color:#1>Soluções Andorinha</color>, entregar os cartões completos e os prêmios são seus!",
+   "refs": [
+    "TEXT_INFO:18446744072033573335:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 139,
+   "pt": "Ah, o cheiro do mar anima a minha alma!\\nEntão, amigos, sabem pilotar um navio?",
+   "refs": [
+    "TEXT_INFO:18446744073359173953:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 140,
+   "pt": "Ha ha! Não temam! Não há mistério nenhum. Navegue com [gameplay][stk_l] e use [gameplay][stk_r] para mudar o ponto de vista. Logo vão dominar isso, tenho certeza.",
+   "refs": [
+    "TEXT_INFO:18446744073359173953:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 141,
+   "pt": "Se quiser desembarcar, <color:#1>siga até a costa</color> e\\npressione [gameplay][btn_ok].",
+   "refs": [
+    "TEXT_INFO:18446744073359173953:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 142,
+   "pt": "Quando quiser voltar ao alto-mar, <color:#1>aproxime-se do navio</color> e pressione [gameplay][btn_ok] para embarcar.",
+   "refs": [
+    "TEXT_INFO:18446744073359173953:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 143,
+   "pt": "Nosso destino é o distante continente de Autumnia, a nordeste daqui. É lá que vocês encontrarão Hamelin.",
+   "refs": [
+    "TEXT_INFO:18446744073359173953:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 144,
+   "pt": "Se perderem o rumo em alto-mar, o <color:#1>mapa-múndi</color> será um fiel companheiro.",
+   "refs": [
+    "TEXT_INFO:18446744073359173953:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 145,
+   "pt": "Pressione [gameplay][btn_r1] a bordo da Sea Cow para consultá-lo.\\nFora do navio, pressione\\n[gameplay][btn_r1] para abrir o mapa local e depois [gameplay][btn_tri].",
+   "refs": [
+    "TEXT_INFO:18446744073359173953:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 146,
+   "pt": "Com a ajuda de um mapa desses, não há desculpa para se perder!",
+   "refs": [
+    "TEXT_INFO:18446744073359173953:7/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 147,
+   "pt": "Minha nossa! Alto o bastante pra você, Ollie?",
+   "refs": [
+    "TEXT_INFO:18446744073130772258:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 148,
+   "pt": "Beleza! Como o menor erro aqui em cima significa morte certa, acho que é uma boa hora pro Curso de Voo de Dragão Sem Batidas do Capitão Drippy!",
+   "refs": [
+    "TEXT_INFO:18446744073130772258:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 149,
+   "pt": "Relaxa, rapaz! Se sobreviver aos primeiros cinco minutos, é moleza! É só mudar de direção com [gameplay][stk_l] e usar [gameplay][stk_r] pra dar uma boa olhada em volta, né?",
+   "refs": [
+    "TEXT_INFO:18446744073130772258:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 150,
+   "pt": "Ah, e quando quiser botar os pés de volta em terra firme, pressione [gameplay][btn_ok]. Vai aparecer um <color:#1>círculo</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073130772258:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 151,
+   "pt": "Use [gameplay][stk_l] para mover o círculo pra onde quiser, depois pressione [gameplay][btn_ok] para pousar naquele ponto. Se mudar de ideia e quiser continuar voando, pressione [gameplay][btn_can].",
+   "refs": [
+    "TEXT_INFO:18446744073130772258:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 152,
+   "pt": "Só fique de olho na cor do círculo. Se for <color:#1>azul</color>, pode pousar, mas se for <color:#1>vermelho</color>, vai ter que achar outro lugar.",
+   "refs": [
+    "TEXT_INFO:18446744073130772258:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 153,
+   "pt": "Quando enjoar desse chão velho e chato, é só tocar a <color:#1>trompa do dragão</color> que o Cara de Pirata te deu, e o Tengri vem voando.",
+   "refs": [
+    "TEXT_INFO:18446744073130772258:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 154,
+   "pt": "É só apertar [gameplay][key_u] pra dar uma boa buzinada. Mas chega de falatório: vamos curtir o mundo visto por um dragão, né!?",
+   "refs": [
+    "TEXT_INFO:18446744073130772258:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 155,
+   "pt": "“Querido Oliver,\\nEspero que esteja bem. Queria que soubesse o quanto agradeço por você ter vindo conhecer o meu mundo.",
+   "refs": [
+    "TEXT_INFO:18446744072275605428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 156,
+   "pt": "“Como forma de agradecimento, decidi realizar um velho sonho seu... Apresento a você o <color:#1>Philmobile 2000</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072275605428:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 157,
+   "pt": "“Sei que você mal pode esperar para pegar o volante, então eis o que precisa saber: você <color:#1>dirige</color> com [gameplay][stk_l], e... é só isso!",
+   "refs": [
+    "TEXT_INFO:18446744072275605428:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 158,
+   "pt": "“Talvez você o ache um pouco diferente dos outros meios de transporte que já usou, mas tenho certeza de que vai pegar o jeito rapidinho.",
+   "refs": [
+    "TEXT_INFO:18446744072275605428:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 159,
+   "pt": "“Sempre que quiser dar uma volta, use a <color:#1>chave do Philmobile</color> ou pressione [gameplay][key_d]. E, para descer, é só pressionar [gameplay][btn_ok].",
+   "refs": [
+    "TEXT_INFO:18446744072275605428:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 160,
+   "pt": "“Agora é hora de pegar a estrada! Dirija com cuidado!\\nDe seu amigo,\\nO Condutor”",
+   "refs": [
+    "TEXT_INFO:18446744072275605428:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 161,
+   "pt": "Vou dar um c-c-curso rápido sobre como funcionam os <color:#1>caça-níqueis</color>.",
+   "refs": [
+    "TEXT_INFO:865003022:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 162,
+   "pt": "<REACTION>A ideia básic-c-ca é alinhar os símbolos na horizontal ou na diagonal.",
+   "refs": [
+    "TEXT_INFO:865003022:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 163,
+   "pt": "Você aposta certo número de fichas e, dependendo da <color:#1>c-c-combinação</color> de símbolos, o prêmio varia.",
+   "refs": [
+    "TEXT_INFO:865003022:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 164,
+   "pt": "<REACTION>Se os símbolos combinarem, o <color:#1>Medidor de Chance</color> vai encher.",
+   "refs": [
+    "TEXT_INFO:865003022:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 165,
+   "pt": "<REACTION>E quando o Medidor de Chance encher, a máquina entra no <color:#1>Modo Mega</color>.",
+   "refs": [
+    "TEXT_INFO:865003022:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 166,
+   "pt": "No Modo Mega, você pode ganhar o dobro do que cada c-c-c-combinação normalmente rende.",
+   "refs": [
+    "TEXT_INFO:865003022:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 167,
+   "pt": "<REACTION>Você p-p-pode mudar o valor apostado em cada giro a qualquer momento usando [menu][key_lr]. Você decide quando ajustar sua aposta.",
+   "refs": [
+    "TEXT_INFO:865003022:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 168,
+   "pt": "<REACTION>Todo tipo de <color:#1>item</color> vai ap-p-parecer durante o jogo, e você poderá usá-los quase a qualquer momento.",
+   "refs": [
+    "TEXT_INFO:865003022:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 169,
+   "pt": "Use [menu][btn_l1] e [menu][btn_r1] para selec-c-cionar um item e pressione [menu][btn_squ] para usá-lo.",
+   "refs": [
+    "TEXT_INFO:865003022:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 170,
+   "pt": "<REACTION>Os itens têm vários efeit-t-tos, desde desacelerar o tempo até aumentar o Medidor de Chance.",
+   "refs": [
+    "TEXT_INFO:865003022:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 171,
+   "pt": "Lembre-se apenas de que você só p-p-pode ter no máximo três itens de cada vez.",
+   "refs": [
+    "TEXT_INFO:865003022:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 172,
+   "pt": "Então não tenha medo de usar os itens que pegar.\\nIsso vai abrir esp-p-paço para outros!",
+   "refs": [
+    "TEXT_INFO:865003022:11/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 173,
+   "pt": "<REACTION>Devo mencionar que nem todos os itens ajudam. Há um, por exemplo, que acelera o tempo.",
+   "refs": [
+    "TEXT_INFO:865003022:12/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 174,
+   "pt": "Esses itens são usados automatic-c-camente assim que você os c-c-coleta, então fique atento!",
+   "refs": [
+    "TEXT_INFO:865003022:13/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 175,
+   "pt": "Agora, não tenha p-p-pressa e, acima de tudo, divirta-se! Mwahahaha!",
+   "refs": [
+    "TEXT_INFO:865003022:14/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 176,
+   "pt": "Vou explicar o básico do <color:#1>Blackjack</color>, então abra bem os ouvidos!",
+   "refs": [
+    "TEXT_INFO:1149884056:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 177,
+   "pt": "No Blackjack, você disputa com o crupiê para ver quem chega mais perto de <color:#1>vinte e um</color>.",
+   "refs": [
+    "TEXT_INFO:1149884056:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 178,
+   "pt": "As figuras (valetes, damas e reis) valem dez, e os ases podem valer um ou onze. As outras cartas valem o número que mostram.",
+   "refs": [
+    "TEXT_INFO:1149884056:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 179,
+   "pt": "<REACTION>No início da partida, darei duas cartas para cada um de nós.",
+   "refs": [
+    "TEXT_INFO:1149884056:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 180,
+   "pt": "No exemplo acima, suas cartas somam quatorze, o que está longe de vinte e um. Nessas horas, você deve pedir outra carta.",
+   "refs": [
+    "TEXT_INFO:1149884056:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 181,
+   "pt": "<REACTION>Se quiser outra carta, selecione \\n<color:#1>Hit</color> e pressione [menu][btn_ok].",
+   "refs": [
+    "TEXT_INFO:1149884056:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 182,
+   "pt": "<REACTION>No exemplo acima, você recebeu mais uma carta e seu total agora é dezessete.",
+   "refs": [
+    "TEXT_INFO:1149884056:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 183,
+   "pt": "O importante é não ser ganancioso e ficar pedindo mais cartas.",
+   "refs": [
+    "TEXT_INFO:1149884056:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 184,
+   "pt": "Se seu total passar de vinte e um, você <color:#1>estoura</color> e perde a partida.",
+   "refs": [
+    "TEXT_INFO:1149884056:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 185,
+   "pt": "<REACTION>Se estiver satisfeito com seu total e quiser comparar com a mão do crupiê, selecione <color:#1>Stand</color>.",
+   "refs": [
+    "TEXT_INFO:1149884056:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 186,
+   "pt": "<REACTION>As cartas do crupiê serão reveladas, e a mão mais próxima de vinte e um vence.",
+   "refs": [
+    "TEXT_INFO:1149884056:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 187,
+   "pt": "Se conseguir exatamente vinte e um, isso se chama <color:#1>Blackjack</color>.",
+   "refs": [
+    "TEXT_INFO:1149884056:11/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 188,
+   "pt": "Você sempre ganha com um Blackjack, a menos que seu oponente iguale.",
+   "refs": [
+    "TEXT_INFO:1149884056:12/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 189,
+   "pt": "Certo, chega de explicação por enquanto!\\nVamos tentar? Espero que você tenha prestado atenção!",
+   "refs": [
+    "TEXT_INFO:1149884056:13/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 190,
+   "pt": "Preste atenção enquanto eu explico as regras do Platoon.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 191,
+   "pt": "<REACTION>No Platoon, você recebe dez cartas, com as quais forma cinco unidades. Depois, usa essas unidades para... hã... lutar!",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 192,
+   "pt": "<REACTION>Acho mais fácil começar pelos dois tipos de carta: <color:#1>cartas comuns</color> e <color:#1>cartas especiais</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 193,
+   "pt": "Cartas comuns são as <color:#1>do dois à dama</color>. Elas são chamadas de <color:#1>peões</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 194,
+   "pt": "As cartas do dois ao nove valem o número que mostram, e o dez, o valete e a dama valem dez cada.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 195,
+   "pt": "<color:#1>Cartas especiais</color>, por sua vez, vêm em três variedades: reis, bispos e magos.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 196,
+   "pt": "O importante sobre os <color:#1>reis</color> é que, se você tiver um na unidade, <color:#1>sempre vence</color>, seja qual for o valor total dela.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 197,
+   "pt": "Mas, se duas unidades com rei se enfrentarem, vence a que tiver o maior valor total em cartas comuns.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 198,
+   "pt": "O <color:#1>bispo</color> tem o efeito contrário: toda unidade que tiver um <color:#1>perde</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 199,
+   "pt": "No entanto, há uma exceção a essa regra: quando a unidade adversária contém um rei, <color:#1>uma unidade com bispo vence</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:9/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 200,
+   "pt": "Se duas unidades com bispo se enfrentarem, vence a que tiver o maior valor em cartas comuns, como acontece com duas unidades com rei.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 201,
+   "pt": "Por fim, vamos ao <color:#1>mago</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:11/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 202,
+   "pt": "Cartas de mago <color:#1>trocam sua unidade com a do oponente</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:12/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 203,
+   "pt": "Só lembre que não é possível ter uma unidade formada apenas por um mago, e que as cartas de mago valem zero.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:13/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 204,
+   "pt": "Cada unidade pode ter no máximo duas cartas especiais.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:14/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 205,
+   "pt": "Além disso, não é possível colocar um rei e um bispo na mesma unidade. Está me acompanhando?",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:15/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 206,
+   "pt": "<REACTION>Agora, vou te mostrar como dividir as dez cartas que você recebeu em cinco unidades.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:16/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 207,
+   "pt": "Para montar a <color:#1>formação</color> das suas unidades, primeiro selecione uma carta e depois escolha um espaço para ela.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:17/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 208,
+   "pt": "<REACTION>Pense bem se quer formar unidades com valores altos ou fazer um bom uso tático das cartas especiais.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:18/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 209,
+   "pt": "<REACTION>Depois de montar suas cinco unidades, chegou a hora de\\n<color:#1>prever o vencedor</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:19/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 210,
+   "pt": "É aqui que você coloca uma <color:#1>marca</color> na unidade que acha que vai vencer.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:20/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 211,
+   "pt": "Se duvidar da força da sua mão, pode marcar uma unidade adversária.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:21/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 212,
+   "pt": "Se acertar a previsão, você recebe um bônus de metade da aposta original, além do prêmio.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:22/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 213,
+   "pt": "<REACTION>Depois de prever o vencedor, o próximo passo é decidir quem vai começar.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:23/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 214,
+   "pt": "Cada jogador tira uma carta do baralho e quem tiver a mais alta começa.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:24/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 215,
+   "pt": "<REACTION>Com os preparativos feitos, é hora de começar a batalha!",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:25/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 216,
+   "pt": "Quem começa escolhe uma das próprias unidades e a unidade que vai enfrentar.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:26/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 217,
+   "pt": "<REACTION>As duas unidades são reveladas, e vence a de maior valor.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:27/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 218,
+   "pt": "Se houver cartas especiais envolvidas, o vencedor será decidido conforme as regras que descrevi antes.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:28/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 219,
+   "pt": "Os jogadores se revezam escolhendo unidades para a batalha, e o primeiro a conseguir três vitórias é o vencedor.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:29/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 220,
+   "pt": "Entendeu tudo? Sei que parece um pouco complicado, mas, se tentar, logo vai pegar o jeito.",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:30/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 221,
+   "pt": "Agora, vamos ver se você tem o que é preciso para vencer!",
+   "refs": [
+    "TEXT_INFO:18446744073087566651:31/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 222,
+   "pt": "Pronto para aprender as regras do <color:#1>Double Cross</color>, o teste definitivo de dupla?",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 223,
+   "pt": "<REACTION>Você e a Esther serão postos à prova ao atravessar uma perigosa passarela que desaba, tentando chegar ao outro lado sem cair.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 224,
+   "pt": "<REACTION>Antes de começar, você escolhe a fase que quer tentar.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 225,
+   "pt": "Há mais <color:#1>fichas em jogo</color> se você arriscar uma das fases mais perigosas.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 226,
+   "pt": "<REACTION>Depois de escolher a fase, é hora de encarar o desafio. Você se move com [gameplay][stk_l], e a Esther, com [gameplay][stk_r].",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 227,
+   "pt": "Pisem nos dois <color:#1>interruptores</color> para fazer surgir os painéis que servem para atravessar o buraco.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 228,
+   "pt": "<REACTION>Os painéis desabam em sequência, começando pelos mais próximos do início. Ou seja, não há muito tempo para pensar. Não parem!",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 229,
+   "pt": "A velocidade com que os painéis desabam depende da fase escolhida.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 230,
+   "pt": "<REACTION>No meio de cada buraco, há um <color:#1>ponto de descanso</color> onde vocês podem recuperar o fôlego.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 231,
+   "pt": "Quando estiverem prontos, pisem nos dois interruptores para criar um caminho, como no início.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 232,
+   "pt": "Para concluir o desafio, os dois precisam chegar ao fim e pisar nos interruptores de lá.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 233,
+   "pt": "Não quero dar azar, mas preciso falar sobre <color:#1>perder o desafio</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:11/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 234,
+   "pt": "<REACTION>Se você ou a Esther caírem, o jogo acaba e você perde sua aposta.",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:12/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 235,
+   "pt": "Se não ficar esperto, o desafio pode acabar em segundos, então atenção!",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:13/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 236,
+   "pt": "É tudo o que tenho a dizer por enquanto. Divirta-se lá fora. E tome cuidado!",
+   "refs": [
+    "TEXT_INFO:18446744072332407725:14/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 237,
+   "pt": "Então, meus jovens amigos, parece que vocês querem aprender mais sobre as habilidades fundamentais e indispensáveis de locomoção e conversação!",
+   "refs": [
+    "TEXT_INFO:1241434112:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 238,
+   "pt": "Comecemos pela metodologia do <color:#1>movimento</color>. Basta inclinar o [gameplay][stk_l] do seu controle para seguir na direção desejada.",
+   "refs": [
+    "TEXT_INFO:1241434112:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 239,
+   "pt": "Incline o [gameplay][stk_l] um pouco para seguir em um tranquilo <color:#1>ritmo de caminhada</color>, ou incline mais para <color:#1>correr como o vento</color>!",
+   "refs": [
+    "TEXT_INFO:1241434112:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 240,
+   "pt": "<REACTION>Passemos agora à nobre arte da conversa. Aproxime-se de alguém de aparência sociável, e um [ico_tlk] aparecerá sobre a cabeça da pessoa. Pressione [gameplay][btn_ok] para falar com ela.",
+   "refs": [
+    "TEXT_INFO:1241434112:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 241,
+   "pt": "Se guardar minhas palavras, não terá dificuldade para seguir pelo mundo e conhecer todo tipo de gente.",
+   "refs": [
+    "TEXT_INFO:1241434112:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 242,
+   "pt": "Comecemos pela metodologia do <color:#1>movimento</color>. Basta pressionar [gameplay][stk_l] para seguir na direção desejada.",
+   "refs": [
+    "TEXT_INFO:18446744072912332206:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 243,
+   "pt": "Pressione [gameplay][walk] + [gameplay][stk_l] para seguir em um tranquilo <color:#1>ritmo de\\ncaminhada</color>, ou pressione [gameplay][stk_l] para <color:#1>correr como o vento</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072912332206:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 244,
+   "pt": "Deixe-me compartilhar um pouco do meu prodigioso conhecimento sobre como mudar o ponto de vista.",
+   "refs": [
+    "TEXT_INFO:18446744072920471994:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 245,
+   "pt": "Use [gameplay][stk_r] no controle para ajustar livremente o <color:#1>ponto de vista</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072920471994:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 246,
+   "pt": "Em uma cidade ou masmorra, você pode usar a visão em primeira pessoa pressionando [gameplay][btn_r3].",
+   "refs": [
+    "TEXT_INFO:18446744072920471994:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 247,
+   "pt": "Dominando o ponto de vista, você poderá apreciar cada detalhe deste mundo maravilhoso.",
+   "refs": [
+    "TEXT_INFO:18446744072920471994:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 248,
+   "pt": "É tudo o que tenho a dizer sobre o assunto. Mas, se quiser saber mais alguma coisa, é só perguntar.",
+   "refs": [
+    "TEXT_INFO:18446744072920471994:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 249,
+   "pt": "Use [gameplay][stk_r] para ajustar o <color:#1>ponto de vista</color> livremente.",
+   "refs": [
+    "TEXT_INFO:18446744071962304382:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 250,
+   "pt": "Nenhum jovem aventureiro pode se dar ao luxo de ignorar os detalhes do minimapa e do mapa local. Permita-me esclarecê-lo.",
+   "refs": [
+    "TEXT_INFO:18446744072232151340:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 251,
+   "pt": "Você certamente já notou o mapinha no canto superior direito da tela. Este é o <color:#1>minimapa</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072232151340:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 252,
+   "pt": "Ele mostra a área bem ao seu redor.",
+   "refs": [
+    "TEXT_INFO:18446744072232151340:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 253,
+   "pt": "Ao pressionar [gameplay][btn_r1], você muda para a visão aérea de uma área maior, no <color:#1>mapa local</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072232151340:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 254,
+   "pt": "Seu próximo destino aparece no minimapa e no mapa local com um [ico_nxt]. Quando não souber o que fazer, consulte seus mapas.",
+   "refs": [
+    "TEXT_INFO:18446744072232151340:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 255,
+   "pt": "Agora, confio que você se sinta bem mais sábio do que antes. Até a próxima!",
+   "refs": [
+    "TEXT_INFO:18446744072232151340:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 256,
+   "pt": "Agora vou me empenhar em lhe mostrar a suprema importância de salvar o jogo.",
+   "refs": [
+    "TEXT_INFO:966016143:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 257,
+   "pt": "<color:#1>Salvar</color> o jogo significa registrar sua jornada até aqui, para retomar a aventura selecionando <color:#1>Continuar</color> na tela inicial.",
+   "refs": [
+    "TEXT_INFO:966016143:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 258,
+   "pt": "Nas cidades ou viajando pelo campo, você pode salvar o jogo abrindo o <color:#1>Menu Principal</color> e pressionando [menu][btn_sta].",
+   "refs": [
+    "TEXT_INFO:966016143:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 259,
+   "pt": "Lembre-se: \"Para de apuros se livrar,\\nnão se esqueça de salvar!\"\\nComposição minha, devo acrescentar...",
+   "refs": [
+    "TEXT_INFO:966016143:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 260,
+   "pt": "Agora, se existe alguém neste mundo mais qualificado do que eu para falar de pedras-guia, eu gostaria muito de conhecer.",
+   "refs": [
+    "TEXT_INFO:1318259737:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 261,
+   "pt": "<color:#1>Pedras-guia</color> são as misteriosas pedras que você encontra em florestas, cavernas e outros lugares afastados.",
+   "refs": [
+    "TEXT_INFO:1318259737:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 262,
+   "pt": "Basta tocar em uma delas para <color:#1>restaurar todo o seu HP e MP</color> como num passe de mágica.",
+   "refs": [
+    "TEXT_INFO:1318259737:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 263,
+   "pt": "Mas isso não é tudo! Esses maravilhosos monólitos também permitem <color:#1>salvar o jogo</color>.",
+   "refs": [
+    "TEXT_INFO:1318259737:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 264,
+   "pt": "Um aventureiro sábio sempre salva o jogo em uma pedra-guia antes de enfrentar adversários poderosos.",
+   "refs": [
+    "TEXT_INFO:1318259737:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 265,
+   "pt": "Ah... Eu poderia falar dessas pedras maravilhosas o dia inteiro, mas temo esgotar sua paciência.\\nDeixemos esta lição de vida por aqui, que tal?",
+   "refs": [
+    "TEXT_INFO:1318259737:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 266,
+   "pt": "Não tem como evitar. De vez em quando, você vai encontrar criaturas mágicas nada amigáveis, e precisa estar preparado.",
+   "refs": [
+    "TEXT_INFO:18446744073031802275:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 267,
+   "pt": "Todo tipo de <color:#1>criatura mágica</color> vive neste mundo.",
+   "refs": [
+    "TEXT_INFO:18446744073031802275:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 268,
+   "pt": "Quando notam sua presença, um [ico_hit] aparece sobre a cabeça delas, e elas partem atrás de você.",
+   "refs": [
+    "TEXT_INFO:18446744073031802275:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 269,
+   "pt": "A batalha começa quando elas chegam bem perto. Você pode tentar escapar, é claro, mas, para ganhar experiência, nada substitui uma boa luta.",
+   "refs": [
+    "TEXT_INFO:18446744073031802275:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 270,
+   "pt": "Ah, mas saiba que você pode levar vantagem na batalha chegando por trás dos monstros. Se eles não notarem você, terá a honra do primeiro golpe!",
+   "refs": [
+    "TEXT_INFO:18446744073031802275:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 271,
+   "pt": "Mas também funciona ao contrário, como tudo na vida. Se um monstro chegar de fininho, ele ataca primeiro.",
+   "refs": [
+    "TEXT_INFO:18446744073031802275:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 272,
+   "pt": "Desejo boa sorte no campo de batalha!",
+   "refs": [
+    "TEXT_INFO:18446744073031802275:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 273,
+   "pt": "Deixe-me compartilhar um pouco da minha sabedoria sobre doar e colher corações.",
+   "refs": [
+    "TEXT_INFO:18446744072109255989:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 274,
+   "pt": "A única forma de curar quem está de <color:#1>coração partido</color> é compartilhar um <color:#1>pedaço de coração</color> de alguém que tenha uma virtude em abundância.",
+   "refs": [
+    "TEXT_INFO:18446744072109255989:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 275,
+   "pt": "Se alguém estiver disposto a compartilhar, você pode guardar um pedaço de coração com a magia <color:#8>Colher Coração</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072109255989:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 276,
+   "pt": "Esse pedaço de coração fica guardado em segurança no <color:#1>Medalhão</color>, feito pelo meu fiel companheiro, o Velho Pai Carvalho.",
+   "refs": [
+    "TEXT_INFO:18446744072109255989:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 277,
+   "pt": "<REACTION>Para passar pedaços de coração aos infelizes de coração partido, use <color:#8>Doar Coração</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072109255989:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 278,
+   "pt": "Depois de lançar <color:#8>Doar Coração</color>, você precisará selecionar o <color:#1>pedaço de coração</color> que deseja compartilhar.",
+   "refs": [
+    "TEXT_INFO:18446744072109255989:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 279,
+   "pt": "Bem, jovem amigo, confio que agora esteja devidamente esclarecido sobre esses assuntos do coração.",
+   "refs": [
+    "TEXT_INFO:18446744072109255989:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 280,
+   "pt": "Deixe-me explicar agora o fascinante significado de quando o Medalhão brilha.",
+   "refs": [
+    "TEXT_INFO:807563428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 281,
+   "pt": "O <color:#1>Medalhão</color> não é apenas um recipiente para pedaços de coração. Ah, não!",
+   "refs": [
+    "TEXT_INFO:807563428:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 282,
+   "pt": "Enquanto você segue seu caminho, ele vai brilhar espontaneamente de vez em quando.",
+   "refs": [
+    "TEXT_INFO:807563428:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 283,
+   "pt": "O <color:#1>Medalhão</color> reage à presença de quem tem alguma virtude em abundância.",
+   "refs": [
+    "TEXT_INFO:807563428:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 284,
+   "pt": "Essas almas também são destacadas no minimapa,\\nno canto superior direito da tela. Fique de olho\\nnos pontos brilhantes.",
+   "refs": [
+    "TEXT_INFO:807563428:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 285,
+   "pt": "Espero que tenha gostado de desvendar alguns mistérios do maravilhoso Medalhão. Até breve!",
+   "refs": [
+    "TEXT_INFO:807563428:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 286,
+   "pt": "Ah, então você quer aprender mais sobre abrir baús de tesouro com a pistola do punguista, é?",
+   "refs": [
+    "TEXT_INFO:1193623602:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 287,
+   "pt": "Pois seu desejo é uma ordem! Nas cidades e masmorras, você vai encontrar <color:#1>baús verdes</color> bem difíceis de alcançar.",
+   "refs": [
+    "TEXT_INFO:1193623602:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 288,
+   "pt": "É aí que seu colega Swaine realmente mostra seu valor.",
+   "refs": [
+    "TEXT_INFO:1193623602:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 289,
+   "pt": "Com o baú verde à vista, o Swaine pressiona [gameplay][btn_ok] para sacar a <color:#1>pistola do punguista</color>.",
+   "refs": [
+    "TEXT_INFO:1193623602:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 290,
+   "pt": "Depois, ele mira com [gameplay][stk_r] e pressiona [gameplay][btn_ok] para atirar no tal receptáculo de tesouro, garantindo assim o conteúdo!",
+   "refs": [
+    "TEXT_INFO:1193623602:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 291,
+   "pt": "Confio que você saberá usar esta lição para diversão e lucro. Boa sorte!",
+   "refs": [
+    "TEXT_INFO:1193623602:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 292,
+   "pt": "Permita-me esclarecê-lo sobre o fascinante assunto do Menu Principal.",
+   "refs": [
+    "TEXT_INFO:669174231:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 293,
+   "pt": "Enquanto você percorre o mundo, basta pressionar [gameplay][btn_tri] para contemplar a majestade do <color:#1>Menu Principal</color>.",
+   "refs": [
+    "TEXT_INFO:669174231:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 294,
+   "pt": "Neste menu, uma infinidade de opções maravilhosas clama pela sua atenção.",
+   "refs": [
+    "TEXT_INFO:669174231:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 295,
+   "pt": "Selecione o que lhe interessa com [menu][key_all] e pressione [menu][btn_ok]. Pressione [menu][btn_can] para voltar ao Menu Principal, e de novo para sair dele.",
+   "refs": [
+    "TEXT_INFO:669174231:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 296,
+   "pt": "<REACTION>Falarei em detalhes sobre cada opção do Menu Principal em outra ocasião.",
+   "refs": [
+    "TEXT_INFO:669174231:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 297,
+   "pt": "Por enquanto, divirta-se conhecendo seu conteúdo e layout.",
+   "refs": [
+    "TEXT_INFO:669174231:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 298,
+   "pt": "Então você quer saber mais sobre como funciona a sua Bolsa sem Fundo? Bem, vamos ver se chegamos... ao fundo da questão, por assim dizer! Ho ho!",
+   "refs": [
+    "TEXT_INFO:1357248833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 299,
+   "pt": "No <color:#1>Menu Principal</color>, selecione <color:#1>Bolsa sem Fundo</color> para ver todos os itens que você conseguiu reunir.",
+   "refs": [
+    "TEXT_INFO:1357248833:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 300,
+   "pt": "Os itens são divididos em categorias, e você pode usar [menu][btn_l1] e [menu][btn_r1] para alternar entre elas como quiser.",
+   "refs": [
+    "TEXT_INFO:1357248833:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 301,
+   "pt": "<color:#1>Itens consumíveis</color> podem ser usados ali mesmo pressionando [menu][btn_ok], ideal para recuperar aquele HP e MP tão necessários.",
+   "refs": [
+    "TEXT_INFO:1357248833:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 302,
+   "pt": "Bom, chega de aula por enquanto.\\nEspero falar com você de novo em breve.",
+   "refs": [
+    "TEXT_INFO:1357248833:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 303,
+   "pt": "Ah, que assunto interessante! Como descobrir mais sobre as habilidades dos seus companheiros mais próximos?",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 304,
+   "pt": "Bem, sua primeira parada é o fiel Menu Principal.\\nDe lá, selecione <color:#1>Amigos e Familiares</color> para consultar um arsenal de informações sobre o seu grupo.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 305,
+   "pt": "Comecemos pelo <color:#4>HP (Pontos de Vida)</color>. Esse campo indica a resistência física, enquanto o campo <color:#5>MP (Pontos de Magia)</color> mostra o poder mágico disponível.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 306,
+   "pt": "<color:#1>Velocidade de Movimento</color> e <color:#1>Velocidade de Ataque</color> dispensam explicação,\\neu diria. Quanto mais ★ você tiver, mais rápido\\nvocê será.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 307,
+   "pt": "<color:#1>Ataque</color> define o dano causado por golpes físicos, enquanto <color:#1>Defesa</color> influencia quanto\\ndano você recebe.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 308,
+   "pt": "Já <color:#1>Ataque Mágico</color> e <color:#1>Defesa Mágica</color> se referem ao dano causado por, sim, ataques mágicos.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 309,
+   "pt": "<color:#1>Evasão</color> indica a chance de desviar de um ataque, enquanto <color:#1>Precisão</color> determina a probabilidade de seus golpes acertarem o alvo.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 310,
+   "pt": "Ah, e quase esqueci algo bem importante!\\n<color:#1>Exp.</color> indica o nível de experiência que você conquistou nas batalhas.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 311,
+   "pt": "Seu <color:#1>nível aumenta</color> conforme você ganha experiência. <color:#1>Exp. para o Próximo Nível</color> mostra quanto falta para subir.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 312,
+   "pt": "Se quiser ouvir algo disso de novo, terei o maior prazer em repetir.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 313,
+   "pt": "Mas vou encerrar esta lição por enquanto.",
+   "refs": [
+    "TEXT_INFO:18446744072802314491:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 314,
+   "pt": "Agora, vamos falar sobre como atribuir comandos e truques aos seus companheiros.",
+   "refs": [
+    "TEXT_INFO:2076748418:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 315,
+   "pt": "As habilidades aprendidas pelas criaturas são chamadas de <color:#1>truques</color>.",
+   "refs": [
+    "TEXT_INFO:2076748418:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 316,
+   "pt": "Você pode ver os truques e habilidades do seu grupo selecionando <color:#1>Amigos e Familiares</color> no\\n<color:#1>Menu Principal</color>.",
+   "refs": [
+    "TEXT_INFO:2076748418:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 317,
+   "pt": "Só lembre que truques são um pouco diferentes de magias, pois cada truque ocupa um único espaço de comando.",
+   "refs": [
+    "TEXT_INFO:2076748418:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 318,
+   "pt": "Ou seja, mesmo que um familiar estudioso aprenda todo tipo de truque, o número que ele pode usar ao mesmo\\ntempo é limitado.",
+   "refs": [
+    "TEXT_INFO:2076748418:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 319,
+   "pt": "Se um familiar tiver muitos truques, pressione [menu][btn_tri] para <color:#1>selecionar os truques</color> que ele pode usar na batalha.",
+   "refs": [
+    "TEXT_INFO:2076748418:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 320,
+   "pt": "Ah, e nunca se esqueça de que os familiares só conseguem lembrar de <color:#1>no máximo oito truques</color>.",
+   "refs": [
+    "TEXT_INFO:2076748418:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 321,
+   "pt": "Se já tiverem aprendido o máximo e você quiser que aprendam um novo, terá de pedir que esqueçam um dos antigos.",
+   "refs": [
+    "TEXT_INFO:2076748418:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 322,
+   "pt": "Ah, e nesta tela você pode ver os truques que seus familiares vão aprender ao subir de nível.\\nIsso deve servir de incentivo para ir além.",
+   "refs": [
+    "TEXT_INFO:2076748418:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 323,
+   "pt": "Ah, é um assunto tão fascinante. Eu passaria o dia inteiro falando sobre isso, mas sei que você tem coisas importantes a fazer. Até mais!",
+   "refs": [
+    "TEXT_INFO:2076748418:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 324,
+   "pt": "A lição de hoje é sobre montar uma equipe imbatível com os aliados à sua disposição.",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:0/2",
+    "TEXT_INFO:1092776036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 325,
+   "pt": "Quando novos companheiros se juntam à sua causa, eles e seus familiares lutam ao seu lado.",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:1/2",
+    "TEXT_INFO:1092776036:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 326,
+   "pt": "Você pode até trocar os familiares entre os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:2/2",
+    "TEXT_INFO:1092776036:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 327,
+   "pt": "Ou seja, você pode controlar o familiar da Esther, e vice-versa, se quiser.",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:3/2",
+    "TEXT_INFO:1092776036:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 328,
+   "pt": "Selecione <color:#1>Amigos e Familiares</color> no <color:#1>Menu Principal</color>, escolha um familiar e pressione [menu][btn_squ] para passá-lo a outro guardião.",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 329,
+   "pt": "Ao trocar os familiares, lembre-se de que cada aliado <color:#1>lida melhor com criaturas de certos gêneros</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 330,
+   "pt": "Quando aliados e familiares estão em harmonia, os pontos fortes dos familiares aparecem.",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:6/2",
+    "TEXT_INFO:1092776036:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 331,
+   "pt": "Você pode descobrir com quais gêneros cada aliado lida melhor em Amigos e Familiares.",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:7/2",
+    "TEXT_INFO:1092776036:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 332,
+   "pt": "Ah, gostei disso. É sempre um prazer compartilhar um pouco da minha sabedoria. Tenho um estoque quase ilimitado, sabia?",
+   "refs": [
+    "TEXT_INFO:18446744073218947896:8/2",
+    "TEXT_INFO:1092776036:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 333,
+   "pt": "Selecione <color:#1>Amigos e Familiares</color> no <color:#1>Menu Principal</color>, escolha um familiar e pressione [menu][btn_squ] para mudar sua posição.",
+   "refs": [
+    "TEXT_INFO:1092776036:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 334,
+   "pt": "...Ah! Esqueci de mencionar que isso não vale só para familiares. Você pode fazer o mesmo com seus companheiros humanos.",
+   "refs": [
+    "TEXT_INFO:1092776036:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 335,
+   "pt": "Ao reorganizar suas forças, lembre-se de que cada aliado <color:#1>lida melhor com criaturas de certos gêneros</color>.",
+   "refs": [
+    "TEXT_INFO:1092776036:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 336,
+   "pt": "Passemos agora à questão de equipar seus amigos e familiares.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 337,
+   "pt": "Para transformar seus familiares em uma força de combate formidável, você precisa equipá-los adequadamente.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 338,
+   "pt": "Cada familiar pode ser equipado com até três itens diferentes.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 339,
+   "pt": "Esses itens se dividem em três categorias: <color:#1>armas, armaduras e acessórios</color>. Um familiar só pode equipar um item de cada categoria.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 340,
+   "pt": "E os itens que ele pode equipar dependem\\ndo seu gênero.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 341,
+   "pt": "<REACTION>Naturalmente, humanos como você também podem <color:#1>equipar</color> itens para aumentar suas capacidades.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 342,
+   "pt": "No entanto, você só pode trocar <color:#1>armas (ou varinha, no seu caso) e acessórios</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 343,
+   "pt": "Portanto, não se concentre só em preparar seus familiares para a guerra. Você e seus companheiros humanos também precisam estar bem equipados.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 344,
+   "pt": "Veja o que seu grupo tem equipado selecionando <color:#1>Amigos e Familiares</color> no Menu Principal e pressionando [menu][btn_ok].",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 345,
+   "pt": "Agora, meu jovem amigo, espero que você saia daqui mais sábio. Até a próxima.",
+   "refs": [
+    "TEXT_INFO:18446744072617695341:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 346,
+   "pt": "Passemos agora aos mistérios arcanos da alquimia, um dos meus assuntos favoritos.",
+   "refs": [
+    "TEXT_INFO:546246094:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 347,
+   "pt": "Misturando combinações complexas de ingredientes no <color:#1>caldeirão</color>, você pode criar novos itens.",
+   "refs": [
+    "TEXT_INFO:546246094:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 348,
+   "pt": "Há dois caminhos para o sucesso alquímico.\\nVejamos cada um deles.",
+   "refs": [
+    "TEXT_INFO:546246094:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 349,
+   "pt": "<REACTION>Se você tiver as fórmulas necessárias, basta selecionar <color:#1>Seguir a Fórmula</color> e seus itens estarão prontos num piscar de olhos.",
+   "refs": [
+    "TEXT_INFO:546246094:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 350,
+   "pt": "<REACTION>Almas mais ousadas podem dispensar a fórmula selecionando <color:#1>Misturar e Combinar</color> e juntando ingredientes como quiserem.",
+   "refs": [
+    "TEXT_INFO:546246094:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 351,
+   "pt": "Basta selecionar os ingredientes para o caldeirão com [menu][btn_ok] e pressionar [menu][btn_squ] para mexer.",
+   "refs": [
+    "TEXT_INFO:546246094:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 352,
+   "pt": "Se suas misturas experimentais derem errado, não tema! Seus ingredientes não serão gastos.",
+   "refs": [
+    "TEXT_INFO:546246094:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 353,
+   "pt": "Isso é tudo nesta lição. Quando quiser se aprofundar de novo na sabedoria eterna, não hesite em chamar!",
+   "refs": [
+    "TEXT_INFO:546246094:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 354,
+   "pt": "Passemos agora ao seu Compêndio de Criaturas.",
+   "refs": [
+    "TEXT_INFO:1468546392:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 355,
+   "pt": "Sempre que você derrotar um monstro ou fizer dele um familiar, ele será registrado no seu <color:#1>Compêndio de Criaturas</color>.",
+   "refs": [
+    "TEXT_INFO:1468546392:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 356,
+   "pt": "Este volume está repleto de informações empolgantes, como os truques das criaturas, seus pontos fracos e os itens que elas deixam cair.",
+   "refs": [
+    "TEXT_INFO:1468546392:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 357,
+   "pt": "Você também pode organizar as criaturas em categorias por nome, gênero ou habitat.",
+   "refs": [
+    "TEXT_INFO:1468546392:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 358,
+   "pt": "Se quiser muito recrutar uma criatura para a sua causa, recomendo aproveitar bem este recurso.",
+   "refs": [
+    "TEXT_INFO:1468546392:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 359,
+   "pt": "Então, divirta-se caçando novas criaturas para o seu compêndio!",
+   "refs": [
+    "TEXT_INFO:1468546392:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 360,
+   "pt": "Passemos agora à lista dos lugares perigosos e apavorantes que você visitou na sua aventura.",
+   "refs": [
+    "TEXT_INFO:18446744072879172834:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 361,
+   "pt": "Falo, é claro, do seu registro de <color:#1>Lugares Perigosos</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072879172834:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 362,
+   "pt": "Aqui você pode reviver os terrores que enfrentou, consultando mapas e vendo os monstros contra os quais precisou lutar.",
+   "refs": [
+    "TEXT_INFO:18446744072879172834:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 363,
+   "pt": "Você também pode ver quanto da área explorou e quantos baús de tesouro ela esconde.",
+   "refs": [
+    "TEXT_INFO:18446744072879172834:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 364,
+   "pt": "Divirta-se revisitando os lugares perigosos que você viu e conquistou.",
+   "refs": [
+    "TEXT_INFO:18446744072879172834:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 365,
+   "pt": "Esta lição será de grande interesse para um mago iniciante como você, pois trata de um certo livro de magias muito poderoso.",
+   "refs": [
+    "TEXT_INFO:691618277:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 366,
+   "pt": "Selecione <color:#1>Compêndio do Mago</color> no <color:#1>Menu Principal</color> e perca-se entre as inúmeras maravilhas que ele contém.",
+   "refs": [
+    "TEXT_INFO:691618277:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 367,
+   "pt": "Há muito mais do que magias entre aquelas capas antigas, sabia? O livro transborda de detalhes fascinantes sobre este mundo.",
+   "refs": [
+    "TEXT_INFO:691618277:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 368,
+   "pt": "Há, porém, um pequeno problema. O seu exemplar do Compêndio do Mago <color:#1>está sem muitas páginas</color>, sabe?",
+   "refs": [
+    "TEXT_INFO:691618277:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 369,
+   "pt": "Um dos seus objetivos na jornada é <color:#1>encontrar as páginas que faltam</color> e completar seu livro de magias.",
+   "refs": [
+    "TEXT_INFO:691618277:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 370,
+   "pt": "Dê uma olhada no seu Compêndio do Mago. Você vai ver que é uma leitura realmente irresistível.",
+   "refs": [
+    "TEXT_INFO:691618277:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 371,
+   "pt": "Permita-me transmitir um pouco do meu conhecimento ilimitado sobre o domínio da magia.",
+   "refs": [
+    "TEXT_INFO:18446744072527174772:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 372,
+   "pt": "Quando estiver viajando, pressione [gameplay][btn_squ] para abrir seu <color:#1>Menu de Magias</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072527174772:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 373,
+   "pt": "Aqui, use [menu][btn_l1] e [menu][btn_r1] para escolher a categoria de magias. Se a magia escolhida puder ser usada naquele momento, pressione [menu][btn_ok] para <color:#1>lançá-la</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072527174772:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 374,
+   "pt": "Muitas magias não podem ser usadas a qualquer hora, mas há as que servem para toda ocasião, como <color:#8>Toque Curativo</color>, que você pode usar quando quiser.",
+   "refs": [
+    "TEXT_INFO:18446744072527174772:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 375,
+   "pt": "Se um símbolo [ico_naz] aparecer em algum lugar, experimente várias magias para ver o efeito.",
+   "refs": [
+    "TEXT_INFO:18446744072527174772:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 376,
+   "pt": "Desejo muita sorte para você se tornar um verdadeiro mestre da magia.",
+   "refs": [
+    "TEXT_INFO:18446744072527174772:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 377,
+   "pt": "Então você quer saber mais sobre como treinar seus familiares, é? Com todo o prazer!",
+   "refs": [
+    "TEXT_INFO:1581150579:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 378,
+   "pt": "Abra a <color:#1>Jaula de Criaturas</color> no Menu Principal para treinar sua coleção de familiares.",
+   "refs": [
+    "TEXT_INFO:1581150579:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 379,
+   "pt": "Bem, eu digo \"treinar\". Talvez \"mimar\" fosse a palavra certa, pois na Jaula de Criaturas você pode encher seus familiares mais queridos de deliciosas <color:#1>guloseimas</color>.",
+   "refs": [
+    "TEXT_INFO:1581150579:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 380,
+   "pt": "Essas guloseimas têm vários efeitos, como <color:#1>melhorar habilidades</color> ou ajudar os familiares a <color:#1>aprender novos truques</color>.",
+   "refs": [
+    "TEXT_INFO:1581150579:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 381,
+   "pt": "O uso criterioso das guloseimas aumenta o nível de <color:#1>familiaridade</color> entre você e seus protegidos.",
+   "refs": [
+    "TEXT_INFO:1581150579:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 382,
+   "pt": "À medida que a familiaridade cresce, ela tem o efeito de <color:#1>aumentar o nível máximo</color> que as habilidades podem atingir.",
+   "refs": [
+    "TEXT_INFO:1581150579:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 383,
+   "pt": "Quanto mais atenção você dedicar aos seus familiares, mais ardente será a lealdade deles aos seus mestres.",
+   "refs": [
+    "TEXT_INFO:1581150579:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 384,
+   "pt": "Você verá isso no <color:#1>desejo altruísta de proteger você</color> dos ataques inimigos na batalha.",
+   "refs": [
+    "TEXT_INFO:1581150579:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 385,
+   "pt": "É verdade que é bem raro um familiar proteger você por vontade própria, mas, quanto maior a familiaridade, maior a chance de isso acontecer.",
+   "refs": [
+    "TEXT_INFO:1581150579:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 386,
+   "pt": "Mas, em busca da força de combate definitiva, não caia na tentação de exagerar nas guloseimas, porque eles vão ficar <color:#1>cheios</color> e parar de comer.",
+   "refs": [
+    "TEXT_INFO:1581150579:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 387,
+   "pt": "...Só por um tempo, é claro. Depois de um pouco de exercício, como <color:#1>participar de uma ou duas batalhas difíceis</color>, o apetite volta com tudo!",
+   "refs": [
+    "TEXT_INFO:1581150579:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 388,
+   "pt": "E assim termina a aula de hoje sobre como treinar seus fiéis familiares.",
+   "refs": [
+    "TEXT_INFO:1581150579:11/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 389,
+   "pt": "Parece que você quer saber mais sobre os signos das criaturas. Bem, acomode-se, e vou começar...",
+   "refs": [
+    "TEXT_INFO:214931988:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 390,
+   "pt": "Toda criatura deste mundo tem um <color:#1>signo</color> que indica sua afinidade com um de quatro corpos celestes.",
+   "refs": [
+    "TEXT_INFO:214931988:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 391,
+   "pt": "São eles: o sol, a lua, a estrela e o planeta.",
+   "refs": [
+    "TEXT_INFO:214931988:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 392,
+   "pt": "Se duas criaturas idênticas tiverem signos diferentes, cada uma vai se comportar de um jeito um pouco diferente.",
+   "refs": [
+    "TEXT_INFO:214931988:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 393,
+   "pt": "Essas diferenças ficam mais evidentes quando as criaturas interagem. Cada signo tem uma relação específica com os outros, sabe?",
+   "refs": [
+    "TEXT_INFO:214931988:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 394,
+   "pt": "O sol é mais forte que a lua, mas vulnerável à estrela.\\nA estrela é mais forte que o sol, mas vulnerável à lua.\\nA lua é mais forte que a estrela, mas vulnerável ao sol.",
+   "refs": [
+    "TEXT_INFO:214931988:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 395,
+   "pt": "Claro que o signo do planeta é um pouco diferente...\\nMas vejo que estou perdendo sua atenção. O importante é levar os signos em conta nas batalhas.",
+   "refs": [
+    "TEXT_INFO:214931988:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 396,
+   "pt": "E com isso, encerro esta lição. Espero que tenha ficado tudo bem claro.",
+   "refs": [
+    "TEXT_INFO:214931988:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 397,
+   "pt": "Então você quer saber mais sobre o Retiro dos Familiares, é? Permita-me explicar.",
+   "refs": [
+    "TEXT_INFO:18446744071927417774:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 398,
+   "pt": "Você e seus companheiros podem manter três familiares cada um, e <color:#1>até mais três podem ficar de reserva na Jaula de Criaturas</color>.",
+   "refs": [
+    "TEXT_INFO:18446744071927417774:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 399,
+   "pt": "Mas, conforme você reúne mais familiares, logo vai perceber que o espaço fica bem apertado. É aí que entra o <color:#1>Retiro dos Familiares</color>.",
+   "refs": [
+    "TEXT_INFO:18446744071927417774:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 400,
+   "pt": "Basta entregar os familiares que quiser abrigar ao representante do Retiro, e eles serão muito bem cuidados.",
+   "refs": [
+    "TEXT_INFO:18446744071927417774:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 401,
+   "pt": "Se depois quiser que um deles volte, é só buscá-lo no Retiro.",
+   "refs": [
+    "TEXT_INFO:18446744071927417774:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 402,
+   "pt": "Se a Jaula de Criaturas estiver cheia, o representante do Retiro recolherá automaticamente os novos familiares, se você quiser.",
+   "refs": [
+    "TEXT_INFO:18446744071927417774:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 403,
+   "pt": "Você encontra Retiros dos Familiares nas cidades ou ao lado das pedras-guia. Aproveite bem essas instalações maravilhosas.",
+   "refs": [
+    "TEXT_INFO:18446744071927417774:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 404,
+   "pt": "Bem, creio que já transmiti uma elegante dose de conhecimento sobre o tema. Vamos parar por aqui, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744071927417774:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 405,
+   "pt": "Ah, parece que você está louco para ter mais familiares. Pois terei o maior prazer em explicar como fazer isso.",
+   "refs": [
+    "TEXT_INFO:195190285:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 406,
+   "pt": "Durante a batalha, às vezes você verá <color:#1>corações</color> voando em volta da cabeça de uma criatura quase derrotada.",
+   "refs": [
+    "TEXT_INFO:195190285:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 407,
+   "pt": "Quando uma criatura está assim, a Esther pode usar o comando [cnd_love].",
+   "refs": [
+    "TEXT_INFO:195190285:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 408,
+   "pt": "Ela pode então selecionar <color:#1>Serenata</color> para tentar conquistar o coração da criatura. Se mudar de ideia, pode usar <color:#1>Parar Serenata</color> a qualquer momento.",
+   "refs": [
+    "TEXT_INFO:195190285:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 409,
+   "pt": "\\nSe a Esther conseguir encantar a criatura apaixonada, ela <color:#1>entrará para a sua equipe</color> depois da batalha.",
+   "refs": [
+    "TEXT_INFO:195190285:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 410,
+   "pt": "Só lembre que, embora todos possam derrotar criaturas, apenas a Esther tem o dom de criar laços com elas e conquistá-las para a sua causa.",
+   "refs": [
+    "TEXT_INFO:195190285:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 411,
+   "pt": "Pronto! É toda a sabedoria que desejo transmitir sobre o assunto por enquanto!",
+   "refs": [
+    "TEXT_INFO:195190285:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 412,
+   "pt": "Permita-me discorrer sobre o milagre da metamorfose!",
+   "refs": [
+    "TEXT_INFO:2091216539:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 413,
+   "pt": "Quando seus familiares atingirem certo grau de maturidade, estarão prontos para a <color:#1>metamorfose</color>.",
+   "refs": [
+    "TEXT_INFO:2091216539:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 414,
+   "pt": "Para iniciar esse processo, os familiares precisam comer <color:#1>guloseimas</color> especiais na <color:#1>Jaula de Criaturas</color>.",
+   "refs": [
+    "TEXT_INFO:2091216539:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 415,
+   "pt": "A guloseima exata depende do <color:#1>signo</color> do familiar.",
+   "refs": [
+    "TEXT_INFO:2091216539:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 416,
+   "pt": "Quando um familiar passa pela metamorfose, sua aparência e habilidades mudam. Ele também pode aprender novos truques poderosos.",
+   "refs": [
+    "TEXT_INFO:2091216539:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 417,
+   "pt": "Seu paladar também pode se ampliar, permitindo que coma outros tipos de gema. Como você deve ter deduzido, isso significa que poderá aprender mais truques.",
+   "refs": [
+    "TEXT_INFO:2091216539:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 418,
+   "pt": "Mas, antes que nos empolguemos com as maravilhas da metamorfose, devo mencionar que <color:#1>o nível do seu familiar voltará a um</color>!",
+   "refs": [
+    "TEXT_INFO:2091216539:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 419,
+   "pt": "Quando um familiar estiver apto à metamorfose, você pode iniciar o processo a qualquer momento. A decisão é inteiramente sua.",
+   "refs": [
+    "TEXT_INFO:2091216539:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 420,
+   "pt": "Eu poderia continuar, mas acho melhor parar por aqui. Afinal, a reflexão pessoal é uma grande parte do aprendizado.",
+   "refs": [
+    "TEXT_INFO:2091216539:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 421,
+   "pt": "Então você quer aprender mais sobre os fundamentos da batalha?",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:0/2",
+    "TEXT_INFO:18446744072874944307:0/2",
+    "TEXT_INFO:18446744072523077541:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 422,
+   "pt": "Primeiro, é sensato ficar sempre de olho no seu <color:#1>HP</color> e <color:#1>MP</color>, que aparecem à esquerda da tela.",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:1/2",
+    "TEXT_INFO:18446744072874944307:1/2",
+    "TEXT_INFO:18446744072523077541:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 423,
+   "pt": "HP representa sua saúde física, e MP, seu poder mágico. Se o HP chegar a zero, você sofrerá a suprema indignidade de <color:#1>perder a consciência</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:2/2",
+    "TEXT_INFO:18446744072874944307:2/2",
+    "TEXT_INFO:18446744072523077541:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 424,
+   "pt": "<REACTION>Ao enfrentar monstros, comece entendendo os vários <color:#1>comandos nos balões de fala</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:3/2",
+    "TEXT_INFO:18446744072874944307:3/2",
+    "TEXT_INFO:18446744072523077541:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 425,
+   "pt": "É bem fácil. Selecione uma ação com [combat][key_lr] e pressione [combat][btn_ok] para executá-la.",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:4/2",
+    "TEXT_INFO:18446744072874944307:4/2",
+    "TEXT_INFO:18446744072523077541:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 426,
+   "pt": "<REACTION>Ah, e fique atento: mesmo que tenha esbarrado em um monstro aparentemente sozinho, outros inimigos podem surgir quando a batalha começar.",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:5/2",
+    "TEXT_INFO:18446744072874944307:6/2",
+    "TEXT_INFO:18446744072523077541:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 427,
+   "pt": "Nesses momentos, você pode selecionar o inimigo que quer atacar e pressionar [combat][btn_r1] para mostrar quem manda.",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:6/2",
+    "TEXT_INFO:18446744072874944307:7/2",
+    "TEXT_INFO:18446744072523077541:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 428,
+   "pt": "Você verá informações úteis sobre os inimigos no canto superior direito da tela.",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:7/2",
+    "TEXT_INFO:18446744072874944307:8/2",
+    "TEXT_INFO:18446744072523077541:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 429,
+   "pt": "Desejo boa sorte para dominar os fundamentos da batalha.",
+   "refs": [
+    "TEXT_INFO:18446744073267855137:8/2",
+    "TEXT_INFO:18446744072874944307:12/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 430,
+   "pt": "Recomendo criar o hábito de usar [combat][key_u] para alternar com fluidez entre você e seus familiares.",
+   "refs": [
+    "TEXT_INFO:18446744072874944307:5/2",
+    "TEXT_INFO:18446744072523077541:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 431,
+   "pt": "As criaturas deste mundo podem ser bem ferozes, mas, se dominar o básico e adotar uma boa estratégia, você dará conta das batalhas.",
+   "refs": [
+    "TEXT_INFO:18446744072874944307:9/2",
+    "TEXT_INFO:18446744072523077541:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 432,
+   "pt": "Uma tática bem esperta é atacar logo antes de um inimigo usar um truque. Com o tempo certo, o ataque dele falha.",
+   "refs": [
+    "TEXT_INFO:18446744072874944307:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 433,
+   "pt": "Isso se chama <color:#1>cancelar uma ação</color>. Sim, afinal, o ataque pode ser a melhor defesa!",
+   "refs": [
+    "TEXT_INFO:18446744072874944307:11/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 434,
+   "pt": "Agora, deixe-me ensinar a arte de <color:#1>cancelar as ações dos inimigos</color>. Para isso, selecione <color:#1>Ataque</color> e golpeie bem quando um inimigo for usar um truque.",
+   "refs": [
+    "TEXT_INFO:18446744072523077541:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 435,
+   "pt": "Com o tempo perfeito, o inimigo ficará atordoado e o truque nunca acontecerá. Sim, afinal, o ataque pode ser a melhor defesa!",
+   "refs": [
+    "TEXT_INFO:18446744072523077541:11/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 436,
+   "pt": "Outra técnica, mais indicada para veteranos, é o <color:#1>contra-ataque</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072523077541:12/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 437,
+   "pt": "Às vezes, o comando <color:#1>Ataque</color> no balão de fala vai <color:#1>piscar em azul</color> logo antes de um inimigo atacar.",
+   "refs": [
+    "TEXT_INFO:18446744072523077541:13/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 438,
+   "pt": "Pressione [combat][btn_ok] nesse exato instante para contra-atacar. Com o tempo certo, seu oponente ficará zonzo e sem poder agir.",
+   "refs": [
+    "TEXT_INFO:18446744072523077541:14/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 439,
+   "pt": "Domine essas técnicas, pois elas serão muito úteis contra inimigos mais fortes.",
+   "refs": [
+    "TEXT_INFO:18446744072523077541:15/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 440,
+   "pt": "Boa sorte lá fora no campo de batalha!",
+   "refs": [
+    "TEXT_INFO:18446744072523077541:16/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 441,
+   "pt": "Agora, vamos falar sobre glims e como usá-los a seu favor na batalha.",
+   "refs": [
+    "TEXT_INFO:18446744071875268535:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 442,
+   "pt": "Devo esclarecer que <color:#1>glims</color> são as esferas brilhantes que os inimigos deixam cair nas batalhas.",
+   "refs": [
+    "TEXT_INFO:18446744071875268535:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 443,
+   "pt": "Ao pegar um glim, vários efeitos podem acontecer. Os verdes restauram HP, e os azuis recarregam seu poder mágico.",
+   "refs": [
+    "TEXT_INFO:18446744071875268535:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 444,
+   "pt": "Há outros tipos de glim também. Pegue-os na batalha e veja o que fazem.",
+   "refs": [
+    "TEXT_INFO:18446744071875268535:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 445,
+   "pt": "É mais provável que glims apareçam quando você recebe um \"<color:#1>Nice!</color>\" na batalha. Mas lembre-se\\nde que eles somem depois de um tempo.",
+   "refs": [
+    "TEXT_INFO:18446744071875268535:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 446,
+   "pt": "Agora, espero ter esclarecido um pouco sobre glims. Até a próxima!",
+   "refs": [
+    "TEXT_INFO:18446744071875268535:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 447,
+   "pt": "Passemos agora aos glims dourados e aos Movimentos Milagrosos.",
+   "refs": [
+    "TEXT_INFO:34869798:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 448,
+   "pt": "As estrelas mais radiantes da constelação de glims são os <color:#1>glims dourados</color>.",
+   "refs": [
+    "TEXT_INFO:34869798:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 449,
+   "pt": "Pegue um enquanto ele flutua suavemente até o chão, e <color:#1>seu HP será totalmente restaurado</color>!",
+   "refs": [
+    "TEXT_INFO:34869798:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 450,
+   "pt": "<REACTION>E não é só isso! Você também poderá usar um <color:#1>Movimento Milagroso</color>, uma técnica incrível que pode virar a batalha num instante!",
+   "refs": [
+    "TEXT_INFO:34869798:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 451,
+   "pt": "Melhor ainda: Movimentos Milagrosos não gastam nada do seu precioso poder mágico! Em suma, se vir um glim dourado na batalha, corra até ele!",
+   "refs": [
+    "TEXT_INFO:34869798:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 452,
+   "pt": "Acho que já expliquei o bastante sobre o assunto por enquanto. Espero falar com você de novo em breve.",
+   "refs": [
+    "TEXT_INFO:34869798:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 453,
+   "pt": "Passemos agora à espinhosa questão de fugir de uma luta.",
+   "refs": [
+    "TEXT_INFO:1964188336:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 454,
+   "pt": "Quando as chances estiverem muito contra você, ou seu HP perigosamente baixo, bater em retirada pode ser a única opção sensata.",
+   "refs": [
+    "TEXT_INFO:1964188336:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 455,
+   "pt": "Nesses momentos, selecione <color:#1>Fugir</color> entre os comandos do balão de fala.",
+   "refs": [
+    "TEXT_INFO:1964188336:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 456,
+   "pt": "Mesmo que falhe no início, continue tentando e você deve conseguir escapar. Saiba, porém, que há batalhas das quais não é possível fugir.",
+   "refs": [
+    "TEXT_INFO:1964188336:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 457,
+   "pt": "Bem, acho que já falei o suficiente. Se quiser praticar a fuga, fique à vontade!",
+   "refs": [
+    "TEXT_INFO:1964188336:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 458,
+   "pt": "Na vida, conhecemos tanto o triunfo quanto a derrota.\\nVejamos o que fazer quando você perde uma batalha.",
+   "refs": [
+    "TEXT_INFO:366259029:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 459,
+   "pt": "Se o HP de todos os membros do grupo chegar a zero, você será <color:#1>derrotado</color>.",
+   "refs": [
+    "TEXT_INFO:366259029:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 460,
+   "pt": "Você cairá, mas não estará acabado. Selecione <color:#1>Continuar</color> para recomeçar de um ponto logo antes da batalha.",
+   "refs": [
+    "TEXT_INFO:366259029:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 461,
+   "pt": "Você perderá parte do seu dinheiro, mas seu HP e MP serão totalmente restaurados.",
+   "refs": [
+    "TEXT_INFO:366259029:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 462,
+   "pt": "Claro que, se continuar caindo em batalha, talvez precise repensar sua estratégia.",
+   "refs": [
+    "TEXT_INFO:366259029:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 463,
+   "pt": "É um assunto doloroso, mas fico feliz que tenha me ouvido falar sobre a derrota.",
+   "refs": [
+    "TEXT_INFO:366259029:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 464,
+   "pt": "Nossa próxima lição de vida trata do uso de familiares na batalha.",
+   "refs": [
+    "TEXT_INFO:1658035139:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 465,
+   "pt": "Seus fiéis <color:#1>familiares</color> podem lutar no seu lugar.",
+   "refs": [
+    "TEXT_INFO:1658035139:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 466,
+   "pt": "Antes das batalhas, você pode selecionar os familiares que vão lutar ao seu lado. Depois, durante a luta, pode trocar para um deles usando [combat][btn_l1].",
+   "refs": [
+    "TEXT_INFO:1658035139:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 467,
+   "pt": "Os membros humanos do seu grupo <color:#1>compartilham HP e MP</color> com seus familiares.",
+   "refs": [
+    "TEXT_INFO:1658035139:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 468,
+   "pt": "Por exemplo, se seu familiar for atingido, seu <color:#4>HP</color> diminui, e se ele usar um truque, seu <color:#5>MP</color> é gasto.",
+   "refs": [
+    "TEXT_INFO:1658035139:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 469,
+   "pt": "<REACTION>Fique atento também ao <color:#1>medidor de resistência</color> do seu familiar, que diminui durante a batalha.",
+   "refs": [
+    "TEXT_INFO:1658035139:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 470,
+   "pt": "Quando esse medidor esvaziar, seu familiar estará exausto demais para lutar bem.",
+   "refs": [
+    "TEXT_INFO:1658035139:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 471,
+   "pt": "Antes que isso aconteça, tire seu familiar da luta e dê tempo para ele se recuperar.",
+   "refs": [
+    "TEXT_INFO:1658035139:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 472,
+   "pt": "Confio que agora esteja tudo esclarecido.",
+   "refs": [
+    "TEXT_INFO:1658035139:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 473,
+   "pt": "Vejamos agora como alternar entre familiares\\ndurante a batalha.",
+   "refs": [
+    "TEXT_INFO:18446744073640004217:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 474,
+   "pt": "Você pode entrar na batalha com até três familiares nas\\nsuas fileiras.",
+   "refs": [
+    "TEXT_INFO:18446744073640004217:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 475,
+   "pt": "Lembre-se, porém, de que só é possível controlar um familiar de cada vez. Mais do que isso viraria um caos, como você deve imaginar.",
+   "refs": [
+    "TEXT_INFO:18446744073640004217:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 476,
+   "pt": "Se quiser mandar outro familiar para a luta, pode trocar os membros do seu esquadrão no meio\\nda batalha.",
+   "refs": [
+    "TEXT_INFO:18446744073640004217:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 477,
+   "pt": "É o mesmo processo de trocar de lugar com um dos seus familiares: pressione [combat][btn_l1] e depois [combat][key_lr] para confirmar.",
+   "refs": [
+    "TEXT_INFO:18446744073640004217:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 478,
+   "pt": "Alternar com habilidade entre os membros do grupo pode dar vantagem na batalha.",
+   "refs": [
+    "TEXT_INFO:18446744073640004217:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 479,
+   "pt": "Espero que você saia desta lição um pouco mais sábio do que entrou.",
+   "refs": [
+    "TEXT_INFO:18446744073640004217:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 480,
+   "pt": "Então você quer saber mais sobre trocar de líder na batalha, é? Farei o possível para ajudar.",
+   "refs": [
+    "TEXT_INFO:18446744071777942255:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 481,
+   "pt": "Na batalha, seus aliados agem conforme o próprio julgamento.",
+   "refs": [
+    "TEXT_INFO:18446744071777942255:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 482,
+   "pt": "Mas, quando quiser comandar um aliado você mesmo, pode trocar de <color:#1>líder</color>.",
+   "refs": [
+    "TEXT_INFO:18446744071777942255:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 483,
+   "pt": "É parecido com trocar de familiar. Pressione [combat][btn_l1] durante a batalha e use [combat_menu][key_ud] para escolher um novo líder.",
+   "refs": [
+    "TEXT_INFO:18446744071777942255:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 484,
+   "pt": "Confio que você fará bom uso do que ensinei nas batalhas.",
+   "refs": [
+    "TEXT_INFO:18446744071777942255:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 485,
+   "pt": "Passemos agora ao assunto dos efeitos negativos.",
+   "refs": [
+    "TEXT_INFO:314142540:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 486,
+   "pt": "Algumas criaturas têm ataques com efeitos que persistem depois do golpe.\\nPor exemplo, algumas podem <color:#1>envenenar</color> os inimigos.",
+   "refs": [
+    "TEXT_INFO:314142540:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 487,
+   "pt": "Se tiver o azar de ser envenenado, seu HP vai cair aos poucos, então use um antídoto assim que puder.",
+   "refs": [
+    "TEXT_INFO:314142540:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 488,
+   "pt": "Quem está envenenado sofre do que chamamos de <color:#1>efeito negativo</color>. E, infelizmente, há vários além do veneno, então fique atento.",
+   "refs": [
+    "TEXT_INFO:314142540:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 489,
+   "pt": "Confio que este conhecimento será muito útil!",
+   "refs": [
+    "TEXT_INFO:314142540:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 490,
+   "pt": "Então quer que eu explique sobre afinidades e resistência? Ora, com muito prazer!",
+   "refs": [
+    "TEXT_INFO:1706975194:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 491,
+   "pt": "Certos truques e magias devem seu poder a forças com as quais as criaturas compartilham afinidade.",
+   "refs": [
+    "TEXT_INFO:1706975194:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 492,
+   "pt": "Elas se dividem em seis categorias: fogo, água, tempestade, luz, trevas e ataques físicos. Naturalmente, uma magia como <color:#8>Bola de Fogo</color> tira seu poder, sim, do fogo.",
+   "refs": [
+    "TEXT_INFO:1706975194:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 493,
+   "pt": "Graças às suas afinidades, a maioria das criaturas tem uma <color:#1>resistência</color> natural a certas forças.",
+   "refs": [
+    "TEXT_INFO:1706975194:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 494,
+   "pt": "Em resumo, ataques com a mesma afinidade da criatura serão terrivelmente ineficazes contra ela.",
+   "refs": [
+    "TEXT_INFO:1706975194:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 495,
+   "pt": "Espero que isso tenha deixado as coisas mais claras.",
+   "refs": [
+    "TEXT_INFO:1706975194:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 496,
+   "pt": "Passemos agora a habilidades essenciais de liderança: tomar decisões táticas e dar ordens às suas tropas.",
+   "refs": [
+    "TEXT_INFO:18446744073654439520:0/2",
+    "TEXT_INFO:18446744073493597827:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 497,
+   "pt": "Já sentiu vontade de dar instruções aos aliados que lutam ao seu lado?",
+   "refs": [
+    "TEXT_INFO:18446744073654439520:1/2",
+    "TEXT_INFO:18446744073493597827:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 498,
+   "pt": "Bem, da próxima vez que sentir essa vontade, selecione o comando <color:#1>Táticas</color> no balão de fala.",
+   "refs": [
+    "TEXT_INFO:18446744073654439520:2/2",
+    "TEXT_INFO:18446744073493597827:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 499,
+   "pt": "Você pode indicar a abordagem que quer que seus companheiros adotem no calor da batalha.",
+   "refs": [
+    "TEXT_INFO:18446744073654439520:3/2",
+    "TEXT_INFO:18446744073493597827:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 500,
+   "pt": "Se estiver com dificuldade contra um inimigo formidável, ajustar suas táticas pode virar o jogo.",
+   "refs": [
+    "TEXT_INFO:18446744073654439520:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 501,
+   "pt": "Agora, lembre-se de tudo o que eu disse hoje. É uma ordem!",
+   "refs": [
+    "TEXT_INFO:18446744073654439520:5/2",
+    "TEXT_INFO:18446744073493597827:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 502,
+   "pt": "Se achar necessário fazer uma mudança tática radical, você tem duas opções.",
+   "refs": [
+    "TEXT_INFO:18446744073493597827:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 503,
+   "pt": "Se for o momento de um <color:#1>ataque total</color>, pressione [combat][btn_tri] para seus aliados partirem para cima com tudo.",
+   "refs": [
+    "TEXT_INFO:18446744073493597827:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 504,
+   "pt": "Se um inimigo estiver colocando você contra as cordas, adote uma estratégia de defesa total pressionando [combat][btn_squ].",
+   "refs": [
+    "TEXT_INFO:18446744073493597827:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 505,
+   "pt": "Permita-me esclarecer o assunto das tarefas.",
+   "refs": [
+    "TEXT_INFO:18446744071758167798:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 506,
+   "pt": "Como alma prestativa, você certamente vai querer se voluntariar para <color:#1>tarefas</color> de caridade. Elas se dividem em duas categorias principais. A primeira é fazer <color:#1>favores</color> para as pessoas.",
+   "refs": [
+    "TEXT_INFO:18446744071758167798:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 507,
+   "pt": "Cumprir esses favores não só melhora a vida de almas aflitas, como também pode trazer boas recompensas.",
+   "refs": [
+    "TEXT_INFO:18446744071758167798:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 508,
+   "pt": "Você recebe favores diretamente das pessoas ou os encontra no <color:#1>Quadro de Tarefas da Soluções Andorinha</color>.\\nVerifique sempre.",
+   "refs": [
+    "TEXT_INFO:18446744071758167798:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 509,
+   "pt": "<REACTION>O outro tipo de tarefa são as <color:#1>caçadas</color>. Você pode se inscrever nelas na Soluções Andorinha.",
+   "refs": [
+    "TEXT_INFO:18446744071758167798:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 510,
+   "pt": "Caçadas envolvem eliminar monstros específicos, em geral bem temíveis.",
+   "refs": [
+    "TEXT_INFO:18446744071758167798:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 511,
+   "pt": "Para ver os detalhes das tarefas que aceitou, consulte seu <color:#1>Diário</color>, no Menu Principal.",
+   "refs": [
+    "TEXT_INFO:18446744071758167798:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 512,
+   "pt": "Acho que isso basta para começar. Boa sorte com as tarefas!",
+   "refs": [
+    "TEXT_INFO:18446744071758167798:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 513,
+   "pt": "Ah, então você quer saber mais sobre os cartões de carimbos, é? Pois veio ao lugar certo!",
+   "refs": [
+    "TEXT_INFO:453976935:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 514,
+   "pt": "Ao concluir uma tarefa, você recebe carimbos no chamado <color:#1>cartão de carimbos de mérito</color>.",
+   "refs": [
+    "TEXT_INFO:453976935:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 515,
+   "pt": "Quando seus cartões estiverem cheios, você pode trocá-los por <color:#1>prêmios de mérito</color>.",
+   "refs": [
+    "TEXT_INFO:453976935:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 516,
+   "pt": "Esses prêmios com certeza serão úteis nas suas viagens.",
+   "refs": [
+    "TEXT_INFO:453976935:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 517,
+   "pt": "\\nPara trocar cartões de carimbos completos por prêmios de mérito, basta ir à filial mais próxima da <color:#1>Soluções Andorinha</color>.",
+   "refs": [
+    "TEXT_INFO:453976935:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 518,
+   "pt": "Boa coleção!",
+   "refs": [
+    "TEXT_INFO:453976935:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 519,
+   "pt": "Vejo que quer saber mais sobre navegar no mar.\\nBem, farei o possível para ensinar tudo o que você precisa saber.",
+   "refs": [
+    "TEXT_INFO:1812468721:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 520,
+   "pt": "Você pilota o navio com [gameplay][stk_l], e [gameplay][stk_r] ajusta o ponto de vista. Claro, isso você já conhece.",
+   "refs": [
+    "TEXT_INFO:1812468721:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 521,
+   "pt": "Para desembarcar, <color:#1>aproxime-se da costa</color> e pressione [gameplay][btn_ok].",
+   "refs": [
+    "TEXT_INFO:1812468721:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 522,
+   "pt": "Quando quiser voltar a bordo, <color:#1>aproxime-se do seu navio</color> e pressione [gameplay][btn_ok].",
+   "refs": [
+    "TEXT_INFO:1812468721:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 523,
+   "pt": "É muito fácil perder o rumo no mar, então use o <color:#1>mapa-múndi</color> para saber onde você está.",
+   "refs": [
+    "TEXT_INFO:1812468721:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 524,
+   "pt": "No mar, pressione [gameplay][btn_r1] para consultar esse mapa. Em terra, pressione [gameplay][btn_r1] para abrir o mapa local e depois [gameplay][btn_tri] para ver o mapa-múndi.",
+   "refs": [
+    "TEXT_INFO:1812468721:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 525,
+   "pt": "Boa viagem pelo alto-mar!",
+   "refs": [
+    "TEXT_INFO:1812468721:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 526,
+   "pt": "Permita-me ensinar mais sobre a antiga arte de montar dragões.",
+   "refs": [
+    "TEXT_INFO:1519730066:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 527,
+   "pt": "Seu dragão, <color:#1>Tengri</color>, é conduzido com [gameplay][stk_l], e [gameplay][stk_r] ajusta o ponto de vista.",
+   "refs": [
+    "TEXT_INFO:1519730066:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 528,
+   "pt": "Quando quiser pousar, pressione [gameplay][btn_ok] e um <color:#1>círculo</color> aparecerá abaixo de você.",
+   "refs": [
+    "TEXT_INFO:1519730066:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 529,
+   "pt": "Use [gameplay][stk_l] para mover o círculo e pressione [gameplay][btn_ok] assim que encontrar um lugar seguro para pousar. Se quiser continuar voando, pressione [gameplay][btn_can] e o círculo sumirá.",
+   "refs": [
+    "TEXT_INFO:1519730066:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 530,
+   "pt": "Um <color:#1>círculo azul</color> significa que você pode pressionar [gameplay][btn_ok] para descer, enquanto um <color:#1>círculo vermelho</color> indica que a área não é adequada para pouso.",
+   "refs": [
+    "TEXT_INFO:1519730066:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 531,
+   "pt": "Quando estiver em terra e quiser chamar o Tengri, use a <color:#1>trompa do dragão</color> ou pressione [gameplay][key_u].",
+   "refs": [
+    "TEXT_INFO:1519730066:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 532,
+   "pt": "Boa sorte nos céus!",
+   "refs": [
+    "TEXT_INFO:1519730066:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 533,
+   "pt": "Há certas coisas que você precisa saber antes de pegar o volante do seu novo automóvel.",
+   "refs": [
+    "TEXT_INFO:764546308:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 534,
+   "pt": "Construído com todo o capricho pelo seu melhor amigo, Phil, o <color:#1>Philmobile 2000</color> se destaca na multidão com sua lataria amarelo-vivo.",
+   "refs": [
+    "TEXT_INFO:764546308:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 535,
+   "pt": "Use [gameplay][stk_lud] para ir para a frente e para trás, e [gameplay][stk_llr] para virar. Ah, e não se esqueça do cinto de segurança!",
+   "refs": [
+    "TEXT_INFO:764546308:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 536,
+   "pt": "Leva um tempinho para se acostumar, mas você vai adorar passear de Philmobile. Dá até para atropelar monstros sem precisar lutar com eles!",
+   "refs": [
+    "TEXT_INFO:764546308:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 537,
+   "pt": "Quando quiser descer do carro, pressione [gameplay][btn_ok].",
+   "refs": [
+    "TEXT_INFO:764546308:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 538,
+   "pt": "E quando bater aquela vontade de velocidade e quiser voltar, use a <color:#1>chave do Philmobile</color> ou pressione [gameplay][key_d].",
+   "refs": [
+    "TEXT_INFO:764546308:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 539,
+   "pt": "Isso é tudo! Dirija com cuidado, tá?",
+   "refs": [
+    "TEXT_INFO:764546308:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

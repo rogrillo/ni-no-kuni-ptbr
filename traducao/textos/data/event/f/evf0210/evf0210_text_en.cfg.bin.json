@@ -1,0 +1,371 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0210/evf0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f93c85a4205707c7d56c75abc71b8984ac36a3265364c3018fcdff6e74fa9944",
+  "bytes": 4432
+ },
+ "beta": {
+  "sha256": "56206f8dfec16e69d0816ea45c953c75288cdd2618f5a98b58f0977e5aeb4496",
+  "bytes": 4512
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Então o Grande Sábio é o próprio Príncipe, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "E está de coração partido!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Temos que fazer alguma coisa, e rápido!\\nPrecisamos encontrar um pouco de <color:#1>fé</color> para ele...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "É... é impressão minha ou está ficando enevoado aqui?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Uau... Isso é impressionante...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "O que está acontecendo agora, assim de repente?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Não vejo nada...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Hã? Espera um segundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Tem alguém ali...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Q-Quem? Não estou vendo nada...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073294931830:0/2",
+    "EVENT_TEXT_INFO:18446744071950275577:0/2",
+    "EVENT_TEXT_INFO:237683267:0/2",
+    "EVENT_TEXT_INFO:18446744072598891021:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "De onde eles saíram?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072843703477:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ainda estão atrás da gente!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072996455924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072140371298:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Aaaah!",
+   "refs": [
+    "EVENT_TEXT_INFO:579726772:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "À nossa direita! Olhem!",
+   "refs": [
+    "EVENT_TEXT_INFO:1390876987:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Tem mais atrás da gente!",
+   "refs": [
+    "EVENT_TEXT_INFO:1274816634:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Droga!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072031631620:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Estamos cercados.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072031631620:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Hã!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071610812485:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Afinal, quem vocês pensam que são?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072263211910:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "E de onde saíram?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072263211910:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Exijo respostas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072263211910:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Hã? A gente podia perguntar a mesma coisa pra você!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072381115079:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Olhe como fala, menina!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073702226944:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Você está diante de um imperador!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073702226944:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Nós cuidaremos deles, Vossa Majestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073702226944:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Imperador!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073282456897:0/2",
+    "EVENT_TEXT_INFO:18446744072864816770:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "(arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072983769027:0/2",
+    "EVENT_TEXT_INFO:984813295:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Baixem as armas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1394963212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Preciso descobrir como vieram parar aqui.\\nE não descansarei enquanto não souber.",
+   "refs": [
+    "EVENT_TEXT_INFO:1394963212:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "É meu dever jurado saber tudo o que acontece em meus domínios.",
+   "refs": [
+    "EVENT_TEXT_INFO:1394963212:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Venham!",
+   "refs": [
+    "EVENT_TEXT_INFO:1394963212:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Levem-nos aos meus aposentos!\\nTemos muito o que conversar.",
+   "refs": [
+    "EVENT_TEXT_INFO:1394963212:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Sim, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:1245594189:0/2",
+    "EVENT_TEXT_INFO:747742702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

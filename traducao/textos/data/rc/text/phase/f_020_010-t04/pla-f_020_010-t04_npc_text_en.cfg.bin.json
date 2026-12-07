@@ -1,0 +1,875 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/f_020_010-t04/pla-f_020_010-t04_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c76a78c89c3eed5ba0cefbe57c3612d93091db01ee9b859d04209e04426aace1",
+  "bytes": 25344
+ },
+ "beta": {
+  "sha256": "cb1f820472fb4633f340152595d85362dc60e1ed2bbcf156a96fec76f676ae40",
+  "bytes": 25184
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Não sei o que você pretende fazer com essa armadura, e nem quero saber...",
+   "refs": [
+    "TEXT_INFO:18446744072832465206:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Um porco sem-vergonha me empurrou pelas costas durante o cortejo. Quase caí debaixo do trem do Príncipe!",
+   "refs": [
+    "TEXT_INFO:18446744073117894108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "...Quer dizer, havia regras nos tempos do velho imperador, mas nada comparado ao que temos que aguentar agora. É a burocracia enlouquecida, isso sim!",
+   "refs": [
+    "TEXT_INFO:18446744072871324210:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Se não ficar atento durante os cortejos reais, pode acabar no caminho de um prédio girando. Acontece o tempo todo.",
+   "refs": [
+    "TEXT_INFO:1991626071:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "A tecnologia de Hamelin é a inveja do mundo. E tudo graças ao bom e velho suor do rosto.",
+   "refs": [
+    "TEXT_INFO:18446744073363715566:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Por mais que eu os adore, esses cortejos reais às vezes dão nos nervos. Da última vez, quase fui achatado por um prédio em alta velocidade...",
+   "refs": [
+    "TEXT_INFO:1407095435:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Diga, querido, você lembrou de apagar a luz da sala?",
+   "refs": [
+    "TEXT_INFO:1097547109:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Minha nossa. Tive todo o trabalho de importar da Enseada dos Náufragos um belo par de calções de banho.",
+   "refs": [
+    "TEXT_INFO:18446744073203887212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Mas então um funcionário me disse que violavam a lei do comprimento mínimo das calças!",
+   "refs": [
+    "TEXT_INFO:18446744073203887212:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ei, você! Pode não ser de Hamelin, mas,\\nse gosta de máquinas, posso aprender a gostar de você.",
+   "refs": [
+    "TEXT_INFO:1272308967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Não tenha vergonha de aparecer!",
+   "refs": [
+    "TEXT_INFO:1272308967:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Receio que sua armadura já tenha visto dias melhores. Por que não troca por um modelo mais novo?",
+   "refs": [
+    "TEXT_INFO:18446744073005096030:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Dizem que as engrenagens debaixo dos prédios são tão grandes que cem homens não conseguiriam levantá-las!",
+   "refs": [
+    "TEXT_INFO:1857993531:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Todo homem, mulher e criança em Hamelin sabe a diferença entre um virabrequim e uma biela. Que lugar esclarecido!",
+   "refs": [
+    "TEXT_INFO:18446744072714941360:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Máquinas e chuva não combinam. Por isso temos um telhado enorme cobrindo a cidade inteira.",
+   "refs": [
+    "TEXT_INFO:515912153:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ela é minha melhor aluna. Um dia, suas descobertas vão mudar o mundo, escreva o que eu digo.",
+   "refs": [
+    "TEXT_INFO:18446744072207750844:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ninguém esquece o primeiro cortejo real que vê em Hamelin. Você nunca mais vai olhar para os prédios do mesmo jeito!",
+   "refs": [
+    "TEXT_INFO:18446744072447719762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Ora, ora! Eu quase tinha esquecido como as pessoas\\nsão sem máscara de porco.",
+   "refs": [
+    "TEXT_INFO:209034807:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Bem, tirando o criado do Príncipe, é claro. Ele nunca usa uma.",
+   "refs": [
+    "TEXT_INFO:209034807:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Faz tempo que temos que usar armadura aqui em Hamelin, e ela fica mais pesada a cada ano. Ah, estou ficando velho...",
+   "refs": [
+    "TEXT_INFO:18446744071857940110:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Já ouviu falar de Perdida? Dizem que as planícies em volta reluzem como ouro ao sol...",
+   "refs": [
+    "TEXT_INFO:689881579:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Alguém me disse que o telhado da nossa cidade não serve só para segurar a chuva...",
+   "refs": [
+    "TEXT_INFO:1001090565:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Mas não me disseram de que mais nos protege. Sei tanto quanto você.",
+   "refs": [
+    "TEXT_INFO:1001090565:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Já vi um bom número de lugares, mas nenhum com metade do desenvolvimento de Hamelin!",
+   "refs": [
+    "TEXT_INFO:18446744071613909344:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Sabe como o povo dos outros reinos nos chama? \"Porcos de Hamelin\"! Dá para acreditar no atrevimento?",
+   "refs": [
+    "TEXT_INFO:18446744073096403254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Temos pesquisas sérias a fazer. Com estas roupas de porco, não precisamos nos preocupar com ninharias como a aparência.",
+   "refs": [
+    "TEXT_INFO:18446744073096403254:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Já provou as trufas negras daqui? Não dá para andar dez passos nesta cidade sem sentir o cheiro de uma... (fareja)",
+   "refs": [
+    "TEXT_INFO:1674083923:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Quase todo o meu magro salário vai embora nessas delícias de dar água na boca...",
+   "refs": [
+    "TEXT_INFO:1674083923:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Encomendei um traje de banho. Vou usar debaixo da armadura e fingir que estou de férias na Enseada dos Náufragos.",
+   "refs": [
+    "TEXT_INFO:597694569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Ah, notei que admirava minhas luvas... São tão grossas que eu poderia fazer malabarismo com carvão em brasa o dia todo sem nem piscar.",
+   "refs": [
+    "TEXT_INFO:18446744072016920332:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "São esplêndidas, não acha?",
+   "refs": [
+    "TEXT_INFO:18446744072016920332:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "O melhor deste capacete é que posso esquecer de pentear o cabelo, e ninguém nunca vai saber!",
+   "refs": [
+    "TEXT_INFO:18446744071724191970:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Hmmm... Vocês são uma tropa de aparência engraçada.\\nJá vi vocês antes?",
+   "refs": [
+    "TEXT_INFO:823506823:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Bem, seja qual for a sua história, tratem de assumir seus postos, e rápido.",
+   "refs": [
+    "TEXT_INFO:1175619345:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Não é só nos cortejos, sabe. Às vezes mudam as ruas de lugar só porque podem.",
+   "refs": [
+    "TEXT_INFO:343861339:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Dizem que o Mercado Negro muda de lugar toda vez. Onde será que está agora?",
+   "refs": [
+    "TEXT_INFO:343861339:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Não se preocupe, apaguei todas as luzes antes de sair de casa.",
+   "refs": [
+    "TEXT_INFO:113985461:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Tenha paciência, já disse! Você ainda está crescendo! Essa armadura vai servir perfeitamente se esperar o bastante!",
+   "refs": [
+    "TEXT_INFO:1588090851:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Argh! Dá para acreditar que obrigam até as crianças a usar armadura? Custa os olhos da cara mantê-las equipadas, vou te contar.",
+   "refs": [
+    "TEXT_INFO:1588090851:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Tenha paciência! Se eu já disse uma vez...\\nOh... Oh, me desculpem! Bravos javarreiros como vocês não deviam ter que me ouvir esbravejar.",
+   "refs": [
+    "TEXT_INFO:699361141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "As planícies em volta de Hamelin estão cheias de jackrabbots. No fundo são boa gente, então por que não tenta recrutar um?",
+   "refs": [
+    "TEXT_INFO:18446744071855719545:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Ah, e, se procura uma boa criatura de combate, recomendo incluir um clinketyclank no grupo. São resistentes e ligeiros.",
+   "refs": [
+    "TEXT_INFO:18446744071855719545:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Olá, meu jovem. Espero que você e seus amigos não estejam aqui para aprontar.",
+   "refs": [
+    "TEXT_INFO:998837490:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "...Tenho certeza de que não. É que já topei com uns tipos bem esquisitos.",
+   "refs": [
+    "TEXT_INFO:998837490:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Ora, meu jovem, brincando de se fantasiar, é? Espera que deixem você entrar no exército?",
+   "refs": [
+    "TEXT_INFO:1284389988:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Em Hamelin, não competimos uns com os outros. Todos trabalhamos juntos pelo bem maior do Império.",
+   "refs": [
+    "TEXT_INFO:18446744071615900567:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Há uma região de extraordinária beleza natural aqui em Autumnia... embora poucos a tenham visto.",
+   "refs": [
+    "TEXT_INFO:18446744072205775947:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Hamelin é mesmo o lugar certo! Tem todo tipo de engenhoca esperta para facilitar a vida. Uma pena os capacetes...",
+   "refs": [
+    "TEXT_INFO:18446744072449924005:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Eu não me surpreenderia se aprovassem uma lei obrigando os cachorros a usar armadura também...",
+   "refs": [
+    "TEXT_INFO:207092928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Não entram muitas mercadorias estrangeiras em\\nHamelin hoje em dia. Não se acha uma babana nem por amor nem por dinheiro.",
+   "refs": [
+    "TEXT_INFO:1412754582:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "(arqueja) Guardas! E-Eu não tinha visto vocês! V-Vocês estão fazendo um trabalho excelente protegendo Hamelin.\\n(Hã? ...Aquilo é um capacete que anda?)",
+   "refs": [
+    "TEXT_INFO:590601216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Argh! Malditas roupas idiotas! Chamam a gente de Porcos de Hamelin pelas costas, sabia!",
+   "refs": [
+    "TEXT_INFO:341609132:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Dizem que há um ferreiro num beco que reveste o interior do capacete com folha de ouro... Isso é que é estilo!",
+   "refs": [
+    "TEXT_INFO:115942722:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Vovó! Essa armadura de porco é grande e pesada demais pra mim!",
+   "refs": [
+    "TEXT_INFO:18446744072607842855:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "O Mestre de Tarefas me contou umas histórias das suas façanhas de desafiar a morte.",
+   "refs": [
+    "TEXT_INFO:595753630:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Nem acredito que você tem a minha idade e já está numa aventura de verdade!",
+   "refs": [
+    "TEXT_INFO:595753630:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Os guardas usam capacetes diferentes dos outros. Os olhos deles dão medo!",
+   "refs": [
+    "TEXT_INFO:18446744072019123707:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "O Príncipe sempre pensa no bem de seus súditos. Ele os faz usar armadura para mantê-los em segurança.",
+   "refs": [
+    "TEXT_INFO:825742704:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "O artigo 2546 da constituição proíbe a construção não autorizada de trilhos nas ruas. ...Será que alguém faria isso mesmo?",
+   "refs": [
+    "TEXT_INFO:1767163174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Hm? Vocês são recrutas novos? Nunca vi uma armadura dessas. É um modelo novo, ou o quê?",
+   "refs": [
+    "TEXT_INFO:508818864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Então o cortejo acabou...\\nAgora, vamos ver se minha querida esposa ainda está emburrada...",
+   "refs": [
+    "TEXT_INFO:18446744072936268355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Muitas vezes me pergunto o que se passa na cabeça do Príncipe. Se quer saber, ele está impondo regras e regulamentos demais... M-Mas não conte a ninguém que eu disse isso!",
+   "refs": [
+    "TEXT_INFO:18446744073361463065:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Por mais que nos mandem vestir igual, ainda queremos ser nós mesmos.",
+   "refs": [
+    "TEXT_INFO:1409085564:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Mestre! Lapidei aquele diamante de ferro à perfeição!",
+   "refs": [
+    "TEXT_INFO:1095327634:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Você não é de Hamelin, é? Desculpe, mas um forasteiro só chega até aqui.",
+   "refs": [
+    "TEXT_INFO:18446744073455132503:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Normalmente, um forasteiro só chega até aqui, mas aquele sujeito que está com vocês me contou umas fofocas bem suculentas...",
+   "refs": [
+    "TEXT_INFO:18446744071693332417:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Em troca, vou fazer vista grossa. Podem ir!",
+   "refs": [
+    "TEXT_INFO:18446744071693332417:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Urck! G-Guardas! Hã... Continuem o bom trabalho!!!\\n(...Como entraram aqui!?)",
+   "refs": [
+    "TEXT_INFO:517717627:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Olha, vocês não vão passar daqui, e ponto final.",
+   "refs": [
+    "TEXT_INFO:18446744073608182007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Vamos! Mexam-se! Têm mercadoria pra entregar, não têm?",
+   "refs": [
+    "TEXT_INFO:18446744071812810849:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Você é meio lento pra entender, né? Olha, você não vai entrar no palácio, e ponto final.",
+   "refs": [
+    "TEXT_INFO:1679949902:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Ah, trufas... Minha barriga ronca só de pensar.",
+   "refs": [
+    "TEXT_INFO:321204440:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Hm? Quem diabos são vocês?\\nVenham aqui onde eu possa ver!\\nDigam nome, patente e objetivo!",
+   "refs": [
+    "TEXT_INFO:18446744073191334908:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "P-Puxa... Acho que a gente tá encrencado!",
+   "refs": [
+    "TEXT_INFO:811137837:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Não entra em pânico, Ollie! Em situações assim, descobri que o melhor é manter a calma, olhar bem nos olhos deles...",
+   "refs": [
+    "TEXT_INFO:1197460411:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "...e depois DAR NO PÉ, raios!!!",
+   "refs": [
+    "TEXT_INFO:18446744073059130904:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Hã? Não me lembro de ouvir falar de recrutas novos. Isso não me cheira bem...",
+   "refs": [
+    "TEXT_INFO:1503708313:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Espera aí! Tá me dizendo que a gente tem mesmo que descer ali?",
+   "refs": [
+    "TEXT_INFO:18446744072074779301:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Argh! Mas acho que não dá pra adiar pra sempre.\\nDroga...",
+   "refs": [
+    "TEXT_INFO:18446744072163979822:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Espera aí, Ollie! A gente precisa usar a cabeça e pensar antes de se mexer. Senão, aqueles porcos vão farejar a gente num instante.",
+   "refs": [
+    "TEXT_INFO:18446744072133775756:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "A primeira coisa é apertar [btn_r1] e abrir o velho <color:#1>mapa</color>. Olhando ele, você vai descobrir pra onde os guardas estão indo, né!",
+   "refs": [
+    "TEXT_INFO:991608886:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Este lugar tá infestado dessas pestes, então use [stk_r] pra ver se o caminho tá livre antes de virar qualquer esquina.",
+   "refs": [
+    "TEXT_INFO:991608886:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Ah, e, se olhar bem de perto esse mapa, aposto que vai achar uns <color:#1>nichos</color> bem úteis espalhados por aí.",
+   "refs": [
+    "TEXT_INFO:991608886:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Se a gente se esconder neles, os guardas nunca vão nos ver.",
+   "refs": [
+    "TEXT_INFO:991608886:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "O negócio desses capacetes de porco é que eles só enxergam o que tá bem na frente do focinho.",
+   "refs": [
+    "TEXT_INFO:991608886:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Então, se a gente não se empolgar nem <color:#1>chegar perto demais</color>, acho que vai dar tudo certo. Entendeu tudo? Beleza! Vamos nessa, que tal?",
+   "refs": [
+    "TEXT_INFO:991608886:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

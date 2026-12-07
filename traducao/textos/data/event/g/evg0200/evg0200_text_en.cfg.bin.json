@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/g/evg0200/evg0200_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "eee9e43c81dbf183b078c8ce3ab2be6edc7a07661eb0cb23d082628be96c3fe0",
+  "bytes": 2368
+ },
+ "beta": {
+  "sha256": "e9750efc0b9bf9828d3ef5d575281392a9fedb82466810b1a5609e29d82800dd",
+  "bytes": 2336
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Hmm...\\nEra a ilha certa, com certeza...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ei, Ollie, dá mais uma lida no texto em nazcaän daquele monumento. Aposto que vai revelar o segredo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "\"<color:#1>O segredo que o mapa encerra\\nNão está fora: em seu coração se enterra.</color>\"\\n...O que será que significa?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Bom, essas coisas de coração sempre têm a ver com a sua magia, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Então, será que devemos lançar <color:#8>Colher Coração</color> nele ou algo assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hã? Lançar no mapa? E o que a gente faria com o que saísse dele? Se é que sairia alguma coisa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Mas pode ter a ver com magia, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "É... costuma ser assim quando você está envolvido...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Você confia bastante na magia do garoto.\\nEle sabe muitos feitiços?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ah, um montão!\\nO pessoal não para de ensinar pra ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Tem razão, Esther... Já temos uma bela pilha de magias, né? Acho que alguma\\nvai funcionar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "\"<color:#1>O segredo que o mapa encerra\\nNão está fora: em seu coração se enterra.</color>\"\\nAlguma das suas magias vem à mente, Oliver?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Puxa, uma ou duas, talvez...\\nBom, só tem um jeito de descobrir!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

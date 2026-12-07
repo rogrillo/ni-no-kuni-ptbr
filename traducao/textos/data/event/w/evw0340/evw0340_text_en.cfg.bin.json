@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0340/evw0340_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "08ed5330e6ef8748b1ff025842668912f467a29abce6423097097f0ef92d5a9c",
+  "bytes": 864
+ },
+ "beta": {
+  "sha256": "3a1e0d42aae52e07ac0a2068a33554f67b3aedd25b9f16a77e596b4ec15b2f98",
+  "bytes": 864
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Hmm... Que combate formidável...\\nQue lugar será este...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Você se saiu bem ao chegar até aqui.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Hm hm... Parece surpreso em me ver. Foi Solomon quem me pediu para ser seu próximo oponente.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Foi Solomon também quem me cedeu estas criaturas... Com a ajuda delas, verei se você tem o necessário para se tornar um sábio!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

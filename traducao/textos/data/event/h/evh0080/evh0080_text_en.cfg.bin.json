@@ -1,0 +1,655 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/h/evh0080/evh0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2b015b927c5ab9a22144fc84041941360149308da1feafe3611a66d072df7748",
+  "bytes": 9728
+ },
+ "beta": {
+  "sha256": "a4f6df10d76ecd64ab2eab768816ee43bbce1098e5786eb913f8862526ecc716",
+  "bytes": 9680
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Nghhh... O que está fazendo!?\\nDeixe-me em paz, eu imploro!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Espere um minuto... Você é...?\\nVocê é o Príncipe Sapo!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Você sabe quem eu sou!? Mas como!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "\"O Príncipe Sapo do Deserto...\"\\nÉ você, não é? Aquele que deixou o reino e abandonou a princesa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ngh! Como você—!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Do que você está falando, Esther!?\\nEstá tentando confundir a gente ou o quê?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hmph! Nem precisa de muito pra confundir alguém como você, Swaine! Só fiquei um pouco chocada, tá bom?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Eu não imaginava que a gente ia esbarrar num príncipe de conto de fadas, né!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Um conto de fadas!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Ngh... Entendo... Então é assim que você me conhece...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Agora, deixe-me pensar... Ah, sim! Lembrei.\\nMuito bem, ouçam com atenção...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "\"Era uma vez, antes que os pais dos pais de nossos pais nascessem,\\num magnífico reino do deserto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "\"Nesse reino vivia um jovem príncipe bonito e corajoso\\nque era muito amado por todos os seus súditos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "\"Então, um dia, o reino foi atacado por uma serpente monstruosa.\\nUma fera tão horrenda que enchia de pavor todos que a viam.\\nUma criatura terrível e maligna...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "\"O príncipe decidiu que, para derrotar a serpente,\\nprecisaria beber uma certa poção misteriosa.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "\"Mal engoliu a poção diabólica,\\ncomeçou a se transformar em sapo—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "O quê!? Por que ele beberia uma poção que o transforma em sapo? Um sapo não tem a menor chance contra uma cobra!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Ainda não terminei a história! Eu disse para ouvir com atenção, não para fazer perguntas bobas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Bem, onde eu estava? Ah, sim!\\nO motivo de ele decidir virar sapo foi—",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Para fazer a serpente baixar a guarda, tornando-se um de seus petiscos favoritos... se bem me\\nlembro.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Hã-hã! S-Sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Peço desculpas. Por favor, continue.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "E assim, o príncipe se transformou em sapo.\\nPois ele tinha um plano.\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "\"Ele sabia que a serpente não resistiria a devorá-lo,\\ne que assim poderia atacar o monstro por dentro...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "\"O plano funcionou. A serpente engoliu o príncipe,\\ne em troca recebeu um golpe mortal vindo de dentro.\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Mas, infelizmente, o príncipe não conseguiu voltar à sua forma original.\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "\"Por mais que tentasse,\\ncontinuava sendo um sapo feio.\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072310519124:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "\"Isso o deixou profundamente angustiado.\\nEle não parava de pensar em como tinha sido tolo.\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "\"Então, ele jurou se esconder do mundo...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "\"Ora, o príncipe era casado com uma bela e jovem princesa.\"",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "\"Embora tivesse prometido a ela que ficariam juntos\\npara todo o sempre...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071753845866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "\"...ela não o via desde que ele partira para enfrentar a serpente.\\nE começou a parecer que ele jamais voltaria...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071871757611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "\"Desesperada, a princesa foi até o túmulo onde\\no príncipe matara a serpente e chorou por seu amor perdido.\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072524148456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "\"E lá ficou, esperando por seu príncipe,\\nembora soubesse que ele jamais viria...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072103337897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "...Esperando até o fim de seus dias.\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073424505198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Hm. Ela esperou, você diz?\\nVejo que isso realmente virou um conto de fadas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073543465007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Puxa... Que história triste...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073125817324:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Toda menina em Al Mamoon ouve essa história quando pequena, e todo mundo chora na primeira vez...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072706054829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Você fala como se fosse uma obra de ficção...",
+   "refs": [
+    "EVENT_TEXT_INFO:1136117346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Ah! Desculpe, Príncipe Ali...",
+   "refs": [
+    "EVENT_TEXT_INFO:1521284899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Príncipe Ali... Faz muito tempo que ninguém me chama pelo meu nome...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071799134959:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Pois bem—quer que eu conte o capítulo final do seu\\nconto de fadas?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071951772590:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "O capítulo final...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072570222701:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "\"Então, o príncipe deixou a princesa para trás e deu as costas ao reino.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072183613740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "\"O nome da princesa era Yasmina, aliás. Era o amor da vida do príncipe e, ainda assim... ele a abandonou!\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073345540075:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "\"Muitos anos se passaram e o príncipe continuou sapo, até descobrir, para seu desespero, que não conseguia morrer.\\nSim, estava destinado a viver como sapo para sempre...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073497128618:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Mesmo depois de seu reino ter sido arrasado...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073046588777:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Isso é terrível...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072658930728:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Ha! Posso ter sofrido, mas nada se compara à dor que causei à minha amada Yasmina. Aliás, às vezes sinto que este é um castigo justo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1190711527:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Mas... por que o senhor está nesta cela, Vossa Alteza?",
+   "refs": [
+    "EVENT_TEXT_INFO:1608769958:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "É a serpente, <color:#1>Aapep</color>...\\nEle voltou. Alguém o trouxe de volta à vida...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071828615384:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "Não deve haver muita gente capaz de dar nova vida a um monstro antigo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071947420057:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Pois é. Só consigo pensar em uma pessoa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072599458394:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Está falando... do Shadar!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072179573531:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Aapep não perdeu tempo em se vingar.\\nFoi assim que vim parar preso aqui.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073366664668:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Quem sabe por quanto tempo ele pretende prolongar minha agonia? Já não sofri o bastante? Continuar nesta forma...\\nViver sem minha amada...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073484420253:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Oliver! Não tem algum feitiço para fazer o Príncipe Ali voltar ao normal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073067403102:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Quer dizer, algo para quebrar a maldição que o transformou em sapo? Hmm...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072646469151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Espera aí, rapaz! Por que a gente não usa aquele <color:#1>círculo mágico</color> que quebrou a nossa maldição de sapo?",
+   "refs": [
+    "EVENT_TEXT_INFO:1195031248:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Tem razão!\\nFuncionou com a gente, talvez funcione com ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:1579256721:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Mas... certamente vocês não beberam a mesma poção de transformação que eu, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071791021697:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Bem, poção não foi, não... Mas isso não importa agora. Vamos, Vossa Alteza, vamos testar aquele círculo mágico!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071910113216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Será que existe mesmo tal magia neste templo? ...E se eu voltasse a ser humano? Que novos tormentos Aapep inventaria para mim...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072628726787:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Não pense nessas coisas, Vossa Alteza! Temos que ao menos tentar! Agora venha com a gente. Vamos levar você direto ao <color:#1>círculo mágico</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072208571714:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

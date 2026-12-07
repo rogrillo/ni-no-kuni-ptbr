@@ -1,0 +1,410 @@
+{
+ "spread": "LR0161",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Terras do Verão: Sul • Al Mamoon",
+ "atlasOwn": false,
+ "skeleton": "5e4586aa9657bdf6",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    391,
+    144,
+    217,
+    44
+   ],
+   "motivo": "faixa do título Al Mamoon (nome preservado)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    489,
+    186,
+    27,
+    12
+   ],
+   "motivo": "ornamento sob a faixa do título (arte)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1169,
+    619,
+    452,
+    93
+   ],
+   "motivo": "subtítulo e texto de Recommended Delicacies juntos (texto em @x111 e @x112)"
+  },
+  {
+   "id": "b22",
+   "rect": [
+    1213,
+    892,
+    402,
+    87
+   ],
+   "motivo": "subtítulo e início de Música Tradicional juntos (texto em @x113 e @x114)"
+  },
+  {
+   "id": "b23",
+   "rect": [
+    1213,
+    980,
+    726,
+    305
+   ],
+   "motivo": "fim de Música Tradicional e As Fontes de Leite juntos (texto em @x114, @x115 e @x116)"
+  },
+  {
+   "id": "b24",
+   "rect": [
+    1214,
+    1286,
+    248,
+    26
+   ],
+   "motivo": "última linha de As Fontes de Leite (texto em @x116)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r3",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0161:b:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    140,
+    654,
+    736,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 15.5,
+   "unit": "book:LR0161:b:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    44,
+    700,
+    52,
+    470
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0161:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    196,
+    724,
+    704,
+    168
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0161:b:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    396,
+    996,
+    238,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "claro": true,
+   "arco": 14,
+   "ink": [
+    178,
+    60,
+    42
+   ],
+   "xh": 10.2,
+   "firstBase": 1029,
+   "restoCor": 25,
+   "residuoOk": "borda da faixa escura (arte); sem tinta inglesa",
+   "unit": "book:LR0161:b:r7"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    136,
+    1093,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0161:b:r8"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    136,
+    1141,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0161:b:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    136,
+    1188,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0161:b:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    136,
+    1235,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0161:b:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    136,
+    1282,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0161:b:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    136,
+    1330,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0161:b:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    636,
+    1354,
+    280,
+    30
+   ],
+   "family": "texto",
+   "align": "center",
+   "xh": 9.5,
+   "unit": "book:LR0161:b:r14"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1194,
+    144,
+    360,
+    36
+   ],
+   "family": "titulo",
+   "xh": 12.5,
+   "unit": "book:LR0161:b:r15"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1164,
+    200,
+    458,
+    242
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0161:b:r16"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0161:b:r17"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1964,
+    700,
+    40,
+    470
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0161:b:r19"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1190,
+    742,
+    160,
+    30
+   ],
+   "family": "texto",
+   "xh": 9.5,
+   "unit": "book:LR0161:b:r20"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1388,
+    742,
+    210,
+    30
+   ],
+   "family": "texto",
+   "xh": 9.5,
+   "unit": "book:LR0161:b:r21"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1194,
+    616,
+    380,
+    34
+   ],
+   "family": "titulo",
+   "xh": 12,
+   "unit": "book:LR0161:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    658,
+    464,
+    58
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0161:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1210,
+    888,
+    440,
+    32
+   ],
+   "family": "titulo",
+   "xh": 10,
+   "unit": "book:LR0161:b:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1210,
+    926,
+    412,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ilustração da fonte de leite adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0161:b:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1210,
+    1110,
+    480,
+    32
+   ],
+   "family": "titulo",
+   "xh": 10,
+   "residuoOk": "ilustração da fonte de leite adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0161:b:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1210,
+    1148,
+    412,
+    166
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ilustração da fonte de leite adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0161:b:rx116"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_040_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a2b024ed110e7e68fce4d93142034f2dc6c2de43ac90aebd87cd2a93549f3289",
+  "bytes": 1088
+ },
+ "beta": {
+  "sha256": "b0a5fc98c696bf1f803ace95cebd8c0c203dff61ac63f0d4da1c22783ec490d8",
+  "bytes": 1088
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Use Portal para voltar a Motorville!",
+   "refs": [
+    "TEXT_INFO:18446744073099022016:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Encontre uma garota parecida com a filha do Rashaad!",
+   "refs": [
+    "TEXT_INFO:1117085562:0/2",
+    "TEXT_INFO:898789356:0/2",
+    "TEXT_INFO:18446744072299674191:0/2",
+    "TEXT_INFO:18446744073121417945:0/2",
+    "TEXT_INFO:1173920611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Vá à oficina do Rusty!",
+   "refs": [
+    "TEXT_INFO:855616501:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

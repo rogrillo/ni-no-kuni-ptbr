@@ -1,0 +1,2028 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d15/pla-d15_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a53751c950cf2409222dd0e72de6ce3d0683c2088a0db5666ebeb0a87d738ef4",
+  "bytes": 32912
+ },
+ "beta": {
+  "sha256": "92d6c09ff95a2250daf03886c8c94e763133f7877782d3f46a0553838ec22522",
+  "bytes": 32784
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Puxa! Que surpresinha desagradável! Me tirou uns anos de vida!",
+   "refs": [
+    "TEXT_INFO:18446744073635984973:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ninguém falou nada sobre ser atacado por robôs enormes e horrorosos!",
+   "refs": [
+    "TEXT_INFO:18446744073635984973:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Foi assustador mesmo. Mas a gente já tinha visto robôs assim, né?",
+   "refs": [
+    "TEXT_INFO:1653876727:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Vimos, sim, rapaz. Largados por todo canto, parecendo que tinham tirado as pilhas.",
+   "refs": [
+    "TEXT_INFO:361961313:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mas nunca imaginei que fosse encontrar eles aqui em cima, e funcionando direitinho.",
+   "refs": [
+    "TEXT_INFO:361961313:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Quem sabe? Talvez aquelas latas velhas que vimos na viagem guardassem este lugar?",
+   "refs": [
+    "TEXT_INFO:361961313:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Puxa, pode ser.",
+   "refs": [
+    "TEXT_INFO:18446744071762838210:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Bom, seja qual for a deles, só sei que são uma ameaça danada.",
+   "refs": [
+    "TEXT_INFO:18446744073658217044:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Certo. Vamos tomar cuidado.",
+   "refs": [
+    "TEXT_INFO:1710875630:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Eu o esperava, Oliver.\\nContinuamos nossa história?",
+   "refs": [
+    "TEXT_INFO:18446744073137467167:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Muito antes de ser conhecido como o Sábio das Eras,\\nlutei nas Guerras dos Magos ao lado do meu mestre, o Rei Mago.",
+   "refs": [
+    "TEXT_INFO:18446744073137467167:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Penso muito naqueles dias... Quanto tempo será que faz desde a última vez que estive aqui?",
+   "refs": [
+    "TEXT_INFO:18446744073137467167:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Puxa, Horace! Tá dizendo que já esteve neste lugar antes?",
+   "refs": [
+    "TEXT_INFO:1156578981:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "De fato. Nos anos que se seguiram às Guerras dos Magos, ocupei o décimo assento do Conselho, com o título de Zodiarch \"Gallus\".",
+   "refs": [
+    "TEXT_INFO:870895155:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "G-Gallus!? Mas esse não é—!? Você sabe! ...Aquele!",
+   "refs": [
+    "TEXT_INFO:18446744072326241168:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ah, sim. O ardil do Rei Mago. Mesmo depois de morto, ele se empenhou em proteger a filha... Isso foi mais tarde, é claro, depois que meu assento ficou vago.",
+   "refs": [
+    "TEXT_INFO:18446744073081154310:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Mas estamos nos adiantando! ...Quando fiz parte do Conselho, para minha eterna vergonha, não percebi as tramas dos meus colegas.",
+   "refs": [
+    "TEXT_INFO:18446744073081154310:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Ah, eu, que me julgava tão sábio... Eles se livraram do Rei Mago e de seus três servos, e depois se voltaram contra quem ainda pudesse atrapalhá-los.",
+   "refs": [
+    "TEXT_INFO:18446744073081154310:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "E me consideravam um obstáculo ao domínio completo do reino.",
+   "refs": [
+    "TEXT_INFO:18446744073081154310:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Percebendo o grave perigo que eu corria, fugi de Nazcaä. Pretendia aguardar o momento certo, reunir forças leais à coroa e voltar para me vingar do Conselho...",
+   "refs": [
+    "TEXT_INFO:18446744073081154310:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Mas fiz a escolha errada. Eu devia ter ficado ao lado da Rainha.",
+   "refs": [
+    "TEXT_INFO:18446744073081154310:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Mas não dava, né? Aqueles canalhas do Conselho estavam atrás de você, rapaz!",
+   "refs": [
+    "TEXT_INFO:1132608188:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Era um risco que eu devia ter corrido. Ao partir, selei o destino de todo o reino.",
+   "refs": [
+    "TEXT_INFO:881134122:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Permitam-me explicar. Além das minhas funções como Zodiarch, fui encarregado de instruir a Rainha Cassiopeia nas artes da magia.",
+   "refs": [
+    "TEXT_INFO:881134122:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Decidi criar um compêndio de feitiços e conhecimentos arcanos, que presenteei à jovem rainha.",
+   "refs": [
+    "TEXT_INFO:881134122:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "...Um compêndio? Quer dizer, tipo um... livro de feitiços?\\n...O-O senhor quer dizer...!?",
+   "refs": [
+    "TEXT_INFO:18446744072169854907:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Ha ha! Creio que sabe bem o que quero dizer. Mas permita-me fazer a pergunta, em nome dos velhos tempos. Qual era o nome daquele livro?",
+   "refs": [
+    "TEXT_INFO:18446744072958584621:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Hm hm! Creio que já sabe a resposta, mas farei a pergunta mesmo assim, em nome dos velhos tempos. Qual era o nome do livro que dei à jovem rainha?",
+   "refs": [
+    "TEXT_INFO:18446744072630522530:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Sim, está certíssimo.",
+   "refs": [
+    "TEXT_INFO:105508169:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Escrevi o Compêndio do Mago para ajudar a Rainha Cassiopeia em sua educação mágica.",
+   "refs": [
+    "TEXT_INFO:105508169:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Mal sabia eu que esse livro levaria diretamente ao desastre que se abateu sobre Nazcaä.",
+   "refs": [
+    "TEXT_INFO:105508169:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Tá de brincadeira!? Como o Compêndio do Mago pode ter levado à destruição de Nazcaä!? Do que você tá falando, rapaz!?",
+   "refs": [
+    "TEXT_INFO:18446744072086404339:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "No desejo de criar um livro à altura de uma rainha, incluí todo tipo de magia arcana... inclusive a Magia Proibida.",
+   "refs": [
+    "TEXT_INFO:18446744073311587429:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Mas deixei de incluir notas detalhadas sobre o certo e o errado no uso de encantamentos tão poderosos...",
+   "refs": [
+    "TEXT_INFO:18446744073311587429:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "E fugi do reino antes de poder ensinar à Rainha Cassiopeia os perigos da Magia Proibida.",
+   "refs": [
+    "TEXT_INFO:18446744073311587429:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Eu estava tão ocupado remoendo a vingança contra o Conselho que falhei em meu dever para com a Rainha.",
+   "refs": [
+    "TEXT_INFO:18446744073311587429:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Foi assim que ela chegou à sua decisão fatídica... Foi por isso que não conhecia o verdadeiro poder do maná...",
+   "refs": [
+    "TEXT_INFO:18446744073311587429:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "M-Mas...",
+   "refs": [
+    "TEXT_INFO:1982011846:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "É minha a culpa pela queda de Nazcaä e por a Rainha Cassiopeia ter se transformado na Bruxa Branca.",
+   "refs": [
+    "TEXT_INFO:19147088:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Como eu poderia reparar o que fiz?\\nFoi... imperdoável.",
+   "refs": [
+    "TEXT_INFO:19147088:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Reduzido a um espírito, condenado a vagar pelo mundo por toda a eternidade, como eu poderia salvar aquela pobre menina de seu destino?",
+   "refs": [
+    "TEXT_INFO:19147088:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Por isso, peço humildemente que corrija o meu erro e salve a Rainha. Você é o único que pode fazê-lo, Oliver.",
+   "refs": [
+    "TEXT_INFO:19147088:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "...Não se preocupe, Horace. Vamos salvar a Rainha Cassiopeia.\\nVamos salvar o mundo inteiro, o senhor vai ver!",
+   "refs": [
+    "TEXT_INFO:18446744071967701226:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Tem a minha gratidão. E tenho algumas fórmulas alquímicas para você. Fórmulas que deixei de incluir no Compêndio do Mago.",
+   "refs": [
+    "TEXT_INFO:18446744073427110012:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Rezo para que o ajudem em sua missão.",
+   "refs": [
+    "TEXT_INFO:18446744073427110012:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "E agora, minha última contribuição à sua causa.\\nAceite isto, por favor...",
+   "refs": [
+    "TEXT_INFO:2140493293:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Falo do próprio livro que você carrega, Oliver.\\nCertamente sabe a resposta, não?",
+   "refs": [
+    "TEXT_INFO:1727133095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "A Rainha Cassiopeia aguarda lá dentro. Desejo-lhe sorte, Oliver, o Puro de Coração... O Salvador do nosso mundo...",
+   "refs": [
+    "TEXT_INFO:1117579376:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Agradecemos por se juntar a nós aqui nas nuvens.\\nAguardávamos a sua chegada.",
+   "refs": [
+    "TEXT_INFO:18446744071649896704:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Hã? V-Vocês estavam esperando... por nós?",
+   "refs": [
+    "TEXT_INFO:473266362:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Hmm... Ainda tenho minhas dúvidas.\\nSerá este garoto mesmo quem buscamos?",
+   "refs": [
+    "TEXT_INFO:1798457388:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Mas viu a menina que o acompanha, não viu? É a imagem viva da Rainha em sua juventude.",
+   "refs": [
+    "TEXT_INFO:18446744073530695055:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Se nossa Rainha o trouxe até aqui, ele certamente possui o poder de que precisamos.",
+   "refs": [
+    "TEXT_INFO:18446744073530695055:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Nada me agradaria mais do que acreditar nisso... Mas como nossa Rainha pode enxergar com clareza, envolta em trevas insondáveis?",
+   "refs": [
+    "TEXT_INFO:18446744071600991513:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Ei, Cara de Lata! Não me importa quão chique seja essa sua armadura, sua mãe nunca te ensinou que é falta de educação cochichar na frente dos outros!?",
+   "refs": [
+    "TEXT_INFO:458800291:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "C-Com licença, senhor, mas... quem é você?\\nE, hã... o que está fazendo aqui?",
+   "refs": [
+    "TEXT_INFO:1818201141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Outrora formávamos a guarda de honra da Rainha.\\nEra nosso dever proteger este palácio.",
+   "refs": [
+    "TEXT_INFO:18446744073657160100:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Caso se pergunte, somos ilusões, às quais o poder da imaginação da Rainha deu vida, assim como os Zodiarchs que sem dúvida já encontrou.",
+   "refs": [
+    "TEXT_INFO:18446744071761797426:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Como é!? Rápido, Ollie, prepara a varinha! Vai ter briga!",
+   "refs": [
+    "TEXT_INFO:18446744073359337687:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Hm! Esta fada é bem esquentada, não é? Não temam.\\nNão somos seus inimigos. Os Zodiarchs que tinham assento\\nno Conselho da Rainha eram malignos...",
+   "refs": [
+    "TEXT_INFO:18446744072034392129:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Mas nós nascemos da parte do coração da nossa Rainha que ainda é sábia e justa. Embora Sua Radiância tenha perdido de vista esse lado de si mesma, ele continua vivo.",
+   "refs": [
+    "TEXT_INFO:18446744072034392129:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "De fato, foi essa mesma parte do coração dela que o trouxe até nós.",
+   "refs": [
+    "TEXT_INFO:86919675:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Agora, desejamos que conceda descanso àqueles que outrora defenderam nosso reino amaldiçoado.",
+   "refs": [
+    "TEXT_INFO:86919675:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Reino amaldiçoado?\\nAcho que você quer dizer Nazcaä, né?",
+   "refs": [
+    "TEXT_INFO:1915320685:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 67,
+   "pt": "Exatamente. Agora, faria a gentileza de ouvir\\nnosso pedido?",
+   "refs": [
+    "TEXT_INFO:18446744073379114190:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Bem, hã... Claro, acho que sim.\\nO que querem que a gente faça?",
+   "refs": [
+    "TEXT_INFO:18446744072139072993:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Há muito tempo, antes de nossa Rainha nascer, a guerra assolou esta terra.",
+   "refs": [
+    "TEXT_INFO:997012571:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Nenhum canto do nosso mundo foi poupado do horror e do caos das Guerras dos Magos.",
+   "refs": [
+    "TEXT_INFO:997012571:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Na disputa por vantagem, cada lado criou novas armas que fundiam aço, pedra e feitiçaria.\\nArmas conhecidas como <color:#1>magimechs</color>.",
+   "refs": [
+    "TEXT_INFO:1282016461:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "É claro que os magimechs postados ao redor do palácio são meras réplicas. Os originais eram muito mais poderosos.",
+   "refs": [
+    "TEXT_INFO:1282016461:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Quando a guerra acabou, essas armas perderam seu propósito e, uma a uma, adormeceram,\\nnum estado semelhante ao sono eterno.",
+   "refs": [
+    "TEXT_INFO:1282016461:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Ou assim acreditávamos. Agora parece que alguns despertaram.",
+   "refs": [
+    "TEXT_INFO:18446744072938754414:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Ao todo, quatro magimechs emergiram do sono. Talvez o reaparecimento da Torre de Marfim os tenha perturbado. Não temos certeza.",
+   "refs": [
+    "TEXT_INFO:18446744072938754414:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Seja como for, essas armas mágicas são relíquias indesejadas\\ndaquele conflito miserável. Não têm lugar\\nneste tempo.",
+   "refs": [
+    "TEXT_INFO:18446744072183456248:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Temos fé de que o coração de nossa Rainha voltará à antiga pureza. E, quando isso acontecer, queremos poupá-la da visão desses trágicos vestígios do passado de Nazcaä.",
+   "refs": [
+    "TEXT_INFO:18446744072183456248:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "É por isso que pedimos que ajude os magimechs a voltarem ao seu sono.",
+   "refs": [
+    "TEXT_INFO:18446744072183456248:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Escuta aqui, cara de capacete! Tem certeza de que tá contando\\na história inteira? Porque eu não confio em você\\nnem um pouquinho!",
+   "refs": [
+    "TEXT_INFO:1006694466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Toda essa conversa de coração puro da Rainha... Bom, é bonito de ouvir, mas até agora não vi muita prova! Isso tá me cheirando mal!",
+   "refs": [
+    "TEXT_INFO:1006694466:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Mas, Sr. Drippy, você não se lembra daquelas visões do passado da Rainha Cassiopeia?",
+   "refs": [
+    "TEXT_INFO:1258799316:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "V-Você viu também, né?\\nEu só... acho que eles estão dizendo a verdade.",
+   "refs": [
+    "TEXT_INFO:1258799316:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Agradecemos sua boa-fé, meu jovem.",
+   "refs": [
+    "TEXT_INFO:18446744073100909893:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "E onde eles estão? Os magimechs, quero dizer...",
+   "refs": [
+    "TEXT_INFO:18446744072312843731:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Quando a paz voltou, depois das Guerras dos Magos,\\nos magimechs foram confinados em vários locais\\nseguros pelo mundo.",
+   "refs": [
+    "TEXT_INFO:18446744072845026358:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Mas, ao longo dos séculos, a paisagem mudou muito, e já não podemos ter certeza de\\nonde estão.",
+   "refs": [
+    "TEXT_INFO:18446744072845026358:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Talvez, em suas viagens, tenha avistado essas armas antigas, dormindo em paz?",
+   "refs": [
+    "TEXT_INFO:18446744072560268448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Receio que possamos orientá-lo muito pouco.\\nTerá de confiar nas próprias lembranças.",
+   "refs": [
+    "TEXT_INFO:18446744072560268448:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Ah, que maravilha! Facilita bastante pra gente, né? Seu cara de lata trapaceiro e danado...",
+   "refs": [
+    "TEXT_INFO:578159898:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Calma, Sr. Drippy!\\nTenho certeza de que, se a gente pensar bem, vamos—",
+   "refs": [
+    "TEXT_INFO:1433482636:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "Temos uma informação que pode ser\\nútil: <color:#1>os magimechs têm forte ligação\\ncom as pedras da memória</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072821776431:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Imagino que as conheça: os monumentos que concedem cura e guardam as lembranças. Onde houver uma pedra da memória, pode haver também um magimech.",
+   "refs": [
+    "TEXT_INFO:18446744072821776431:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Tá bom! A gente faz! Vamos encontrar eles para vocês!",
+   "refs": [
+    "TEXT_INFO:18446744072569917625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "...Entendo. É uma pena. Confesso que já começava a acreditar que você fosse o escolhido.",
+   "refs": [
+    "TEXT_INFO:442286238:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Nossa Rainha o trouxe até aqui, o que nos leva a crer que possui o poder de nos ajudar.",
+   "refs": [
+    "TEXT_INFO:524861130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Faria a gentileza de ouvir nosso pedido?",
+   "refs": [
+    "TEXT_INFO:524861130:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Os magimechs têm forte ligação com o que chamamos de pedras da memória. Encontre as pedras, e talvez encontre também aqueles que procura.",
+   "refs": [
+    "TEXT_INFO:18446744072440657533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Esplêndido! Os magimechs voltaram ao seu sono eterno.",
+   "refs": [
+    "TEXT_INFO:1673662616:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "Parece que subestimamos seu poder. Sinto que talvez seja capaz até de enfrentar em batalha os outros grandes defensores do reino.",
+   "refs": [
+    "TEXT_INFO:18446744073622208802:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "Como é!? Não me diga que tem mais robô pra gente bater!?",
+   "refs": [
+    "TEXT_INFO:18446744071793570228:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "Receio que sim: outros resquícios da Idade da Pedra dos Sábios. Eles guardaram as principais cidades de Nazcaä durante as Guerras dos Magos.",
+   "refs": [
+    "TEXT_INFO:329835543:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "Enquanto a Torre de Marfim flutuava livre do mundo abaixo, esses guardiões permaneceram em Nazcaä, velando pelo reino...",
+   "refs": [
+    "TEXT_INFO:329835543:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Falamos dos <color:#1>magimech masters</color>.",
+   "refs": [
+    "TEXT_INFO:1689244801:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Sua missão era guardar as três grandes cidades do reino: Nazcaä, Tak'al e Itzos.",
+   "refs": [
+    "TEXT_INFO:1689244801:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Uau. Acho que ainda tem muito lugar de que eu nunca ouvi falar.",
+   "refs": [
+    "TEXT_INFO:18446744073670133051:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Nazcaä era a capital, e sua cultura e sua língua predominavam no reino.",
+   "refs": [
+    "TEXT_INFO:18446744071740437933:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Nós éramos os Cavaleiros de Nazcaä e defendíamos a capital ao lado dos magimech masters.",
+   "refs": [
+    "TEXT_INFO:18446744071740437933:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Mas, agora que o poder que os selava enfraqueceu, esses antigos e valorosos defensores são uma grande ameaça para o povo deste mundo, e sobretudo para vocês.",
+   "refs": [
+    "TEXT_INFO:438216764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "Pedimos que lhes conceda descanso, como fez com seus irmãos menores.",
+   "refs": [
+    "TEXT_INFO:438216764:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "Tá bom, vamos fazer o que pudermos!",
+   "refs": [
+    "TEXT_INFO:1830394026:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "Nós lhe agradecemos. Sua coragem e seu ânimo são admiráveis.\\nEncontrará os magimech masters onde outrora ficavam\\nas três cidades.",
+   "refs": [
+    "TEXT_INFO:232657231:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Mas saiba que quase nada resta daquelas metrópoles outrora movimentadas.",
+   "refs": [
+    "TEXT_INFO:2061050329:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "Nada além de <color:#1>glifos desbotados no chão</color>...",
+   "refs": [
+    "TEXT_INFO:2061050329:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "Então é só ficar de olho em uns rabiscos esquisitos no chão, é? Moleza! Pronto, Ollie?",
+   "refs": [
+    "TEXT_INFO:18446744073236672611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 115,
+   "pt": "Prontíssimo!",
+   "refs": [
+    "TEXT_INFO:18446744071911719157:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "Das três grandes cidades do reino, agora só restam glifos desbotados no chão.",
+   "refs": [
+    "TEXT_INFO:18446744071794002616:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Trabalho esplêndido! Confesso que tínhamos certas dúvidas de que pudesse mesmo derrotar adversários tão formidáveis.",
+   "refs": [
+    "TEXT_INFO:18446744071763426214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 118,
+   "pt": "Asseguro-lhe que o coração de seus mestres está muito mais leve graças ao seu esforço.",
+   "refs": [
+    "TEXT_INFO:352922140:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "...\"Mestres\"? Quer dizer que os magimech masters tinham mestres?",
+   "refs": [
+    "TEXT_INFO:1645091466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 120,
+   "pt": "De fato. Na verdade, os magimechs foram formados a partir do espírito de luta que habitava o coração de certas pessoas... Eles eram... familiares...",
+   "refs": [
+    "TEXT_INFO:18446744073649426217:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 121,
+   "pt": "E cada um deles já teve um mestre humano...",
+   "refs": [
+    "TEXT_INFO:18446744073649426217:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 122,
+   "pt": "...E três desses mestres estão agora diante de você.",
+   "refs": [
+    "TEXT_INFO:18446744071753809855:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 123,
+   "pt": "C-Como assim!?",
+   "refs": [
+    "TEXT_INFO:308604421:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 124,
+   "pt": "Ih, droga... Acho que já sei aonde isso vai dar...",
+   "refs": [
+    "TEXT_INFO:1701043859:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 125,
+   "pt": "Sim! Nós, Cavaleiros de Nazcaä, também comandamos soldados da alma! Venha, prove seu valor contra os mais poderosos magimechs de todos!",
+   "refs": [
+    "TEXT_INFO:18446744073539470082:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 126,
+   "pt": "Mostre-nos seu verdadeiro poder!",
+   "refs": [
+    "TEXT_INFO:18446744073539470082:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 127,
+   "pt": "Extraordinário! Derrotar até nossos poderosos familiares...",
+   "refs": [
+    "TEXT_INFO:873216538:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 128,
+   "pt": "Deixa eu ver se entendi: todos aqueles robôs brutamontes que você mandou a gente arrebentar eram familiares o tempo todo?",
+   "refs": [
+    "TEXT_INFO:18446744072317397920:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 129,
+   "pt": "Eram, de fato.\\nSinto que lhes devemos desculpas.",
+   "refs": [
+    "TEXT_INFO:18446744073072171830:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 130,
+   "pt": "Por quê?\\nTirando o fato de terem atacado a gente, quero dizer...",
+   "refs": [
+    "TEXT_INFO:1147588245:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 131,
+   "pt": "Aqueles magimechs... Aquelas armas de pedra e aço que pedimos que derrotassem... Não ofereciam ameaça a homem nem a fera.",
+   "refs": [
+    "TEXT_INFO:862060035:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 132,
+   "pt": "Como é que é!? Quer dizer que aqueles sacos de parafuso eram inofensivos o tempo todo? Grrr... Seus, seus, seus mentirosos duma figa!",
+   "refs": [
+    "TEXT_INFO:18446744072273571769:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 133,
+   "pt": "Lamentamos sinceramente. Mas, se tivéssemos dito a verdade, vocês quase certamente teriam recusado.",
+   "refs": [
+    "TEXT_INFO:18446744073129664303:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 134,
+   "pt": "É claro que teríamos! Por que fariam a gente machucar um monte de robôs inocentes desse jeito?",
+   "refs": [
+    "TEXT_INFO:1305510590:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 135,
+   "pt": "...A esta altura, já devem ter ouvido falar do temível maná. Os mestres dos magimechs que enfrentaram foram transformados por seu terrível poder.",
+   "refs": [
+    "TEXT_INFO:987214376:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 136,
+   "pt": "E assim, seus familiares ficaram vagando pelo mundo, sozinhos e sem mestre...",
+   "refs": [
+    "TEXT_INFO:1511013325:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 137,
+   "pt": "Por anos vagaram, sem rumo nem propósito...",
+   "refs": [
+    "TEXT_INFO:1511013325:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 138,
+   "pt": "Puxa! E o que será que faziam pra passar o tempo?",
+   "refs": [
+    "TEXT_INFO:756484955:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 139,
+   "pt": "Levavam a existência como podiam, à espera do dia em que seus mestres enfim voltariam.",
+   "refs": [
+    "TEXT_INFO:18446744072436472545:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 140,
+   "pt": "Alguns ficaram em Nazcaä, esculpindo gigantescas estátuas de pedra\\nou desenhando glifos no chão.",
+   "refs": [
+    "TEXT_INFO:18446744072436472545:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 141,
+   "pt": "Outros viajaram pelo mundo, deixando pedaços de si mesmos pelo caminho. Pedaços que, com o tempo, passaram a ser conhecidos como \"pedras da memória\"...",
+   "refs": [
+    "TEXT_INFO:18446744072436472545:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 142,
+   "pt": "Assim, acabaram desenvolvendo o que se poderia chamar até de uma cultura primitiva...",
+   "refs": [
+    "TEXT_INFO:18446744072436472545:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 143,
+   "pt": "Então... aqueles desenhos no chão em Nazcaä...\\nE as pedras-guia que a gente usou esse tempo todo...\\nForam os magimechs que fizeram tudo isso?",
+   "refs": [
+    "TEXT_INFO:18446744072687807095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 144,
+   "pt": "Correto. Foram eles que criaram quase tudo o que resta do período que chamamos de Idade da Pedra dos Sábios.",
+   "refs": [
+    "TEXT_INFO:1568538580:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 145,
+   "pt": "Deixavam sinais para que seus mestres pudessem encontrá-los quando enfim voltassem.",
+   "refs": [
+    "TEXT_INFO:1568538580:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 146,
+   "pt": "...Sem saber que nunca mais os veriam.",
+   "refs": [
+    "TEXT_INFO:1568538580:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 147,
+   "pt": "Mas nós, ao menos, voltamos, pela graça de\\nnossa Rainha.",
+   "refs": [
+    "TEXT_INFO:712691522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 148,
+   "pt": "...E, no entanto, não passamos de ilusões. Em breve desapareceremos, tão súbita e rapidamente quanto surgimos.",
+   "refs": [
+    "TEXT_INFO:712691522:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 149,
+   "pt": "Por isso... antes que esse dia chegasse... desejávamos dar paz àqueles que lutaram tão bravamente para manter viva a memória de Nazcaä. Que permaneceram fiéis até hoje...",
+   "refs": [
+    "TEXT_INFO:18446744072425283320:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 150,
+   "pt": "Era tudo o que queríamos. Essa é a verdade.",
+   "refs": [
+    "TEXT_INFO:18446744072425283320:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 151,
+   "pt": "E-Entendo...",
+   "refs": [
+    "TEXT_INFO:18446744072710565486:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 152,
+   "pt": "Você nos ajudou a alcançar tudo o que desejávamos.\\nE agora desapareceremos mais uma vez.",
+   "refs": [
+    "TEXT_INFO:1422636031:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 153,
+   "pt": "Mas temos fé de que um dia nossa Rainha voltará a ser quem realmente é.",
+   "refs": [
+    "TEXT_INFO:1422636031:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 154,
+   "pt": "Vamos fazer tudo o que pudermos para ajudar a Rainha Cassiopeia,\\nprometo!",
+   "refs": [
+    "TEXT_INFO:600605545:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 155,
+   "pt": "É o que pedimos em nossas preces.",
+   "refs": [
+    "TEXT_INFO:1899849742:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 156,
+   "pt": "E, para isso, concedemos um último presente: o poder dos Cavaleiros de Nazcaä...",
+   "refs": [
+    "TEXT_INFO:1899849742:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 157,
+   "pt": "Adeus...",
+   "refs": [
+    "TEXT_INFO:104487064:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 158,
+   "pt": "Eles se foram...",
+   "refs": [
+    "TEXT_INFO:1819212086:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 159,
+   "pt": "Acho melhor a gente ajudar a velha Cassiopeia logo, hein, Ollie? Por eles, sabe...",
+   "refs": [
+    "TEXT_INFO:1819212086:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 160,
+   "pt": "Tem razão, Sr. Drippy! Vamos fazer isso por aqueles três cavaleiros. E por todo mundo!",
+   "refs": [
+    "TEXT_INFO:18446744073531795596:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 161,
+   "pt": "Agora sim, Ollie!\\nVamos nessa!",
+   "refs": [
+    "TEXT_INFO:18446744071601952794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 162,
+   "pt": "Você é mesmo aquele que nossa Rainha trouxe até nós?",
+   "refs": [
+    "TEXT_INFO:371154182:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 163,
+   "pt": "Aquelas armas da Idade da Pedra dos Sábios foram feitas para ambientes hostis. Essa informação pode ser útil em sua busca.",
+   "refs": [
+    "TEXT_INFO:299214451:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 164,
+   "pt": "Maravilhoso. Fico contente em ver que subestimamos gravemente o seu poder.",
+   "refs": [
+    "TEXT_INFO:18446744071943354723:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 165,
+   "pt": "Os magimech masters ainda montam guarda sobre os restos das três grandes cidades de Nazcaä.",
+   "refs": [
+    "TEXT_INFO:676895414:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 166,
+   "pt": "Um trabalho verdadeiramente maravilhoso. Nossa Rainha mostrou sua sabedoria habitual ao trazê-lo até nós.",
+   "refs": [
+    "TEXT_INFO:18446744072922694579:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 167,
+   "pt": "Conquistou nossa eterna admiração. Uma demonstração notável!",
+   "refs": [
+    "TEXT_INFO:18446744073381980675:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 168,
+   "pt": "Mesmo com a orientação de nossa Rainha, foi um feito chegar à Torre de Marfim.",
+   "refs": [
+    "TEXT_INFO:1612678798:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 169,
+   "pt": "Os quatro magimechs que procura são muito mais poderosos do que as simples réplicas que enfrentou aqui na Torre de Marfim. Tome cuidado!",
+   "refs": [
+    "TEXT_INFO:18446744073500805484:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 170,
+   "pt": "Ha! Mas não esperávamos menos, é claro...",
+   "refs": [
+    "TEXT_INFO:18446744073083319885:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 171,
+   "pt": "O magimech master é um adversário bem mais formidável que qualquer arma da Idade da Pedra dos Sábios que enfrentou até agora. Fique em guarda.",
+   "refs": [
+    "TEXT_INFO:18446744072803841449:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 172,
+   "pt": "Mostrou força e dedicação impressionantes e, com isso, conquistou nossa confiança.",
+   "refs": [
+    "TEXT_INFO:18446744072049396893:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 173,
+   "pt": "Extraordinário! Qualquer dúvida que tivéssemos a seu respeito era infundada. Provou ser mais capaz do que jamais ousaríamos esperar.",
+   "refs": [
+    "TEXT_INFO:18446744072106026285:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 174,
+   "pt": "Ainda tem algum lugar do nosso mundo que você não visitou? Que tal um pouco de turismo?",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 175,
+   "pt": "Qual é o problema, rapaz? Tá se sentindo meio sem rumo, é?\\nRelaxa, acho que ainda tem muita coisa pra fazer...",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 176,
+   "pt": "Acha que já encontrou tudo o que tinha pra encontrar neste mundo, é? Pois não tenha tanta certeza! Por que não dá uma olhada no seu Compêndio do Mago?",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 177,
+   "pt": "Vamos subir no lombo largo do velho Tengri e procurar Nazcaä, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 178,
+   "pt": "Tem uma pista em algum canto daquele lugar, Nazcaä, rapaz. Tenho certeza.",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2",
+    "TEXT_INFO:759267192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 179,
+   "pt": "Todos a bordo do Iron Wyvern!\\nÉ hora de dar uma lição naquela Bruxa Branca!",
+   "refs": [
+    "TEXT_INFO:1514557422:0/2",
+    "TEXT_INFO:18446744072819921535:0/2",
+    "TEXT_INFO:18446744072602149609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 180,
+   "pt": "Conseguimos! Entramos! Certo, vamos caçar aquela Bruxa Branca malvada, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744073126144780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 181,
+   "pt": "Ela tem bom gosto, rapaz, isso eu admito. Este lugar é lindo mesmo. Mas tá quieto, rapaz. Quieto demais...",
+   "refs": [
+    "TEXT_INFO:18446744072270830490:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 182,
+   "pt": "Raios, este lugar é enorme! Melhor ficar de olho no mapa, Ollie, senão a gente se perde antes de começar!",
+   "refs": [
+    "TEXT_INFO:859277856:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 183,
+   "pt": "A gente tem que fazer isso, rapaz! Não dá pra decepcionar o Gallus! Vamos deixar um velhinho feliz, que tal?",
+   "refs": [
+    "TEXT_INFO:1144044214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 184,
+   "pt": "Parece que só a gente pode ajudar a Cassiopeia, Ollie. Hora de salvar o dia mais uma vez!",
+   "refs": [
+    "TEXT_INFO:18446744073077534485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 185,
+   "pt": "Ooooooooi! Cassiopeiaaaaaa!!!\\nDesculpa, achei que ela podia aparecer de algum canto se eu desse um grito.",
+   "refs": [
+    "TEXT_INFO:18446744072322490243:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 186,
+   "pt": "Hã? Foi tudo coisa da cabeça dela? Caramba! Que imaginação fértil, rapaz!",
+   "refs": [
+    "TEXT_INFO:878333497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 187,
+   "pt": "Bom, muita coisa aconteceu, mas enfim chegou a hora de acabar com isso de uma vez por todas. Vamos lá, Ollie!",
+   "refs": [
+    "TEXT_INFO:1130200751:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 188,
+   "pt": "Parece que este é o último capítulo da nossa história, Ollie. Pronto pra ver como termina?",
+   "refs": [
+    "TEXT_INFO:18446744072969413438:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 189,
+   "pt": "Não tem um grãozinho de poeira aqui, né, rapaz? Quem será que faz a limpeza? Deve ser um pesadelo...",
+   "refs": [
+    "TEXT_INFO:18446744072181076904:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 190,
+   "pt": "Este lugar é enorme, rapaz. Imagina o aluguel! Ah, e aquecer isso aqui deve ser um pesadelo! Caramba!",
+   "refs": [
+    "TEXT_INFO:18446744073543137487:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 191,
+   "pt": "O que será que mantém este lugar flutuando tão alto? Aliás, melhor nem falar nisso. Morro de medo de altura.",
+   "refs": [
+    "TEXT_INFO:18446744071580125273:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 192,
+   "pt": "A única saída daqui é no lombo do Tengri, rapaz. Nem pensa em pular, a não ser que queira virar panqueca.",
+   "refs": [
+    "TEXT_INFO:404412899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 193,
+   "pt": "Tanta brancura, rapaz! Tá me cegando! Não enxergo nada! Esse aí é você, né, Ollie?",
+   "refs": [
+    "TEXT_INFO:1864231285:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 194,
+   "pt": "Não tema, o Drippy chegou!\\nQuer ele queira, quer não...",
+   "refs": [
+    "TEXT_INFO:18446744073465855190:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 195,
+   "pt": "Sobrou alguma tarefa pra terminar, Ollie? Vale muito a pena, se tiver um tempinho.",
+   "refs": [
+    "TEXT_INFO:18446744071671008320:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 196,
+   "pt": "Sabe, quando tudo isso acabar, vou sentir sau... hã... Vou sair da linha, rapaz! Vou aprontar todas. Rarebit de fada no café da manhã, pudim de babana o dia inteiro...",
+   "refs": [
+    "TEXT_INFO:527900154:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 197,
+   "pt": "Você não está... Ha ha! Está, né?\\nVocê se perdeu, raios! Boa, campeão!",
+   "refs": [
+    "TEXT_INFO:1752182124:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 198,
+   "pt": "Até herói precisa descansar de vez em quando, rapaz. Não exagera, tá?",
+   "refs": [
+    "TEXT_INFO:18446744073588912381:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 199,
+   "pt": "Não sei o que você quer que eu diga, rapaz, mas receio não poder ajudar.",
+   "refs": [
+    "TEXT_INFO:18446744071826833515:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 200,
+   "pt": "Vamos andando, que tal?\\nTô morrendo de tédio, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744073425357198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 201,
+   "pt": "O que foi? Queria me perguntar alguma coisa? Desembucha, rapaz! Sou péssimo em adivinhação!",
+   "refs": [
+    "TEXT_INFO:18446744071965292824:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 202,
+   "pt": "Qual é o seu problema, hein?",
+   "refs": [
+    "TEXT_INFO:16902306:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 203,
+   "pt": "Para com isso, rapaz! Para de me olhar desse jeito!\\nTá me dando arrepios!",
+   "refs": [
+    "TEXT_INFO:1980160052:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

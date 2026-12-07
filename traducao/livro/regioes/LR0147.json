@@ -1,0 +1,252 @@
+{
+ "spread": "LR0147",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Oitavo Conto: O Menino Pastor (fim)",
+ "atlasOwn": false,
+ "skeleton": "f97a9d6ec1d5402f",
+ "preservadas": [
+  {
+   "id": "b2",
+   "rect": [
+    122,
+    258,
+    771,
+    25
+   ],
+   "motivo": "primeira linha esquerda (texto em @x105)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    123,
+    296,
+    110,
+    19
+   ],
+   "motivo": "linha \"the pitcher.\" (texto em @x105)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    123,
+    330,
+    770,
+    89
+   ],
+   "motivo": "parágrafo esquerdo (texto em @x105)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    53,
+    433,
+    841,
+    296
+   ],
+   "motivo": "corpo esquerdo inferior e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    59,
+    770,
+    511,
+    23
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    44,
+    700,
+    56,
+    408
+   ],
+   "motivo": "aba inferior esquerda (texto em @x104)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1169,
+    258,
+    834,
+    589
+   ],
+   "motivo": "corpo direito e aba juntos (texto em @x112, @x110 e @x114)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1170,
+    898,
+    833,
+    24
+   ],
+   "motivo": "moral final direita e aba juntos (texto em @x113 e @x114)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1297,
+    917,
+    706,
+    15
+   ],
+   "motivo": "faixa residual abaixo da moral (sem texto inglês)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1964,
+    700,
+    40,
+    408
+   ],
+   "motivo": "aba inferior direita (texto em @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    360,
+    188,
+    300,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0147:b:r1"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    1400,
+    188,
+    300,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0147:b:r8"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0147:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    480
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0147:b:rx104"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0147:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    480
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0147:b:rx114"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    254,
+    782,
+    482
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0147:b:rx105"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    254,
+    782,
+    598
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0147:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1164,
+    894,
+    782,
+    36
+   ],
+   "family": "texto",
+   "unit": "book:LR0147:b:rx113"
+  }
+ ]
+}

@@ -1,0 +1,3364 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/mainMenu/mm01.0.201a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/mainMenu/text/bin/mm01_en.cfg.bin",
+ "original": {
+  "sha256": "39b9dc7a23b54c3b80205b48faae3ee42c3b6b29091654eefc2b0c54b589a340",
+  "bytes": 1905408,
+  "membroSha256": "e353d3e685ed23a0a86ed1e05ca0e57759bec68eceb39f6dbaa079f3b65304db"
+ },
+ "beta": {
+  "sha256": "eeb71ad8888dedbe4e4551f75fe96c9c672140fef6ecbce509d23ceca8dd298d",
+  "bytes": 1906128
+ },
+ "entradas": [
+  {
+   "i": 17,
+   "pt": "Classe E",
+   "refs": [
+    "TEXT_INFO:18446744072902803945:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 18,
+   "pt": "Classe D",
+   "refs": [
+    "TEXT_INFO:18446744072517136767:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 19,
+   "pt": "Classe C",
+   "refs": [
+    "TEXT_INFO:646554844:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 20,
+   "pt": "Classe B",
+   "refs": [
+    "TEXT_INFO:1368298570:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 21,
+   "pt": "Classe A",
+   "refs": [
+    "TEXT_INFO:18446744072778925552:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 22,
+   "pt": "Classe S",
+   "refs": [
+    "TEXT_INFO:993965240:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 23,
+   "pt": "Truques Aprendidos",
+   "refs": [
+    "TEXT_INFO:18446744073590533098:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 24,
+   "pt": "<Cap><F_NAME> não pode aprender mais truques. Escolha um truque para substituir.",
+   "refs": [
+    "TEXT_INFO:1242117660:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 25,
+   "pt": "Fazer <F_NAME> esquecer <SKILL_NAME> e aprender <LEARN_SKILL_NAME> no lugar?",
+   "refs": [
+    "TEXT_INFO:49928867:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 26,
+   "pt": "Desistir de tentar ensinar <F_NAME> a usar <SKILL_NAME>?",
+   "refs": [
+    "TEXT_INFO:1212714731:0/2",
+    "TEXT_INFO:39775146:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 27,
+   "pt": "<Cap><F_NAME> esqueceu <SKILL_NAME> e aprendeu <LEARN_SKILL_NAME> no lugar.",
+   "refs": [
+    "TEXT_INFO:18446744072155933627:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 28,
+   "pt": "Você desistiu de fazer <F_NAME> aprender <LEARN_SKILL_NAME>.",
+   "refs": [
+    "TEXT_INFO:18446744072422861670:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 29,
+   "pt": "Formação",
+   "refs": [
+    "TEXT_INFO:18446744073382739001:0/2",
+    "TEXT_INFO:18446744071701840825:0/2",
+    "TEXT_INFO:1146477600:0/2",
+    "TEXT_INFO:18446744073213257962:0/2",
+    "TEXT_INFO:18446744071835154285:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 30,
+   "pt": "Reservas",
+   "refs": [
+    "TEXT_INFO:18446744072023575727:0/2",
+    "TEXT_INFO:18446744073698276143:0/2",
+    "TEXT_INFO:18446744073128414618:0/2",
+    "TEXT_INFO:18446744071921473660:0/2",
+    "TEXT_INFO:207964614:0/2",
+    "TEXT_INFO:18446744073294432251:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 31,
+   "pt": "Forma:",
+   "refs": [
+    "TEXT_INFO:1387504789:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Ponto",
+   "refs": [
+    "TEXT_INFO:18446744073670004288:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 33,
+   "pt": "Linha",
+   "refs": [
+    "TEXT_INFO:18446744071740571350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 34,
+   "pt": "Leque",
+   "refs": [
+    "TEXT_INFO:329969516:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 35,
+   "pt": "Coluna",
+   "refs": [
+    "TEXT_INFO:1689116666:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 36,
+   "pt": "Campo",
+   "refs": [
+    "TEXT_INFO:18446744073622080089:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 38,
+   "pt": "Elemento:",
+   "refs": [
+    "TEXT_INFO:1605331405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 39,
+   "pt": "Bolsa sem Fundo",
+   "refs": [
+    "TEXT_INFO:1544591604:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 40,
+   "pt": "Caldeirão",
+   "refs": [
+    "TEXT_INFO:18446744071735700979:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 41,
+   "pt": "Medalhão",
+   "refs": [
+    "TEXT_INFO:18446744072290131126:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 42,
+   "pt": "Jaula de Criaturas",
+   "refs": [
+    "TEXT_INFO:702902616:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 43,
+   "pt": "Diário",
+   "refs": [
+    "TEXT_INFO:18446744071731984284:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 44,
+   "pt": "Pedra Falante",
+   "refs": [
+    "TEXT_INFO:1267523910:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 45,
+   "pt": "Amigos e Familiares",
+   "refs": [
+    "TEXT_INFO:1852075209:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 46,
+   "pt": "Salvar",
+   "refs": [
+    "TEXT_INFO:376276788:0/2",
+    "TEXT_INFO:18446744072715601109:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 47,
+   "pt": "Opções",
+   "refs": [
+    "TEXT_INFO:49888706:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 48,
+   "pt": "Compêndio do Mago",
+   "refs": [
+    "TEXT_INFO:18446744072832936974:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 49,
+   "pt": "Magias",
+   "refs": [
+    "TEXT_INFO:18446744072025015928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 51,
+   "pt": "Verifique e use itens.",
+   "refs": [
+    "TEXT_INFO:1298857736:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 52,
+   "pt": "Use a alquimia para criar novos itens.",
+   "refs": [
+    "TEXT_INFO:18446744073080247923:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 53,
+   "pt": "Veja os pedaços de coração que você reuniu.",
+   "refs": [
+    "TEXT_INFO:18446744072648005510:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 54,
+   "pt": "Dê guloseimas aos seus familiares para ajudá-los a crescer.",
+   "refs": [
+    "TEXT_INFO:257400511:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 55,
+   "pt": "Verifique seu progresso na história e nas várias tarefas secundárias.",
+   "refs": [
+    "TEXT_INFO:18446744073072299036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 56,
+   "pt": "Aprenda a jogar e veja outras informações úteis.",
+   "refs": [
+    "TEXT_INFO:1526105786:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 57,
+   "pt": "Verifique os atributos e o equipamento dos membros do grupo.",
+   "refs": [
+    "TEXT_INFO:2139655986:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 58,
+   "pt": "Salve seu progresso.",
+   "refs": [
+    "TEXT_INFO:119005384:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 59,
+   "pt": "Ajuste várias configurações.",
+   "refs": [
+    "TEXT_INFO:608948773:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 60,
+   "pt": "Leia o Compêndio do Mago.",
+   "refs": [
+    "TEXT_INFO:18446744073077460981:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 61,
+   "pt": "Não é possível salvar agora.",
+   "refs": [
+    "TEXT_INFO:1169874200:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 62,
+   "pt": "[menu][btn_sta]Salvar",
+   "refs": [
+    "TEXT_INFO:18446744072487813704:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 63,
+   "pt": "Selecione um item.",
+   "refs": [
+    "TEXT_INFO:1594610434:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 64,
+   "pt": "Selecione um item para trocar.",
+   "refs": [
+    "TEXT_INFO:671933332:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 65,
+   "pt": "Selecione um bilhete para trocar.",
+   "refs": [
+    "TEXT_INFO:18446744072384524846:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 68,
+   "pt": "Provisões",
+   "refs": [
+    "TEXT_INFO:1969103591:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 69,
+   "pt": "Armas",
+   "refs": [
+    "TEXT_INFO:39391857:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 70,
+   "pt": "Armadura",
+   "refs": [
+    "TEXT_INFO:18446744072020313035:0/2",
+    "TEXT_INFO:1770565318:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 71,
+   "pt": "Acessórios",
+   "refs": [
+    "TEXT_INFO:18446744073379738461:0/2",
+    "TEXT_INFO:18446744072113249456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 72,
+   "pt": "Guloseimas",
+   "refs": [
+    "TEXT_INFO:1916004094:0/2",
+    "TEXT_INFO:2118686273:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 73,
+   "pt": "Ingredientes",
+   "refs": [
+    "TEXT_INFO:87348840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 74,
+   "pt": "Itens Importantes",
+   "refs": [
+    "TEXT_INFO:18446744072035862482:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 75,
+   "pt": "Vazio.",
+   "refs": [
+    "TEXT_INFO:18446744072211961812:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 77,
+   "pt": "Usar",
+   "refs": [
+    "TEXT_INFO:18446744071777992435:0/2",
+    "TEXT_INFO:18446744072272723212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 79,
+   "pt": "Trocar",
+   "refs": [
+    "TEXT_INFO:18446744073639923301:0/2",
+    "TEXT_INFO:2092510663:0/2",
+    "TEXT_INFO:1575816817:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 81,
+   "pt": "Ordenar",
+   "refs": [
+    "TEXT_INFO:1657855967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 82,
+   "pt": "Ordenado por <color:#11>Nome</color>",
+   "refs": [
+    "TEXT_INFO:18446744072706082205:0/2",
+    "TEXT_INFO:18446744073696420724:0/2",
+    "TEXT_INFO:18446744072566027461:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 83,
+   "pt": "Ordenado por <color:#11>Tipo</color>",
+   "refs": [
+    "TEXT_INFO:1564021799:0/2",
+    "TEXT_INFO:288997976:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 84,
+   "pt": "Usar em quem?",
+   "refs": [
+    "TEXT_INFO:1428576591:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 86,
+   "pt": "Trocar este bilhete por um familiar?",
+   "refs": [
+    "TEXT_INFO:18446744073126259245:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 87,
+   "pt": "Trocar",
+   "refs": [
+    "TEXT_INFO:18446744072270682811:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 88,
+   "pt": "Troca de Bilhetes",
+   "refs": [
+    "TEXT_INFO:859163393:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 89,
+   "pt": "Lance magias que Oliver aprendeu.",
+   "refs": [
+    "TEXT_INFO:18446744073134528844:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 90,
+   "pt": "Magias do Dia a Dia",
+   "refs": [
+    "TEXT_INFO:18446744073514678688:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 91,
+   "pt": "Magias de Batalha",
+   "refs": [
+    "TEXT_INFO:18446744071619037494:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 92,
+   "pt": "Todas as Magias",
+   "refs": [
+    "TEXT_INFO:443291788:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 93,
+   "pt": "Lançar Portal?",
+   "refs": [
+    "TEXT_INFO:18446744073216892812:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 94,
+   "pt": "Lançar Evacuar?",
+   "refs": [
+    "TEXT_INFO:2018440450:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 95,
+   "pt": "Selecione um destino.",
+   "refs": [
+    "TEXT_INFO:18446744071594328837:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 96,
+   "pt": "Destinos",
+   "refs": [
+    "TEXT_INFO:18446744072679375011:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 97,
+   "pt": "Viajar",
+   "refs": [
+    "TEXT_INFO:883390320:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 98,
+   "pt": "Lançar",
+   "refs": [
+    "TEXT_INFO:777337163:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 99,
+   "pt": "Veja os pedaços de coração que você reuniu.",
+   "refs": [
+    "TEXT_INFO:2074746322:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 100,
+   "pt": "Peça emprestado um pedaço do coração de alguém.",
+   "refs": [
+    "TEXT_INFO:18446744072323413725:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 101,
+   "pt": "Selecione um pedaço de coração para doar.",
+   "refs": [
+    "TEXT_INFO:879257447:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 102,
+   "pt": "<TC>entusiasmo",
+   "refs": [
+    "TEXT_INFO:18446744072073277899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 103,
+   "pt": "<TC>bondade",
+   "refs": [
+    "TEXT_INFO:18446744073332015453:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 104,
+   "pt": "<TC>coragem",
+   "refs": [
+    "TEXT_INFO:1886785767:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 105,
+   "pt": "<TC>moderação",
+   "refs": [
+    "TEXT_INFO:124854385:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 106,
+   "pt": "<TC>fé",
+   "refs": [
+    "TEXT_INFO:18446744071982921170:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 107,
+   "pt": "<TC>confiança",
+   "refs": [
+    "TEXT_INFO:18446744073408775492:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 108,
+   "pt": "<TC>amor",
+   "refs": [
+    "TEXT_INFO:1998312702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 109,
+   "pt": "<TC>ambição",
+   "refs": [
+    "TEXT_INFO:1893480:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 110,
+   "pt": "O espírito destilado da disposição.",
+   "refs": [
+    "TEXT_INFO:18446744073241476097:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 111,
+   "pt": "O caloroso e aconchegante dom da generosidade.",
+   "refs": [
+    "TEXT_INFO:18446744071882837143:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 112,
+   "pt": "A força firme e robusta da intrepidez.",
+   "refs": [
+    "TEXT_INFO:169336109:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 113,
+   "pt": "O poder de resistir ao demônio da tentação.",
+   "refs": [
+    "TEXT_INFO:2098261435:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 114,
+   "pt": "A nobre certeza de uma fé inabalável.",
+   "refs": [
+    "TEXT_INFO:18446744073230645272:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 115,
+   "pt": "A força divina de acreditar em si mesmo.",
+   "refs": [
+    "TEXT_INFO:18446744071905167502:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 116,
+   "pt": "Aquilo que faz o mundo girar.",
+   "refs": [
+    "TEXT_INFO:226105652:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 117,
+   "pt": "O impulso de lutar por um amanhã melhor.",
+   "refs": [
+    "TEXT_INFO:2055023010:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 118,
+   "pt": "Doar",
+   "refs": [
+    "TEXT_INFO:18446744073697437028:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 119,
+   "pt": "Não parece ser isso que está faltando.",
+   "refs": [
+    "TEXT_INFO:18446744072428388105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 120,
+   "pt": "(Não pode ser selecionado quando você não tem o fragmento correto. Apenas emita um som de erro em vez de exibir uma mensagem.)",
+   "refs": [
+    "TEXT_INFO:1541755357:0/2",
+    "TEXT_INFO:1963714038:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 121,
+   "pt": "Você obteve um pouco de <color:#1><HEART_TYPE></color>!",
+   "refs": [
+    "TEXT_INFO:18446744073069331923:0/2",
+    "TEXT_INFO:18446744073035580907:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 122,
+   "pt": "Escolha o tipo de alquimia que deseja realizar.",
+   "refs": [
+    "TEXT_INFO:691691073:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 123,
+   "pt": "Escolha os itens que deseja combinar.",
+   "refs": [
+    "TEXT_INFO:1581084375:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 124,
+   "pt": "Escolha a fórmula que deseja seguir.",
+   "refs": [
+    "TEXT_INFO:18446744072756674413:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 125,
+   "pt": "Misturar",
+   "refs": [
+    "TEXT_INFO:18446744072489941515:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 126,
+   "pt": "Adicionar Ingrediente",
+   "refs": [
+    "TEXT_INFO:776432561:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 128,
+   "pt": "Cancelar",
+   "refs": [
+    "TEXT_INFO:1497389863:0/2",
+    "TEXT_INFO:18446744073053274474:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 129,
+   "pt": "Ordenado por <color:#11>Número da Fórmula</color>",
+   "refs": [
+    "TEXT_INFO:1715401422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 130,
+   "pt": "Alquimizar!",
+   "refs": [
+    "TEXT_INFO:18446744072369733138:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 131,
+   "pt": "Fontes de Ingredientes",
+   "refs": [
+    "TEXT_INFO:690663336:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 132,
+   "pt": "Dados da Fórmula",
+   "refs": [
+    "TEXT_INFO:1580048190:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 133,
+   "pt": "Detalhes do Item",
+   "refs": [
+    "TEXT_INFO:18446744072880292527:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 134,
+   "pt": "Confirmar",
+   "refs": [
+    "TEXT_INFO:18446744072528179769:0/2",
+    "TEXT_INFO:18446744072717885387:0/2",
+    "TEXT_INFO:18446744072872859972:0/2",
+    "TEXT_INFO:18446744073273763191:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 135,
+   "pt": "Seguir a Fórmula",
+   "refs": [
+    "TEXT_INFO:18446744073339976508:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 136,
+   "pt": "Misturar e Combinar",
+   "refs": [
+    "TEXT_INFO:18446744072082131882:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 137,
+   "pt": "Aqui você pode usar fórmulas para criar itens, Mestre!",
+   "refs": [
+    "TEXT_INFO:1213705713:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 138,
+   "pt": "Aqui você pode tentar criar algo totalmente novo, Mestre!",
+   "refs": [
+    "TEXT_INFO:1062247783:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 139,
+   "pt": "Mestre! Você precisa usar a fórmula que eu lhe dei! ",
+   "refs": [
+    "TEXT_INFO:18446744072205487325:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 140,
+   "pt": "Você não escolheu nenhum item para misturar!",
+   "refs": [
+    "TEXT_INFO:18446744072368561838:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 141,
+   "pt": "Você não escolheu os itens necessários!",
+   "refs": [
+    "TEXT_INFO:18446744072754638392:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 142,
+   "pt": "Você não pode carregar mais <PLR_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:1578925954:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 143,
+   "pt": "Você não pode colocar itens equipados no caldeirão!",
+   "refs": [
+    "TEXT_INFO:689655572:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 144,
+   "pt": "Todas as Fórmulas",
+   "refs": [
+    "TEXT_INFO:1352494679:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 145,
+   "pt": "Fórmulas de Provisões",
+   "refs": [
+    "TEXT_INFO:664428225:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 146,
+   "pt": "Fórmulas de Armas",
+   "refs": [
+    "TEXT_INFO:18446744072611893115:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 147,
+   "pt": "Fórmulas de Armaduras",
+   "refs": [
+    "TEXT_INFO:18446744072796520429:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 148,
+   "pt": "Fórmulas de Acessórios",
+   "refs": [
+    "TEXT_INFO:1475390030:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 149,
+   "pt": "Usar quantos?",
+   "refs": [
+    "TEXT_INFO:2076693607:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 150,
+   "pt": "Sim",
+   "refs": [
+    "TEXT_INFO:213968113:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 151,
+   "pt": "Não",
+   "refs": [
+    "TEXT_INFO:18446744071927608651:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 152,
+   "pt": "Criar quantos?",
+   "refs": [
+    "TEXT_INFO:18446744073219769821:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 153,
+   "pt": "Ingredientes Necessários",
+   "refs": [
+    "TEXT_INFO:18446744071564650349:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 154,
+   "pt": "Ingredientes e Suas Fontes",
+   "refs": [
+    "TEXT_INFO:18446744073560676347:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 155,
+   "pt": "Está pronto, Mestre?\\nEntão que comece a alquimia!",
+   "refs": [
+    "TEXT_INFO:18446744072231304129:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 156,
+   "pt": "Sucesso! Você criou o seguinte:\\n<ITEM_ICON><Cap><INDEF_ART_SGL_I_NAME>!",
+   "refs": [
+    "TEXT_INFO:995857863:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 157,
+   "pt": "Sucesso! Você criou o seguinte:\\n<ITEM_ICON><NUM_I> <PLR_I_NAME>",
+   "refs": [
+    "TEXT_INFO:18446744072941482226:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 158,
+   "pt": "Ai, Mestre—essa combinação não funciona!",
+   "refs": [
+    "TEXT_INFO:1281140049:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 159,
+   "pt": "Ai, Mestre—o número de ingredientes está errado!",
+   "refs": [
+    "TEXT_INFO:18446744072993764587:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 160,
+   "pt": "Ai, Mestre—você não pode carregar mais desse item!",
+   "refs": [
+    "TEXT_INFO:18446744072137917565:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 161,
+   "pt": "Ai, Mestre—parece que você ainda não pode criar esse item!",
+   "refs": [
+    "TEXT_INFO:1010192862:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 162,
+   "pt": "Ai, Mestre—você não tem ingredientes suficientes para criar esse item!",
+   "refs": [
+    "TEXT_INFO:1261527368:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 163,
+   "pt": "Selecione um aliado.",
+   "refs": [
+    "TEXT_INFO:1453534547:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 164,
+   "pt": "Selecione um aliado para trocar.",
+   "refs": [
+    "TEXT_INFO:1124738282:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 165,
+   "pt": "Selecione um espaço de equipamento.",
+   "refs": [
+    "TEXT_INFO:18446744072474693181:0/2",
+    "TEXT_INFO:733812757:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 166,
+   "pt": "Selecione um item para equipar.",
+   "refs": [
+    "TEXT_INFO:91261764:0/2",
+    "TEXT_INFO:18446744071975738732:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 167,
+   "pt": "Selecione um espaço de comando.",
+   "refs": [
+    "TEXT_INFO:18446744073195765061:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 168,
+   "pt": "Selecione um novo truque.",
+   "refs": [
+    "TEXT_INFO:2008079905:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 169,
+   "pt": "Veja as magias e habilidades especiais que você aprendeu.",
+   "refs": [
+    "TEXT_INFO:18446744072301775563:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 170,
+   "pt": "Detalhes do Golpe Milagroso.",
+   "refs": [
+    "TEXT_INFO:1719983985:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 171,
+   "pt": "Recomendado",
+   "refs": [
+    "TEXT_INFO:18446744072614157926:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 172,
+   "pt": "Golpe Milagroso",
+   "refs": [
+    "TEXT_INFO:1064436361:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 173,
+   "pt": "Selecionar",
+   "refs": [
+    "TEXT_INFO:1491222052:0/2",
+    "TEXT_INFO:18446744073124211447:0/2",
+    "TEXT_INFO:1428903529:0/2",
+    "TEXT_INFO:18446744072720101080:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 174,
+   "pt": "Remover",
+   "refs": [
+    "TEXT_INFO:18446744073289599938:0/2",
+    "TEXT_INFO:1253452805:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 175,
+   "pt": "Voltar",
+   "refs": [
+    "TEXT_INFO:18446744073034951045:0/2",
+    "TEXT_INFO:757965304:0/2",
+    "TEXT_INFO:1615934203:0/2",
+    "TEXT_INFO:18446744072520870354:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 176,
+   "pt": "Truques",
+   "refs": [
+    "TEXT_INFO:1372928817:0/2",
+    "TEXT_INFO:18446744073563199586:0/2",
+    "TEXT_INFO:18446744073372497952:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 177,
+   "pt": "Habilidades",
+   "refs": [
+    "TEXT_INFO:1878364500:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 178,
+   "pt": "Equipamento",
+   "refs": [
+    "TEXT_INFO:18446744072698443411:0/2",
+    "TEXT_INFO:1838740737:0/2",
+    "TEXT_INFO:42687765:0/2",
+    "TEXT_INFO:2070421764:0/2",
+    "TEXT_INFO:18446744071709764930:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 180,
+   "pt": "Personagem",
+   "refs": [
+    "TEXT_INFO:18446744071616021366:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 181,
+   "pt": "Equipar itens recomendados?",
+   "refs": [
+    "TEXT_INFO:18446744071892331068:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 182,
+   "pt": "Magias Aprendidas",
+   "refs": [
+    "TEXT_INFO:18446744073318748811:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 183,
+   "pt": "Canções Aprendidas",
+   "refs": [
+    "TEXT_INFO:18446744071564436428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 184,
+   "pt": "Truques de Tiro Aprendidos",
+   "refs": [
+    "TEXT_INFO:416171478:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 185,
+   "pt": "Gêneros Favoritos",
+   "refs": [
+    "TEXT_INFO:18446744073235460346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 186,
+   "pt": "Comandos",
+   "refs": [
+    "TEXT_INFO:1972137347:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 187,
+   "pt": "Ataque",
+   "refs": [
+    "TEXT_INFO:18446744072200250126:0/2",
+    "TEXT_INFO:18446744072252443269:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 188,
+   "pt": "Defesa",
+   "refs": [
+    "TEXT_INFO:18446744072921994136:0/2",
+    "TEXT_INFO:18446744073141320211:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 189,
+   "pt": "Ataque Mágico",
+   "refs": [
+    "TEXT_INFO:1208451618:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 190,
+   "pt": "Defesa Mágica",
+   "refs": [
+    "TEXT_INFO:1057010356:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 191,
+   "pt": "Esquiva",
+   "refs": [
+    "TEXT_INFO:18446744072122279703:0/2",
+    "TEXT_INFO:18446744072338771612:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 192,
+   "pt": "Precisão",
+   "refs": [
+    "TEXT_INFO:18446744073011402625:0/2",
+    "TEXT_INFO:18446744073060269578:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 193,
+   "pt": "Nada Equipado",
+   "refs": [
+    "TEXT_INFO:989241070:0/2",
+    "TEXT_INFO:1307684472:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 194,
+   "pt": "Altere o equipamento dos familiares.",
+   "refs": [
+    "TEXT_INFO:18446744072899706627:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 195,
+   "pt": "Altere o equipamento dos personagens.",
+   "refs": [
+    "TEXT_INFO:18446744072565069118:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 196,
+   "pt": "Próximo Nível",
+   "refs": [
+    "TEXT_INFO:18446744071625150361:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 198,
+   "pt": "Envenenado",
+   "refs": [
+    "TEXT_INFO:18446744073127037421:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 199,
+   "pt": "Amaldiçoado",
+   "refs": [
+    "TEXT_INFO:18446744072144542503:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 200,
+   "pt": "Anulado",
+   "refs": [
+    "TEXT_INFO:233907794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 201,
+   "pt": "Lâminas",
+   "refs": [
+    "TEXT_INFO:1121921191:0/2",
+    "TEXT_INFO:18446744073321937257:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 202,
+   "pt": "Machados e Martelos",
+   "refs": [
+    "TEXT_INFO:436855096:0/2",
+    "TEXT_INFO:18446744072973612174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 203,
+   "pt": "Lanças",
+   "refs": [
+    "TEXT_INFO:1201955083:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 204,
+   "pt": "Chifres e Garras",
+   "refs": [
+    "TEXT_INFO:334551368:0/2",
+    "TEXT_INFO:18446744072689486146:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 205,
+   "pt": "Varinhas",
+   "refs": [
+    "TEXT_INFO:397805512:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 206,
+   "pt": "Harpas",
+   "refs": [
+    "TEXT_INFO:18446744073229420833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 207,
+   "pt": "Pistolas",
+   "refs": [
+    "TEXT_INFO:858914783:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 208,
+   "pt": "Roupas",
+   "refs": [
+    "TEXT_INFO:815702615:0/2",
+    "TEXT_INFO:18446744073462392170:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 209,
+   "pt": "Escudos",
+   "refs": [
+    "TEXT_INFO:340012112:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 210,
+   "pt": "Capacetes",
+   "refs": [
+    "TEXT_INFO:1887244318:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 211,
+   "pt": "Capas",
+   "refs": [
+    "TEXT_INFO:18446744073034067106:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 212,
+   "pt": "Presas",
+   "refs": [
+    "TEXT_INFO:1713006216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 213,
+   "pt": "Escamas",
+   "refs": [
+    "TEXT_INFO:880593452:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 214,
+   "pt": "Medalhas",
+   "refs": [
+    "TEXT_INFO:650815413:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 215,
+   "pt": "Remendos",
+   "refs": [
+    "TEXT_INFO:18446744071632201710:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 216,
+   "pt": "Pedras",
+   "refs": [
+    "TEXT_INFO:18446744072654350978:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 218,
+   "pt": "Escolha um familiar para mimar.",
+   "refs": [
+    "TEXT_INFO:356110405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 219,
+   "pt": "Escolha uma guloseima para seu familiar.",
+   "refs": [
+    "TEXT_INFO:1648287955:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 220,
+   "pt": "Escolha em qual espécie seu familiar vai se metamorfosear.",
+   "refs": [
+    "TEXT_INFO:18446744073629315433:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 221,
+   "pt": "Escolha qual truque substituir.",
+   "refs": [
+    "TEXT_INFO:18446744071766573567:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 222,
+   "pt": "Dar Guloseima",
+   "refs": [
+    "TEXT_INFO:18446744072432611165:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 223,
+   "pt": "Lista de Truques",
+   "refs": [
+    "TEXT_INFO:719994599:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 224,
+   "pt": "Familiarid.",
+   "refs": [
+    "TEXT_INFO:1193814953:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 225,
+   "pt": "Saciedade",
+   "refs": [
+    "TEXT_INFO:808393535:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 226,
+   "pt": "Atq. Mág.",
+   "refs": [
+    "TEXT_INFO:1078325168:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 227,
+   "pt": "Def. Mág.",
+   "refs": [
+    "TEXT_INFO:927129382:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 228,
+   "pt": "Nova Espécie",
+   "refs": [
+    "TEXT_INFO:18446744072876498013:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 229,
+   "pt": "<Cap><F_NAME> teve o ataque aumentado em <UP_VALUE> pontos!",
+   "refs": [
+    "TEXT_INFO:116710256:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 230,
+   "pt": "<Cap><F_NAME> teve o ataque aumentado em 1 ponto!",
+   "refs": [
+    "TEXT_INFO:18446744072804701507:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 231,
+   "pt": "<Cap><F_NAME> teve a defesa aumentada em <UP_VALUE> pontos!",
+   "refs": [
+    "TEXT_INFO:18446744072098777802:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 232,
+   "pt": "<Cap><F_NAME> teve a defesa aumentada em 1 ponto!",
+   "refs": [
+    "TEXT_INFO:18446744072775772954:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 233,
+   "pt": "<Cap><F_NAME> teve o ataque mágico aumentado em <UP_VALUE> pontos!",
+   "refs": [
+    "TEXT_INFO:18446744073323330140:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 234,
+   "pt": "<Cap><F_NAME> teve o ataque mágico aumentado em 1 ponto!",
+   "refs": [
+    "TEXT_INFO:18446744072796619053:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 235,
+   "pt": "<Cap><F_NAME> teve a defesa mágica aumentada em <UP_VALUE> pontos!",
+   "refs": [
+    "TEXT_INFO:1990078463:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 236,
+   "pt": "<Cap><F_NAME> teve a defesa mágica aumentada em 1 ponto!",
+   "refs": [
+    "TEXT_INFO:18446744072851478440:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 237,
+   "pt": "<Cap><F_NAME> teve a esquiva aumentada em <UP_VALUE> pontos!",
+   "refs": [
+    "TEXT_INFO:26812265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 238,
+   "pt": "<Cap><F_NAME> teve a esquiva aumentada em 1 ponto!",
+   "refs": [
+    "TEXT_INFO:18446744072855535007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 239,
+   "pt": "<Cap><F_NAME> teve a precisão aumentada em <UP_VALUE> pontos!",
+   "refs": [
+    "TEXT_INFO:18446744071974178515:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 240,
+   "pt": "<Cap><F_NAME> teve a precisão aumentada em 1 ponto!",
+   "refs": [
+    "TEXT_INFO:18446744072893629382:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 241,
+   "pt": "Alimentar seu familiar com <INDEF_ART_SGL_I_NAME>?",
+   "refs": [
+    "TEXT_INFO:137319234:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 242,
+   "pt": "<Cap><F_NAME> aprendeu <SKILL_NAME>!",
+   "refs": [
+    "TEXT_INFO:1760090791:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 243,
+   "pt": "<Cap><F_NAME> se metamorfoseou em <INDEF_ART_SGL_C_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744073472674589:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 244,
+   "pt": "Ensinar <F_NAME> a usar <SKILL_NAME>?",
+   "refs": [
+    "TEXT_INFO:1870995134:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 245,
+   "pt": "<Cap><F_NAME>: familiaridade subiu para <HEART_LEVEL>!",
+   "refs": [
+    "TEXT_INFO:411184680:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 246,
+   "pt": "<Cap><F_NAME>: familiaridade subiu para 1!",
+   "refs": [
+    "TEXT_INFO:1973738234:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 247,
+   "pt": "Agora você pode aumentar as habilidades de <F_NAME> até <BONUS_POINT> vezes.",
+   "refs": [
+    "TEXT_INFO:18446744071587987346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 248,
+   "pt": "O número de truques diferentes que <F_NAME> pode usar em batalha aumentou em <SLOT_NUM>!",
+   "refs": [
+    "TEXT_INFO:18446744073550974724:0/2",
+    "TEXT_INFO:1981812372:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 249,
+   "pt": "<Cap><F_NAME> parece estar de barriga cheia!",
+   "refs": [
+    "TEXT_INFO:288645635:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 250,
+   "pt": "Fazer <F_NAME> se metamorfosear em <INDEF_ART_SGL_C_NAME>?",
+   "refs": [
+    "TEXT_INFO:1137019236:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 251,
+   "pt": "<Cap><F_NAME> não pode mais ter as habilidades aumentadas com guloseimas. Tem certeza?",
+   "refs": [
+    "TEXT_INFO:885176818:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 252,
+   "pt": "<Cap><F_NAME> não consegue digerir essa gema.",
+   "refs": [
+    "TEXT_INFO:18446744072330405960:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 253,
+   "pt": "Verifique seu progresso na história.",
+   "refs": [
+    "TEXT_INFO:1306501059:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 254,
+   "pt": "Verifique o progresso das caçadas de recompensa.",
+   "refs": [
+    "TEXT_INFO:18446744072058477335:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 255,
+   "pt": "Verifique o progresso das tarefas.",
+   "refs": [
+    "TEXT_INFO:18446744073354824019:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 256,
+   "pt": "Verifique seus cartões de mérito e prêmios de mérito.",
+   "refs": [
+    "TEXT_INFO:18446744071665103573:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 257,
+   "pt": "Ver Cartão de Mérito",
+   "refs": [
+    "TEXT_INFO:391512685:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 258,
+   "pt": "História",
+   "refs": [
+    "TEXT_INFO:18446744073663740241:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 259,
+   "pt": "Tarefas",
+   "refs": [
+    "TEXT_INFO:323655805:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 260,
+   "pt": "Caçadas",
+   "refs": [
+    "TEXT_INFO:18446744071783189982:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 261,
+   "pt": "Visto em:",
+   "refs": [
+    "TEXT_INFO:18446744072624879793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 262,
+   "pt": "Recompensa",
+   "refs": [
+    "TEXT_INFO:642803979:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 263,
+   "pt": "Carimbos:",
+   "refs": [
+    "TEXT_INFO:1364679069:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 264,
+   "pt": "Objetivo",
+   "refs": [
+    "TEXT_INFO:18446744072890862654:0/2",
+    "TEXT_INFO:1502719014:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 265,
+   "pt": "Exibir (<color:#11>Ativos</color>)",
+   "refs": [
+    "TEXT_INFO:992026277:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 266,
+   "pt": "Exibir (<color:#11>Todos</color>)",
+   "refs": [
+    "TEXT_INFO:227854017:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 267,
+   "pt": "Exibir (<color:#11>Completo</color>)",
+   "refs": [
+    "TEXT_INFO:387624455:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 268,
+   "pt": "Prêmios de Mérito",
+   "refs": [
+    "TEXT_INFO:18446744073041853687:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 269,
+   "pt": "Cartões:",
+   "refs": [
+    "TEXT_INFO:1094380877:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 270,
+   "pt": "Trocar Cartões",
+   "refs": [
+    "TEXT_INFO:18446744072239007864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 271,
+   "pt": "Cartões de Mérito Coletados:",
+   "refs": [
+    "TEXT_INFO:18446744073162094830:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 272,
+   "pt": "Cartão de Mérito Atual",
+   "refs": [
+    "TEXT_INFO:1180117332:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 273,
+   "pt": "Escolha algo para saber mais.",
+   "refs": [
+    "TEXT_INFO:369379567:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 274,
+   "pt": "Selecione uma matéria para estudar.",
+   "refs": [
+    "TEXT_INFO:815135952:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 275,
+   "pt": "Escolha um critério de busca.",
+   "refs": [
+    "TEXT_INFO:1901533746:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 276,
+   "pt": "Selecione um lugar perigoso para saber mais.",
+   "refs": [
+    "TEXT_INFO:2008354147:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 277,
+   "pt": "Suas informações de conclusão atuais.",
+   "refs": [
+    "TEXT_INFO:18446744072513464579:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 278,
+   "pt": "Lições de Vida",
+   "refs": [
+    "TEXT_INFO:1588663836:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 279,
+   "pt": "Compêndio de Criaturas",
+   "refs": [
+    "TEXT_INFO:1116659601:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 280,
+   "pt": "Lugares Perigosos",
+   "refs": [
+    "TEXT_INFO:945366772:0/2",
+    "TEXT_INFO:435361625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 281,
+   "pt": "Relatório de Progresso",
+   "refs": [
+    "TEXT_INFO:18446744071592001016:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 282,
+   "pt": "Ofereço o dom inestimável do conhecimento!",
+   "refs": [
+    "TEXT_INFO:18446744072264276295:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 283,
+   "pt": "Currículo",
+   "refs": [
+    "TEXT_INFO:1691306950:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 284,
+   "pt": "Todos",
+   "refs": [
+    "TEXT_INFO:18446744073302608251:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 286,
+   "pt": "Espécie",
+   "refs": [
+    "TEXT_INFO:18446744072422437294:0/2",
+    "TEXT_INFO:18446744071630268291:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 287,
+   "pt": "Gênero",
+   "refs": [
+    "TEXT_INFO:1639258241:0/2",
+    "TEXT_INFO:1458409132:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 288,
+   "pt": "Domadas:",
+   "refs": [
+    "TEXT_INFO:887960638:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 289,
+   "pt": "Derrotadas:",
+   "refs": [
+    "TEXT_INFO:18446744071637547033:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 290,
+   "pt": "Exibir Tudo",
+   "refs": [
+    "TEXT_INFO:1729320080:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 293,
+   "pt": "Espécies Encontradas",
+   "refs": [
+    "TEXT_INFO:2095147172:0/2",
+    "TEXT_INFO:1462257918:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 294,
+   "pt": "Vermelho",
+   "refs": [
+    "TEXT_INFO:18446744072010194130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 295,
+   "pt": "Azul",
+   "refs": [
+    "TEXT_INFO:18446744073402510404:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 296,
+   "pt": "Verde",
+   "refs": [
+    "TEXT_INFO:1958460926:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 297,
+   "pt": "Roxo",
+   "refs": [
+    "TEXT_INFO:62688616:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 298,
+   "pt": "Área Explorada:",
+   "refs": [
+    "TEXT_INFO:18446744073497902172:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 299,
+   "pt": "[stk_l] Mover",
+   "refs": [
+    "TEXT_INFO:18446744071735024138:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 300,
+   "pt": "Compêndio de Criaturas:",
+   "refs": [
+    "TEXT_INFO:125499809:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 301,
+   "pt": "Tarefas:",
+   "refs": [
+    "TEXT_INFO:1887291703:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 302,
+   "pt": "Alquimia:",
+   "refs": [
+    "TEXT_INFO:18446744073331316877:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 303,
+   "pt": "Tesouros Ocultos:",
+   "refs": [
+    "TEXT_INFO:18446744072072964123:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 304,
+   "pt": "Compêndio do Mago:",
+   "refs": [
+    "TEXT_INFO:1523128:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 305,
+   "pt": "Solosseum:",
+   "refs": [
+    "TEXT_INFO:1997540654:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 306,
+   "pt": "Ordenado por <color:#11>Número</color>",
+   "refs": [
+    "TEXT_INFO:18446744072125662300:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 307,
+   "pt": "Ordenado por <color:#11>Habitat</color>",
+   "refs": [
+    "TEXT_INFO:946154110:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 308,
+   "pt": "Detalhes",
+   "refs": [
+    "TEXT_INFO:539981928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 310,
+   "pt": "Exibir Mapa",
+   "refs": [
+    "TEXT_INFO:18446744072791842141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 311,
+   "pt": "Virar Página",
+   "refs": [
+    "TEXT_INFO:292591853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 313,
+   "pt": "Girar",
+   "refs": [
+    "TEXT_INFO:18446744072607231435:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 314,
+   "pt": "Executar Ação",
+   "refs": [
+    "TEXT_INFO:658685041:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 315,
+   "pt": "Selecione uma configuração para alterar.",
+   "refs": [
+    "TEXT_INFO:1224103874:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 316,
+   "pt": "Música",
+   "refs": [
+    "TEXT_INFO:18446744071821435675:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 317,
+   "pt": "Efeitos Sonoros",
+   "refs": [
+    "TEXT_INFO:18446744073582842765:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 318,
+   "pt": "Câmera: Cima/Baixo",
+   "refs": [
+    "TEXT_INFO:1635500599:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 319,
+   "pt": "Câmera: Esquerda/Direita",
+   "refs": [
+    "TEXT_INFO:377287329:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 320,
+   "pt": "Rotação do Minimapa",
+   "refs": [
+    "TEXT_INFO:18446744071697884930:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 321,
+   "pt": "Velocidade do Texto",
+   "refs": [
+    "TEXT_INFO:1712719406:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 322,
+   "pt": "Restaurar Padrões",
+   "refs": [
+    "TEXT_INFO:286340792:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 323,
+   "pt": "Legendas",
+   "refs": [
+    "TEXT_INFO:18446744071590259497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 324,
+   "pt": "Vibração",
+   "refs": [
+    "TEXT_INFO:18446744073552862143:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 326,
+   "pt": "Invertido",
+   "refs": [
+    "TEXT_INFO:162066130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 327,
+   "pt": "Ligado",
+   "refs": [
+    "TEXT_INFO:18446744071841103720:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 328,
+   "pt": "Desligado",
+   "refs": [
+    "TEXT_INFO:18446744073301037054:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 329,
+   "pt": "Ajuste o volume da música.",
+   "refs": [
+    "TEXT_INFO:1039946325:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 330,
+   "pt": "Ajuste o volume dos efeitos sonoros.",
+   "refs": [
+    "TEXT_INFO:1257988803:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 331,
+   "pt": "Escolha como o movimento vertical da câmera é controlado.",
+   "refs": [
+    "TEXT_INFO:18446744072970449785:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 332,
+   "pt": "Escolha como o movimento lateral da câmera é controlado.",
+   "refs": [
+    "TEXT_INFO:18446744072182105071:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 333,
+   "pt": "Escolha se o minimapa deve girar ou não.",
+   "refs": [
+    "TEXT_INFO:982619724:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 334,
+   "pt": "Ajuste a velocidade de exibição das mensagens.",
+   "refs": [
+    "TEXT_INFO:18446744072981837664:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 335,
+   "pt": "Restaure todas as configurações aos valores originais.",
+   "refs": [
+    "TEXT_INFO:18446744072159283190:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 336,
+   "pt": "Escolha se deseja ou não exibir legendas durante as cenas de evento.",
+   "refs": [
+    "TEXT_INFO:858249831:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 337,
+   "pt": "Ative/desative a função de vibração do controle.",
+   "refs": [
+    "TEXT_INFO:1143007985:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 338,
+   "pt": "Ative/desative a função de vibração do controle sem fio DUALSHOCK®4.",
+   "refs": [
+    "TEXT_INFO:18446744072042523835:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 339,
+   "pt": "Restaurar todas as configurações aos valores originais?",
+   "refs": [
+    "TEXT_INFO:18446744072954648044:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 340,
+   "pt": "Voltar ao Topo",
+   "refs": [
+    "TEXT_INFO:18446744072792875655:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 341,
+   "pt": "Fechar Livro",
+   "refs": [
+    "TEXT_INFO:18446744072608256529:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 343,
+   "pt": "Mover",
+   "refs": [
+    "TEXT_INFO:659735467:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 346,
+   "pt": "Virar a Página",
+   "refs": [
+    "TEXT_INFO:18446744072873928350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 347,
+   "pt": "Dificuldade",
+   "refs": [
+    "TEXT_INFO:18446744071882523257:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 348,
+   "pt": "Estrela-Guia",
+   "refs": [
+    "TEXT_INFO:168858563:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 349,
+   "pt": "Fácil",
+   "refs": [
+    "TEXT_INFO:1656995622:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 350,
+   "pt": "Difícil",
+   "refs": [
+    "TEXT_INFO:18446744071776886282:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 351,
+   "pt": "Altere o nível de dificuldade do jogo.",
+   "refs": [
+    "TEXT_INFO:563098423:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 352,
+   "pt": "Alterne o marcador de destino do mapa\\nentre ligado/desligado.",
+   "refs": [
+    "TEXT_INFO:18446744072511644301:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 353,
+   "pt": "Para mudar o idioma do texto do jogo,\\nuse as configurações de idioma da Steam.",
+   "refs": [
+    "TEXT_INFO:1505244638:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 354,
+   "pt": "Para alterar o idioma em que o texto do jogo será exibido,\\nuse as configurações de idioma do sistema PlayStation®4.",
+   "refs": [
+    "TEXT_INFO:951684373:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 355,
+   "pt": "<Cap><F_NAME> já conhece este truque.",
+   "refs": [
+    "TEXT_INFO:18446744073085442270:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 356,
+   "pt": "Carregar",
+   "refs": [
+    "TEXT_INFO:18446744072445057558:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 357,
+   "pt": "Excluir",
+   "refs": [
+    "TEXT_INFO:18446744072449603743:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 359,
+   "pt": "Arquivos de salvamento",
+   "refs": [
+    "TEXT_INFO:18446744072271843443:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 360,
+   "pt": "Carregue seu progresso salvo.",
+   "refs": [
+    "TEXT_INFO:18446744072119920841:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 361,
+   "pt": "Jogador",
+   "refs": [
+    "TEXT_INFO:18446744073602700268:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 362,
+   "pt": "Nível de Oliver",
+   "refs": [
+    "TEXT_INFO:669623005:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 363,
+   "pt": "Local",
+   "refs": [
+    "TEXT_INFO:751862610:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 364,
+   "pt": "Tempo de jogo",
+   "refs": [
+    "TEXT_INFO:18446744071806417897:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 365,
+   "pt": "Novo arquivo",
+   "refs": [
+    "TEXT_INFO:716021283:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 366,
+   "pt": "Excluir este salvamento?",
+   "refs": [
+    "TEXT_INFO:1970830703:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 367,
+   "pt": "Sobrescrever o salvamento existente?",
+   "refs": [
+    "TEXT_INFO:381126988:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 368,
+   "pt": "Jogo salvo.",
+   "refs": [
+    "TEXT_INFO:366528465:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 369,
+   "pt": "OK",
+   "refs": [
+    "TEXT_INFO:1553196998:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 370,
+   "pt": "Sobrescrever",
+   "refs": [
+    "TEXT_INFO:18446744073340310787:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 371,
+   "pt": "Limite de salvamentos atingido.",
+   "refs": [
+    "TEXT_INFO:2031366997:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  },
+  {
+   "i": 372,
+   "pt": "★ Jogo concluído",
+   "refs": [
+    "TEXT_INFO:18446744072348509217:0/2"
+   ],
+   "estado": "instalado-na-beta"
+  }
+ ]
+}

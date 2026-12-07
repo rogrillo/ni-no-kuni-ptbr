@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0170/evf0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8f3c432cfeec81d521c3ad0907a262872308c167f0c441c7123bd32997eb5e78",
+  "bytes": 960
+ },
+ "beta": {
+  "sha256": "0e9412f4ca2fa7b27384ecddee7b0fe5bb7f89efa282126c84b51f2c005fb187",
+  "bytes": 960
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "(ofegando) Caramba, garoto! Não aguento mais isso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Acho que a gente não tem muita escolha—escutem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Droga! Os guardas devem ter ouvido a luta.\\nVão chegar a qualquer momento...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Você tem razão! Estou ouvindo vozes!\\nVamos, temos que correr!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Não se preocupe comigo, Ollie! Ao primeiro sinal de perigo, eu viro um capacete largado por descuido, né!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

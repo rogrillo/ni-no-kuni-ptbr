@@ -1,0 +1,345 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0210/evk0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2419b1c107b65ca9d208c20dd18f21c19f1430d877a0e3613d19bec9c76a049c",
+  "bytes": 5232
+ },
+ "beta": {
+  "sha256": "fa930becd9fac0371daea0120d6a5df96088579ba548884ae2ce4a0846800e42",
+  "bytes": 5168
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ei, seu tampinha! Foi você que tentou ganhar uns guilders fáceis vendendo a <color:#1>madeira sagrada</color>, não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Squiiiic! Como me acharam? É... n-nunca mais faço isso! Juro! Nunca, nunquinha, ou não me chamo Pip!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Pip? Mas por quê? O que fez você começar a roubar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Eu precisava do dinheiro, ora! Não que seja da sua bendita conta! Como vou realizar meus sonhos sem um tostão, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Seus sonhos? Isso não é desculpa pra roubar!\\nAliás, que sonhos são esses?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Boa tentativa, bobalhão! Acha que vou contar? Sei que você só vai rir de mim, um ratinho bobo cheio de ideias!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Caramba! Que sensível, hein? Não precisa ficar tão na defensiva, Cara de Rato!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Bom, a gente acabou de encurralar ele, pra ser justo. Enfim, vamos agarrar o baixinho e voltar para a Loja do Corvendedor, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "...Esperem um pouco, pessoal. É impressão minha ou o Pip lembra muito alguém?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Hm? Quer dizer que ele pode compartilhar a alma com alguém lá de Motorville?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Acho que sim... Só não tenho certeza de quem pode ser.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hã, Pip. Você se importa de contar um pouco mais do seu sonho? A gente não vai rir, prometo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Por que eu contaria!? Você não manda em mim! Por que vou obedecer a um bebezão que dorme com uma boneca idiota?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "...O quê!?\\nÉ verdade, Oliver!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "N-Não! Eu não durmo com boneco... mais.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ha ha! Como você é crescido! Mas aposto que ainda arrasta ele pra todo lado, caso fique com medo à noite, seu bebezão!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "NÃO ARRASTO! Já disse, não durmo mais com boneco!\\nParei de levar o Sr. Drippy pra cama faz quase um an—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ah.",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "HA HA HA! Agora você se entregou, bobalhão! Todo mundo ouviu, né? Aposto que sua namorada ficou bem impressionada!",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Para de ser chato! Ela não é minha— E-E eu não durmo com boneco! Para com isso, tá!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Para com isso, Phil!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Hã? Você chamou ele de \"Phil\"?\\nO nome desse rato sarnento é Pip!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "D-Desculpa. É que... o que ele disse... parecia o Phil quando está sendo chato.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Caramba! Bom, você sabe o que isso significa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Não sei do que vocês estão falando!\\nSó sei que nunca vão me pegar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Esse roedor nojento está começando a me dar nos nervos...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Ele não está facilitando pra gente, né? O que vamos fazer, Oliver?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Bem... Demorei um pouco pra perceber,\\nmas não tem erro...",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Ele pode ser meio malvado... e bem teimoso... mas continua sendo meu melhor amigo. Estou falando do Phil.",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Beleza! Acho que achamos nosso homem! Isso só mostra que, se a sua alma gêmea é um valentão, você também pode acabar virando uma peste...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071753845866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Hm. Entendi. Deve estar acontecendo alguma coisa com a alma gêmea dele para esse rato ter virado criminoso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071871757611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Estou me sentindo meio mal. Faz tempo que não vejo o Phil.\\nEspero que ele esteja bem...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072524148456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Vamos ver o <color:#1>Philip em Motorville</color>! Vamos, Oliver! Não temos tempo a perder!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072103337897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

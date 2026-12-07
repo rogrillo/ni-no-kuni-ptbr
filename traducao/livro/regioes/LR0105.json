@@ -1,0 +1,422 @@
+{
+ "spread": "LR0105",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Flora): introdução ao gênero; Feras Lendárias 7 (O Guardião do Velho Fumegante); Lumberwood",
+ "atlasOwn": false,
+ "skeleton": "f2298f14f95ce24a",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    371,
+    275,
+    127,
+    54
+   ],
+   "motivo": "cabeçalho do gênero Flora (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    371,
+    394,
+    566,
+    152
+   ],
+   "motivo": "lema e descrição das Flora juntos pela caixa automática (texto em @x100 e @x111)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    270,
+    1006,
+    352,
+    231
+   ],
+   "motivo": "subtítulo e lenda juntos pela caixa automática (texto em @x112 e @x113)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    1763,
+    120,
+    70,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Flora (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    1122,
+    452,
+    881,
+    164
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    1123,
+    617,
+    880,
+    20
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    1179,
+    452,
+    149,
+    30
+   ],
+   "motivo": "nome da forma Limberwood (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    1459,
+    453,
+    144,
+    29
+   ],
+   "motivo": "nome da forma Umberwood (preservado)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1749,
+    453,
+    122,
+    29
+   ],
+   "motivo": "nome da forma Wildwood (preservado)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1137,
+    669,
+    237,
+    159
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1412,
+    669,
+    227,
+    161
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1692,
+    669,
+    191,
+    159
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Flora (preservada)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1597,
+    950,
+    237,
+    41
+   ],
+   "motivo": "nome da espécie Lumberwood (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1492,
+    1028,
+    448,
+    51
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1492,
+    1083,
+    43,
+    17
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1520,
+    1142,
+    332,
+    162
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r3",
+   "rect": [
+    40,
+    408,
+    64,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0105:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    40,
+    696,
+    64,
+    332
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0105:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    460,
+    790,
+    240,
+    38
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 466,
+   "unit": "book:LR0105:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    320,
+    919,
+    494,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0105:ab:r6"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0105:ab:rx110"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    370,
+    390,
+    566,
+    38
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0105:ab:rx100"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    370,
+    440,
+    566,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0105:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    266,
+    1001,
+    390,
+    36
+   ],
+   "family": "titulo",
+   "unit": "book:LR0105:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    266,
+    1050,
+    360,
+    194
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0105:ab:rx113"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    1492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0105:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    1519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0105:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    1651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0105:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0105:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0105:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0105:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0105:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0105:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0105:ab:rx109"
+  }
+ ]
+}

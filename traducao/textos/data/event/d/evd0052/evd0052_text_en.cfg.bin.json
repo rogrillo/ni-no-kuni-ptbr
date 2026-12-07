@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0052/evd0052_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "89e56c717f5a760cf87bacb6e057a190a23a7204f9c00f6c21f864f3428ff679",
+  "bytes": 1872
+ },
+ "beta": {
+  "sha256": "984e7449788a4988c9640f7731dad61db65c8dda873b132b284f3629a3528902",
+  "bytes": 1808
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha só!\\nEstá funcionando mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Está mesmo!\\nVocê é tão bom em magia, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Aposto que você faria até doces, se quisesse! E bolos! Ai, eu bem que comeria um—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ei, para com isso!\\nEstou tentando me concentrar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Uau!",
+   "refs": [
+    "EVENT_TEXT_INFO:254701589:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Nossa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073158959467:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Caramba!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072739983402:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Olha o tamanho dessa coisa, rapaz!\\nE você ainda fez uns doces e tudo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Foi culpa da Esther...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Hi hi! Aposto que você também queria, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Não se deve distrair alguém que está lançando um feitiço...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Ah, não fique assim. Agora podemos ir ver a Cowlipha! Nosso presente ficou meio grande, mas acho que não tem problema.",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Quanto maior, melhor, eu acho!\\nVamos agradá-la com queijo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

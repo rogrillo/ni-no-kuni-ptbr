@@ -1,0 +1,402 @@
+{
+ "spread": "LR0164",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Autumnia",
+ "atlasOwn": false,
+ "skeleton": "3626487dc7e60625",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    140,
+    126,
+    244,
+    52
+   ],
+   "motivo": "cabeçalho Autumnia (nome preservado)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    153,
+    364,
+    434,
+    16
+   ],
+   "motivo": "linha residual sob a introdução (sem texto inglês)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    154,
+    384,
+    1188,
+    22
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    1054,
+    636,
+    217,
+    22
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    969,
+    696,
+    259,
+    16
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    902,
+    758,
+    262,
+    42
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    886,
+    816,
+    398,
+    18
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    980,
+    867,
+    352,
+    16
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1000,
+    879,
+    342,
+    25
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    180,
+    917,
+    1113,
+    38
+   ],
+   "motivo": "título The Miasma Marshes e linha de guia juntos (texto em @x102)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1096,
+    958,
+    156,
+    16
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    147,
+    970,
+    1113,
+    75
+   ],
+   "motivo": "descrições de Nevermore e Miasma Marshes juntas (texto em @x101 e @x103)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    180,
+    1091,
+    687,
+    33
+   ],
+   "motivo": "Perdida (preservada), ícone e título The Tombstone Trail juntos (texto em @x105)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    44,
+    700,
+    40,
+    180
+   ],
+   "motivo": "aba lateral Autumnia (nome preservado)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    886,
+    751,
+    568,
+    78
+   ],
+   "motivo": "linhas de guia no mapa (arte)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    147,
+    919,
+    1144,
+    126
+   ],
+   "motivo": "nome preservado Nevermore e descrição juntos (texto em @x101)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    148,
+    1091,
+    1307,
+    154
+   ],
+   "motivo": "descrições de Perdida e Tombstone Trail juntas (texto em @x104 e @x106)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    584,
+    1032,
+    96,
+    13
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b21",
+   "rect": [
+    1497,
+    1079,
+    64,
+    19
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b22",
+   "rect": [
+    597,
+    1093,
+    947,
+    34
+   ],
+   "motivo": "linhas de guia e títulos juntos (coberto por @x105)"
+  },
+  {
+   "id": "b23",
+   "rect": [
+    1461,
+    1122,
+    56,
+    13
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b24",
+   "rect": [
+    584,
+    1143,
+    913,
+    163
+   ],
+   "motivo": "nome preservado Hamelin e linhas de guia (preservados)"
+  },
+  {
+   "id": "b25",
+   "rect": [
+    556,
+    1090,
+    24,
+    18
+   ],
+   "motivo": "ícone de Hamelin (preservado)"
+  },
+  {
+   "id": "b28",
+   "rect": [
+    1964,
+    700,
+    40,
+    168
+   ],
+   "motivo": "aba lateral Autumnia (nome preservado)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r2",
+   "rect": [
+    148,
+    248,
+    442,
+    162
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0164:b:r2"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0164:b:r15"
+  },
+  {
+   "id": "r26",
+   "rect": [
+    540,
+    1322,
+    390,
+    110
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0164:b:r26"
+  },
+  {
+   "id": "r27",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0164:b:r27"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    146,
+    966,
+    374,
+    64
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0164:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    590,
+    912,
+    336,
+    42
+   ],
+   "family": "titulo",
+   "unit": "book:LR0164:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    540,
+    966,
+    386,
+    86
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0164:b:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    146,
+    1138,
+    374,
+    64
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0164:b:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    590,
+    1088,
+    336,
+    42
+   ],
+   "family": "titulo",
+   "residuoOk": "ponta de linha guia do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0164:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    540,
+    1138,
+    386,
+    110
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0164:b:rx106"
+  }
+ ]
+}

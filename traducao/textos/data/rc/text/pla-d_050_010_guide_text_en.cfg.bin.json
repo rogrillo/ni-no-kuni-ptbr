@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_050_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c3da592d54efadfffea743029c80a41d4f5c9624588ec373e5cf36a984a5b03a",
+  "bytes": 768
+ },
+ "beta": {
+  "sha256": "37e6e9afef7a17f9ba182ba14f987389f6458a7cba7fc96e30bc493bbf3e30a7",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Faça queijo usando o leite das fontes em Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:18446744072049383519:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Leve a enorme fatia de queijo à Cowlipha!",
+   "refs": [
+    "TEXT_INFO:67275237:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

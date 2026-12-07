@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0100/evw0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "afbb7afe95ba1231ce12548335c6b83312d66370ecafcc28adc8d42638be19af",
+  "bytes": 416
+ },
+ "beta": {
+  "sha256": "1a8a74b24c7e39de6cdfc2842e2b55feaf9739bb84bd92d7cbc4e8ac5e111f7f",
+  "bytes": 400
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah. Achei que vocês iam se miaudar melhor,\\ndevo dizer!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

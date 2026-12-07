@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0210/eve0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f6974ba27750b469ca6f685bf8fa24393354ce35296b16ddfca4a610c440a692",
+  "bytes": 1552
+ },
+ "beta": {
+  "sha256": "8757ca12e40c94d943caf3bccf1b7778fd3088fc2e9e8bd2c77f7b156e40ddad",
+  "bytes": 1536
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Rá! Olha só o Sr. Drippy...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073631356954:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Beleza! Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:1708520852:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ei, não vão ficar melosos comigo!",
+   "refs": [
+    "EVENT_TEXT_INFO:2093925589:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Bele-beleza! Bele-beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072313771435:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ei! Eu não mandei vocês—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072465229034:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hehe!\\nEle tem um lado carinhoso, afinal!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hum. Família é família, acho...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Sr. Drippy...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "...É aqui que você precisa estar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "...Vamos?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Acho melhor. Afinal, este é o lugar dele.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "...É.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "...É mesmo, né.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

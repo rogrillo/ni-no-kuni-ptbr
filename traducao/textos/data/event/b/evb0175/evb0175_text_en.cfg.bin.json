@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0175/evb0175_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "48cb69f06c107f29980a8c39e487f45dad63918e80aba641c8392159324c02ff",
+  "bytes": 1248
+ },
+ "beta": {
+  "sha256": "98e1aac705569b763b3043a410fd7c180a2089d2a6fc7ed71d3492588557789f",
+  "bytes": 1248
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Finalmente chegamos!\\nEstamos em Ding Dong Dell!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Estamos mesmo, Ollie! Teve uns contratempos no caminho, eu admito...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas tudo está bem quando acaba bem! E eu ia mesmo levar você pra ver o velho Cara de Tronco, de qualquer jeito...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Muito bem! Vamos à caça da varinha! O rei daqui conhece um ou dois feitiços. Vamos ver se ele pode ajudar, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Um rei de verdade? Legal! Acho que então a gente deve ir para aquele palácio enorme ali, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1650/evz1650_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ba9cbb0febc552deb209e0d032009232dd4611fbcab7f8af01c719e4e7082825",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "df8f7d4ec1e00127de8df2d62604ed8098866c1d2259a74febe9943908ffd831",
+  "bytes": 480
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Esse ataque Viledriver é um pé no você-sabe-onde... Trate de se proteger dele, Ollie. A defesa é a melhor forma de ataque, né!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

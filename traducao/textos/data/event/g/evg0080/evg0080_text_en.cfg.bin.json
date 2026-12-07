@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/g/evg0080/evg0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0c40888049348bba7968092a0ab2e2fc264fa7570368b5608e61b836448510e8",
+  "bytes": 768
+ },
+ "beta": {
+  "sha256": "9e6d7d2c7e1831b5d65a0cf32ac06860539f68c4e66d78a970b820f3f7699098",
+  "bytes": 784
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Muito bem, Ollie! Agora a gente precisa achar a alma gêmea do Tengri, né? Consegue pensar em alguém que lembre um dragão voador gigante?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Quer dizer, hã... alguém... meio dragão?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Qual é, rapaz! Você conhece todo mundo na cidade, não conhece?\\nSe não souber quem é, é só perguntar por aí, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

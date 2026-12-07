@@ -1,0 +1,56 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-b_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "400e5157c2d8249f73c63168345b09f4125529c7fbe419e0e7bfc71fd719d0d4",
+  "bytes": 1056
+ },
+ "beta": {
+  "sha256": "e3be87527cba225c07a94210adcb94edb19511ec5fc64f4b9a07725fc7da3888",
+  "bytes": 1056
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá mais fundo na floresta e lide com o guardião!",
+   "refs": [
+    "TEXT_INFO:18446744072677886709:0/2",
+    "TEXT_INFO:1535859535:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Ajude o guarda de Ding Dong Dell a voltar ao normal!",
+   "refs": [
+    "TEXT_INFO:747400153:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Pegue um pouco de entusiasmo com o outro guarda!",
+   "refs": [
+    "TEXT_INFO:18446744072416198266:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Dê o entusiasmo ao guarda de coração partido!",
+   "refs": [
+    "TEXT_INFO:18446744072735411948:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0151/eva0151_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "20f8cc22719bbea0a5d57f3408a201b27d1b205c6758f38e1a0e42cef4ab24ce",
+  "bytes": 1712
+ },
+ "beta": {
+  "sha256": "1140d6b0168d40cbb8cb0e903e8b3fc6db5294a6573d66ee063be446d65284f5",
+  "bytes": 1744
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Beleza!\\nCerto, hora de usar magia pra chegar ao meu mundo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:753926455:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Hmm... Vamos ver...",
+   "refs": [
+    "EVENT_TEXT_INFO:753926455:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "O que é?",
+   "refs": [
+    "EVENT_TEXT_INFO:904605814:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Você tem uma varinha por aqui?",
+   "refs": [
+    "EVENT_TEXT_INFO:516318133:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Não dá pra lançar magias sem uma varinha, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:516318133:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Uma varinha? Por que teríamos uma varinha?",
+   "refs": [
+    "EVENT_TEXT_INFO:131945204:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Ah. Que chato. Bem, não tem o que fazer.",
+   "refs": [
+    "EVENT_TEXT_INFO:1218233395:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Vamos ter que procurar uma lá fora.",
+   "refs": [
+    "EVENT_TEXT_INFO:1218233395:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1367864690:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Não vamos achar uma lá fora também.",
+   "refs": [
+    "EVENT_TEXT_INFO:1367864690:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Deixa de implicância, Chorão de Carteirinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:2058004145:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "\"De Carteirinha\"?",
+   "refs": [
+    "EVENT_TEXT_INFO:1672583152:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Meu nome é Oliver! O-li-ver!",
+   "refs": [
+    "EVENT_TEXT_INFO:1672583152:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Ah, então pelo menos a parte do chorão estava certa, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073242512191:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

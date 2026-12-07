@@ -1,0 +1,75 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0120/evb0120_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7baef5fb5d3138f65a7e06e1005efc4d08a39f7a593ebff993c4fd90a3f9ca08",
+  "bytes": 880
+ },
+ "beta": {
+  "sha256": "86beac6c4f89f058319fabb752ff7d4ece7ea55929e39663c5febf5024202ff1",
+  "bytes": 864
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Espera, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Hã? O que foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Escuta, garoto!\\nTem alguém vindo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Mas eu não—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "É ele! É o Guardião!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "(arqueja) Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072978008608:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

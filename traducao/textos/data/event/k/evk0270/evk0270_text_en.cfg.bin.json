@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0270/evk0270_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "071959c5e7aa0ad10431aec817f8c02c50587390c1a4a1d3f91f055697bebc4c",
+  "bytes": 2112
+ },
+ "beta": {
+  "sha256": "b1ea1febe392c8ed9395c3f69f5722b11f8191e1f44bd1ca041583a92be39698",
+  "bytes": 2080
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Que bom revê-lo, Vossa Miaujestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Mmm? Ah, você voltou! Como diabos tem passado? Temos andado ocupados com aquele malandro do\\nHickory Di— Miau!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Miiiau! Salvo engano, você traz a <color:#1>madeira sagrada</color> de Al Mamoon.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Isso mesmo. E queríamos lhe pedir um favor,\\nVossa Miaujestade—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Não precisa continuar, minha cara. Sabemos exatamente por que está aqui. Então a Cowlipha decidiu confiar a madeira sagrada a você...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Parece que chegou a hora de reunir o poder dos três reinos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Agora, meu caro rapaz, permita-nos cumprir nosso dever real...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Uau! Isso foi incrível!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Miau? Ora, certamente não esperava menos, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Obrigado, Vossa Miaujestade! Foi ótimo ver o senhor, mas agora temos que ir para Hamelin!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Então agora é a vez do Marcassin. Tomara que ele tenha treinado a marcenaria...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Por que está resmungando sozinho, Swaine?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Então vão para <color:#1>Hamelin</color>, hmm? Cuidem-se, sim?\\nÉ um lugar bem sujo para alguém tão puro!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

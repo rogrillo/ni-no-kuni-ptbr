@@ -1,0 +1,135 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0030/evb0030_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "afaf48c07960e4a10af1d407650b6981269fbfb55d574825737b2cda01d2bf21",
+  "bytes": 1872
+ },
+ "beta": {
+  "sha256": "92015608377bbb8cb08074142f699fedb9df83a69fd398759a77a82c338602a1",
+  "bytes": 1904
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha só!\\nÉ uma <color:#1>pedra-guia</color>! Que útil!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Uma pedra-guia?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "É, garoto. São pedras antigas, sabe? Você pode usá-las para <color:#1>registrar as suas aventuras até agora</color>.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Em lugares selvagens, como florestas e afins, não dá pra simplesmente sentar na primeira pedra e escrever a sua história.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Mas por que não?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "\"Por que não?\" ele pergunta... Me dá paciência, garoto! Porque elas estão cheias de bichos horríveis, ora!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Estão? Isso soa meio assustador...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Você se acostuma, garoto. Só lembre: não dá pra registrar o seu progresso em qualquer lugar.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "É por isso que você deve parar em toda pedra-guia que encontrar e aproveitar bem. Melhor prevenir do que remediar, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Com certeza, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Beleza! É isso que eu gosto de ouvir!\\nTomara que você cumpra o que diz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Certo! Próxima parada: o Velho da Floresta!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

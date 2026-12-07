@@ -1,0 +1,271 @@
+{
+ "spread": "LR0149",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Nono Conto: Os Fabricantes de Flautas (meio)",
+ "atlasOwn": false,
+ "skeleton": "103114c764c44bc0",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    53,
+    189,
+    841,
+    291
+   ],
+   "motivo": "topo esquerdo e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    53,
+    477,
+    26,
+    13
+   ],
+   "motivo": "trecho da aba esquerda (coberto por @x100)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    493,
+    841,
+    258
+   ],
+   "motivo": "meio esquerdo e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    52,
+    747,
+    841,
+    65
+   ],
+   "motivo": "continuação esquerda e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    53,
+    809,
+    840,
+    64
+   ],
+   "motivo": "fim da parte superior esquerda e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    53,
+    925,
+    515,
+    18
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    53,
+    1002,
+    840,
+    95
+   ],
+   "motivo": "subtítulo inferior esquerdo, primeira linha e aba juntos (texto em @x106, @x107 e @x104)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    122,
+    1098,
+    771,
+    91
+   ],
+   "motivo": "corpo inferior esquerdo (texto em @x107)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    123,
+    1196,
+    140,
+    19
+   ],
+   "motivo": "linha \"began to clear.\" (texto em @x107)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    122,
+    1227,
+    773,
+    91
+   ],
+   "motivo": "parágrafo final esquerdo (texto em @x107)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    123,
+    1325,
+    176,
+    19
+   ],
+   "motivo": "linha \"tears in their eyes.\" (texto em @x107)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    44,
+    700,
+    40,
+    392
+   ],
+   "motivo": "aba inferior esquerda (texto em @x104)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1169,
+    190,
+    834,
+    1171
+   ],
+   "motivo": "página direita inteira e abas juntos (texto em @x112, @x110 e @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0149:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    540
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0149:b:rx104"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0149:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    540
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0149:b:rx114"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    186,
+    782,
+    692
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0149:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    260,
+    998,
+    496,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0149:b:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    118,
+    1060,
+    782,
+    292
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0149:b:rx107"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    186,
+    782,
+    1180
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0149:b:rx112"
+  }
+ ]
+}

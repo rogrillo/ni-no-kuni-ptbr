@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "db6cbed550e7051289456a3d73fab0a2453956ec56195867d5003559f480b12f",
+  "bytes": 752
+ },
+ "beta": {
+  "sha256": "3bc725bb01743e47cc22ce218d6ebbaa0504707d3a9621118afb3fde7b3dc02f",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá até o oásis do deserto de Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:18446744072215267480:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Vá encontrar o Grande Sábio Rashaad em Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:1072060706:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

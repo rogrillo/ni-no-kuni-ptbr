@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0250/evw0250_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6e035ca5716c7b931190507afd01cbe17c0ea1e2b88ffa9143b4fbaf8656bbeb",
+  "bytes": 704
+ },
+ "beta": {
+  "sha256": "39cbbb3a48ba126a1b1a5e7f33616289795101502a9f69dc1ed1d5a5f88fd3d4",
+  "bytes": 736
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Você ganha a batalha... mas nós ganhamos a guerra!\\nA única guerra que importa...\\nSí, chico: a guerra do estilo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Ei! Que história é essa?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Por que estão fazendo a gente lutar nesse Solosseum bobo? Somos só simples fabricantes de fogos de artifício!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

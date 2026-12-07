@@ -1,0 +1,155 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0160/evf0160_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9a0979b0a68f3ac6b127273b6db58ff5be2cc3a38045f32c6025f198206c4e5e",
+  "bytes": 1744
+ },
+ "beta": {
+  "sha256": "56d5415527d0a059bc45cc2d68942981ca9e705e57e2f230a6fbf8fdc382c759",
+  "bytes": 1728
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha só esse lugar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072698007354:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "É incrível...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072698007354:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "É...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073083436667:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "É mesmo impressionante.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073083436667:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Então é assim que os ricos vivem, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1563828916:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Que luxo, hein!",
+   "refs": [
+    "EVENT_TEXT_INFO:1563828916:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ei!",
+   "refs": [
+    "EVENT_TEXT_INFO:1143804917:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "É por aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:1143804917:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Vamos, anda!",
+   "refs": [
+    "EVENT_TEXT_INFO:858399587:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Tá bom!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071959025381:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Tem certeza disso...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071808624548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "E agora!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072241706157:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Corram! Corram, estou dizendo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072241706157:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Com vocês não tem um minuto de sossego, né!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072241706157:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

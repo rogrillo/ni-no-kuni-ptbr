@@ -1,0 +1,1875 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/quest_title_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "cdfeec3f547b9c49d78c7fb2be9be234af45048360d6cf19ec1d4c1de31d4432",
+  "bytes": 16032
+ },
+ "beta": {
+  "sha256": "b42d7ad2f76eebcc87ed2052db251429b5c6c53c135387dd6808267dae405e68",
+  "bytes": 16240
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "A Notícia do Philip",
+   "refs": [
+    "TEXT_INFO:586974188:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "De Volta para a Mãe",
+   "refs": [
+    "TEXT_INFO:18446744072568033878:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Dando uma Voltinha",
+   "refs": [
+    "TEXT_INFO:18446744072853054144:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "A Fada e o Livro",
+   "refs": [
+    "TEXT_INFO:1385592675:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Por Falta de uma Varinha",
+   "refs": [
+    "TEXT_INFO:630278133:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Presente de Garota?",
+   "refs": [
+    "TEXT_INFO:18446744072578668111:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Outro Mundo!",
+   "refs": [
+    "TEXT_INFO:18446744072830789337:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Os de Coração Partido",
+   "refs": [
+    "TEXT_INFO:1528838984:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Velho Pai Carvalho",
+   "refs": [
+    "TEXT_INFO:740756446:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Doar e Colher Coração",
+   "refs": [
+    "TEXT_INFO:1289781819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "O Amado Peixe do Rei Tom",
+   "refs": [
+    "TEXT_INFO:18446744072148149015:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Falta de Entusiasmo",
+   "refs": [
+    "TEXT_INFO:18446744073003455361:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "O Rei Desaparecido",
+   "refs": [
+    "TEXT_INFO:1267549730:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Ratinhos Travessos",
+   "refs": [
+    "TEXT_INFO:1015707316:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "A Varinha Tão Desejada ",
+   "refs": [
+    "TEXT_INFO:18446744072191420174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Rashaad e Esther",
+   "refs": [
+    "TEXT_INFO:1111165449:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "O Templo dos Desafios",
+   "refs": [
+    "TEXT_INFO:893139615:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "No Velho Fumegante",
+   "refs": [
+    "TEXT_INFO:1741541880:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "O Próximo Grande Sábio",
+   "refs": [
+    "TEXT_INFO:281731438:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "O Ladrão do Caldeirão",
+   "refs": [
+    "TEXT_INFO:18446744071725887700:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Desejos de Cowlipha",
+   "refs": [
+    "TEXT_INFO:18446744073688875074:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Pare, Ladrão!",
+   "refs": [
+    "TEXT_INFO:1621104097:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Rumo a Hamelin!",
+   "refs": [
+    "TEXT_INFO:396830071:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "O Lar das Fadas",
+   "refs": [
+    "TEXT_INFO:18446744071808382157:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Os de Arte Partida",
+   "refs": [
+    "TEXT_INFO:18446744073603204187:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Libertando os Pequeninos",
+   "refs": [
+    "TEXT_INFO:1763072458:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Amigos para Sempre",
+   "refs": [
+    "TEXT_INFO:504457564:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "Dentro do Palácio Porcino",
+   "refs": [
+    "TEXT_INFO:2128011449:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Quinze Anos Atrás...",
+   "refs": [
+    "TEXT_INFO:164745263:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "A Varinha Lendária",
+   "refs": [
+    "TEXT_INFO:18446744071844692373:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Gascon e Marcassin",
+   "refs": [
+    "TEXT_INFO:18446744073304781059:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "Rei dos Piratas do Céu",
+   "refs": [
+    "TEXT_INFO:2042307744:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "Um Dragão que Não Voa",
+   "refs": [
+    "TEXT_INFO:247206966:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Nas Largas Costas de Tengri",
+   "refs": [
+    "TEXT_INFO:18446744071959823756:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Os Três Guardiões",
+   "refs": [
+    "TEXT_INFO:18446744073184376090:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "As Pedras da Mornstar",
+   "refs": [
+    "TEXT_INFO:1879926923:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Rainha dos Céus",
+   "refs": [
+    "TEXT_INFO:118118429:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "O Poder da Mornstar",
+   "refs": [
+    "TEXT_INFO:832009854:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "A Ambição do Phil",
+   "refs": [
+    "TEXT_INFO:1183860456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "O Clarion",
+   "refs": [
+    "TEXT_INFO:18446744073165936466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Os Pântanos do Miasma",
+   "refs": [
+    "TEXT_INFO:18446744072243521476:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Shadar, o Djinn das Trevas",
+   "refs": [
+    "TEXT_INFO:922399335:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "Um Novo Começo",
+   "refs": [
+    "TEXT_INFO:1107133169:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "A Esperança Vira Cinzas",
+   "refs": [
+    "TEXT_INFO:18446744073054507851:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Uma Pea no Grupo",
+   "refs": [
+    "TEXT_INFO:18446744072366580701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "O Continente Perdido",
+   "refs": [
+    "TEXT_INFO:1062010444:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 51,
+   "pt": "O Mundo Unido",
+   "refs": [
+    "TEXT_INFO:1212927706:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 52,
+   "pt": "A Batalha Final!",
+   "refs": [
+    "TEXT_INFO:680281919:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "O Procrastinador",
+   "refs": [
+    "TEXT_INFO:1700591932:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 54,
+   "pt": "A Esposa Preguiçosa",
+   "refs": [
+    "TEXT_INFO:18446744073648056454:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 55,
+   "pt": "O Xeique das Especiarias",
+   "refs": [
+    "TEXT_INFO:18446744071752030224:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Dívida Atrasada",
+   "refs": [
+    "TEXT_INFO:355863987:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Sonhos de Sorvete",
+   "refs": [
+    "TEXT_INFO:1647394085:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 58,
+   "pt": "As Mágoas do Pescador",
+   "refs": [
+    "TEXT_INFO:18446744073629363359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Comprar Até Cair",
+   "refs": [
+    "TEXT_INFO:18446744071767546889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Serviço Sem Sorriso",
+   "refs": [
+    "TEXT_INFO:478167448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 61,
+   "pt": "Hora Imprópria",
+   "refs": [
+    "TEXT_INFO:1804038414:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Salvadora da Irmã",
+   "refs": [
+    "TEXT_INFO:188807403:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Casamento Adiado",
+   "refs": [
+    "TEXT_INFO:2085079165:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Dormindo no Trabalho",
+   "refs": [
+    "TEXT_INFO:18446744073261717959:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 65,
+   "pt": "Paranoia Suína",
+   "refs": [
+    "TEXT_INFO:18446744071868885329:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Pesquisa nas Pedras",
+   "refs": [
+    "TEXT_INFO:204291314:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Hora da Escola",
+   "refs": [
+    "TEXT_INFO:2066353252:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Força para Seguir Lutando",
+   "refs": [
+    "TEXT_INFO:18446744073208552926:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Mente Desconfiada",
+   "refs": [
+    "TEXT_INFO:18446744071916776776:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "...Onde o Coração Não Está",
+   "refs": [
+    "TEXT_INFO:94073049:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 71,
+   "pt": "Com Amigos Assim",
+   "refs": [
+    "TEXT_INFO:1922842703:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 72,
+   "pt": "Tremendo de Medo",
+   "refs": [
+    "TEXT_INFO:544058152:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Um Rabo Triste",
+   "refs": [
+    "TEXT_INFO:1466604478:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Bloqueio Criativo",
+   "refs": [
+    "TEXT_INFO:18446744072877230596:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Ouro da Comédia",
+   "refs": [
+    "TEXT_INFO:18446744072524987026:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 76,
+   "pt": "Crise de Confiança",
+   "refs": [
+    "TEXT_INFO:654339889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Amor por Babanas",
+   "refs": [
+    "TEXT_INFO:1342660519:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Amor Não Correspondido",
+   "refs": [
+    "TEXT_INFO:18446744072787725853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "A Melhor Amiga da Mulher",
+   "refs": [
+    "TEXT_INFO:18446744072602861195:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Frio como Gelo",
+   "refs": [
+    "TEXT_INFO:783688474:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Ídolo Mamooni",
+   "refs": [
+    "TEXT_INFO:1504777100:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 82,
+   "pt": "Desejo dos Pescadores",
+   "refs": [
+    "TEXT_INFO:964074089:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "A Marcha do Progresso",
+   "refs": [
+    "TEXT_INFO:1316072191:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Chega de Llapaca",
+   "refs": [
+    "TEXT_INFO:18446744073029614405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Um Marido sem Ânimo",
+   "refs": [
+    "TEXT_INFO:18446744072107314131:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Esposa sem Coração",
+   "refs": [
+    "TEXT_INFO:1041981040:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Marido sem Coragem",
+   "refs": [
+    "TEXT_INFO:1226600166:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Um Apetite de Coração",
+   "refs": [
+    "TEXT_INFO:18446744072905637724:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Marido Mesquinho",
+   "refs": [
+    "TEXT_INFO:18446744072217563082:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Uma Esposa Desanimada",
+   "refs": [
+    "TEXT_INFO:934089307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "Um Marido de Coração Frio",
+   "refs": [
+    "TEXT_INFO:1084891853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Mudança de Coração",
+   "refs": [
+    "TEXT_INFO:1983319214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Um Esconderijo Seguro",
+   "refs": [
+    "TEXT_INFO:18446744073662147087:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Um Toque de Cor",
+   "refs": [
+    "TEXT_INFO:1680210869:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Esconde-Esconde",
+   "refs": [
+    "TEXT_INFO:321047331:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Povo da Floresta",
+   "refs": [
+    "TEXT_INFO:18446744071784783488:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 97,
+   "pt": "Cesta de Almoço Apaixonada",
+   "refs": [
+    "TEXT_INFO:18446744073613176342:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Cabeças-Ocas Chatos",
+   "refs": [
+    "TEXT_INFO:1665679276:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "Menino e Seus Pássaros",
+   "refs": [
+    "TEXT_INFO:340725562:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "O Rei dos Curries",
+   "refs": [
+    "TEXT_INFO:18446744071644910251:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "Um Maiô Mais Chique",
+   "refs": [
+    "TEXT_INFO:18446744073507643965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "O Caranguejo Preocupado",
+   "refs": [
+    "TEXT_INFO:18446744071884024792:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Uma Comédia de Erros",
+   "refs": [
+    "TEXT_INFO:18446744073243433806:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Um Grande Mergulho",
+   "refs": [
+    "TEXT_INFO:2101267188:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Javalis no Mato",
+   "refs": [
+    "TEXT_INFO:171571810:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Uma Flor na Névoa",
+   "refs": [
+    "TEXT_INFO:18446744071903735745:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Preparando Remédios",
+   "refs": [
+    "TEXT_INFO:18446744073228934999:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Piratas Irritantes",
+   "refs": [
+    "TEXT_INFO:2052263661:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "O Lamento do Mecânico",
+   "refs": [
+    "TEXT_INFO:223624827:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "O Charme do Pirata do Céu",
+   "refs": [
+    "TEXT_INFO:18446744072064017386:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "Seguindo em Frente",
+   "refs": [
+    "TEXT_INFO:18446744073355924348:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Um Visual Quente",
+   "refs": [
+    "TEXT_INFO:18446744072503556123:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "Busca em Yule",
+   "refs": [
+    "TEXT_INFO:18446744072889223309:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "De outro mundo",
+   "refs": [
+    "TEXT_INFO:1444124983:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 115,
+   "pt": "Curando as Costas",
+   "refs": [
+    "TEXT_INFO:555002273:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "O Llapaca Faminto",
+   "refs": [
+    "TEXT_INFO:18446744072626387970:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Os Bigodes do Gato",
+   "refs": [
+    "TEXT_INFO:18446744072777829524:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 118,
+   "pt": "A Musa do Artista",
+   "refs": [
+    "TEXT_INFO:1367235886:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Curry às Pressas",
+   "refs": [
+    "TEXT_INFO:645492152:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 120,
+   "pt": "Acorda, Acorda!",
+   "refs": [
+    "TEXT_INFO:18446744072481042473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 121,
+   "pt": "As Fadas Fugitivas",
+   "refs": [
+    "TEXT_INFO:18446744072665252031:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 122,
+   "pt": "O Maior Tesouro",
+   "refs": [
+    "TEXT_INFO:18446744072116160858:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 123,
+   "pt": "Criaturas do Deserto",
+   "refs": [
+    "TEXT_INFO:18446744073005038028:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 124,
+   "pt": "Criaturas Mecânicas",
+   "refs": [
+    "TEXT_INFO:1325967478:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 125,
+   "pt": "Criaturas que Adoram Neve",
+   "refs": [
+    "TEXT_INFO:940546272:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 126,
+   "pt": "Mais Criaturas",
+   "refs": [
+    "TEXT_INFO:18446744072206617923:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 127,
+   "pt": "Criaturas Ferozes",
+   "refs": [
+    "TEXT_INFO:18446744072928116181:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 128,
+   "pt": "O Jovem Alquimista",
+   "refs": [
+    "TEXT_INFO:1214606447:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 129,
+   "pt": "Os Alquimistas da Floresta",
+   "refs": [
+    "TEXT_INFO:1063410937:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 130,
+   "pt": "O Mestre Alquimista",
+   "refs": [
+    "TEXT_INFO:18446744072365097320:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 131,
+   "pt": "Notas das Colinas",
+   "refs": [
+    "TEXT_INFO:18446744073052779006:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 132,
+   "pt": "Notas de um Vulcão",
+   "refs": [
+    "TEXT_INFO:18446744073412239261:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 133,
+   "pt": "Notas de uma Ilha",
+   "refs": [
+    "TEXT_INFO:18446744071985721099:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 134,
+   "pt": "Notas dos Trilhos",
+   "refs": [
+    "TEXT_INFO:4800177:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 135,
+   "pt": "Notas da Neve",
+   "refs": [
+    "TEXT_INFO:2001604135:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 136,
+   "pt": "Notas da Névoa",
+   "refs": [
+    "TEXT_INFO:18446744073326467972:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 137,
+   "pt": "Notas do Centro",
+   "refs": [
+    "TEXT_INFO:18446744072068377362:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 138,
+   "pt": "O Condutor",
+   "refs": [
+    "TEXT_INFO:119863976:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 139,
+   "pt": "Tetravô Sábio",
+   "refs": [
+    "TEXT_INFO:18446744073658089528:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 140,
+   "pt": "Ordem da Ilusão",
+   "refs": [
+    "TEXT_INFO:1709674882:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 141,
+   "pt": "Ferramentas em Ordem",
+   "refs": [
+    "TEXT_INFO:316711188:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 142,
+   "pt": "Ladrão de Vegetais",
+   "refs": [
+    "TEXT_INFO:1326216735:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 143,
+   "pt": "Tormento dos Viajantes",
+   "refs": [
+    "TEXT_INFO:18446744073005246373:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 144,
+   "pt": "Uma Raiz Preciosa",
+   "refs": [
+    "TEXT_INFO:18446744072115853107:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 145,
+   "pt": "Um Duelo no Deserto",
+   "refs": [
+    "TEXT_INFO:1063682704:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 146,
+   "pt": "Ladrão de Babanas",
+   "refs": [
+    "TEXT_INFO:1214362118:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 147,
+   "pt": "Ameaça aos Mercadores",
+   "refs": [
+    "TEXT_INFO:18446744072927896508:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 148,
+   "pt": "Magmaloucura",
+   "refs": [
+    "TEXT_INFO:18446744072206930730:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 149,
+   "pt": "Piratas Gananciosos",
+   "refs": [
+    "TEXT_INFO:919654075:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 150,
+   "pt": "Fera Marinha Faminta",
+   "refs": [
+    "TEXT_INFO:1104674349:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 151,
+   "pt": "Ruína dos Cientistas",
+   "refs": [
+    "TEXT_INFO:554727368:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 152,
+   "pt": "Uma Máquina Fantasma",
+   "refs": [
+    "TEXT_INFO:1444366174:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 153,
+   "pt": "Caos no Penhasco",
+   "refs": [
+    "TEXT_INFO:18446744072889439972:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 154,
+   "pt": "Fedendo a Encrenca",
+   "refs": [
+    "TEXT_INFO:18446744072503240306:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 155,
+   "pt": "Mais Magmaluco",
+   "refs": [
+    "TEXT_INFO:645772241:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 156,
+   "pt": "Concha na Terra",
+   "refs": [
+    "TEXT_INFO:1366983495:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 157,
+   "pt": "Dano Molhado",
+   "refs": [
+    "TEXT_INFO:18446744072777618173:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 158,
+   "pt": "Gigante de Fogo",
+   "refs": [
+    "TEXT_INFO:18446744072626692715:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 159,
+   "pt": "Enfeitiçado por uma Fera",
+   "refs": [
+    "TEXT_INFO:801898490:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 160,
+   "pt": "Pegue o Demônio Fugitivo",
+   "refs": [
+    "TEXT_INFO:1489817452:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 161,
+   "pt": "Uma Ilha em Crise",
+   "refs": [
+    "TEXT_INFO:171779083:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 162,
+   "pt": "Inferno de Sinos",
+   "refs": [
+    "TEXT_INFO:2100958365:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 163,
+   "pt": "Gigante de Gelo",
+   "refs": [
+    "TEXT_INFO:18446744073243149607:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 164,
+   "pt": "Um Reino à Beira do Abismo",
+   "refs": [
+    "TEXT_INFO:18446744071884273073:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 165,
+   "pt": "Magmagedom",
+   "refs": [
+    "TEXT_INFO:223404050:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 166,
+   "pt": "Veneno Cruel",
+   "refs": [
+    "TEXT_INFO:2052575364:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 167,
+   "pt": "Salve os Pesquisadores",
+   "refs": [
+    "TEXT_INFO:18446744073229205822:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 168,
+   "pt": "Terror na Tundra",
+   "refs": [
+    "TEXT_INFO:18446744071903490472:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 169,
+   "pt": "Rei das Profundezas",
+   "refs": [
+    "TEXT_INFO:82226233:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 170,
+   "pt": "Em Choque de Concha!",
+   "refs": [
+    "TEXT_INFO:1944165551:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 171,
+   "pt": "Uma Lenda Aparece",
+   "refs": [
+    "TEXT_INFO:321262922:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 172,
+   "pt": "Dá pra Acreditar?",
+   "refs": [
+    "TEXT_INFO:1679893980:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 173,
+   "pt": "Reviravolta na Cauda",
+   "refs": [
+    "TEXT_INFO:18446744073661871206:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 174,
+   "pt": "De Volta às Armas",
+   "refs": [
+    "TEXT_INFO:18446744071732937968:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 175,
+   "pt": "De Volta e Sem Vergonha",
+   "refs": [
+    "TEXT_INFO:340513107:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 176,
+   "pt": "Pronto para Explodir",
+   "refs": [
+    "TEXT_INFO:1665982917:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 177,
+   "pt": "Problemas de Estômago",
+   "refs": [
+    "TEXT_INFO:18446744073613455487:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 178,
+   "pt": "Porco Inteiro",
+   "refs": [
+    "TEXT_INFO:18446744071784530153:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 179,
+   "pt": "Perdendo o Pavio",
+   "refs": [
+    "TEXT_INFO:503160184:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 180,
+   "pt": "Cuspindo Fogo de Novo",
+   "refs": [
+    "TEXT_INFO:1794813422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 181,
+   "pt": "Trocando de Pele",
+   "refs": [
+    "TEXT_INFO:1550287757:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 182,
+   "pt": "Andando na Prancha",
+   "refs": [
+    "TEXT_INFO:727757595:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 183,
+   "pt": "Um Uivo Leal",
+   "refs": [
+    "TEXT_INFO:18446744072407868065:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 184,
+   "pt": "Coração das Trevas",
+   "refs": [
+    "TEXT_INFO:18446744072726958647:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 185,
+   "pt": "Soldado Imprudente",
+   "refs": [
+    "TEXT_INFO:1527400340:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 186,
+   "pt": "Rainha Leal",
+   "refs": [
+    "TEXT_INFO:739079938:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 187,
+   "pt": "Ulk Incrível",
+   "refs": [
+    "TEXT_INFO:1322130472:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 188,
+   "pt": "Ave de Guerra",
+   "refs": [
+    "TEXT_INFO:18446744073034747282:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 189,
+   "pt": "Túmulo dos Marinheiros",
+   "refs": [
+    "TEXT_INFO:18446744072111553796:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 190,
+   "pt": "Cantora Escaldante",
+   "refs": [
+    "TEXT_INFO:1050994855:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

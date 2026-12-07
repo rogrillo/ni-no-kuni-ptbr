@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-g_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ae7330fc7f9f02cb33a8ca7f4539d8689a5bdddd8924e9769138b1520e3d6c5f",
+  "bytes": 864
+ },
+ "beta": {
+  "sha256": "a75c08aa36df62bfa747067890f3dcf6b298d28ff2cd108f8b5f62a7e3dab5f7",
+  "bytes": 864
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá dar uma olhada em Tengri, o dragão do Kublai!",
+   "refs": [
+    "TEXT_INFO:18446744073458267262:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Lance uma magia que permita falar com o Tengri!",
+   "refs": [
+    "TEXT_INFO:1745675716:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Conte ao Kublai qual é o problema do Tengri!",
+   "refs": [
+    "TEXT_INFO:520869202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

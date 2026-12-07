@@ -1,0 +1,206 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0210/eva0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "322dc11855c7e613e9db8d3bd080c6aad2ad70fe16c82ceade2093fc9fb4c5ec",
+  "bytes": 2048
+ },
+ "beta": {
+  "sha256": "b42537659704387b3013df9f41aa7e1d3f59ee19ecc8caa154a1978ee0ff8c37",
+  "bytes": 2064
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Nossa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072909600680:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "É isso aí, garoto! Você conseguiu!",
+   "refs": [
+    "EVENT_TEXT_INFO:1472834407:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "(espanto)",
+   "refs": [
+    "EVENT_TEXT_INFO:1322424870:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Ooooh!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072079166296:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Vai lá, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071692712473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Aaaah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072315218394:0/2",
+    "EVENT_TEXT_INFO:18446744072467978395:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073621376604:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "O que foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073233874717:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Para com isso, agora! Junto, garoto, junto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073233874717:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Te disse que eles não notaram nada!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072779001054:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Aqui.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072779001054:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Vamos nessa, Chorão de Carteirinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072779001054:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Pela última vez: é Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072930712991:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Hein, nada mau para um chorão, isso aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:1443610960:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Hum...",
+   "refs": [
+    "EVENT_TEXT_INFO:1326510097:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Uau...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071923698789:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "E agora, rumo a outro mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071773175076:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Ei, espera!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072228466407:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Espera por mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072228466407:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

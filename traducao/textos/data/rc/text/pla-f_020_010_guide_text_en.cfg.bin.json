@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-f_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b1453c95bfc2f09a5fe6443af6dc603b1d54950e9c9b1e0cff61245b9ff4cbb4",
+  "bytes": 784
+ },
+ "beta": {
+  "sha256": "173595657a3e6876e5a85fcd5e6f5fd22f123c2ac9a6e5afc52e101f21290265",
+  "bytes": 784
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "O servo do Príncipe é na verdade o Grande Sábio!? Vá para o palácio!",
+   "refs": [
+    "TEXT_INFO:18446744073528410968:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Vá ao Mercado Negro buscar armaduras de recruta!",
+   "refs": [
+    "TEXT_INFO:1815958242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

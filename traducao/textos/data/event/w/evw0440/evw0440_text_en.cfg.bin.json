@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0440/evw0440_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e2b27b2350f98037ae5276626765fec92e0f4a480d0901983bd6e84a191dcd09",
+  "bytes": 432
+ },
+ "beta": {
+  "sha256": "339ded5748a401157eafcf3fdff8a9705fbe2cc1044d953a31eb566b9423a77e",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ha ha! Vai ter que fazer melhor que isso se quiser derrotar o Sábio das Eras, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

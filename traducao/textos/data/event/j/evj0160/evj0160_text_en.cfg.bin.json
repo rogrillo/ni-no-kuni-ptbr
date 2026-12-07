@@ -1,0 +1,47 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/j/evj0160/evj0160_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "fbe872f58df98c6477a65044e80318ad2a79c3a7032ce0d0a3194175284779d7",
+  "bytes": 624
+ },
+ "beta": {
+  "sha256": "90f592a4f5c9c42aa395ebce43d67e481c7815809f68dec75a717a22b58b85c5",
+  "bytes": 624
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Uoooa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071976694864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Aaaargh!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072427923347:0/2",
+    "EVENT_TEXT_INFO:18446744072275154642:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Ufa!",
+   "refs": [
+    "EVENT_TEXT_INFO:756599325:0/2",
+    "EVENT_TEXT_INFO:872676188:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

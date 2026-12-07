@@ -1,0 +1,336 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/b_010_010-t02/pla-b_010_010-t02_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8787ae54b92b78c82105108acadcf1bf26670549b6d9007ad1c133d9413fc203",
+  "bytes": 13024
+ },
+ "beta": {
+  "sha256": "3fd2de2ea6927b3d8e388cbae812400f93cdfd9325833fdedd7540bedfd9fc05",
+  "bytes": 13072
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Hã... Com licença, senhor?\\nSerá que poderia nos fazer um favor...",
+   "refs": [
+    "TEXT_INFO:449139807:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Eu bem que queria, queria mesmo... mas receio não poder abrir este portão sem a permissão do meu colega!",
+   "refs": [
+    "TEXT_INFO:18446744071625770469:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Ah, não, não é isso...\\nA gente só quer pegar um pouco do seu <color:#1>entusiasmo</color> emprestado!",
+   "refs": [
+    "TEXT_INFO:18446744073521542515:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ha ha! Bem, se é <color:#1>entusiasmo</color> que querem, tenho de sobra! Levem quanto quiserem!",
+   "refs": [
+    "TEXT_INFO:1789894864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Obrigado, senhor!",
+   "refs": [
+    "TEXT_INFO:497586246:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Hã... Sr. Drippy? Como eu tiro o <color:#1>entusiasmo</color> do, hã, coração dele...?",
+   "refs": [
+    "TEXT_INFO:497586246:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Olha as páginas que o velho Cara de Tronco te deu pro seu livro, né!? Primeiro você precisa lançar o feitiço chamado <color:#8>Colher Coração</color>.",
+   "refs": [
+    "TEXT_INFO:18446744071639777788:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "<color:#8>Colher Coração</color>, é?\\nPode deixar!",
+   "refs": [
+    "TEXT_INFO:18446744073502388586:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Você precisa lançar <color:#8>Colher Coração</color>, Ollie! Tá numa daquelas páginas que o velho Cara de Casca te deu, né!?",
+   "refs": [
+    "TEXT_INFO:280334476:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hnnngh! Vamos, vamos!\\nUm! Dois! Um! Dois!",
+   "refs": [
+    "TEXT_INFO:18446744073695520146:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Hm? Querem entrar na cidade, é?\\nBem, receio que seja impossível no momento. É o meu colega, sabem...",
+   "refs": [
+    "TEXT_INFO:18446744073695520146:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ele é o responsável por deixar as pessoas entrarem, mas ultimamente tem se recusado. Diz que não está com vontade...",
+   "refs": [
+    "TEXT_INFO:18446744073695520146:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Então a gente precisa dar a esse guarda o <color:#1>entusiasmo</color> que pegou do amigo dele, né?",
+   "refs": [
+    "TEXT_INFO:1566912143:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Isso mesmo, Ollie.\\nO feitiço de que você vai precisar agora é <color:#8>Doar Coração</color>, né?",
+   "refs": [
+    "TEXT_INFO:18446744072710029109:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Sei que parece igualzinho ao outro, mas não vá confundir de jeito nenhum!",
+   "refs": [
+    "TEXT_INFO:18446744072710029109:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Não se preocupe, Sr. Drippy! <color:#8>Doar Coração</color> é o que conserta corações partidos. Vou lembrar!",
+   "refs": [
+    "TEXT_INFO:18446744072424738723:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Agora, quando lançar <color:#8>Doar Coração</color>, você precisa escolher no seu <color:#1>Medalhão</color> o pedaço de coração que quer restaurar.",
+   "refs": [
+    "TEXT_INFO:756013568:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Claro, por enquanto só tem um ali, então nem você consegue errar! Vai, devolve o <color:#1>entusiasmo</color> do guarda!",
+   "refs": [
+    "TEXT_INFO:756013568:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Tá bom, lá vai!",
+   "refs": [
+    "TEXT_INFO:1510533782:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "<color:#8>Doar Coração</color>, Ollie! É esse o feitiço! Tira aquele <color:#1>entusiasmo</color> do seu Medalhão e dá pro guarda!",
+   "refs": [
+    "TEXT_INFO:1461054044:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "(suspiro)...",
+   "refs": [
+    "TEXT_INFO:18446744073401027196:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Isto é uma vergonha! Estou aqui há horas!\\nQuando é que vão começar a deixar entrar!?",
+   "refs": [
+    "TEXT_INFO:1428172057:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Por que será que não estão deixando ninguém entrar...",
+   "refs": [
+    "TEXT_INFO:222510415:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Parece que nenhum de nós vai a lugar nenhum tão cedo...",
+   "refs": [
+    "TEXT_INFO:18446744072467995178:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "O que está acontecendo aqui!?\\nNão podem deixar todo mundo esperando assim!",
+   "refs": [
+    "TEXT_INFO:1604252827:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Mamãe... Quero fazer xixi...",
+   "refs": [
+    "TEXT_INFO:18446744073292387326:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Ai, ai... Espero que nos deixem entrar logo.\\nPreciso comprar os ingredientes do prato favorito do meu marido!",
+   "refs": [
+    "TEXT_INFO:2062920519:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Juro que aquela moça ali não para de me olhar.\\nTomara que nos deixem aqui fora mais um pouco...",
+   "refs": [
+    "TEXT_INFO:18446744072674200610:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Eles têm que deixar a gente entrar!\\nMinha mãe vai ficar uma fera se eu me atrasar de novo...!",
+   "refs": [
+    "TEXT_INFO:18446744072920785868:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Corujão",
+   "refs": [
+    "NOUN_INFO:889362245:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Mestre de Tarefas",
+   "refs": [
+    "NOUN_INFO:18446744071792685088:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "Porteiro Ding-Dong",
+   "refs": [
+    "NOUN_INFO:916253478:0/5",
+    "NOUN_INFO:18446744072360409756:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

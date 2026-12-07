@@ -1,0 +1,554 @@
+{
+ "spread": "LR0089",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Aquatica): Danglerfish e Taddlywink",
+ "limpar": [
+  {
+   "rect": [
+    1434,
+    1216,
+    32,
+    14
+   ],
+   "motivo": "resto de letra verde no papel recuperado (itens do Tadabout)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "6117ad2d42af23fd",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    230,
+    120,
+    112,
+    39
+   ],
+   "motivo": "cabeçalho do gênero Aquatica (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    614,
+    213,
+    206,
+    50
+   ],
+   "motivo": "nome da espécie Danglerfish (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    492,
+    280,
+    448,
+    51
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    508,
+    394,
+    284,
+    109
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    508,
+    504,
+    362,
+    52
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    44,
+    700,
+    56,
+    120
+   ],
+   "motivo": "aba lateral do gênero Aquatica (preservada)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    461,
+    940,
+    140,
+    35
+   ],
+   "motivo": "nome da forma Manglerfish (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    738,
+    940,
+    142,
+    36
+   ],
+   "motivo": "nome da forma Spanglerfish (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    177,
+    940,
+    148,
+    35
+   ],
+   "motivo": "nome da forma Stranglerfish (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    122,
+    1154,
+    247,
+    185
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    429,
+    1154,
+    207,
+    182
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    696,
+    1154,
+    178,
+    158
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1721,
+    121,
+    112,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Aquatica (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1238,
+    213,
+    213,
+    41
+   ],
+   "motivo": "nome da espécie Taddlywink (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    279,
+    448,
+    223
+   ],
+   "motivo": "(texto em @x111, @x112, @x113)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1283,
+    508,
+    89,
+    17
+   ],
+   "motivo": "(texto em @x113)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1122,
+    529,
+    347,
+    50
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1122,
+    528,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1964,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Aquatica (preservada)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1180,
+    940,
+    141,
+    30
+   ],
+   "motivo": "nome da forma Tadolescent (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1474,
+    940,
+    112,
+    29
+   ],
+   "motivo": "nome da forma Tadabout (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1748,
+    940,
+    121,
+    29
+   ],
+   "motivo": "nome da forma Tadorable (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1122,
+    1154,
+    222,
+    207
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1416,
+    1155,
+    189,
+    184
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1709,
+    1155,
+    223,
+    159
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r6",
+   "rect": [
+    40,
+    408,
+    64,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0089:ab:r6"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0089:ab:r21"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0089:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0089:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0089:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0089:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0089:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0089:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0089:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0089:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0089:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    271,
+    452,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0089:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0089:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0089:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0089:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0089:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0089:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0089:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0089:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0089:ab:rx119"
+  }
+ ]
+}

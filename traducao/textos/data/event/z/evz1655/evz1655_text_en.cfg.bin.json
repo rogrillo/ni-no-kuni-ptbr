@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1655/evz1655_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5a9f5c5d9b4c01b4e419910849a8e21d20026bda943b6c2e918d1da9060ae4f8",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "47c2eae5dea0b69d6f5cf6993b642b0d3b3467d7768a15061064e8edc5a98974",
+  "bytes": 496
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba! O velho Vileheart ficou todo vermelho... Acerta nele o feitiço mais forte que tiver, Ollie! O ataque é a melhor defesa, como eu sempre digo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

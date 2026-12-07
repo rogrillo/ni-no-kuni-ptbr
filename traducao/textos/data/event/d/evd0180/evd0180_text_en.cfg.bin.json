@@ -1,0 +1,197 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0180/evd0180_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0feac67c5850f4ec949aa5486dbf45f4de29a8465fcb0e4b8ad3cf7ddec27d21",
+  "bytes": 2304
+ },
+ "beta": {
+  "sha256": "6957e0a5df35ce3da9971adf03095e1e9d5ee20d4629bfc95a883f220fa72448",
+  "bytes": 2336
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Aí está você!",
+   "refs": [
+    "EVENT_TEXT_INFO:1147602590:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Desculpe, senhor.",
+   "refs": [
+    "EVENT_TEXT_INFO:187076697:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Acabamos nos distraindo um pouco.",
+   "refs": [
+    "EVENT_TEXT_INFO:187076697:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Os preparativos estão prontos!\\nZarpamos imediatamente!",
+   "refs": [
+    "EVENT_TEXT_INFO:306028824:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Sim, senhor, capitão!",
+   "refs": [
+    "EVENT_TEXT_INFO:957412059:0/2",
+    "EVENT_TEXT_INFO:18446744072793646767:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Levantar âncora!",
+   "refs": [
+    "EVENT_TEXT_INFO:537641882:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Outra viagem nos espera!\\nMeu coração canta pelo mar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072226070357:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Zarpar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072226070357:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Estamos nos movendo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072611229204:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Hehe!",
+   "refs": [
+    "EVENT_TEXT_INFO:1854422890:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Ah, que emoção, isso aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:2006126123:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Isso vai ser divertido...",
+   "refs": [
+    "EVENT_TEXT_INFO:1555979752:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Homens, os sete mares nos esperam!",
+   "refs": [
+    "EVENT_TEXT_INFO:953325804:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Soltem as velas!",
+   "refs": [
+    "EVENT_TEXT_INFO:953325804:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Todo a bombordo!",
+   "refs": [
+    "EVENT_TEXT_INFO:566864301:0/2",
+    "EVENT_TEXT_INFO:785402792:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "(Transbordando de empolgação.)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072204957026:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Âncoras levantadas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1348548373:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Içar a vela mestra!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072609551929:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

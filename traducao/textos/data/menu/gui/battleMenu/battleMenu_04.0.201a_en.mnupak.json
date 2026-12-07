@@ -1,0 +1,465 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/battleMenu/text/bin/bt04_en.cfg.bin",
+ "original": {
+  "sha256": "cf35ee0aa3608682f022e03bbec5a0645f5a49b75c76f49da41b2579120c10bf",
+  "bytes": 4577440,
+  "membroSha256": "d8ef41eb90db206515ea55f828ed820d3d28c050cdf2add4f5c24c81cb7044d5"
+ },
+ "beta": {
+  "sha256": "6e82ba0ee83b7c36a1cac7166b13ada73d88c41adf2e0dc6bf112560ce522f0b",
+  "bytes": 4577504
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Magias",
+   "refs": [
+    "TEXT_INFO:18446744072463809037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Canções",
+   "refs": [
+    "TEXT_INFO:18446744072681441947:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tiros Especiais",
+   "refs": [
+    "TEXT_INFO:1538333473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Provisões",
+   "refs": [
+    "TEXT_INFO:750136247:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Todos",
+   "refs": [
+    "TEXT_INFO:18446744072442679354:0/2",
+    "TEXT_INFO:18446744072694145196:0/2",
+    "TEXT_INFO:1517515030:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Escolha um item.",
+   "refs": [
+    "TEXT_INFO:18446744072471948899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Escolha uma magia.",
+   "refs": [
+    "TEXT_INFO:18446744072656559861:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Escolha uma canção.",
+   "refs": [
+    "TEXT_INFO:1479921487:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Escolha um tiro especial.",
+   "refs": [
+    "TEXT_INFO:791871449:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Swaine roubou <INDEF_ART_SGL_I_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744072352735010:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "<Cap><DEF_ART_SGL_C_NAME> não conseguiu roubar nada.",
+   "refs": [
+    "TEXT_INFO:18446744073041063860:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "<Cap><DEF_ART_SGL_C_NAME> não carrega nada!",
+   "refs": [
+    "TEXT_INFO:1093598734:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Você domou <DEF_ART_SGL_C_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744071630081249:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "A ave roubou <MONEY> guilders!",
+   "refs": [
+    "TEXT_INFO:18446744073492167799:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "A ave roubou 1 guilder!",
+   "refs": [
+    "TEXT_INFO:542819089:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Você não pode carregar mais <PLR_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:1778625997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Táticas",
+   "refs": [
+    "TEXT_INFO:18446744072501183572:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Cancelar",
+   "refs": [
+    "TEXT_INFO:1509401976:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "[ico_war]Ocupado no momento.",
+   "refs": [
+    "TEXT_INFO:18446744072412910289:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "[ico_war]Ainda não é possível.",
+   "refs": [
+    "TEXT_INFO:18446744072731353671:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "[ico_war]MP insuficiente.",
+   "refs": [
+    "TEXT_INFO:1555608573:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "[ico_war]Não pode agir.",
+   "refs": [
+    "TEXT_INFO:733971307:0/2",
+    "TEXT_INFO:18446744072465618632:0/2",
+    "TEXT_INFO:18446744072683791966:0/2",
+    "TEXT_INFO:1540716516:0/2",
+    "TEXT_INFO:751978354:0/2",
+    "TEXT_INFO:18446744072575867619:0/2",
+    "TEXT_INFO:18446744072827333237:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "[ico_war]Personagem anulado.",
+   "refs": [
+    "TEXT_INFO:18446744072294884240:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "[ico_war]Sapos não podem fazer isso!",
+   "refs": [
+    "TEXT_INFO:18446744073116766982:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "[ico_war]O vigor ainda está recarregando!",
+   "refs": [
+    "TEXT_INFO:1168343740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "[ico_war]Não dá para fugir desta batalha!",
+   "refs": [
+    "TEXT_INFO:849654314:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "[ico_war]Não dá para mudar a tática agora!",
+   "refs": [
+    "TEXT_INFO:18446744072312858505:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "[ico_war]Você foi pego de surpresa!",
+   "refs": [
+    "TEXT_INFO:18446744073101842207:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "[ico_att]Escolha \"Atacar!\"",
+   "refs": [
+    "TEXT_INFO:1120814757:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "[ico_att]Pegue o glim!",
+   "refs": [
+    "TEXT_INFO:902395443:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "[ico_war]Não é possível fazer isso agora!",
+   "refs": [
+    "TEXT_INFO:18446744072190585762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "[ico_war]Escolha Serenata!",
+   "refs": [
+    "TEXT_INFO:18446744072945228596:0/2",
+    "TEXT_INFO:18446744073567436997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "[ico_war]Você não tem provisões.",
+   "refs": [
+    "TEXT_INFO:18446744071570501715:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "[ico_war]Limite de familiares atingido.",
+   "refs": [
+    "TEXT_INFO:1854853503:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "[ico_war]Não é possível usar itens.",
+   "refs": [
+    "TEXT_INFO:428466665:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "[btn_ok]Atacar",
+   "refs": [
+    "TEXT_INFO:18446744072425355494:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "[btn_can] Cancelar",
+   "refs": [
+    "TEXT_INFO:18446744072387430079:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "[combat][btn_can] Cancelar",
+   "refs": [
+    "TEXT_INFO:18446744071952516392:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Mudar Formação",
+   "refs": [
+    "TEXT_INFO:18446744073171241177:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Todos",
+   "refs": [
+    "TEXT_INFO:18446744072752282008:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Você tem a vantagem!",
+   "refs": [
+    "TEXT_INFO:18446744071724642143:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "O inimigo tem a vantagem!",
+   "refs": [
+    "TEXT_INFO:18446744071841750558:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Você foi derrotado...",
+   "refs": [
+    "TEXT_INFO:18446744072560758237:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "[btn_ok]Tentar de Novo!",
+   "refs": [
+    "TEXT_INFO:18446744072142847132:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

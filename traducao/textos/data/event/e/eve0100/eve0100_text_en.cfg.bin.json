@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0100/eve0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ea5d9cf5b75bd4e7e4756eaf746586ebe6760cc90da9f33420f8d2a0add32615",
+  "bytes": 832
+ },
+ "beta": {
+  "sha256": "7968f317d2864a47c83cef54857de8add31083389953c351da2552926534eebf",
+  "bytes": 816
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Beleza! Ela está rindo até não poder mais!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Demais! Eles conseguiram!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Nem consigo acreditar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Que ótimo! Mas temos que correr. Não vamos conseguir entrar se ela parar de rir!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tem razão, Ollie!\\nVamos nos mexer!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

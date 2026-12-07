@@ -1,0 +1,674 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/combine_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "28193b42836a1337ceb160d3e4911f0978362f107bcd8c9ce0f0d4e3814b1b1e",
+  "bytes": 13568
+ },
+ "beta": {
+  "sha256": "b2e11ea3712d83bd7a9a35d945c2936098ca8cd0cc9a758631a3b49b1c791aaa",
+  "bytes": 13568
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Corujique de Ding Dong Dell e outros locais",
+   "refs": [
+    "TEXT_INFO:18446744073249970960:0/2",
+    "TEXT_INFO:742576408:0/2",
+    "TEXT_INFO:653086246:0/2",
+    "TEXT_INFO:230694373:0/2",
+    "TEXT_INFO:349908132:0/2",
+    "TEXT_INFO:1536866915:0/2",
+    "TEXT_INFO:1115786018:0/2",
+    "TEXT_INFO:1772935393:0/2",
+    "TEXT_INFO:18446744073267946138:0/2",
+    "TEXT_INFO:18446744073654408155:0/2",
+    "TEXT_INFO:18446744073031893016:0/2",
+    "TEXT_INFO:18446744072879141209:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Vendedor da Enseada dos Náufragos e outros locais",
+   "refs": [
+    "TEXT_INFO:18446744072899397843:0/2",
+    "TEXT_INFO:18446744073646768230:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Caldeirão Alquímico",
+   "refs": [
+    "TEXT_INFO:18446744071578295828:0/2",
+    "TEXT_INFO:18446744072087414994:0/2",
+    "TEXT_INFO:615247999:0/2",
+    "TEXT_INFO:260481980:0/2",
+    "TEXT_INFO:379425533:0/2",
+    "TEXT_INFO:1507591226:0/2",
+    "TEXT_INFO:1810523832:0/2",
+    "TEXT_INFO:1928419321:0/2",
+    "TEXT_INFO:18446744073531902774:0/2",
+    "TEXT_INFO:18446744073381509751:0/2",
+    "TEXT_INFO:627677768:0/2",
+    "TEXT_INFO:239389067:0/2",
+    "TEXT_INFO:392165578:0/2",
+    "TEXT_INFO:1478389261:0/2",
+    "TEXT_INFO:1781009551:0/2",
+    "TEXT_INFO:1932737998:0/2",
+    "TEXT_INFO:18446744073519440129:0/2",
+    "TEXT_INFO:18446744073402323008:0/2",
+    "TEXT_INFO:657400849:0/2",
+    "TEXT_INFO:201488338:0/2",
+    "TEXT_INFO:353978003:0/2",
+    "TEXT_INFO:1515769940:0/2",
+    "TEXT_INFO:1752085206:0/2",
+    "TEXT_INFO:1903526807:0/2",
+    "TEXT_INFO:18446744073557352280:0/2",
+    "TEXT_INFO:18446744073440505369:0/2",
+    "TEXT_INFO:18446744071821773743:0/2",
+    "TEXT_INFO:301590049:0/2",
+    "TEXT_INFO:18446744073602834757:0/2",
+    "TEXT_INFO:720856332:0/2",
+    "TEXT_INFO:1331284543:0/2",
+    "TEXT_INFO:559545251:0/2",
+    "TEXT_INFO:18446744071582828464:0/2",
+    "TEXT_INFO:18446744072418403634:0/2",
+    "TEXT_INFO:2033904629:0/2",
+    "TEXT_INFO:934876933:0/2",
+    "TEXT_INFO:1642311811:0/2",
+    "TEXT_INFO:38580749:0/2",
+    "TEXT_INFO:18446744073586039431:0/2",
+    "TEXT_INFO:724000663:0/2",
+    "TEXT_INFO:128196797:0/2",
+    "TEXT_INFO:1674110393:0/2",
+    "TEXT_INFO:18446744072697534890:0/2",
+    "TEXT_INFO:18446744072556971152:0/2",
+    "TEXT_INFO:18446744073538566240:0/2",
+    "TEXT_INFO:18446744072544546471:0/2",
+    "TEXT_INFO:18446744071642560820:0/2",
+    "TEXT_INFO:1448777546:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Vendedor de Yule e outros locais",
+   "refs": [
+    "TEXT_INFO:18446744072413641878:0/2",
+    "TEXT_INFO:791844555:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Corujique de Al Mamoon e outros locais",
+   "refs": [
+    "TEXT_INFO:18446744073544856830:0/2",
+    "TEXT_INFO:18446744072433894684:0/2",
+    "TEXT_INFO:18446744072282190941:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ruffians, Whambats e outros",
+   "refs": [
+    "TEXT_INFO:907960209:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Deep Fries, Shonky-Honkers e outros",
+   "refs": [
+    "TEXT_INFO:489884754:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hullaballoons, Purrloiners e outros",
+   "refs": [
+    "TEXT_INFO:69745939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Shrimpalers, Hog-Goblins e outros",
+   "refs": [
+    "TEXT_INFO:1265216468:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ocorrência natural",
+   "refs": [
+    "TEXT_INFO:18446744073617101104:0/2",
+    "TEXT_INFO:18446744072774955954:0/2",
+    "TEXT_INFO:18446744071680206197:0/2",
+    "TEXT_INFO:18446744072066536500:0/2",
+    "TEXT_INFO:18446744072455243767:0/2",
+    "TEXT_INFO:18446744072302884534:0/2",
+    "TEXT_INFO:849664824:0/2",
+    "TEXT_INFO:18446744073216985670:0/2",
+    "TEXT_INFO:18446744073638198023:0/2",
+    "TEXT_INFO:18446744072795806085:0/2",
+    "TEXT_INFO:18446744071675891522:0/2",
+    "TEXT_INFO:18446744072451173824:0/2",
+    "TEXT_INFO:18446744072332090497:0/2",
+    "TEXT_INFO:18446744073187537951:0/2",
+    "TEXT_INFO:18446744073608463710:0/2",
+    "TEXT_INFO:18446744072833984476:0/2",
+    "TEXT_INFO:18446744071638511899:0/2",
+    "TEXT_INFO:18446744072058388570:0/2",
+    "TEXT_INFO:820143457:0/2",
+    "TEXT_INFO:18446744073247115437:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Inphants, Pom Poms e outros",
+   "refs": [
+    "TEXT_INFO:18446744072926266099:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Sunshines, Small Fries e outros",
+   "refs": [
+    "TEXT_INFO:733997689:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Ocorrência natural\\nSpike Tykes, Hurlies e outros",
+   "refs": [
+    "TEXT_INFO:18446744072913840324:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Sprog Cogs, Clinketyclanks e outros",
+   "refs": [
+    "TEXT_INFO:18446744072096054787:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Ocorrência natural\\nTin-Men, Impalers e outros",
+   "refs": [
+    "TEXT_INFO:712867918:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ocorrência natural\\nZombos, Potties e outros",
+   "refs": [
+    "TEXT_INFO:862368015:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Major Byrdes, Beachheads e outros",
+   "refs": [
+    "TEXT_INFO:18446744072951748253:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Ocorrência natural\\nStrongos, Adamantigers e outros",
+   "refs": [
+    "TEXT_INFO:18446744072480101273:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Grandsuns, Psychophants e outros",
+   "refs": [
+    "TEXT_INFO:18446744072361288408:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Jabberguppies, Hackrabbots e outros",
+   "refs": [
+    "TEXT_INFO:674971159:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Ocorrência natural\\nSnowhawks, Claptraps e outros",
+   "refs": [
+    "TEXT_INFO:824184662:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Ocorrência natural\\nGruffians e outros",
+   "refs": [
+    "TEXT_INFO:18446744073191611944:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Stressy Plessies, Wincies e outros",
+   "refs": [
+    "TEXT_INFO:18446744073579261801:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Burly Hurlies, Bone Brigadiers e outros",
+   "refs": [
+    "TEXT_INFO:18446744072956066986:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Ocorrência natural\\nEldritch Empresses e outros",
+   "refs": [
+    "TEXT_INFO:18446744072804470251:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Ocorrência natural\\nGobforsakens e outros",
+   "refs": [
+    "TEXT_INFO:18446744071650941740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Ocorrência natural\\nPusses in Boats e outros",
+   "refs": [
+    "TEXT_INFO:18446744072037542509:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Beam-Men, Demoliceroses e outros",
+   "refs": [
+    "TEXT_INFO:18446744072492841390:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Baarndancers, Neoliths e outros",
+   "refs": [
+    "TEXT_INFO:18446744072340195567:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Relixx, Eggyptians e outros",
+   "refs": [
+    "TEXT_INFO:704205856:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Florid Florets, Nightshades e outros",
+   "refs": [
+    "TEXT_INFO:18446744073666886124:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Splatterhorns, Honky-Tonkers e outros",
+   "refs": [
+    "TEXT_INFO:18446744073010784815:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Golden Tokotocolds, Golden Bedraggles e outros",
+   "refs": [
+    "TEXT_INFO:18446744072891833198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Golden Teeny Boppers e Golden Honky-Tonkers",
+   "refs": [
+    "TEXT_INFO:18446744071562268073:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Golden Dragettes, Golden Psychophants e outros",
+   "refs": [
+    "TEXT_INFO:18446744071983086824:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Golden Uniboppers, Golden Gobforsakens e outros",
+   "refs": [
+    "TEXT_INFO:18446744072404430635:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Golden Tokotokos e Golden Trumpy-Pumpers",
+   "refs": [
+    "TEXT_INFO:18446744072286527082:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Golden Tokos, Golden Hog-Goblins e outros",
+   "refs": [
+    "TEXT_INFO:750142117:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Corujique de Ding Dong Dell",
+   "refs": [
+    "TEXT_INFO:900559844:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Corujique de Al Mamoon",
+   "refs": [
+    "TEXT_INFO:18446744071591520158:0/2",
+    "TEXT_INFO:18446744071979030239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Vendedor da Enseada dos Náufragos",
+   "refs": [
+    "TEXT_INFO:762587282:0/2",
+    "TEXT_INFO:879696339:0/2",
+    "TEXT_INFO:18446744073581742962:0/2",
+    "TEXT_INFO:1468043593:0/2",
+    "TEXT_INFO:1612831412:0/2",
+    "TEXT_INFO:759896393:0/2",
+    "TEXT_INFO:18446744071836817235:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "Corujique de Hamelin e outros locais",
+   "refs": [
+    "TEXT_INFO:18446744072395799365:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Corujique de Hamelin",
+   "refs": [
+    "TEXT_INFO:18446744072244333060:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Vendedor de Yule",
+   "refs": [
+    "TEXT_INFO:908699530:0/2",
+    "TEXT_INFO:18446744072830174151:0/2",
+    "TEXT_INFO:479478982:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Sillymanders, Sasquashes e outros",
+   "refs": [
+    "TEXT_INFO:18446744073276061428:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Chloroboroses, Dumbelemurs e outros",
+   "refs": [
+    "TEXT_INFO:18446744073696069557:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 46,
+   "pt": "Hot Cogs, Sasquishes e outros",
+   "refs": [
+    "TEXT_INFO:18446744072973390966:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "Lubber Cubs, Pond Poms e outros",
+   "refs": [
+    "TEXT_INFO:18446744072854185271:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "Desconhecido",
+   "refs": [
+    "TEXT_INFO:910644194:0/2",
+    "TEXT_INFO:1232476670:0/2",
+    "TEXT_INFO:1349331135:0/2",
+    "TEXT_INFO:18446744073037755504:0/2",
+    "TEXT_INFO:18446744072886289713:0/2",
+    "TEXT_INFO:442738941:0/2",
+    "TEXT_INFO:58235324:0/2",
+    "TEXT_INFO:676711039:0/2",
+    "TEXT_INFO:648890780:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "Loja do Corvendedor de Hamelin",
+   "refs": [
+    "TEXT_INFO:18446744073354372252:0/2",
+    "TEXT_INFO:1847094628:0/2",
+    "TEXT_INFO:18446744072900000576:0/2",
+    "TEXT_INFO:18446744072997545209:0/2",
+    "TEXT_INFO:1742871870:0/2",
+    "TEXT_INFO:1585111315:0/2",
+    "TEXT_INFO:1227349069:0/2",
+    "TEXT_INFO:18446744071778881389:0/2",
+    "TEXT_INFO:1020598367:0/2",
+    "TEXT_INFO:627797776:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Vendedor de Perdida",
+   "refs": [
+    "TEXT_INFO:18446744073358675627:0/2",
+    "TEXT_INFO:18446744071667067392:0/2",
+    "TEXT_INFO:747205502:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Loja do Corvendedor de Al Mamoon e outros locais",
+   "refs": [
+    "TEXT_INFO:18446744073197517363:0/2",
+    "TEXT_INFO:72163248:0/2",
+    "TEXT_INFO:59693114:0/2",
+    "TEXT_INFO:877668360:0/2",
+    "TEXT_INFO:18446744073392333590:0/2",
+    "TEXT_INFO:391974290:0/2",
+    "TEXT_INFO:18446744073239062791:0/2",
+    "TEXT_INFO:18446744073624606790:0/2",
+    "TEXT_INFO:720308536:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Loja do Corvendedor da Terra das Fadas",
+   "refs": [
+    "TEXT_INFO:914062642:0/2",
+    "TEXT_INFO:2130259071:0/2",
+    "TEXT_INFO:18446744072258785457:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Loja do Corvendedor de Ding Dong Dell",
+   "refs": [
+    "TEXT_INFO:99132028:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

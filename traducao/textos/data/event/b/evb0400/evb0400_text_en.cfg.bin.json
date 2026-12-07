@@ -1,0 +1,386 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0400/evb0400_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "249811bde54759bed85aad90ec0852fe74676b8609a1e39cc3e001c01b9be9fa",
+  "bytes": 5824
+ },
+ "beta": {
+  "sha256": "326f237fd4b7d36bd5d17a9c398c4d17d0f9946829f2b12cb80415a3979f7029",
+  "bytes": 5824
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Os Zodiarchs estão reunidos, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073010442517:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Agradeço a presença de todos.\\nMuito bem. Declaro aberta a sessão do Conselho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072892661844:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Todos já devem saber\\nqual é o objetivo desta sessão.",
+   "refs": [
+    "EVENT_TEXT_INFO:525308202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Estamos aqui para discutir a eliminação\\ndo Puro de Coração.",
+   "refs": [
+    "EVENT_TEXT_INFO:106209387:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Venha à nossa presença, Djinn das Trevas!",
+   "refs": [
+    "EVENT_TEXT_INFO:762966952:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mandou me chamar, Bruxa Branca?",
+   "refs": [
+    "EVENT_TEXT_INFO:878887657:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "O tal \"salvador\" do outro mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:2065912878:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "...ele precisa ser destruído.",
+   "refs": [
+    "EVENT_TEXT_INFO:2065912878:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Shadar, chegou a hora de provar que é digno\\ndo título de... \"Executor\".",
+   "refs": [
+    "EVENT_TEXT_INFO:1647863151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Com uma condição...",
+   "refs": [
+    "EVENT_TEXT_INFO:1226127020:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hã! Que insolência!",
+   "refs": [
+    "EVENT_TEXT_INFO:1343096813:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Ele ousa negociar com nossa rainha?",
+   "refs": [
+    "EVENT_TEXT_INFO:1343096813:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "...Continue.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073031523106:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Muito bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072879942243:0/2",
+    "EVENT_TEXT_INFO:2142120092:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Peço que confie esta tarefa a mim...\\ne somente a mim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072879942243:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ouçam, membros do Conselho:\\nnão preciso da ajuda de vocês.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072617451244:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ele se acha nosso igual?",
+   "refs": [
+    "EVENT_TEXT_INFO:436242351:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Com que direito?",
+   "refs": [
+    "EVENT_TEXT_INFO:52147950:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Hum. Que faça como quiser...",
+   "refs": [
+    "EVENT_TEXT_INFO:674686253:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Ou ele é muito corajoso ou muito tolo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1735881706:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Hum hum... Bem, bem, bem...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072952024487:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Ousar nos dar ordens!",
+   "refs": [
+    "EVENT_TEXT_INFO:1280974889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Hã! Ele já não precisa da nossa ajuda, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:2121024171:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Como ele se atreve...?",
+   "refs": [
+    "EVENT_TEXT_INFO:465759640:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Ele superestima absurdamente seus poderes.",
+   "refs": [
+    "EVENT_TEXT_INFO:1430327656:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Tolos tagarelas...",
+   "refs": [
+    "EVENT_TEXT_INFO:703893274:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "O que significa isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:825087084:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Porco impertinente!",
+   "refs": [
+    "EVENT_TEXT_INFO:47832281:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Silêncio!",
+   "refs": [
+    "EVENT_TEXT_INFO:821018203:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Terá o que deseja, Shadar.",
+   "refs": [
+    "EVENT_TEXT_INFO:2142120092:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Confio a tarefa inteiramente a você.",
+   "refs": [
+    "EVENT_TEXT_INFO:2142120092:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Ensine àqueles que falam de um salvador...",
+   "refs": [
+    "EVENT_TEXT_INFO:145299466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "...a inutilidade da esperança deles!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071857785264:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Será feito...",
+   "refs": [
+    "EVENT_TEXT_INFO:1723144669:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "Esse Oliver... Esse \"salvador\"...",
+   "refs": [
+    "EVENT_TEXT_INFO:1301826078:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Vou manchar o coração dele com a escuridão...",
+   "refs": [
+    "EVENT_TEXT_INFO:1301826078:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "...do desespero...",
+   "refs": [
+    "EVENT_TEXT_INFO:1039318673:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-n_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "41fed27d5673f8d9de072aebb4aaf3efa35e09a46187c3883c33d676c8e8231e",
+  "bytes": 1424
+ },
+ "beta": {
+  "sha256": "47722a34c4fdf03a8e13bff3a54ffdc855cc441beae738c80208c1f878f41803",
+  "bytes": 1408
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Encontre a ilha perdida de Nazcaä!",
+   "refs": [
+    "TEXT_INFO:985518047:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Coloque as três flores na Ara Memoriae!",
+   "refs": [
+    "TEXT_INFO:18446744072161107557:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Examine o altar central!",
+   "refs": [
+    "TEXT_INFO:18446744072983129843:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Prepare-se para a batalha final!",
+   "refs": [
+    "TEXT_INFO:1255619408:0/2",
+    "TEXT_INFO:1037044678:0/2",
+    "TEXT_INFO:18446744072180292220:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "É a batalha final! Derrote a Bruxa Branca e salve o mundo!",
+   "refs": [
+    "TEXT_INFO:18446744072969153258:0/2",
+    "TEXT_INFO:1130461051:0/2",
+    "TEXT_INFO:879118317:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Aproveite tudo o que este mundo tem a oferecer!",
+   "refs": [
+    "TEXT_INFO:1419890184:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

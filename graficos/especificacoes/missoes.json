@@ -1,0 +1,212 @@
+[
+ {
+  "package": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak",
+  "texture": "qsh01_01",
+  "domain": "diario-merito",
+  "styles": {},
+  "ops": [
+   {
+    "id": "qsh01_01.new",
+    "rect": [
+     8,
+     87,
+     137,
+     40
+    ],
+    "en": "NEW",
+    "pt": "NOVO",
+    "langs": {
+     "en": "NEW",
+     "it": "NOV.",
+     "es": "NUE."
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "qsh01_01.hunted",
+    "rect": [
+     161,
+     137,
+     136,
+     42
+    ],
+    "en": "Hunted",
+    "pt": "Derrotado",
+    "langs": {
+     "en": "Hunted",
+     "es": "Cazado",
+     "fr": "Débusqué",
+     "it": "Sconfitto",
+     "de": "Erjagt"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "segment": {
+     "coreSource": "sat-high"
+    },
+    "alphaRebuild": {
+     "mode": "stroked",
+     "strokeW": 3.35,
+     "pgap": 2,
+     "harmonize": true
+    },
+    "donors": []
+   },
+   {
+    "id": "qsh01_01.complete",
+    "rect": [
+     0,
+     189,
+     157,
+     49
+    ],
+    "en": "Complete!",
+    "pt": "Completa!",
+    "langs": {
+     "en": "Complete!",
+     "it": "Completata!"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "qsh01_01.underway",
+    "rect": [
+     154,
+     85,
+     151,
+     49
+    ],
+    "en": "Underway",
+    "pt": "Em curso",
+    "langs": {
+     "en": "Underway",
+     "fr": "En cours",
+     "it": "In corso",
+     "de": "Im Gange"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "segment": {
+     "coreSource": "sat-high"
+    },
+    "donors": []
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/questshopMenu/questshopMenu.0.201a_en.mnupak",
+  "texture": "qsh01_01",
+  "domain": "diario-merito",
+  "styles": {},
+  "ops": [
+   {
+    "id": "qsh01_01.new",
+    "rect": [
+     8,
+     87,
+     137,
+     40
+    ],
+    "en": "NEW",
+    "pt": "NOVO",
+    "langs": {
+     "en": "NEW",
+     "it": "NOV.",
+     "es": "NUE."
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "qsh01_01.hunted",
+    "rect": [
+     161,
+     137,
+     136,
+     42
+    ],
+    "en": "Hunted",
+    "pt": "Derrotado",
+    "langs": {
+     "en": "Hunted",
+     "es": "Cazado",
+     "fr": "Débusqué",
+     "it": "Sconfitto",
+     "de": "Erjagt"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "segment": {
+     "coreSource": "sat-high"
+    },
+    "alphaRebuild": {
+     "mode": "stroked",
+     "strokeW": 3.35,
+     "pgap": 2,
+     "harmonize": true
+    },
+    "donors": []
+   },
+   {
+    "id": "qsh01_01.complete",
+    "rect": [
+     0,
+     189,
+     157,
+     49
+    ],
+    "en": "Complete!",
+    "pt": "Completa!",
+    "langs": {
+     "en": "Complete!",
+     "it": "Completata!"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "qsh01_01.underway",
+    "rect": [
+     154,
+     85,
+     151,
+     49
+    ],
+    "en": "Underway",
+    "pt": "Em curso",
+    "langs": {
+     "en": "Underway",
+     "fr": "En cours",
+     "it": "In corso",
+     "de": "Im Gange"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "segment": {
+     "coreSource": "sat-high"
+    },
+    "donors": []
+   }
+  ],
+  "engine": 2
+ }
+]

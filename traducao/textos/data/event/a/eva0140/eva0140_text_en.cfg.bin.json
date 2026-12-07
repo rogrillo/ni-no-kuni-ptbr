@@ -1,0 +1,1026 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0140/eva0140_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "981acac785d24d21fc48ac7cc16e04386dc87c8eefad43442a119e7258dab596",
+  "bytes": 12288
+ },
+ "beta": {
+  "sha256": "68811b4187686e97427846d8413417c3fe8cbb6d0a4277106b23a74d856da9e2",
+  "bytes": 12320
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Bem, vamos ao que interessa!",
+   "refs": [
+    "EVENT_TEXT_INFO:928995261:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Certo.",
+   "refs": [
+    "EVENT_TEXT_INFO:776234748:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Olha, é assim, sabe...",
+   "refs": [
+    "EVENT_TEXT_INFO:90780991:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "É o seguinte: existem outros mundos além deste aqui.",
+   "refs": [
+    "EVENT_TEXT_INFO:90780991:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Existe o que vocês chamariam de \"mundos paralelos\", sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:90780991:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "São mundos que ficam ao lado do seu.",
+   "refs": [
+    "EVENT_TEXT_INFO:90780991:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "E um desses mundos é o meu.",
+   "refs": [
+    "EVENT_TEXT_INFO:90780991:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Isso mesmo, um outro mundo inteirinho!",
+   "refs": [
+    "EVENT_TEXT_INFO:90780991:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Outro mundo...?",
+   "refs": [
+    "EVENT_TEXT_INFO:477234302:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Nossa, como você é esperto!",
+   "refs": [
+    "EVENT_TEXT_INFO:1395888825:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "E eu — o Grão-Senhor das Fadas em pessoa —\\nsó estou aqui neste seu mundo\\nporque tem um baita canalha tentando\\nacabar com a paz dos nossos dois mundos, entende?",
+   "refs": [
+    "EVENT_TEXT_INFO:1395888825:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "O nome dele é Shadar, o Djinn das Trevas.\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:1395888825:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "E o que ele fez foi tomar os corações das pessoas\\ne espalhar guerra e destruição por todo o nosso mundo.\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:1395888825:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Tentei enfrentá-lo, e ele me transformou num boneco qualquer\\ne me expulsou do nosso mundo pro seu, o canalha!",
+   "refs": [
+    "EVENT_TEXT_INFO:1395888825:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Hum-hum...",
+   "refs": [
+    "EVENT_TEXT_INFO:1244177400:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "E aí você veio chorar em cima de mim e—puf!\\na maldição sumiu, assim mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1627779131:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Por isso acho que você deve ser aquele que nós,\\nfadas, chamamos de Puro de Coração—\\naquele que, segundo as lendas, vai salvar o nosso mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1627779131:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Isso mostra que não se julga um livro pela capa, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:1627779131:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Bom, então é melhor eu te levar ao nosso mundo\\npra você acabar com o Shadar pra gente. Que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:1627779131:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Qu— Eu?",
+   "refs": [
+    "EVENT_TEXT_INFO:2015281530:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Mas como eu—?",
+   "refs": [
+    "EVENT_TEXT_INFO:2015281530:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Não se preocupe, garoto! Sei que é muita responsabilidade,\\nmas vai dar tudo certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073701612981:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Ainda mais comigo pra te ajudar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073701612981:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Mas—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073283693812:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Ah, então quer que eu peça direito? Justo.",
+   "refs": [
+    "EVENT_TEXT_INFO:890890724:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:738384037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Ó, Puro de Coração, você poderia vir salvar o nosso mundo?",
+   "refs": [
+    "EVENT_TEXT_INFO:120556390:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Eu, é... Não.",
+   "refs": [
+    "EVENT_TEXT_INFO:506772007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Desculpe, devo ter ouvido mal.",
+   "refs": [
+    "EVENT_TEXT_INFO:1366633696:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "O que você disse?",
+   "refs": [
+    "EVENT_TEXT_INFO:1366633696:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Vai, de novo, só que mais alto.",
+   "refs": [
+    "EVENT_TEXT_INFO:1366633696:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Não vou fazer isso...",
+   "refs": [
+    "EVENT_TEXT_INFO:1215176097:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "E-eu, ou seja...",
+   "refs": [
+    "EVENT_TEXT_INFO:1215176097:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Não consigo fazer isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:1215176097:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Argh, é por isso que dizem: nunca trabalhe com crianças!",
+   "refs": [
+    "EVENT_TEXT_INFO:1665355362:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Eu peço com toda a educação,\\ne você responde um belo \"Sim, senhor!\"",
+   "refs": [
+    "EVENT_TEXT_INFO:1665355362:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "É assim que funciona, entendeu?\\n\"Puxa, seria demais!\", você responde!\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:1665355362:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "É assim que essas coisas são feitas.\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:1665355362:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "É tradição!",
+   "refs": [
+    "EVENT_TEXT_INFO:1665355362:6/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "Ai, como é que eu vou lidar com isso?\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:1665355362:7/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "É como se ele nunca tivesse lido uma história na vida!",
+   "refs": [
+    "EVENT_TEXT_INFO:1665355362:8/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "Mas eu não sei nada sobre o seu mundo, e...",
+   "refs": [
+    "EVENT_TEXT_INFO:2052620067:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "Agora não é um bom momento...",
+   "refs": [
+    "EVENT_TEXT_INFO:2052620067:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 43,
+   "pt": "O quê, porque sua mãe morreu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073671828460:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 44,
+   "pt": "Hã...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073254163117:0/2",
+    "EVENT_TEXT_INFO:767603346:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073254163117:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 46,
+   "pt": "Você tem uma foto dela?",
+   "refs": [
+    "EVENT_TEXT_INFO:886801363:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "Anda logo! Não tenho o dia todo.",
+   "refs": [
+    "EVENT_TEXT_INFO:116253009:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "T-Tá bom.",
+   "refs": [
+    "EVENT_TEXT_INFO:536268816:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "Vamos ver...",
+   "refs": [
+    "EVENT_TEXT_INFO:1354188503:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 50,
+   "pt": "Caramba!",
+   "refs": [
+    "EVENT_TEXT_INFO:1236039574:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 51,
+   "pt": "Não pode ser!",
+   "refs": [
+    "EVENT_TEXT_INFO:1236039574:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 52,
+   "pt": "Mas então isso também não pode ser coincidência...",
+   "refs": [
+    "EVENT_TEXT_INFO:1236039574:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "O que é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1652630613:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 54,
+   "pt": "É a Grande Sábia Alicia, isso sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:2073695508:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 55,
+   "pt": "Então talvez a gente consiga salvá-la.",
+   "refs": [
+    "EVENT_TEXT_INFO:2073695508:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "A sua mãe, quero dizer.",
+   "refs": [
+    "EVENT_TEXT_INFO:2073695508:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 57,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073642576347:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 58,
+   "pt": "Do que você está falando?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073642576347:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 59,
+   "pt": "Pronto pra ouvir mais uma explicação?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073258219674:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 60,
+   "pt": "Pronto!",
+   "refs": [
+    "EVENT_TEXT_INFO:1065862382:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 61,
+   "pt": "As almas das pessoas do nosso mundo e do seu estão conectadas.",
+   "refs": [
+    "EVENT_TEXT_INFO:647820719:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 62,
+   "pt": "Ou seja, quem está aqui tem uma outra versão de si mesmo lá do outro lado, chamada alma gêmea, entende?",
+   "refs": [
+    "EVENT_TEXT_INFO:647820719:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 63,
+   "pt": "E as pessoas que têm alma gêmea podem até parecer umas com as outras.",
+   "refs": [
+    "EVENT_TEXT_INFO:647820719:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 64,
+   "pt": "Sua mãe... bem, ela compartilhava a alma com\\na Grande Sábia Alicia. Um baita talento, ela era...",
+   "refs": [
+    "EVENT_TEXT_INFO:647820719:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Hã? Então minha mãe era uma... sábia...?",
+   "refs": [
+    "EVENT_TEXT_INFO:229746284:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 66,
+   "pt": "Mas... como isso nos ajuda a salvá-la?",
+   "refs": [
+    "EVENT_TEXT_INFO:229746284:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 67,
+   "pt": "Bem, a Alicia tentou enfrentar o Djinn das Trevas.",
+   "refs": [
+    "EVENT_TEXT_INFO:346724141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 68,
+   "pt": "Mas dizem que o poder do Shadar foi demais para ela, e ele\\na prendeu numa joia sombria chamada Armadilha de Almas.",
+   "refs": [
+    "EVENT_TEXT_INFO:346724141:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Se foi isso mesmo que aconteceu,\\na ligação entre a alma dela e a da sua mãe\\ndeve ter se rompido.",
+   "refs": [
+    "EVENT_TEXT_INFO:1542128106:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 70,
+   "pt": "Mas, se você libertar a Alicia da Armadilha de Almas,\\ntalvez o vínculo se restabeleça, e quem sabe—\\nisso até traga sua mãe de volta.",
+   "refs": [
+    "EVENT_TEXT_INFO:1542128106:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Isso é mesmo verdade?",
+   "refs": [
+    "EVENT_TEXT_INFO:1123037355:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 72,
+   "pt": "Não tenho certeza,\\nmas é possível, sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:1776116584:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 73,
+   "pt": "Espera...",
+   "refs": [
+    "EVENT_TEXT_INFO:1892045353:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 74,
+   "pt": "Como você sabe tudo isso, Sr. Drippy?",
+   "refs": [
+    "EVENT_TEXT_INFO:1892045353:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 75,
+   "pt": "Você passou esse tempo todo como um boneco...",
+   "refs": [
+    "EVENT_TEXT_INFO:1892045353:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 76,
+   "pt": "Ah, agora você é esperto! Boa pergunta, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073564737254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 77,
+   "pt": "É o seguinte: existem outras fadas além de mim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073564737254:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 78,
+   "pt": "Mesmo preso aqui, meus amigos\\nme mantinham informado de tudo o que acontecia lá.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073564737254:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 79,
+   "pt": "Como? Acho que é o que vocês chamam de telepatia.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073564737254:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 80,
+   "pt": "E não é só isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073564737254:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 81,
+   "pt": "Como grande senhor, eu também mandava\\nordens pra lá.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073564737254:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 82,
+   "pt": "Mandava eles espionarem o Shadar e tal, sabe...\\nDemais, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073564737254:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 83,
+   "pt": "Hm? O que é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073412116391:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 84,
+   "pt": "Vou...",
+   "refs": [
+    "EVENT_TEXT_INFO:1044754137:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 85,
+   "pt": "Vou fazer isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:1044754137:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 86,
+   "pt": "Vou até o seu mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1044754137:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 87,
+   "pt": "Vou com você e salvar minha mãe!",
+   "refs": [
+    "EVENT_TEXT_INFO:1044754137:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 88,
+   "pt": "Ah, que maravilha!",
+   "refs": [
+    "EVENT_TEXT_INFO:660512664:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 89,
+   "pt": "Você pode até estar fazendo isso pelos motivos errados,\\nmas, se salvar o nosso mundo,\\nnão vou reclamar!",
+   "refs": [
+    "EVENT_TEXT_INFO:660512664:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 90,
+   "pt": "Beleza! Então vamos indo. Anda logo!",
+   "refs": [
+    "EVENT_TEXT_INFO:660512664:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 91,
+   "pt": "Combinado!",
+   "refs": [
+    "EVENT_TEXT_INFO:208915547:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 92,
+   "pt": "Mas... como a gente chega no seu mundo?",
+   "refs": [
+    "EVENT_TEXT_INFO:208915547:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 93,
+   "pt": "Ah, ficou curioso, foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:359202074:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 94,
+   "pt": "Tá bom, vou te contar.",
+   "refs": [
+    "EVENT_TEXT_INFO:359202074:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 95,
+   "pt": "Primeiro, precisamos de um pouquinho de magia.",
+   "refs": [
+    "EVENT_TEXT_INFO:359202074:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 96,
+   "pt": "Vai dar uma fuçada na lareira.",
+   "refs": [
+    "EVENT_TEXT_INFO:359202074:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 97,
+   "pt": "Tem algo escondido lá, longe dos olhos dos curiosos.",
+   "refs": [
+    "EVENT_TEXT_INFO:359202074:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 98,
+   "pt": "A lareira?",
+   "refs": [
+    "EVENT_TEXT_INFO:1512664029:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 99,
+   "pt": "Mas por que alguém esconderia algo ali?",
+   "refs": [
+    "EVENT_TEXT_INFO:1512664029:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 100,
+   "pt": "Isso é segredo meu; você vai ter que descobrir! Vamos, se mexe!",
+   "refs": [
+    "EVENT_TEXT_INFO:1127373468:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

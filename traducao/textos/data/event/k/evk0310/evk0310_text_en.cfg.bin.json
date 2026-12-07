@@ -1,0 +1,115 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0310/evk0310_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5461c58216ad4da6e6123dc410c34ceb20febca5a85864f92bcdda6fa5b1a40f",
+  "bytes": 1232
+ },
+ "beta": {
+  "sha256": "6cc3831e136be8640e6edbe1ce762b279f97a31df01cbd5ff683abba39acbdbb",
+  "bytes": 1248
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Você conseguiu, Ollie!\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071962861282:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Agora podemos libertar a Alicia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071962861282:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071813246883:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "E trazer sua mãe de volta!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071813246883:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Mãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072196848736:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "É agora, Oliver. O seu grande momento.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072582253857:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073500842982:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "He he!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072833596855:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "(ofega)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073350179495:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Uau!\\nHã? Aaaah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072664725860:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

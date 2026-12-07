@@ -1,0 +1,274 @@
+{
+ "spread": "LR0146",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Oitavo Conto: O Menino Pastor (início)",
+ "atlasOwn": false,
+ "skeleton": "cacaa9f6726c6a64",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    60,
+    166,
+    891,
+    274
+   ],
+   "motivo": "faixa do título e abas juntos pela caixa automática (texto em @x100, @x101, @x102, @x103)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    53,
+    376,
+    844,
+    73
+   ],
+   "motivo": "subtítulo e aba esquerda juntos (texto em @x103 e @x100)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    474,
+    840,
+    342
+   ],
+   "motivo": "corpo esquerdo superior e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    60,
+    811,
+    25,
+    12
+   ],
+   "motivo": "trecho da aba esquerda (coberto por @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    53,
+    818,
+    841,
+    272
+   ],
+   "motivo": "corpo esquerdo inferior e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    402,
+    408,
+    211,
+    43
+   ],
+   "motivo": "subtítulo \"The Lazy Son\" (texto em @x103)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    345,
+    400,
+    10,
+    12
+   ],
+   "motivo": "marca residual perto do subtítulo (sem texto)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1169,
+    712,
+    834,
+    97
+   ],
+   "motivo": "subtítulo direito, primeira linha e aba juntos (texto em @x111, @x112 e @x114)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1170,
+    810,
+    833,
+    70
+   ],
+   "motivo": "corpo direito e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1169,
+    882,
+    834,
+    445
+   ],
+   "motivo": "resto do corpo direito e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r8",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0146:b:r8"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0146:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    480
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0146:b:rx104"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    480
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0146:b:rx114"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    438,
+    186,
+    140,
+    54
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 10.5,
+   "firstBase": 206,
+   "pitch": 23,
+   "residuoOk": "borda da cartela do título (arte); sem tinta inglesa",
+   "unit": "book:LR0146:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    246,
+    246,
+    524,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 24,
+   "arco": 14,
+   "firstBase": 316,
+   "residuoOk": "voluta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0146:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    260,
+    406,
+    496,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0146:b:rx103"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    470,
+    782,
+    628
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0146:b:rx105"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1360,
+    708,
+    388,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0146:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    772,
+    782,
+    562
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0146:b:rx112"
+  }
+ ]
+}

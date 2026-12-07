@@ -1,0 +1,1237 @@
+{
+ "spread": "LR0058",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 3 — Equipamento: Escudos; Trajes e mantos",
+ "manter": [
+  {
+   "rect": [
+    1600,
+    1046,
+    315,
+    12
+   ],
+   "motivo": "fio vermelho da moldura da categoria, abaixo da descrição"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "bcc6f4893572c926",
+ "preservadas": [
+  {
+   "id": "b41",
+   "rect": [
+    1964,
+    700,
+    40,
+    312
+   ],
+   "motivo": "aba lateral (texto em @x81 e @x82; o marcador • fica o original)"
+  },
+  {
+   "id": "b46",
+   "rect": [
+    1716,
+    1050,
+    105,
+    14
+   ],
+   "motivo": "fio da moldura da categoria (sem texto)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    130,
+    292,
+    42,
+    17
+   ],
+   "motivo": "última linha da descrição do Escudo de ferro (texto em @1)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    130,
+    363,
+    62,
+    21
+   ],
+   "motivo": "origem do Escudo de ferro: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    130,
+    383,
+    203,
+    27
+   ],
+   "motivo": "origem do Escudo de ferro: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    548,
+    617,
+    80,
+    17
+   ],
+   "motivo": "última linha da descrição do Escudo sagrado (texto em @12)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    548,
+    670,
+    61,
+    17
+   ],
+   "motivo": "origem do Escudo sagrado: \"Source:\" e linhas separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    548,
+    686,
+    345,
+    49
+   ],
+   "motivo": "origem do Escudo sagrado: \"Source:\" e linhas separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b52",
+   "rect": [
+    1567,
+    1266,
+    77,
+    18
+   ],
+   "motivo": "última linha da descrição da Roupa rústica (texto em @51)"
+  },
+  {
+   "id": "b54",
+   "rect": [
+    1567,
+    1338,
+    62,
+    21
+   ],
+   "motivo": "origem da Roupa rústica: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b55",
+   "rect": [
+    1567,
+    1358,
+    365,
+    27
+   ],
+   "motivo": "origem da Roupa rústica: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    547,
+    362,
+    188,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x3 e @x4; marcadores ficam na arte)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    130,
+    687,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x5 e @x6; marcadores ficam na arte)"
+  },
+  {
+   "id": "b22",
+   "rect": [
+    130,
+    1012,
+    98,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x9 e @x10; marcadores ficam na arte)"
+  },
+  {
+   "id": "b23",
+   "rect": [
+    547,
+    1012,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x11 e @x12; marcadores ficam na arte)"
+  },
+  {
+   "id": "b27",
+   "rect": [
+    130,
+    1337,
+    308,
+    47
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x13 e @x14; marcadores ficam na arte)"
+  },
+  {
+   "id": "b28",
+   "rect": [
+    547,
+    1337,
+    122,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x15 e @x16; marcadores ficam na arte)"
+  },
+  {
+   "id": "b32",
+   "rect": [
+    1150,
+    362,
+    145,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x17 e @x18; marcadores ficam na arte)"
+  },
+  {
+   "id": "b33",
+   "rect": [
+    1567,
+    363,
+    187,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x19 e @x20; marcadores ficam na arte)"
+  },
+  {
+   "id": "b39",
+   "rect": [
+    1149,
+    687,
+    188,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x21 e @x22; marcadores ficam na arte)"
+  },
+  {
+   "id": "b40",
+   "rect": [
+    1567,
+    687,
+    98,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x23 e @x24; marcadores ficam na arte)"
+  },
+  {
+   "id": "b47",
+   "rect": [
+    1149,
+    1012,
+    188,
+    44
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x25 e @x26; marcadores ficam na arte)"
+  },
+  {
+   "id": "b53",
+   "rect": [
+    1149,
+    1337,
+    273,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x27 e @x28; marcadores ficam na arte)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1576,
+    117,
+    347,
+    297
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a41",
+   "rect": [
+    1468,
+    748,
+    40,
+    316
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a42",
+   "rect": [
+    1248,
+    760,
+    16,
+    40
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a43",
+   "rect": [
+    1312,
+    760,
+    16,
+    56
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a44",
+   "rect": [
+    1368,
+    760,
+    24,
+    48
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a45",
+   "rect": [
+    1424,
+    760,
+    16,
+    36
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a47",
+   "rect": [
+    1256,
+    840,
+    12,
+    12
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a48",
+   "rect": [
+    1221,
+    901,
+    218,
+    46
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a50",
+   "rect": [
+    1716,
+    1050,
+    105,
+    14
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a51",
+   "rect": [
+    1428,
+    1024,
+    12,
+    12
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a52",
+   "rect": [
+    1312,
+    1032,
+    16,
+    32
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a53",
+   "rect": [
+    1256,
+    1040,
+    8,
+    32
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a54",
+   "rect": [
+    1356,
+    1049,
+    32,
+    17
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a55",
+   "rect": [
+    1416,
+    1044,
+    25,
+    20
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r10",
+   "rect": [
+    40,
+    508,
+    64,
+    172
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0058:ab:r10"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    44,
+    700,
+    56,
+    110
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0058:ab:r17"
+  },
+  {
+   "id": "r38",
+   "rect": [
+    1964,
+    488,
+    56,
+    188
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0058:ab:r38"
+  },
+  {
+   "id": "rx81",
+   "rect": [
+    1964,
+    700,
+    56,
+    89
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0058:ab:rx81"
+  },
+  {
+   "id": "rx82",
+   "rect": [
+    1964,
+    812,
+    56,
+    200
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0058:ab:rx82"
+  },
+  {
+   "id": "r44",
+   "rect": [
+    1744,
+    827,
+    169,
+    99
+   ],
+   "family": "titulo",
+   "unit": "book:LR0058:ab:r44"
+  },
+  {
+   "id": "r45",
+   "rect": [
+    1600,
+    954,
+    311,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0058:ab:r45"
+  },
+  {
+   "id": "r1",
+   "rect": [
+    124,
+    126,
+    376,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r1"
+  },
+  {
+   "id": "rx91",
+   "rect": [
+    128,
+    186,
+    232,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:rx91"
+  },
+  {
+   "id": "rx1",
+   "rect": [
+    126,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx1"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    154,
+    380,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    542,
+    122,
+    418,
+    51
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    542,
+    181,
+    235,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r4"
+  },
+  {
+   "id": "rx3",
+   "rect": [
+    543,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx3"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    571,
+    380,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx4"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    124,
+    451,
+    376,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r8"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    124,
+    506,
+    236,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r11"
+  },
+  {
+   "id": "rx5",
+   "rect": [
+    126,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx5"
+  },
+  {
+   "id": "rx6",
+   "rect": [
+    154,
+    705,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx6"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    542,
+    447,
+    418,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r9"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    545,
+    508,
+    230,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r12"
+  },
+  {
+   "id": "rx7",
+   "rect": [
+    544,
+    659,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx7"
+  },
+  {
+   "id": "rx8",
+   "rect": [
+    572,
+    683,
+    388,
+    52
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx8"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    124,
+    772,
+    376,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r18"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    124,
+    831,
+    236,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r21"
+  },
+  {
+   "id": "rx9",
+   "rect": [
+    126,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx9"
+  },
+  {
+   "id": "rx10",
+   "rect": [
+    154,
+    1030,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx10"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    543,
+    776,
+    417,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r19"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    541,
+    831,
+    236,
+    119
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r20"
+  },
+  {
+   "id": "rx11",
+   "rect": [
+    543,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx11"
+  },
+  {
+   "id": "rx12",
+   "rect": [
+    571,
+    1030,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx12"
+  },
+  {
+   "id": "r24",
+   "rect": [
+    124,
+    1101,
+    376,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r24"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    128,
+    1158,
+    232,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:rx103"
+  },
+  {
+   "id": "rx13",
+   "rect": [
+    126,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx13"
+  },
+  {
+   "id": "rx14",
+   "rect": [
+    154,
+    1355,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx14"
+  },
+  {
+   "id": "r25",
+   "rect": [
+    542,
+    1097,
+    418,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r25"
+  },
+  {
+   "id": "r26",
+   "rect": [
+    542,
+    1156,
+    236,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r26"
+  },
+  {
+   "id": "rx15",
+   "rect": [
+    543,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx15"
+  },
+  {
+   "id": "rx16",
+   "rect": [
+    571,
+    1355,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx16"
+  },
+  {
+   "id": "r29",
+   "rect": [
+    1144,
+    126,
+    376,
+    51
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r29"
+  },
+  {
+   "id": "r30",
+   "rect": [
+    1144,
+    181,
+    236,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r30"
+  },
+  {
+   "id": "rx17",
+   "rect": [
+    1146,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx17"
+  },
+  {
+   "id": "rx18",
+   "rect": [
+    1174,
+    380,
+    351,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx18"
+  },
+  {
+   "id": "r31",
+   "rect": [
+    1561,
+    126,
+    389,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:b:r31"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1565,
+    186,
+    232,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:b:rx109"
+  },
+  {
+   "id": "rx19",
+   "rect": [
+    1563,
+    357,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:b:rx19"
+  },
+  {
+   "id": "rx20",
+   "rect": [
+    1591,
+    381,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:b:rx20"
+  },
+  {
+   "id": "r34",
+   "rect": [
+    1144,
+    447,
+    376,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r34"
+  },
+  {
+   "id": "r36",
+   "rect": [
+    1144,
+    506,
+    236,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r36"
+  },
+  {
+   "id": "rx21",
+   "rect": [
+    1145,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx21"
+  },
+  {
+   "id": "rx22",
+   "rect": [
+    1173,
+    705,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx22"
+  },
+  {
+   "id": "r35",
+   "rect": [
+    1562,
+    451,
+    388,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r35"
+  },
+  {
+   "id": "r37",
+   "rect": [
+    1561,
+    506,
+    236,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r37"
+  },
+  {
+   "id": "rx23",
+   "rect": [
+    1563,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx23"
+  },
+  {
+   "id": "rx24",
+   "rect": [
+    1591,
+    705,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx24"
+  },
+  {
+   "id": "r42",
+   "rect": [
+    1144,
+    776,
+    376,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:b:r42"
+  },
+  {
+   "id": "r43",
+   "rect": [
+    1144,
+    831,
+    236,
+    169
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:b:r43"
+  },
+  {
+   "id": "rx25",
+   "rect": [
+    1145,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:b:rx25"
+  },
+  {
+   "id": "rx26",
+   "rect": [
+    1173,
+    1030,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:b:rx26"
+  },
+  {
+   "id": "r48",
+   "rect": [
+    1145,
+    1097,
+    375,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r48"
+  },
+  {
+   "id": "r49",
+   "rect": [
+    1144,
+    1156,
+    236,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r49"
+  },
+  {
+   "id": "rx27",
+   "rect": [
+    1145,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx27"
+  },
+  {
+   "id": "rx28",
+   "rect": [
+    1173,
+    1355,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx28"
+  },
+  {
+   "id": "r50",
+   "rect": [
+    1562,
+    1101,
+    388,
+    44
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0058:ab:r50"
+  },
+  {
+   "id": "r51",
+   "rect": [
+    1565,
+    1158,
+    232,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0058:ab:r51"
+  },
+  {
+   "id": "rx29",
+   "rect": [
+    1563,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx29"
+  },
+  {
+   "id": "rx30",
+   "rect": [
+    1591,
+    1355,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0058:ab:rx30"
+  }
+ ]
+}

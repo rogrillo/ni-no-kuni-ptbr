@@ -1,0 +1,85 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0420/evc0420_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "802eb89572f1f5427a8cc97effcc10bdb17473d2aa886fea682ee15001c96df4",
+  "bytes": 1216
+ },
+ "beta": {
+  "sha256": "3db4de0acb67d68518200489cb0696d660913516ca21a3977c915baac3283e8a",
+  "bytes": 1232
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Certo. Hora de explicar a <color:#1>metamorfose</color>.\\nIsso é chato, então escutem com atenção.\\nNão vou repetir.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Olhando bem, dá pra ver que o seu familiar quer\\nse metamorfosear.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "E, para esse aí, vocês vão precisar... de um destes. Tomem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Isso é... algum tipo de guloseima?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Não é uma guloseima qualquer. Olha, é só experimentar, tá?\\nCansei de falar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Dê para esse <color:#1>mite</color> que vocês têm aí.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Quer dizer, dar pra ele na Jaula de Criaturas?\\nTá bom, lá vai...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz3050/evz3050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8980aab40ff7eb18369421da953186f4884c87218195ba9a5b7963c93eb70e0a",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "3e13f395fe6915710ba02f25527453adf2e6dbf5790c55f673568531319edd93",
+  "bytes": 528
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba, essa magia das trevas é poderosa demais!\\nMas as magias de luz que você tem também não são de se jogar fora.\\nDá um gostinho da Mornstar pra esse canalha, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

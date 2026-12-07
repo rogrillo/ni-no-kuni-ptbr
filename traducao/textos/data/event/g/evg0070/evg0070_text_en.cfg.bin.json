@@ -1,0 +1,355 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/g/evg0070/evg0070_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c7f199e5efaf53b0a1aafa90b32eb9bb4a828c6698bc66fab9d38fd57bf4b4c4",
+  "bytes": 5104
+ },
+ "beta": {
+  "sha256": "c620abf5fa258c3a21db6e2e69bb6f72feff8bb6167e70bd0af9ef7b39b9f341",
+  "bytes": 5184
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Pelo que me lembro, você nos disse que a poderosa Mornstar\\nnão existia mais...",
+   "refs": [
+    "EVENT_TEXT_INFO:962292339:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "E, no entanto, o garoto de algum modo conseguiu obtê-la.",
+   "refs": [
+    "EVENT_TEXT_INFO:962292339:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "As coisas não parecem estar saindo conforme o plano,\\nnão é mesmo, Shadar?",
+   "refs": [
+    "EVENT_TEXT_INFO:962292339:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "É verdade o que diz.",
+   "refs": [
+    "EVENT_TEXT_INFO:541088562:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Não medi esforços para destruir a varinha,\\npara que o garoto jamais usasse seu poder...",
+   "refs": [
+    "EVENT_TEXT_INFO:541088562:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Mas eu não poderia prever que ele\\nviajaria no tempo para obtê-la.",
+   "refs": [
+    "EVENT_TEXT_INFO:541088562:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Isso me lembra uma coisa, Lorde Gallus.",
+   "refs": [
+    "EVENT_TEXT_INFO:191695089:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "O senhor já usou aquele feitiço...",
+   "refs": [
+    "EVENT_TEXT_INFO:191695089:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Aquele que liga passado, presente e futuro.",
+   "refs": [
+    "EVENT_TEXT_INFO:191695089:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Não pode ser...",
+   "refs": [
+    "EVENT_TEXT_INFO:309737904:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Não me diga que o senhor se encontrou com esse \"salvador\" no passado?",
+   "refs": [
+    "EVENT_TEXT_INFO:309737904:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Que ideia!\\nO que eu ganharia com um encontro desses?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071929996671:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Talvez a boa senhora se esqueça de que foi Shadar o encarregado de... dar um fim ao garoto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071929996671:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Vossas Excelências, não há motivo para alarme.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071779456062:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Está tudo sob controle, eu garanto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071779456062:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Sou o Executor, encarregado\\nde trazer a destruição a este mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071779456062:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "E pretendo cumprir meu dever até o fim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071779456062:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "De qualquer forma, a varinha que ele empunha está incompleta.",
+   "refs": [
+    "EVENT_TEXT_INFO:1484306930:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Sem o poder das três pedras, a Mornstar é fraca.",
+   "refs": [
+    "EVENT_TEXT_INFO:1484306930:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Diante do poder de nossas varinhas,\\nela não passa de um brinquedo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1484306930:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Parece que você é mesmo um especialista!",
+   "refs": [
+    "EVENT_TEXT_INFO:1097042099:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Elas se perderam, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1783552880:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "As pedras das quais nasceu o poder mágico da Mornstar.",
+   "refs": [
+    "EVENT_TEXT_INFO:1783552880:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Correto. As pedras mágicas se perderam.",
+   "refs": [
+    "EVENT_TEXT_INFO:1935010353:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Mas o garoto está procurando por elas agora.\\nDisso não tenho dúvida.",
+   "refs": [
+    "EVENT_TEXT_INFO:1935010353:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "E como vamos impedi-lo de encontrá-las?",
+   "refs": [
+    "EVENT_TEXT_INFO:1007975670:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Quando o Rei Mago as escondeu, há muito tempo,\\nconfiou-as a três guardiões temíveis.",
+   "refs": [
+    "EVENT_TEXT_INFO:621759927:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Proponho despertarmos os Guardiões das Pedras\\nde seu sono.",
+   "refs": [
+    "EVENT_TEXT_INFO:621759927:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Este plano agrada a Vossa Radiância?",
+   "refs": [
+    "EVENT_TEXT_INFO:621759927:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Agrada.",
+   "refs": [
+    "EVENT_TEXT_INFO:237117044:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Ouça bem, Shadar: de agora em diante, os Guardiões das Pedras responderão a você.",
+   "refs": [
+    "EVENT_TEXT_INFO:389623605:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Sinto-me... honrado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071841068026:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Use seus novos poderes com sabedoria.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071725253307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Os servos mais fiéis do Rei Mago\\nagora estão sob seu comando...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071725253307:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

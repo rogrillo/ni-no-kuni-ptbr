@@ -1,0 +1,255 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/g/evg0170/evg0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9e4bf22f25ec190e0337bc5c2b4661d302699398876cf7993495ff427039bc92",
+  "bytes": 3584
+ },
+ "beta": {
+  "sha256": "8bf3acb65e41588c0cfb5cbb694aee61071d3d5fe34272a2d3f6460e855a3a1a",
+  "bytes": 3664
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "...Esse som!",
+   "refs": [
+    "EVENT_TEXT_INFO:617424768:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Hã? Ah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071704176780:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Olhem só! Uma visão para olhos cansados, sem dúvida!\\nEle parou de choramingar e voltou aos céus pouco depois que vocês partiram.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Foi como mágica... Espera aí: vocês, seus cães intrometidos, aprontaram alguma coisa pelas minhas costas, não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Bom, é meio difícil de explicar, mas... fomos a outro mundo, e o Oliver ajudou o Tengri de lá a melhorar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Tudo o que você precisa saber é que o Tengri voltou a voar graças à magia do Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Grahahahaharrr! Ainda dizendo bobagem, vejo!\\nMas não importa: vocês cumpriram o que prometeram.\\nNão vou questionar seus métodos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Hehe! Eu não imaginava que o verdadeiro Tengri fosse tão animado!\\nÉ assim que um dragão tem que ser!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hum. Parece que ele gostou de você.\\nE depois de todo o meu trabalho...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "...Gah, que seja! Sei reconhecer uma derrota.\\nEle é seu. Agora você é o mestre dele, rapaz.\\nVocê e ele já sabem disso.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Q— Sério? Mas...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Qual é o problema, verme?\\nNão está à sua altura?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "N-Não! Não, senhor!\\nM-Muito obrigado, Capitão Kublai, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Grahahahaharrr! Então está resolvido!\\nTengri, rapaz, diga oi para o seu novo mestre!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Hehe! Prazer em te conhecer também, Tengri!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Igualmente, tenho certeza.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Beleza!\\nVamos achar as pedras mágicas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Ruma para o sul, rapaz.\\nLogo você vai dar com a <color:#1>Ilha Solitária</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Uau! Be-e-eleza!!!",
+   "refs": [
+    "EVENT_TEXT_INFO:1066444952:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Estamos voando! Estamos voando de verdade!",
+   "refs": [
+    "EVENT_TEXT_INFO:646683097:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "É bem confortável aqui em cima!",
+   "refs": [
+    "EVENT_TEXT_INFO:229034522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Vamos, Tengri!",
+   "refs": [
+    "EVENT_TEXT_INFO:347994971:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Vamos voar!",
+   "refs": [
+    "EVENT_TEXT_INFO:347994971:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Lá vamos nós!",
+   "refs": [
+    "EVENT_TEXT_INFO:1368172879:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

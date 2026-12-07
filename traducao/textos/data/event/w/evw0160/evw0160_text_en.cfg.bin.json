@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0160/evw0160_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "029add40ba5aa04a7023bae0552cf4876222a92f1a4f4adb64266ccf70010558",
+  "bytes": 672
+ },
+ "beta": {
+  "sha256": "6d9f2d05e867b70dfd5beb668097fe3c087d3d737b19f796ec099b86f8d8a798",
+  "bytes": 688
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Agora... eu volto?\\nVolto... pra floresta?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "É a nossa vez, né? Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Somos os Três Gêmeos, mas hoje não estamos nos nossos melhores dias. De arte partida, estamos todos nós... Hmph.\\nVocê não parece muito surpreso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0191/evb0191_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "df945c6454b70bac4d225b412bf4e2e9c14a97e27bd4277b4fd00505c733fe5c",
+  "bytes": 1600
+ },
+ "beta": {
+  "sha256": "7bca51459042c51631cb449be6f9d3af80fee19db6e5f899ea2fb83562a7df8a",
+  "bytes": 1568
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Amanhã está longe demais, rapaz.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Eu queria ir ver o Rei agora mesmo, sabe, mas não dá enquanto a gente não resolver a sua roupa, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Acho que não...\\nMas o que a gente faz até amanhã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Já sei! Aquele guarda do portão falou de um cartão que a gente pega num lugar da cidade, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Soluções alguma coisa, acho que ele disse que era o nome da loja... Aquela em que a gente acabou de entrar, a Corujique, é a da coruja...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Era, hã... Soluções Andorinha?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Que esperto! É essa mesma! Eu sabia que era outro tipo de pássaro! Boa, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "As lojas daqui têm cada nome engraçado.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Você acha? O nome é só o que elas parecem, né? Enfim, vamos até a <color:#1>Soluções Andorinha</color>, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

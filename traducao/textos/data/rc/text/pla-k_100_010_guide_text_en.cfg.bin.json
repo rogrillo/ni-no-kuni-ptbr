@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_100_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9cce4a7e9858c1f39ba9b36d0053724e291d2b45e03b7f1f66eb3f7cf83c82cd",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "e29f560b0fe2e39114e212b0bbe89818d7889083b1a58f013ff1682290949176",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Viaje a Hamelin e peça ao Marcassin que termine o Clarion!",
+   "refs": [
+    "TEXT_INFO:1235437991:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

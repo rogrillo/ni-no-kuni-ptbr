@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/select_language_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e52d5bd9742af2ff12e1e134aee1b85deada2cfccc7f191436cf1d833f007bac",
+  "bytes": 864
+ },
+ "beta": {
+  "sha256": "a518ea205b721500b9d343071b274c64d0c7afbf19a3f7393127b2b62cf8e673",
+  "bytes": 864
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Salvando as configurações de idioma do texto no disco rígido...\\nNão desligue o PlayStation®3 nem saia do jogo.",
+   "refs": [
+    "TEXT_INFO:1259879972:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Ocorreu um erro ao salvar as configurações de idioma do texto.",
+   "refs": [
+    "TEXT_INFO:1008668338:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

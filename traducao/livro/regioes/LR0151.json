@@ -1,0 +1,182 @@
+{
+ "spread": "LR0151",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Décimo Conto: A Máquina Voadora (meio)",
+ "atlasOwn": false,
+ "skeleton": "3fb433e9fb7cdf7c",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    53,
+    190,
+    841,
+    524
+   ],
+   "motivo": "corpo esquerdo superior e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    44,
+    704,
+    56,
+    420
+   ],
+   "motivo": "aba inferior esquerda (texto em @x104)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    430,
+    769,
+    156,
+    20
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1169,
+    710,
+    834,
+    629
+   ],
+   "motivo": "corpo direito e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r4",
+   "rect": [
+    230,
+    846,
+    556,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0151:b:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    118,
+    912,
+    782,
+    438
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0151:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0151:b:r6"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0151:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    540
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0151:b:rx104"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    540
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0151:b:rx114"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    186,
+    782,
+    534
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0151:b:rx105"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    706,
+    782,
+    638
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0151:b:rx112"
+  }
+ ]
+}

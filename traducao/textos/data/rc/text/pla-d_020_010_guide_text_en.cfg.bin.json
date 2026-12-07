@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "67958fc228c0418be15150a74f0a136b338d667b606ab599a69ea73c174350d4",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "7616af75b1f924f32398e626805a12466820d96433ebc6dba95547b6a1cc19a7",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Encontre um navio na Enseada dos Náufragos!",
+   "refs": [
+    "TEXT_INFO:18446744073180601863:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

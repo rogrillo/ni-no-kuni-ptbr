@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0070/evw0070_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c74ed583c3613e5ce614e48279c179ae536e208724055ed60906b75fa61b3494",
+  "bytes": 432
+ },
+ "beta": {
+  "sha256": "624b0e50adcaf85d5c1771ec9c5a02f65b9cdaa9d17d0f0a6cfd6092085f63c2",
+  "bytes": 448
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "O quê!? Eu sabia que o prêmio não seria grande coisa, mas isso é ridículo! Uma completa perda de tempo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

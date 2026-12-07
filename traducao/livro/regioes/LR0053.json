@@ -1,0 +1,1103 @@
+{
+ "spread": "LR0053",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 3 — Equipamento: Armas (Lanças)",
+ "limpar": [
+  {
+   "rect": [
+    1293,
+    139,
+    10,
+    12
+   ],
+   "motivo": "pingo de tinta vermelha de uma edição doadora junto ao título da Lança do campeão"
+  }
+ ],
+ "manter": [
+  {
+   "rect": [
+    150,
+    399,
+    345,
+    10
+   ],
+   "motivo": "fio vermelho da moldura da categoria, abaixo da descrição"
+  },
+  {
+   "rect": [
+    1362,
+    262,
+    45,
+    60
+   ],
+   "motivo": "cabo da Lança do campeão dentro da caixa da descrição"
+  },
+  {
+   "rect": [
+    766,
+    1228,
+    52,
+    40
+   ],
+   "motivo": "cabo da Lança-vendaval dentro da caixa da descrição"
+  },
+  {
+   "rect": [
+    1772,
+    1008,
+    45,
+    42
+   ],
+   "motivo": "ponta inferior da Lança gloriosa dentro da caixa da origem"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "1a394bd3e5944907",
+ "preservadas": [
+  {
+   "id": "a8",
+   "rect": [
+    735,
+    485,
+    15,
+    12
+   ],
+   "motivo": "detalhe da ilustração do Arpão de geada (sem texto)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    130,
+    592,
+    75,
+    17
+   ],
+   "motivo": "última linha da descrição do Pau afiado (texto em @10)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    742,
+    1268,
+    39,
+    46
+   ],
+   "motivo": "detalhe da ilustração da Lança-vendaval (sem texto)"
+  },
+  {
+   "id": "a34",
+   "rect": [
+    1150,
+    692,
+    61,
+    17
+   ],
+   "motivo": "\"Source:\" da Lança da dríade (texto nas regiões @x do item)"
+  },
+  {
+   "id": "a36",
+   "rect": [
+    1568,
+    692,
+    61,
+    17
+   ],
+   "motivo": "origem da Lança certeira: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "a37",
+   "rect": [
+    1567,
+    708,
+    145,
+    23
+   ],
+   "motivo": "origem da Lança certeira: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "a43",
+   "rect": [
+    1567,
+    823,
+    370,
+    132
+   ],
+   "motivo": "descrição e origem da Lança gloriosa juntas com a ilustração (texto em @46 e nas regiões @x do item)"
+  },
+  {
+   "id": "a44",
+   "rect": [
+    1567,
+    988,
+    256,
+    68
+   ],
+   "motivo": "descrição e origem da Lança gloriosa juntas com a ilustração (texto em @46 e nas regiões @x do item)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    547,
+    363,
+    309,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x1 e @x2; marcadores ficam na arte)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    130,
+    687,
+    365,
+    48
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x3 e @x4; marcadores ficam na arte)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    547,
+    687,
+    297,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x5 e @x6; marcadores ficam na arte)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    130,
+    1012,
+    335,
+    47
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x7 e @x8; marcadores ficam na arte)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    547,
+    1012,
+    149,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x9 e @x10; marcadores ficam na arte)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    130,
+    1337,
+    203,
+    48
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x11 e @x12; marcadores ficam na arte)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    547,
+    1337,
+    334,
+    48
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x13 e @x14; marcadores ficam na arte)"
+  },
+  {
+   "id": "a31",
+   "rect": [
+    1150,
+    362,
+    187,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x15 e @x16; marcadores ficam na arte)"
+  },
+  {
+   "id": "a32",
+   "rect": [
+    1567,
+    362,
+    98,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x17 e @x18; marcadores ficam na arte)"
+  },
+  {
+   "id": "a39",
+   "rect": [
+    1149,
+    687,
+    150,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x19 e @x20; marcadores ficam na arte)"
+  },
+  {
+   "id": "a47",
+   "rect": [
+    1149,
+    1012,
+    188,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x23 e @x24; marcadores ficam na arte)"
+  },
+  {
+   "id": "a51",
+   "rect": [
+    1149,
+    1337,
+    150,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x27 e @x28; marcadores ficam na arte)"
+  },
+  {
+   "id": "a52",
+   "rect": [
+    1567,
+    1337,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x29 e @x30; marcadores ficam na arte)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r9",
+   "rect": [
+    40,
+    508,
+    64,
+    172
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0053:ab:r9"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    40,
+    700,
+    64,
+    108
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0053:ab:r15"
+  },
+  {
+   "id": "r38",
+   "rect": [
+    1964,
+    488,
+    56,
+    188
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0053:ab:r38"
+  },
+  {
+   "id": "r40",
+   "rect": [
+    1964,
+    700,
+    56,
+    110
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0053:ab:r40"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    307,
+    200,
+    105,
+    59
+   ],
+   "family": "titulo",
+   "unit": "book:LR0053:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    152,
+    300,
+    333,
+    108
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0053:ab:r4"
+  },
+  {
+   "id": "r1",
+   "rect": [
+    542,
+    126,
+    418,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    541,
+    181,
+    236,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "right": 775,
+   "unit": "book:LR0053:ab:r2"
+  },
+  {
+   "id": "rx1",
+   "rect": [
+    543,
+    357,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx1"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    571,
+    381,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx2"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    124,
+    451,
+    376,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r6"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    128,
+    508,
+    232,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r10"
+  },
+  {
+   "id": "rx3",
+   "rect": [
+    126,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx3"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    154,
+    705,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx4"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    542,
+    451,
+    418,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r7"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    541,
+    506,
+    237,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r12"
+  },
+  {
+   "id": "rx5",
+   "rect": [
+    543,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx5"
+  },
+  {
+   "id": "rx6",
+   "rect": [
+    571,
+    705,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx6"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    124,
+    776,
+    376,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r17"
+  },
+  {
+   "id": "rx97",
+   "rect": [
+    128,
+    833,
+    232,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:rx97"
+  },
+  {
+   "id": "rx7",
+   "rect": [
+    126,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx7"
+  },
+  {
+   "id": "rx8",
+   "rect": [
+    154,
+    1030,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx8"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    542,
+    772,
+    418,
+    51
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r16"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    541,
+    831,
+    236,
+    119
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r18"
+  },
+  {
+   "id": "rx9",
+   "rect": [
+    543,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx9"
+  },
+  {
+   "id": "rx10",
+   "rect": [
+    571,
+    1030,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx10"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    125,
+    1101,
+    375,
+    51
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    124,
+    1156,
+    236,
+    94
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r22"
+  },
+  {
+   "id": "rx11",
+   "rect": [
+    126,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx11"
+  },
+  {
+   "id": "rx12",
+   "rect": [
+    154,
+    1355,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx12"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    541,
+    1097,
+    250,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r23"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    545,
+    1158,
+    255,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "residuoOk": "lâmina e cabo da lança (arte preservada) tocam a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0053:ab:rx103"
+  },
+  {
+   "id": "rx13",
+   "rect": [
+    543,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx13"
+  },
+  {
+   "id": "rx14",
+   "rect": [
+    571,
+    1355,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx14"
+  },
+  {
+   "id": "r27",
+   "rect": [
+    1145,
+    126,
+    375,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r27"
+  },
+  {
+   "id": "r28",
+   "rect": [
+    1144,
+    181,
+    246,
+    120
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r28"
+  },
+  {
+   "id": "rx15",
+   "rect": [
+    1146,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx15"
+  },
+  {
+   "id": "rx16",
+   "rect": [
+    1174,
+    380,
+    351,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx16"
+  },
+  {
+   "id": "r29",
+   "rect": [
+    1562,
+    122,
+    388,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r29"
+  },
+  {
+   "id": "r30",
+   "rect": [
+    1561,
+    181,
+    237,
+    119
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r30"
+  },
+  {
+   "id": "rx17",
+   "rect": [
+    1563,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx17"
+  },
+  {
+   "id": "rx18",
+   "rect": [
+    1591,
+    380,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx18"
+  },
+  {
+   "id": "r33",
+   "rect": [
+    1144,
+    451,
+    220,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r33"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1148,
+    508,
+    222,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:rx109"
+  },
+  {
+   "id": "rx19",
+   "rect": [
+    1145,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx19"
+  },
+  {
+   "id": "rx20",
+   "rect": [
+    1173,
+    705,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx20"
+  },
+  {
+   "id": "r35",
+   "rect": [
+    1561,
+    451,
+    250,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r35"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1565,
+    508,
+    226,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:rx111"
+  },
+  {
+   "id": "rx21",
+   "rect": [
+    1563,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx21"
+  },
+  {
+   "id": "rx22",
+   "rect": [
+    1591,
+    705,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx22"
+  },
+  {
+   "id": "r41",
+   "rect": [
+    1144,
+    772,
+    376,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r41"
+  },
+  {
+   "id": "r45",
+   "rect": [
+    1144,
+    831,
+    236,
+    118
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r45"
+  },
+  {
+   "id": "rx23",
+   "rect": [
+    1145,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx23"
+  },
+  {
+   "id": "rx24",
+   "rect": [
+    1173,
+    1030,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx24"
+  },
+  {
+   "id": "r42",
+   "rect": [
+    1562,
+    772,
+    388,
+    44
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r42"
+  },
+  {
+   "id": "r46",
+   "rect": [
+    1565,
+    833,
+    228,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r46"
+  },
+  {
+   "id": "rx25",
+   "rect": [
+    1563,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx25"
+  },
+  {
+   "id": "rx26",
+   "rect": [
+    1591,
+    1030,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "residuoOk": "ponta inferior da lança (arte preservada) toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0053:ab:rx26"
+  },
+  {
+   "id": "r48",
+   "rect": [
+    1144,
+    1097,
+    376,
+    51
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r48"
+  },
+  {
+   "id": "r49",
+   "rect": [
+    1144,
+    1156,
+    236,
+    118
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:r49"
+  },
+  {
+   "id": "rx27",
+   "rect": [
+    1145,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx27"
+  },
+  {
+   "id": "rx28",
+   "rect": [
+    1173,
+    1355,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx28"
+  },
+  {
+   "id": "r50",
+   "rect": [
+    1561,
+    1097,
+    300,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0053:ab:r50"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1565,
+    1158,
+    228,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0053:ab:rx119"
+  },
+  {
+   "id": "rx29",
+   "rect": [
+    1563,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx29"
+  },
+  {
+   "id": "rx30",
+   "rect": [
+    1591,
+    1355,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0053:ab:rx30"
+  }
+ ]
+}

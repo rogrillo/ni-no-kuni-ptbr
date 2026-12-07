@@ -1,0 +1,235 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0070/evd0070_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "16995048ef9a3f1693306ed59fc6ce0e7365ec6adaa70bf549c725a2e4c179c5",
+  "bytes": 3008
+ },
+ "beta": {
+  "sha256": "c946949800051cdf56e7d0f07c2ce5ca50e728724d78082b95456047292444e2",
+  "bytes": 3040
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Delicioso queijinho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072101030775:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Têm mais para nós?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071749941428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Mais?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071866780149:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Muuuais!\\nTragam-nos muuuais!",
+   "refs": [
+    "EVENT_TEXT_INFO:363959610:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Magnânima Cowlipha, se continuar comendo tão prodigiosamente, receio que possa explodir.",
+   "refs": [
+    "EVENT_TEXT_INFO:212509819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Abull!\\nEstamos com fomeee!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073116742917:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Seu pedido não passa despercebido, Mugestade,\\nmas temo pelo bem-estar de Vossa Bovinidade...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072731313220:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Esse coração está partido de cabo a ubre!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073417791367:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "O quê?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073567413958:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Mas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072514613249:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Ela pode não parecer de coração partido...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072130232640:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "...mas, dependendo do pedaço de coração que falta,\\npode acontecer todo tipo de coisa esquisita, viu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072130232640:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "O que falta a Sua Mugestade agora\\né uma gota de moderação.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072130232640:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Moderação?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071745622659:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Isso mesmo. E sem ela, não consegue controlar a vontade de se empanturrar, toda majestosa.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071896294338:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Não vamos conseguir nenhum favor dela até\\nresolver isso, escreva o que eu digo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071896294338:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Certo.",
+   "refs": [
+    "EVENT_TEXT_INFO:343146253:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Então precisamos achar moderação em algum lugar, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:343146253:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Que rapidez, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:224972364:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Afinal, você estava prestando atenção!",
+   "refs": [
+    "EVENT_TEXT_INFO:224972364:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Vamos lá, então?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073037820472:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Por favor, façam tudo o que puderem para ajudar Sua Mugestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072886223737:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

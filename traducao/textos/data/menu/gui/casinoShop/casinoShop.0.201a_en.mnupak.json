@@ -1,0 +1,373 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/casinoShop/casinoShop.0.201a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/casinoShop/text/bin/cxs01_en.cfg.bin",
+ "original": {
+  "sha256": "89ffea282dbb5f623dd9feebded14d3f52f4fb0588f98b3c6cacd358a812cb91",
+  "bytes": 2957760,
+  "membroSha256": "6ec88f2439408dbfc78375c63d54016a4d31f4650ae4bb14ff6c94c2edc55d2c"
+ },
+ "beta": {
+  "sha256": "2d22604e63723fcdb6460f37c4762fd7649278dd41bfb991f7ed345507969e8c",
+  "bytes": 2957760
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Caixa",
+   "refs": [
+    "TEXT_INFO:18446744073211415085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Resgatar prêmios",
+   "refs": [
+    "TEXT_INFO:18446744071919123131:0/2",
+    "TEXT_INFO:730361238:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Troque dinheiro por fichas.",
+   "refs": [
+    "TEXT_INFO:18446744072728247536:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Troque fichas por prêmios.",
+   "refs": [
+    "TEXT_INFO:18446744072409664614:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Defina quantas fichas quer comprar.",
+   "refs": [
+    "TEXT_INFO:730602972:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Escolha seu prêmio.",
+   "refs": [
+    "TEXT_INFO:1552624970:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Confirmar",
+   "refs": [
+    "TEXT_INFO:2131890805:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Trocar",
+   "refs": [
+    "TEXT_INFO:135602915:0/2",
+    "TEXT_INFO:18446744073475942702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Alternar",
+   "refs": [
+    "TEXT_INFO:18446744071849145177:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Fichas",
+   "refs": [
+    "TEXT_INFO:18446744071933552633:0/2",
+    "TEXT_INFO:18446744072511300016:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Comprar fichas",
+   "refs": [
+    "TEXT_INFO:18446744072409398316:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Preço",
+   "refs": [
+    "TEXT_INFO:18446744072897106214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Comprar",
+   "refs": [
+    "TEXT_INFO:1452949660:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Sair",
+   "refs": [
+    "TEXT_INFO:18446744072786728255:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "<NUM_CHIPS> fichas vão custar <CHIPS_PRICE> guilders. Tudo bem?",
+   "refs": [
+    "TEXT_INFO:18446744072635409833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "1 ficha vai custar <CHIPS_PRICE> guilders. Tudo bem?",
+   "refs": [
+    "TEXT_INFO:1535823795:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "<NUM_CHIPS> fichas compradas por <CHIPS_PRICE> guilders.",
+   "refs": [
+    "TEXT_INFO:653308947:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "1 ficha comprada por <CHIPS_PRICE> guilders.",
+   "refs": [
+    "TEXT_INFO:1506570730:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Dinheiro insuficiente.",
+   "refs": [
+    "TEXT_INFO:1375175813:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Você não pode comprar mais fichas.",
+   "refs": [
+    "TEXT_INFO:18446744072473258370:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Prêmios",
+   "refs": [
+    "TEXT_INFO:1375038738:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Trocar <NUM_CHIPS> fichas por:\\n<ITEM_ICON> <I_NAME>?",
+   "refs": [
+    "TEXT_INFO:653417860:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "<NUM_CHIPS> fichas trocadas por:\\n<ITEM_ICON> <I_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744072635485246:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Fichas insuficientes.",
+   "refs": [
+    "TEXT_INFO:18446744072786558120:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Você não pode carregar mais <PLR_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:1452845323:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Não Equipável",
+   "refs": [
+    "TEXT_INFO:834381542:0/2",
+    "TEXT_INFO:1186764400:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Formação",
+   "refs": [
+    "TEXT_INFO:18446744073167816650:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Reservas",
+   "refs": [
+    "TEXT_INFO:18446744072244885340:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Cenas D-Lux",
+   "refs": [
+    "TEXT_INFO:1748869173:0/2",
+    "TEXT_INFO:876287113:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Cenas da História",
+   "refs": [
+    "TEXT_INFO:523931811:0/2",
+    "TEXT_INFO:1128014879:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Música",
+   "refs": [
+    "TEXT_INFO:18446744071666123033:0/2",
+    "TEXT_INFO:18446744073075520933:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Assista às cenas animadas do jogo!",
+   "refs": [
+    "TEXT_INFO:18446744072077788794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Assista às cenas de eventos do jogo!",
+   "refs": [
+    "TEXT_INFO:18446744073335895788:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Ouça as músicas do jogo!",
+   "refs": [
+    "TEXT_INFO:1890789206:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Iniciar",
+   "refs": [
+    "TEXT_INFO:1787653841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

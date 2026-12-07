@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0230/evf0230_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3f2e94565da3dce6dda4dcd1abdfd3a198fb75ea395b55d54605ff2becc5cafc",
+  "bytes": 1312
+ },
+ "beta": {
+  "sha256": "aa694a51d551c71f84430224a4408aba736863dc225bd9621a6657684ec8d31a",
+  "bytes": 1312
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha! Ali! São eles!",
+   "refs": [
+    "EVENT_TEXT_INFO:1374048683:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Vamos! Agora!",
+   "refs": [
+    "EVENT_TEXT_INFO:2060124776:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Lá vai... Aaargh!",
+   "refs": [
+    "EVENT_TEXT_INFO:1674588969:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Eu não consigo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073244520422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Para de choramingar! Tenta de novo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073664667303:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Cuidado, Gascon!",
+   "refs": [
+    "EVENT_TEXT_INFO:760467417:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Hã!?\\nAaaaaargh!",
+   "refs": [
+    "EVENT_TEXT_INFO:877199000:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Temos que ajudar!",
+   "refs": [
+    "EVENT_TEXT_INFO:2064214111:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:562865444:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

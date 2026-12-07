@@ -1,0 +1,655 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0090/evd0090_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "aa75a69305858b495ac61998f4d94f25534a0ff6ea4bc3e21bfbad2c28987944",
+  "bytes": 7776
+ },
+ "beta": {
+  "sha256": "4e6c87708b795fba4c483934459df4632e0556ee3c2e32c2f5290a421225bccf",
+  "bytes": 7840
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Upa, lá vai!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073269170362:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O q— Ah, nós— Aah! Por— Minha nossa! Ohhh!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073656820219:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Aaaah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072427861820:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Caramba!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072275215997:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Muuuhhhh!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071590155710:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Minha nossa! Sentimo-nos... maravilhosamente bem!\\nO que pode ter acontecido conosco?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071976756479:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Estes humildes servos restauraram o coração enfermo de Vossa Mugestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:523221040:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Espero que o generosíssimo apetite de nossa amada\\nCowlipha tenha enfim diminuído?",
+   "refs": [
+    "EVENT_TEXT_INFO:104106353:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Ora, ainda desejamos desfrutar das...\\ncoisas boas da vida, é claro...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008338959:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "...mas chegamos à conclusão de que certa moderação gastronômica pode servir de bom exemplo aos nossos\\nqueridos súditos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890575182:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Suas palavras são música para os ouvidos do seu povo.\\nAl Mamoon poderá voltar à antiga magnificência.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073239935629:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Decerto que sim.\\nE estamos ansiosas para voltar aos nossos afazeres!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660861388:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Munificente Cowlipha... Estes humildes servos não deveriam ser recompensados por seus serviços a Al Mamoon?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072406736139:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Decerto que sim.\\nMenino, há algo que deseje?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072287923274:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Sim, Vossa Mugestade. Se não for muito incômodo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071569342345:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "E então? O que é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071989219016:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Gostaríamos de pegar o seu navio emprestado.",
+   "refs": [
+    "EVENT_TEXT_INFO:518902279:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "...\"Navio\"?",
+   "refs": [
+    "EVENT_TEXT_INFO:133620550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Ah, o nosso barquinho-quinho?\\nSim, claro.",
+   "refs": [
+    "EVENT_TEXT_INFO:1633223909:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Claro que podem pegá-lo emprestado.\\nDe pouco nos serve.",
+   "refs": [
+    "EVENT_TEXT_INFO:2017605028:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Escreveremos uma carta ao capitão ordenando que\\najude vocês no que puder.",
+   "refs": [
+    "EVENT_TEXT_INFO:1399809639:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Sério? Puxa!",
+   "refs": [
+    "EVENT_TEXT_INFO:1249138470:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Obrigado, Vossa Mugestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:87409121:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Beleza! O barco está no papo!",
+   "refs": [
+    "EVENT_TEXT_INFO:472838304:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Mas por que uma coisinha tão querida como você precisaria do nosso barquinho-quinho? Tome...",
+   "refs": [
+    "EVENT_TEXT_INFO:922985315:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Obrigado, Vossa Mugestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:773362210:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "E então? Fizemos uma pergunta, não fizemos?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072258359021:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Bem, hã...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072377581484:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Vai, rapaz.",
+   "refs": [
+    "EVENT_TEXT_INFO:1620799186:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "...Tá bom.",
+   "refs": [
+    "EVENT_TEXT_INFO:2038456211:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Precisamos encontrar um dos Grandes Sábios.",
+   "refs": [
+    "EVENT_TEXT_INFO:1387072592:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Os Grandes Sábios? Mmm... Sim, sabemos quem são. Abull, nós os conhecemos, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1270234385:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "De fato, eruditíssima Cowlipha. Mas pouco se ouviu falar deles desde que as artes mágicas caíram em desgraça.",
+   "refs": [
+    "EVENT_TEXT_INFO:83340246:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Por que procuram os Grandes Sábios, viajantes?",
+   "refs": [
+    "EVENT_TEXT_INFO:502045335:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "Precisamos da ajuda deles.\\nPrecisamos do poder deles para derrotar... Shadar.",
+   "refs": [
+    "EVENT_TEXT_INFO:918669652:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "Hã! O quê!?",
+   "refs": [
+    "EVENT_TEXT_INFO:802879509:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "Ah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072237540570:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Tem... Tem algo errado?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072390038939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Não deixamos de achar graça!",
+   "refs": [
+    "EVENT_TEXT_INFO:1658704011:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Mas vemos que falam a sério.\\nMuito bem... contaremos o que sabemos.",
+   "refs": [
+    "EVENT_TEXT_INFO:2076631498:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Sério? Mal posso esperar para ouvir!",
+   "refs": [
+    "EVENT_TEXT_INFO:1357623817:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Houve um dia quatro Grandes Sábios.\\nSabemos que um deles foi derrotado por Shadar.",
+   "refs": [
+    "EVENT_TEXT_INFO:1240499016:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Mãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:112268687:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "Ahhh...",
+   "refs": [
+    "EVENT_TEXT_INFO:531244238:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Mas sabemos de um que não pereceu.",
+   "refs": [
+    "EVENT_TEXT_INFO:881293069:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "Vocês sabem?",
+   "refs": [
+    "EVENT_TEXT_INFO:765216332:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 50,
+   "pt": "Ora!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072266996355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Ele vive na terra de <color:#1>Hamelin</color>,\\num reino detestável e belicoso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072419765186:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Ah, mas é um rapazinho tão bonito!\\nAté guardamos um retrato dele!",
+   "refs": [
+    "EVENT_TEXT_INFO:1663023804:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Caramba, parece que ela tem\\numa quedinha pelo coitado!",
+   "refs": [
+    "EVENT_TEXT_INFO:1361696830:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Então este é um dos Grandes Sábios, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:1211296127:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "Essa é uma pista e tanto, Ollie!\\nQue sorte!",
+   "refs": [
+    "EVENT_TEXT_INFO:125009848:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Hm hm hm!\\nAgora, antes de partirem, vamos ensinar\\numa magia para ajudar na sua jornada.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Sério?\\nA senhora também é maga, Vossa Mugestade?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Hm hm hm!\\nBem, talvez não uma maga completa, mas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Nós, da realeza, conhecemos alguns feitiços seletos. O Rei Tom sem dúvida tem um ou dois truques em suas majestosas mangas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Tem mesmo!\\nEle me ensinou umas magias bem legais!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Hm hm. Que graça. Esperamos que as nossas lhe pareçam ainda \"mais legais\". Tome.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Ah, é isso aí, rapaz...\\nEssa é das boas... Um clássico de verdade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "É o seu dia da sorte, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 65,
+   "pt": "É!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 66,
+   "pt": "Que lhe seja útil.",
+   "refs": [
+    "EVENT_TEXT_INFO:510152441:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Tomem cuidado lá fora, sim?",
+   "refs": [
+    "EVENT_TEXT_INFO:893721914:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Sim, Vossa Mugestade!\\nObrigado, Vossa Mugestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:744369275:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

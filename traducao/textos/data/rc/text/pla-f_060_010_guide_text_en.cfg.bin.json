@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-f_060_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "bd0f62f2f028795c627289b92533e691bd52d7dcbd2691bdb8ecf20be3993daf",
+  "bytes": 752
+ },
+ "beta": {
+  "sha256": "4dfbc60c74a691b8b8fb68367c28a27fa4ac9a81182b6942e0e20eec026fe086",
+  "bytes": 768
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Devolva ao Príncipe Marcassin a fé perdida!",
+   "refs": [
+    "TEXT_INFO:18446744071700940032:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Procure o esconderijo de Kublai, o Rei dos Piratas do Céu!",
+   "refs": [
+    "TEXT_INFO:290346170:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

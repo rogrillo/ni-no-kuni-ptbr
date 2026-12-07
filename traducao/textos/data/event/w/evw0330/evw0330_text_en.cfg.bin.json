@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0330/evw0330_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "591fa612134d7133569e7648c896431722000f9e4cae0a24d097a94de5def613",
+  "bytes": 464
+ },
+ "beta": {
+  "sha256": "cd31966715964d70ca43e6caadee399feeb3df96f415d68c56241eae87a82c50",
+  "bytes": 464
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Parece que temos certo talento para a batalha. Talvez devêssemos fazer uma armadura que combine com estas asas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

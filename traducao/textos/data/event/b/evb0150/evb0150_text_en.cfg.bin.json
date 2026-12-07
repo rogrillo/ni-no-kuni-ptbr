@@ -1,0 +1,225 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0150/evb0150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a04a28adbaa795980023fd937b36ae50e3e88c6bfb006d13ab49d543f859bf51",
+  "bytes": 2704
+ },
+ "beta": {
+  "sha256": "c610ef7840f29597520f00c863729fa44d631b5c4ce536635e6fd960b35a267f",
+  "bytes": 2720
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Parece que ele ainda não está nada bem, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071897386932:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Sr. Drippy...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073117964659:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Temos que ajudar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073117964659:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Certo, Ollie.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072730585138:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "É melhor eu explicar como se faz, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072730585138:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "A primeira coisa é pegar o Medalhão\\nque o Cara de Tronco te deu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073416702961:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "...e enchê-lo com o pedaço de coração que falta no nosso amigo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073416702961:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hã... O pedaço de coração?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073568012976:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Isso mesmo—um dos pedacinhos de que todos nós somos feitos, lá no fundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1879594623:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Os pedacinhos de que somos feitos?",
+   "refs": [
+    "EVENT_TEXT_INFO:1762879294:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "E-Eu não entendo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1762879294:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hmm, como posso explicar...?\\nAh, tenta aí, logo você pega o jeito, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072194705430:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Primeiro, o que falta naquele guarda é\\numa gota do bom e velho entusiasmo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072194705430:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Encontre um pouco, entregue a ele, e ele vai ficar novinho em folha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072194705430:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Tá bom...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072580135255:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Mas... onde eu encontro entusiasmo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072580135255:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Bom, dá uma olhada naquele outro guarda ali.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071956540052:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ele tem mais energia que um saco de esquilos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071806917589:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Se ele não tiver entusiasmo sobrando,\\neu não me chamo Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071806917589:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Peça com educação, que com certeza ele te empresta um pouco.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071806917589:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Tá bom, vou fazer o possível.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072666844434:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

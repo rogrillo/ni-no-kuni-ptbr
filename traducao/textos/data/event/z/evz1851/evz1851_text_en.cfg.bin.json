@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1851/evz1851_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "786ef1f1ae86c6cbdae5f1d11b802f648dcf21754d2dc705e657cc4aeee1746f",
+  "bytes": 1040
+ },
+ "beta": {
+  "sha256": "d671810cb8da36d178a9234501340c7dc35ec748a488f363b2f878a366ac628c",
+  "bytes": 1024
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Vamos lá, rapaz, se controla!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072841661067:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Cuidado com aquele ataque Tailspin, Ollie! Ele deixa seus familiares todos atrapalhados, viu.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072556263965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas aquele seu thumbelemur não é do tipo que fica <color:#1>confuso</color>. Acho que esta é a hora de ele brilhar!",
+   "refs": [
+    "EVENT_TEXT_INFO:575368103:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Pressione [combat][btn_l1] para trocar de familiar!",
+   "refs": [
+    "EVENT_TEXT_INFO:1431067441:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

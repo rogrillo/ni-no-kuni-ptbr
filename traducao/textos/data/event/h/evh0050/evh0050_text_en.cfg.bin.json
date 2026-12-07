@@ -1,0 +1,115 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/h/evh0050/evh0050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "bde2e250df05341bd89cc2c0b5b38a11feac8afe7b632119d9ef2b3b5f8c6d54",
+  "bytes": 1648
+ },
+ "beta": {
+  "sha256": "e9a93fbd0c7520a6e87481e3928fcd9ab5459dac99a56487fd57eb3aba0eff5e",
+  "bytes": 1616
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "...Oba! Voltamos ao normal!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Ufa... A graça de ser sapo acaba bem rápido, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Nem me fale! E ter que falar aquela língua horrível de sapo era tão cansativo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Tá certíssapo, garoto! Quer dizer, certíssimo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Heh. Parece que o Drippy está com saudade da forma de sapo... Enfim, vamos voltar a procurar aquela pedra.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Espera! E se...? Acho que aquele sapo arco-íris estava tentando nos trazer até aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Então por que ele não voltou a ser humano como a gente? Vai ver sempre foi só um sapo normal.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hmm. Não sei. Mas é curioso...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Bom, com certeza a gente esbarra nele de novo logo, né? Agora, vamos procurar aquela <color:#1>pedra</color>, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Claro! Vamos dar uma olhada nessas ruínas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

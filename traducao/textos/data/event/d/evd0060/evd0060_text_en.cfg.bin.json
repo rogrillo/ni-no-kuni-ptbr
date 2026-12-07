@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0060/evd0060_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5d1eada41f634db84ef09f716915a2f8ba2c43464a76f0f690e2c9576f6d12a9",
+  "bytes": 2016
+ },
+ "beta": {
+  "sha256": "124260ac722fdbf42c4ac07452a91fa50b7810363ba0f5e9f87d968c21d01d4a",
+  "bytes": 2032
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "(ronca)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073392407529:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Minha nossa!\\nEssa é a Cowlipha!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073508483752:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ela provavelmente acabou assim por causa de—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072556274799:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "O Shadar, aquele verme fedorento!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072138347822:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Que aroma divino é esse?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071720666861:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Aqui, Vossa Mugestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071837792172:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Generosa Cowlipha, estes humildes servos trazem um tributo deliciosíssimo.",
+   "refs": [
+    "EVENT_TEXT_INFO:402074467:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Céus! Que criança mais doce e querida.",
+   "refs": [
+    "EVENT_TEXT_INFO:250354210:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Traga-o até nós, vamos, bom menino!",
+   "refs": [
+    "EVENT_TEXT_INFO:250354210:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Por favor.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073129172786:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Hã? Você quer que eu leve pra ela?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072710467187:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Depressa, rapazinho, traga-o até nós!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072085604671:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Anda!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072085604671:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

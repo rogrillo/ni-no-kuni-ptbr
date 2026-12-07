@@ -1,0 +1,677 @@
+{
+ "spread": "LR0007",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 1 — Magia: O que é um mago? / As ferramentas do mago",
+ "limpar": [
+  {
+   "rect": [
+    136,
+    68,
+    68,
+    29
+   ],
+   "motivo": "\"Mag\" do cabeçalho é igual nas edições europeias (Magia/Magie) e ficava no papel como arte comum"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "e565437f070ee647",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    168,
+    72,
+    34,
+    30
+   ],
+   "motivo": "parte do cabeçalho \"Magic\" (texto em @x1)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    44,
+    700,
+    56,
+    648
+   ],
+   "motivo": "aba lateral (texto em @x2 e @x3; o marcador • fica o original)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    266,
+    845,
+    533,
+    35
+   ],
+   "motivo": "fecho ornamental do título (texto em @x4)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    346,
+    900,
+    362,
+    33
+   ],
+   "motivo": "marcadores em espiral (as palavras estão em @x5, @x6 e @x7)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    225,
+    1087,
+    603,
+    165
+   ],
+   "motivo": "caixa automática com título e texto juntos (em @x8 e @x9)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    1427,
+    372,
+    501,
+    126
+   ],
+   "motivo": "escrita fictícia junto à cabeça do mago e caixa automática do diário (texto em @x12 e @x13)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1205,
+    303,
+    146,
+    27
+   ],
+   "motivo": "caixas automáticas do Compêndio (texto em @x10 e @x11)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1160,
+    328,
+    224,
+    84
+   ],
+   "motivo": "caixas automáticas do Compêndio (texto em @x10 e @x11)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1160,
+    409,
+    21,
+    21
+   ],
+   "motivo": "caixas automáticas do Compêndio (texto em @x10 e @x11)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1164,
+    426,
+    192,
+    14
+   ],
+   "motivo": "caixas automáticas do Compêndio (texto em @x10 e @x11)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1704,
+    376,
+    195,
+    27
+   ],
+   "motivo": "caixas automáticas do diário (texto em @x12 e @x13)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1704,
+    408,
+    224,
+    90
+   ],
+   "motivo": "caixas automáticas do diário (texto em @x12 e @x13)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1704,
+    493,
+    204,
+    21
+   ],
+   "motivo": "caixas automáticas do diário (texto em @x12 e @x13)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1704,
+    526,
+    22,
+    21
+   ],
+   "motivo": "caixas automáticas do diário (texto em @x12 e @x13)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1160,
+    678,
+    202,
+    123
+   ],
+   "motivo": "caixas automáticas da bolsa (texto em @x14 e @x15)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1160,
+    797,
+    208,
+    26
+   ],
+   "motivo": "caixas automáticas da bolsa (texto em @x14 e @x15)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1160,
+    822,
+    13,
+    12
+   ],
+   "motivo": "caixas automáticas da bolsa (texto em @x14 e @x15)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1160,
+    830,
+    13,
+    17
+   ],
+   "motivo": "caixas automáticas da bolsa (texto em @x14 e @x15)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1785,
+    732,
+    73,
+    27
+   ],
+   "motivo": "caixas automáticas do medalhão (texto em @x16 e @x17)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1725,
+    764,
+    180,
+    65
+   ],
+   "motivo": "caixas automáticas do medalhão (texto em @x16 e @x17)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1548,
+    892,
+    88,
+    388
+   ],
+   "motivo": "escrita fictícia na faixa da túnica"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1160,
+    1037,
+    224,
+    102
+   ],
+   "motivo": "caixas automáticas da varinha (texto em @x18 e @x19)"
+  },
+  {
+   "id": "a31",
+   "rect": [
+    1160,
+    1134,
+    224,
+    49
+   ],
+   "motivo": "caixas automáticas da varinha (texto em @x18 e @x19)"
+  },
+  {
+   "id": "a32",
+   "rect": [
+    1738,
+    1082,
+    152,
+    31
+   ],
+   "motivo": "caixas automáticas da jaula (texto em @x20 e @x21)"
+  },
+  {
+   "id": "a33",
+   "rect": [
+    1704,
+    1109,
+    224,
+    69
+   ],
+   "motivo": "caixas automáticas da jaula (texto em @x20 e @x21)"
+  },
+  {
+   "id": "a34",
+   "rect": [
+    1706,
+    1173,
+    10,
+    12
+   ],
+   "motivo": "caixas automáticas da jaula (texto em @x20 e @x21)"
+  },
+  {
+   "id": "a35",
+   "rect": [
+    1704,
+    1197,
+    204,
+    16
+   ],
+   "motivo": "caixas automáticas da jaula (texto em @x20 e @x21)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx1",
+   "rect": [
+    136,
+    68,
+    68,
+    29
+   ],
+   "family": "titulo",
+   "xh": 10,
+   "left": 141,
+   "residuoOk": "fio do cabeçalho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0007:ab:rx1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    393,
+    156,
+    287,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0007:ab:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    155,
+    266,
+    745,
+    569
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0007:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    47,
+    598,
+    44,
+    88
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0007:ab:r4"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    44,
+    1080,
+    48,
+    205
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0007:ab:rx2"
+  },
+  {
+   "id": "rx3",
+   "rect": [
+    44,
+    712,
+    48,
+    350
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0007:ab:rx3"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    366,
+    849,
+    330,
+    35
+   ],
+   "family": "titulo",
+   "align": "center",
+   "residuoOk": "fechos ornamentais (preservados) tocam a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0007:ab:rx4"
+  },
+  {
+   "id": "rx5",
+   "rect": [
+    366,
+    898,
+    82,
+    34
+   ],
+   "family": "titulo",
+   "unit": "book:LR0007:ab:rx5"
+  },
+  {
+   "id": "rx6",
+   "rect": [
+    471,
+    898,
+    100,
+    34
+   ],
+   "family": "titulo",
+   "unit": "book:LR0007:ab:rx6"
+  },
+  {
+   "id": "rx7",
+   "rect": [
+    606,
+    898,
+    106,
+    34
+   ],
+   "family": "titulo",
+   "unit": "book:LR0007:ab:rx7"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    332,
+    1000,
+    391,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0007:ab:r8"
+  },
+  {
+   "id": "rx8",
+   "rect": [
+    398,
+    1082,
+    230,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0007:ab:rx8"
+  },
+  {
+   "id": "rx9",
+   "rect": [
+    222,
+    1120,
+    608,
+    136
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0007:ab:rx9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1361,
+    155,
+    355,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0007:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1425,
+    266,
+    444,
+    43
+   ],
+   "family": "texto",
+   "align": "center",
+   "unit": "book:LR0007:ab:r11"
+  },
+  {
+   "id": "rx10",
+   "rect": [
+    1200,
+    302,
+    156,
+    62
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "unit": "book:LR0007:ab:rx10"
+  },
+  {
+   "id": "rx11",
+   "rect": [
+    1180,
+    364,
+    192,
+    50
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1184,
+   "right": 1366,
+   "unit": "book:LR0007:ab:rx11"
+  },
+  {
+   "id": "rx12",
+   "rect": [
+    1722,
+    374,
+    182,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "residuoOk": "arte do pergaminho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0007:ab:rx12"
+  },
+  {
+   "id": "rx13",
+   "rect": [
+    1722,
+    409,
+    194,
+    92
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1728,
+   "right": 1910,
+   "residuoOk": "arte do pergaminho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0007:ab:rx13"
+  },
+  {
+   "id": "rx14",
+   "rect": [
+    1189,
+    677,
+    165,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "unit": "book:LR0007:ab:rx14"
+  },
+  {
+   "id": "rx15",
+   "rect": [
+    1178,
+    709,
+    186,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1184,
+   "right": 1358,
+   "residuoOk": "arte do pergaminho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0007:ab:rx15"
+  },
+  {
+   "id": "rx16",
+   "rect": [
+    1772,
+    731,
+    100,
+    35
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "unit": "book:LR0007:ab:rx16"
+  },
+  {
+   "id": "rx17",
+   "rect": [
+    1722,
+    761,
+    186,
+    68
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1728,
+   "right": 1902,
+   "unit": "book:LR0007:ab:rx17"
+  },
+  {
+   "id": "rx18",
+   "rect": [
+    1190,
+    1034,
+    188,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "center": 1284,
+   "residuoOk": "arte do pergaminho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0007:ab:rx18"
+  },
+  {
+   "id": "rx19",
+   "rect": [
+    1178,
+    1069,
+    196,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1184,
+   "right": 1368,
+   "residuoOk": "arte do pergaminho e cajado tocam a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0007:ab:rx19"
+  },
+  {
+   "id": "rx20",
+   "rect": [
+    1724,
+    1079,
+    180,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "unit": "book:LR0007:ab:rx20"
+  },
+  {
+   "id": "rx21",
+   "rect": [
+    1720,
+    1114,
+    196,
+    68
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1726,
+   "right": 1910,
+   "residuoOk": "arte do pergaminho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0007:ab:rx21"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1960,
+    596,
+    48,
+    84
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0007:ab:r21"
+  },
+  {
+   "id": "r26",
+   "rect": [
+    1960,
+    696,
+    48,
+    368
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0007:ab:r26"
+  }
+ ]
+}

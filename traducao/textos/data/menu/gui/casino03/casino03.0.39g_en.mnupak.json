@@ -1,0 +1,778 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/casino03/casino03.0.39g_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/casino03/text/bin/cx03_en.cfg.bin",
+ "original": {
+  "sha256": "1eeba204d8b60c2bf22e4a68ed16c218cd1f27a4360e67fb82bbf620acd7f188",
+  "bytes": 9263840,
+  "membroSha256": "7711852c282a2382c6a07336f4ab775a0ded3d3294b8ff60f791ea2a10702372"
+ },
+ "beta": {
+  "sha256": "76a250073a31c6d13d820923c56722b141dacfafd4f36a6472caafdf2e3b85ff",
+  "bytes": 9263760
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Fichas",
+   "refs": [
+    "TEXT_INFO:18446744071933705987:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Você não tem fichas suficientes, bobinho!",
+   "refs": [
+    "TEXT_INFO:18446744071601558916:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Iniciar",
+   "refs": [
+    "TEXT_INFO:979372146:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Regras",
+   "refs": [
+    "TEXT_INFO:1298610404:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Sair",
+   "refs": [
+    "TEXT_INFO:18446744072978590046:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Jogar Platoon.",
+   "refs": [
+    "TEXT_INFO:1143161887:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Aprender as regras do Platoon.",
+   "refs": [
+    "TEXT_INFO:1143161887:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Parar de jogar Platoon e voltar à aventura.",
+   "refs": [
+    "TEXT_INFO:1143161887:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Vamos jogar?",
+   "refs": [
+    "TEXT_INFO:1227583730:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Não vou facilitar pra você!",
+   "refs": [
+    "TEXT_INFO:1227583730:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Você nunca vai me vencer!",
+   "refs": [
+    "TEXT_INFO:1227583730:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Pronto para começar?",
+   "refs": [
+    "TEXT_INFO:547993592:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Será que você joga bem...",
+   "refs": [
+    "TEXT_INFO:18446744072704146253:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Hihi! Estou ansiosa por isso!",
+   "refs": [
+    "TEXT_INFO:18446744072704146253:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Vamos ver o que as cartas nos reservam?",
+   "refs": [
+    "TEXT_INFO:18446744072438183022:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Não importa a mão que eu tirar, vou te esmagar mesmo assim!",
+   "refs": [
+    "TEXT_INFO:18446744072438183022:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Não vou deixar você ganhar quatro seguidas!",
+   "refs": [
+    "TEXT_INFO:18446744072438183022:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "C-Cinco vitórias seguidas? Impossível!",
+   "refs": [
+    "TEXT_INFO:18446744072438183022:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Seis seguidas... Você não pega leve com uma garota, hein?",
+   "refs": [
+    "TEXT_INFO:18446744072438183022:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Ande logo e divida suas cartas em cinco unidades.",
+   "refs": [
+    "TEXT_INFO:193853026:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Não esqueça: unidades com rei vencem automaticamente!",
+   "refs": [
+    "TEXT_INFO:193853026:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Não esqueça: um bispo vence uma unidade que tenha um rei!",
+   "refs": [
+    "TEXT_INFO:193853026:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Não esqueça: um mago troca as duas unidades de lugar!",
+   "refs": [
+    "TEXT_INFO:193853026:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Que tática será que você vai tentar... Não que importe. Vai perder mesmo assim.",
+   "refs": [
+    "TEXT_INFO:193853026:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "O que está fazendo? Uma unidade não pode ter mais de seis cartas!",
+   "refs": [
+    "TEXT_INFO:294484866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "O que está fazendo? Não pode deixar um mago sozinho!",
+   "refs": [
+    "TEXT_INFO:18446744072580210775:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "O que está fazendo? Não pode ter dois magos numa unidade!",
+   "refs": [
+    "TEXT_INFO:1661858460:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "O que está fazendo? Não pode pôr um bispo e um rei na mesma unidade!",
+   "refs": [
+    "TEXT_INFO:18446744072651661428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "O que está fazendo? Cada unidade só pode ter um bispo ou um rei!",
+   "refs": [
+    "TEXT_INFO:1001841034:0/2",
+    "TEXT_INFO:753978286:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "O que está fazendo? Assim não vai dar para formar cinco unidades!",
+   "refs": [
+    "TEXT_INFO:842643276:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Parece que você está pronto. Vamos?",
+   "refs": [
+    "TEXT_INFO:18446744073625041941:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "À guerra!",
+   "refs": [
+    "TEXT_INFO:18446744073625041941:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Certo! Agora escolha uma unidade que você acha que com certeza vai vencer.",
+   "refs": [
+    "TEXT_INFO:18446744071893155391:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Se acertar uma unidade vencedora, recebe metade da aposta de volta!",
+   "refs": [
+    "TEXT_INFO:18446744071893155391:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Se eu acertar uma unidade vencedora, fico com metade da sua aposta!",
+   "refs": [
+    "TEXT_INFO:18446744071893155391:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Oba! Eu primeiro!",
+   "refs": [
+    "TEXT_INFO:18446744072725231520:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Então você começa.",
+   "refs": [
+    "TEXT_INFO:1345603298:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Vejamos... Esta e... esta!",
+   "refs": [
+    "TEXT_INFO:971224091:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Hmm... Tenho quase certeza do que você pôs nessa unidade, então...",
+   "refs": [
+    "TEXT_INFO:971224091:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Hum, essa unidade me parece perigosa...",
+   "refs": [
+    "TEXT_INFO:971224091:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Qual será que você vai escolher...",
+   "refs": [
+    "TEXT_INFO:18446744072093502104:0/2",
+    "TEXT_INFO:181222362:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Sua vez! Pense bem antes de escolher!",
+   "refs": [
+    "TEXT_INFO:18446744072093502104:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Vamos, mostre uma tática de mestre!",
+   "refs": [
+    "TEXT_INFO:18446744072093502104:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Escolha a unidade que quer desafiar.",
+   "refs": [
+    "TEXT_INFO:181222362:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Hihi! Tem certeza de que quer escolher essa?",
+   "refs": [
+    "TEXT_INFO:181222362:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Hihi! Ganhei!",
+   "refs": [
+    "TEXT_INFO:625741855:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Ah, vai. Não faça essa cara!",
+   "refs": [
+    "TEXT_INFO:625741855:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Duas seguidas! Isso me dá uma folga...",
+   "refs": [
+    "TEXT_INFO:625741855:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Você está bem? Mais uma e o jogo é meu, sabia...",
+   "refs": [
+    "TEXT_INFO:625741855:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Ora, seu...! Hunf. Como se eu ligasse...",
+   "refs": [
+    "TEXT_INFO:1066845282:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Ai, ai... Que descuido...",
+   "refs": [
+    "TEXT_INFO:1066845282:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Não comece a dança da vitória ainda!",
+   "refs": [
+    "TEXT_INFO:1066845282:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "D-Duas seguidas!? Você não é ruim nisso...",
+   "refs": [
+    "TEXT_INFO:1066845282:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Ah, nem ligo. Isso está longe de acabar...",
+   "refs": [
+    "TEXT_INFO:1066845282:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Olha só. Empate.",
+   "refs": [
+    "TEXT_INFO:18446744072183579981:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Empate? Que chato...",
+   "refs": [
+    "TEXT_INFO:18446744072183579981:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Hihi! Acertei em cheio a previsão! Então metade da sua aposta é minha!",
+   "refs": [
+    "TEXT_INFO:18446744072363920776:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Aaah, desculpe! Acertei a previsão? Que peninha!",
+   "refs": [
+    "TEXT_INFO:18446744072363920776:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Hunf. Errei a previsão. Não importa. Vou ganhar mesmo assim...",
+   "refs": [
+    "TEXT_INFO:18446744072959932390:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Errei!? Bah... Acontece com os melhores.",
+   "refs": [
+    "TEXT_INFO:18446744072959932390:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Hunf. Parece que você acertou a previsão. Tome metade da sua aposta de volta.",
+   "refs": [
+    "TEXT_INFO:984317130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Hihi! Sua previsão passou longe!",
+   "refs": [
+    "TEXT_INFO:1177650852:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Aaah, que pena! Sua previsão foi péssima!",
+   "refs": [
+    "TEXT_INFO:1177650852:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Ah, ganhei? Nenhuma surpresa...",
+   "refs": [
+    "TEXT_INFO:1881821772:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Foi fácil demais!",
+   "refs": [
+    "TEXT_INFO:1881821772:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Nossa! O que houve? Você parece meio... chateado! Hihi!",
+   "refs": [
+    "TEXT_INFO:1881821772:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Quer que eu explique as regras de novo?",
+   "refs": [
+    "TEXT_INFO:1881821772:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Hunf! Eu perdi de propósito, sabia?",
+   "refs": [
+    "TEXT_INFO:18446744073261441806:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Não fique tão convencido! Foi só sorte!",
+   "refs": [
+    "TEXT_INFO:18446744073261441806:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Perdi! Não acredito!",
+   "refs": [
+    "TEXT_INFO:18446744073261441806:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Não! Nãonãonãonãonãããão!!! Você trapaceou! Só pode ser!",
+   "refs": [
+    "TEXT_INFO:18446744073261441806:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Quer continuar jogando com o prêmio atual como nova aposta?",
+   "refs": [
+    "TEXT_INFO:18446744073353671524:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Crupiê",
+   "refs": [
+    "TEXT_INFO:1468314064:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Você",
+   "refs": [
+    "TEXT_INFO:545489222:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Você não tem fichas suficientes.\\nPrecisa de pelo menos <NUM_CHIPS> fichas para jogar Platoon.",
+   "refs": [
+    "TEXT_INFO:604513924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Parar de jogar Platoon?",
+   "refs": [
+    "TEXT_INFO:633836006:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

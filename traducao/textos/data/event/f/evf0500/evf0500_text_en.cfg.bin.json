@@ -1,0 +1,465 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0500/evf0500_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5cb7a7da91adb1df7414b6c4425868021cec8460ac327ac377b679bd07445381",
+  "bytes": 7488
+ },
+ "beta": {
+  "sha256": "a1797a5ae47282fed662e88653bf9f889784658f66122863668bb748243273b4",
+  "bytes": 7392
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "...Muito bem, pessoal, escutem. Para derrotar Shadar, primeiro precisamos romper suas defesas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Bem, o Djinn das Trevas é protegido por uma barreira mágica conhecida como \"Black Briar\".",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "A Black Briar...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Sim. É uma barreira mágica viscosa que nenhum feitiço atravessa.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Nem Rashaad nem Alicia conseguiram superar a Black Briar. Foi por isso que Shadar conseguiu derrotá-los...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E, com os outros Grandes Sábios fora de combate, ele conseguiu penetrar fundo no meu coração e roubar um pedaço dele...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Mas agora, Marcassin— Ops! Quero dizer, Vossa Majestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Ora, Esther, quando criança, lutei ao seu lado. Não precisa usar meu título real.\\nO mesmo vale para todos vocês.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Claro, Vossa Majestade! Hã...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Ha... Não se preocupe, Oliver.\\nTenho certeza de que você vai se acostumar com isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072482990166:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Bem, eu adoraria acompanhá-los em outra jornada, em que ficássemos fortes juntos.\\nFortes o bastante para derrotar Shadar...",
+   "refs": [
+    "EVENT_TEXT_INFO:1602719075:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mas proteger o Império precisa ser minha prioridade.\\nHá também a pequena questão de corrigir os muitos erros que cometi enquanto estava de coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072393190479:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Consola-me saber que agora você tem uma varinha que deve lhe permitir derrotar Shadar sem a minha ajuda, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "A Mornstar pertenceu ao Rei Mago. Dizem que ela tem o poder de superar qualquer encantamento.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Isso certamente inclui a Black Briar que\\nprotege Shadar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Infelizmente, porém, a varinha que você tem em mãos não está completa.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Hã!? Não está completa? Do que você está falando?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "O verdadeiro poder da Mornstar está além da compreensão da maioria dos magos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "É tão poderoso, de fato, que o antigo rei que a criou decidiu dividi-lo entre <color:#1>três pedras mágicas</color>.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Essas três pedras foram então seladas, longe da própria varinha...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Então... precisamos ir encontrá-las, certo?",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Sim... Mas, quanto a isso, devo um pedido de desculpas...",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Hã? P-Por quê? O que você fez?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Um <color:#1>mapa</color> com a localização das três pedras esteve\\nem meu poder. Receio, porém, que ele tenha\\nsido roubado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Roubado!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Enquanto estava de coração partido, confesso que me tornei bastante negligente com os tesouros do palácio. Livros e mapas viviam desaparecendo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Para minha vergonha, cheguei a presenciar vários desses roubos...\\ne não fiz nada.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Faz sentido. Eu também não conseguia me importar com quase nada quando estava de coração partido...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Bom, isso é bem estranho, danado. Se o ladrão que surrupiou o mapa usar ele pra pegar as pedras, o que você acha que ele vai fazer com elas?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Não sei... Mas sei quem é o ladrão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "O nome dele é <color:#1>Kublai</color>. Ele se intitula \"Rei dos\\nPiratas do Céu\".",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Kublai...!? De todas as pessoas para arrumar encrenca...",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Eu devia saber que vocês dois eram farinha do mesmo... hã... Enfim! Você não faz ideia de onde ele está, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071753845866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Esse é o problema dos Piratas do Céu. Nunca se sabe onde estão. Vivem mudando de esconderijo em aeronaves gigantes...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071871757611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Seja como for, encontrar Kublai ainda é o jeito mais fácil de recuperar as três pedras mágicas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072524148456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Mas é muito improvável que ele coopere por bem...\\nÉ melhor eu lhe ensinar alguns feitiços novos, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072103337897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Você certamente viajará muito em busca de Kublai. Por isso, permita-me lhe conceder um último feitiço.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073424505198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "O que ele faz, Vossa Ma—hã!—Marcassin?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073543465007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Ele transporta vocês na hora para qualquer lugar já visitado. Embora eu não possa acompanhá-los, posso ao menos tornar suas viagens mais confortáveis.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073125817324:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Que ótimo! E assim podemos vir te ver quando quisermos, Marcassin!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072706054829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Ha... De fato. Não deixem de usá-lo para voltar a alguns lugares por onde passaram e descobrir o que mudou.",
+   "refs": [
+    "EVENT_TEXT_INFO:1136117346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Se visitarem o Templo dos Desafios, por exemplo, agora poderão participar da <color:#1>Série Solosseum</color>, organizada pelo meu antigo professor, Solomon...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073084508120:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Nossa! Eu quase tinha me esquecido do Solomon e do Templo dos Desafios!",
+   "refs": [
+    "EVENT_TEXT_INFO:1298943568:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Mas a nossa prioridade é encontrar <color:#1>Kublai, Rei dos Piratas do Céu</color>. Vamos, Oliver! O próximo capítulo da nossa aventura começa aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071951772590:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Começa mesmo! Vamos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072570222701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

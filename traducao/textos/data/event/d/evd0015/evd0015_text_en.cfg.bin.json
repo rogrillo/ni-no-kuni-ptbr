@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0015/evd0015_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4595f2b4077974fc1afe35b935c19fd729f6d18626a96aad69cb0c856655fd12",
+  "bytes": 1168
+ },
+ "beta": {
+  "sha256": "df9647e9167a71880ca9f05641155abeee0543528567aef7eaf4bcfb61f1609a",
+  "bytes": 1168
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Você é bem pequeno, Mestre.",
+   "refs": [
+    "EVENT_TEXT_INFO:289204616:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Ah!",
+   "refs": [
+    "EVENT_TEXT_INFO:136829129:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Qu—?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073041021367:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072656533750:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "...Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073341594421:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Mas isso não importa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073492126324:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Seu direito de me comandar será julgado...\\nem batalha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073492126324:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hã? Onde? Onde está?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072573668531:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Ahá! Agora, às armas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072573668531:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

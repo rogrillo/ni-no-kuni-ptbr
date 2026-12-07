@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_060_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7436aa4a70bb0883ce3a9e6caeb20184e94e174832745183be6a17f3a30d7c33",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "2de80540fe872c4804fb65a374a109683b2dd2eef25f202b9f02003423cf59c0",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Pegue um pouco de madeira sagrada com a Cowlipha de Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:1950971660:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

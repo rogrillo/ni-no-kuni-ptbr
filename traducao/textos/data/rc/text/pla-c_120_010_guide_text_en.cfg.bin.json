@@ -1,0 +1,58 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_120_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "90e144559ae2ec3fd73bfd0ddd1723c0b47922152f325be4648baa7dc32800d1",
+  "bytes": 1168
+ },
+ "beta": {
+  "sha256": "c9ef0603f23a0508b0451d849c09172849d8a386c2cd03b38fb511e5c4c4562b",
+  "bytes": 1200
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Você passou em todas as provas! Volte para Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:18446744073281089643:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Impeça o Velho Fumegante de entrar em erupção!",
+   "refs": [
+    "TEXT_INFO:2139054545:0/2",
+    "TEXT_INFO:142102855:0/2",
+    "TEXT_INFO:18446744071933052132:0/2",
+    "TEXT_INFO:2014488008:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Faltam três minutos! Corra até o topo da montanha!",
+   "refs": [
+    "TEXT_INFO:18446744073191289970:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "O Velho Fumegante foi silenciado! Volte para Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:253072734:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

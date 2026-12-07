@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz4050/evz4050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7ea9dcedcac841dfa707fd0c0cad1b2ccdd8e20e735df82b768aa2fdb849e5e3",
+  "bytes": 480
+ },
+ "beta": {
+  "sha256": "e52bc9107a27aeb8c4931c87dcac845186aedc77128390f2cb4e6582bdc9daff",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ufa! Esse golpe dele é de matar! Tenta atacar primeiro, pra ele não conseguir soltar, né!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

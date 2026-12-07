@@ -1,0 +1,176 @@
+{
+ "spread": "top_chap6",
+ "plane": "b",
+ "planes": [
+  "b",
+  "a"
+ ],
+ "secao": "Auxiliar: Índice do Capítulo 6 (Doze Contos Maravilhosos)",
+ "window": [
+  2900,
+  1500,
+  3800,
+  1800
+ ],
+ "atlasOwn": false,
+ "regions": [
+  {
+   "id": "scroll",
+   "rect": [
+    4350,
+    1672,
+    880,
+    114
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 20,
+   "atlas": true,
+   "unit": "book:top_chap6:ab:scroll"
+  },
+  {
+   "id": "t1",
+   "rect": [
+    3214,
+    1900,
+    440,
+    68
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t1"
+  },
+  {
+   "id": "t2",
+   "rect": [
+    3910,
+    1900,
+    460,
+    68
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t2"
+  },
+  {
+   "id": "t3",
+   "rect": [
+    4641,
+    1900,
+    440,
+    68
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t3"
+  },
+  {
+   "id": "t4",
+   "rect": [
+    5353,
+    1900,
+    440,
+    68
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t4"
+  },
+  {
+   "id": "t5",
+   "rect": [
+    6092,
+    1900,
+    440,
+    68
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t5"
+  },
+  {
+   "id": "t6",
+   "rect": [
+    3208,
+    2500,
+    440,
+    70
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t6"
+  },
+  {
+   "id": "t7",
+   "rect": [
+    3898,
+    2500,
+    460,
+    70
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t7"
+  },
+  {
+   "id": "t8",
+   "rect": [
+    4632,
+    2500,
+    440,
+    76
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t8"
+  },
+  {
+   "id": "t9",
+   "rect": [
+    5359,
+    2500,
+    440,
+    70
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t9"
+  },
+  {
+   "id": "t10",
+   "rect": [
+    6078,
+    2502,
+    440,
+    68
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t10"
+  },
+  {
+   "id": "t11",
+   "rect": [
+    3168,
+    3102,
+    560,
+    78
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t11"
+  },
+  {
+   "id": "t12",
+   "rect": [
+    3894,
+    3106,
+    600,
+    78
+   ],
+   "family": "titulo",
+   "xh": 26,
+   "unit": "book:top_chap6:b:t12"
+  }
+ ]
+}

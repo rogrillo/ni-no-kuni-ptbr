@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_070_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ac401a4715ae26baeac043bb559658ce929e9adae490a12b75e6e8925068ad7b",
+  "bytes": 880
+ },
+ "beta": {
+  "sha256": "be604c29886146d2b6a8269fcdbc779c5cad2b1d0f2b60f905759e4af0d4fe52",
+  "bytes": 912
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Peça ao Rei Tom para esculpir a madeira sagrada!",
+   "refs": [
+    "TEXT_INFO:18446744072264593033:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "A madeira sagrada foi roubada! Pergunte aos moradores locais se viram algo!",
+   "refs": [
+    "TEXT_INFO:819396403:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Recupere a madeira sagrada roubada pelo rato malandro!",
+   "refs": [
+    "TEXT_INFO:1204932517:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

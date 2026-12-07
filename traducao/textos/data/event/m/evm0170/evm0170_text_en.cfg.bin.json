@@ -1,0 +1,322 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0170/evm0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "722007f43d2d052389e0af695c4724d2cc48ef17d698bd45b47da9d2f117c011",
+  "bytes": 5392
+ },
+ "beta": {
+  "sha256": "79cae56ef31b2270e102526d699e7c7ce3647ae10c1e7422740ebfe317f4f14e",
+  "bytes": 5440
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Pelo menos tenho você com quem conversar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073104086494:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "O que o Conselho está fazendo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072315888968:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Será certo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072315888968:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Mais cedo, ouvi o capitão da guarda sem querer.",
+   "refs": [
+    "EVENT_TEXT_INFO:904344818:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ele disse que o reino está em situação crítica.",
+   "refs": [
+    "EVENT_TEXT_INFO:1121977444:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Falou de gente pobre demais para comprar pão\\ne de famintos morrendo nas ruas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073114259911:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E, no entanto... o Conselho me garante que está tudo bem...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072292114769:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Quem estará dizendo a verdade?",
+   "refs": [
+    "EVENT_TEXT_INFO:847966443:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Diga-me, Apus.",
+   "refs": [
+    "EVENT_TEXT_INFO:847966443:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Isso é muito preocupante. A Rainha insiste em querer se envolver nos assuntos de Estado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072685249695:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Se continuar assim, pode perceber que somos nós\\nquem governa o reino agora e alertar o povo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073338304348:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Certamente não faria mal permitir que ela\\nocupasse um assento no Conselho, não?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073453962781:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Desde que mantenhamos os assuntos mais...\\ndelicados longe dos ouvidos de Sua Majestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072627785946:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Sim. E que ela seja responsabilizada publicamente por todas as decisões do Conselho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072209998235:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ha! Uma ideia esplêndida!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071791964760:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Ficaremos com nosso reino,\\nenquanto ela leva toda a culpa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073673443031:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "(risada ameaçadora e zombeteira)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071908672281:0/2",
+    "EVENT_TEXT_INFO:18446744073234543503:0/2",
+    "EVENT_TEXT_INFO:2057740853:0/2",
+    "EVENT_TEXT_INFO:228692643:0/2",
+    "EVENT_TEXT_INFO:18446744071893747456:0/2",
+    "EVENT_TEXT_INFO:18446744073252517782:0/2",
+    "EVENT_TEXT_INFO:2110481964:0/2",
+    "EVENT_TEXT_INFO:181163706:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Pai!",
+   "refs": [
+    "EVENT_TEXT_INFO:321970134:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Sei que ficará orgulhoso de mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:321970134:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Hoje o Conselho me deu sua aprovação.",
+   "refs": [
+    "EVENT_TEXT_INFO:1681387328:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Participarei dos assuntos de Estado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073663332090:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Agora posso trabalhar pelo bem\\ndos meus súditos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071733612140:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Fiz um longo e rigoroso exame de mim mesma.",
+   "refs": [
+    "EVENT_TEXT_INFO:341646287:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "E decidi colocar meus súditos em primeiro lugar e fazer tudo o que puder para livrar o mundo da guerra e da fome.",
+   "refs": [
+    "EVENT_TEXT_INFO:1666853721:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Pai...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073614359267:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Descobri a existência de um antigo feitiço com o poder de acabar com todo sofrimento...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073614359267:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Eu o deixarei orgulhoso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071785695861:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Juro que dominarei esse feitiço e salvarei meus súditos e meu reino do desespero.",
+   "refs": [
+    "EVENT_TEXT_INFO:501962724:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Em breve, Pai...",
+   "refs": [
+    "EVENT_TEXT_INFO:1793877874:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Em breve levarei a luz da esperança à vida do\\nmeu povo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1793877874:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

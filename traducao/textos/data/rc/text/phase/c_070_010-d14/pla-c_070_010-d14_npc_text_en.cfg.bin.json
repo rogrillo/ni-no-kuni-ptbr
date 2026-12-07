@@ -1,0 +1,1007 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/c_070_010-d14/pla-c_070_010-d14_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1b6e029aab8d797369245cdba33a52deda512b06840cc0479cc923abd34a8fae",
+  "bytes": 17648
+ },
+ "beta": {
+  "sha256": "a66b171a79041641b32dc82e849131aa853bda4fe62456f90a935300cd5d3978",
+  "bytes": 17648
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Hora do Teste de Força.\\nEstão prontos, seus frouxos?",
+   "refs": [
+    "TEXT_INFO:18446744072933666028:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "É disso que eu gosto!\\nBoa sorte lá dentro. Vão precisar.",
+   "refs": [
+    "TEXT_INFO:18446744072784436653:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "\"Não\"? Precisam de tempo pra se preparar, ou só estão com medo? Ha ha! Medrosos!",
+   "refs": [
+    "TEXT_INFO:18446744072312264873:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Já decidiu qual vai ser o seu novo familiar?",
+   "refs": [
+    "TEXT_INFO:245074598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Pronto? Podemos fazer do mesmo jeito que quando você doma uma criatura numa batalha normal.",
+   "refs": [
+    "TEXT_INFO:394312679:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Caso tenha esquecido, isso quer dizer que você precisa dar uma surra na criatura e depois fazer a Esther tocar uma <color:#1>serenata</color> na harpa.",
+   "refs": [
+    "TEXT_INFO:394312679:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E não vão molhar as calças: mandei não atacarem vocês, pra seus frouxos não se assustarem e saírem correndo!",
+   "refs": [
+    "TEXT_INFO:394312679:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Agora, rumo ao campo de batalha!",
+   "refs": [
+    "TEXT_INFO:394312679:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Ainda não decidiu? Ótimo. É bem dessa atitude decidida que um herói precisa...",
+   "refs": [
+    "TEXT_INFO:1944878819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Olha, não precisa se preocupar em perder nada: os que você não pegar aqui dá pra domar na natureza.",
+   "refs": [
+    "TEXT_INFO:1944878819:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Umbopa vai explicar os Desafios.\\nVocê vai escutar.",
+   "refs": [
+    "TEXT_INFO:386021289:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Existem três Desafios.",
+   "refs": [
+    "TEXT_INFO:386021289:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "O primeiro Desafio é o Teste de Inteligência.\\nO segundo Desafio é o Teste de Amizade.",
+   "refs": [
+    "TEXT_INFO:386021289:2/2",
+    "TEXT_INFO:18446744072936384195:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Passe nesses Desafios, e há um terceiro Desafio: o Teste de Força. É o Desafio final.",
+   "refs": [
+    "TEXT_INFO:386021289:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Mas antes precisa passar nos dois primeiros Desafios.",
+   "refs": [
+    "TEXT_INFO:386021289:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Os dois primeiros Desafios ficam nas salas de Desafio à esquerda e à direita daqui.",
+   "refs": [
+    "TEXT_INFO:386021289:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Para saber desses Desafios, <color:#1>pergunte aos monitores nas salas de Desafio</color>. Boa sorte nos Desafios.",
+   "refs": [
+    "TEXT_INFO:386021289:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Quer que Umbopa explique os Desafios de novo?",
+   "refs": [
+    "TEXT_INFO:1786102764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Umbopa vai explicar os Desafios. Você vai escutar.\\nExistem três Desafios.",
+   "refs": [
+    "TEXT_INFO:18446744072936384195:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Passe nesses Desafios, e há um terceiro Desafio: o Teste de Força. É o Desafio final. Mas antes precisa passar nos dois primeiros Desafios.",
+   "refs": [
+    "TEXT_INFO:18446744072936384195:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Os dois primeiros Desafios ficam nas salas de Desafio à esquerda e à direita daqui. Para saber desses Desafios, pergunte aos pássaros monitores nas salas de Desafio.",
+   "refs": [
+    "TEXT_INFO:18446744072936384195:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Agora você sabe sobre os Desafios. Cuidado nos Desafios, ou vai doer em você.",
+   "refs": [
+    "TEXT_INFO:18446744072440209247:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Saudações.\\nEste é o Teste de Inteligência.",
+   "refs": [
+    "TEXT_INFO:1787233051:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Os poderes da percepção e da reflexão são as chaves destes enigmas. Mostre-me a sabedoria de que sua espécie tanto se orgulha, filho do homem.",
+   "refs": [
+    "TEXT_INFO:1787233051:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Sim?",
+   "refs": [
+    "TEXT_INFO:1287082002:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "O dragão vê a espada do guerreiro, o pássaro tem seu escudo à vista; a fera, por sua vez, olha à direita e um campo vazio avista.",
+   "refs": [
+    "TEXT_INFO:18446744072556492882:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Quando os que jazem no alto forem um com o que jaz lá embaixo, o portal se abrirá, e adiante seguirás.",
+   "refs": [
+    "TEXT_INFO:18446744072138688787:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "O pássaro se liga ao dragão e à lua, e numa estrela vai pousar. A fera liga guerreiro, lua e estrela, mas não sabe qual é seu lugar.",
+   "refs": [
+    "TEXT_INFO:1918785645:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Hã!? ...Ah, entendi. O pássaro tem que ficar em cima de uma estrela, e as linhas têm que ligar ele a uma lua e àquele dragão ali, né?",
+   "refs": [
+    "TEXT_INFO:37006562:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Deseja abandonar o Desafio? Saiba que terá de recomeçar esta sala se voltar. É mesmo o que deseja?",
+   "refs": [
+    "TEXT_INFO:1799711020:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "...Que assim seja.\\nVocê será levado de volta ao Salão do Sábio Supremo imediatamente.",
+   "refs": [
+    "TEXT_INFO:1080572655:0/2",
+    "TEXT_INFO:735157014:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Excelente. Admitir a derrota é convidá-la.\\nEnquanto se esforçar, ainda poderá triunfar.",
+   "refs": [
+    "TEXT_INFO:1500711854:0/2",
+    "TEXT_INFO:852142679:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Excelente. Você demonstrou sua sabedoria e passou no Teste de Inteligência.",
+   "refs": [
+    "TEXT_INFO:372415849:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Entrego-lhe agora a prova da sua conquista.",
+   "refs": [
+    "TEXT_INFO:372415849:1/2",
+    "TEXT_INFO:2106277008:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Mantenha sempre os olhos e os ouvidos abertos.\\nO conhecimento que adquirir lhe será muito útil.",
+   "refs": [
+    "TEXT_INFO:254389288:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Nem sempre é a força bruta que vence.\\nMuitas vezes, a palavra é mais poderosa que o ato.",
+   "refs": [
+    "TEXT_INFO:254389288:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Entendi! Muito obrigado!",
+   "refs": [
+    "TEXT_INFO:604307435:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "O Desafio ainda não terminou.\\nOutra sala o aguarda.",
+   "refs": [
+    "TEXT_INFO:1416498020:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Você resolveu o segundo enigma.\\nMas como se sairá na última sala?",
+   "refs": [
+    "TEXT_INFO:18446744072860687070:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Esteja sempre aberto a novos conhecimentos, filho do homem.\\nNa sabedoria reside o poder.",
+   "refs": [
+    "TEXT_INFO:1025494698:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "Saudações.\\nEste é o Teste de Amizade.",
+   "refs": [
+    "TEXT_INFO:20882146:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "O caminho só se abrirá para quem confia um no outro e avança como um só. Subam nos interruptores brilhantes para começar.",
+   "refs": [
+    "TEXT_INFO:20882146:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Deseja abandonar o Desafio? Saiba que terá de recomeçar se voltar. É mesmo o que deseja?",
+   "refs": [
+    "TEXT_INFO:16566485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Excelente. Vocês demonstraram a força do laço que os une e passaram no Teste de Amizade.",
+   "refs": [
+    "TEXT_INFO:2106277008:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Mantenham-se unidos diante das dificuldades que os aguardam e, acima de tudo, acreditem um no outro. Assim, sempre prevalecerão.",
+   "refs": [
+    "TEXT_INFO:1687162321:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Pode deixar! Muito obrigado!",
+   "refs": [
+    "TEXT_INFO:1337810450:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Confie sempre nos seus companheiros, filho do homem.\\nNa união reside o poder.",
+   "refs": [
+    "TEXT_INFO:1453748051:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "Sigam. Abram a porta juntos.",
+   "refs": [
+    "TEXT_INFO:18446744072925115292:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "O que foi? Tá nervoso ou algo assim?\\nPrecisa aprender a relaxar. Não aguento te ver se contorcendo desse jeito.",
+   "refs": [
+    "TEXT_INFO:18446744071573676065:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Quanto mais familiares do seu lado, mais fácil vai ser lá fora. O negócio é domar!",
+   "refs": [
+    "TEXT_INFO:18446744072293741538:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Quer uma foto, é?\\nPara de me encarar desse jeito!",
+   "refs": [
+    "TEXT_INFO:18446744072409793187:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Pode falar com a minha nuca à vontade, não tô ouvindo. Então CALA A BOCA!",
+   "refs": [
+    "TEXT_INFO:178781856:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "O próximo Desafio é o Teste de Força. É o Desafio final. É diferente dos outros Desafios.",
+   "refs": [
+    "TEXT_INFO:1276846271:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Toque a <color:#1>serenata</color> com a harpa.\\nIsso vai domar familiares.",
+   "refs": [
+    "TEXT_INFO:1731621756:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Umbopa ama metamorfose!\\nRápido! Fale com Mestre Solomon!",
+   "refs": [
+    "TEXT_INFO:2116895293:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Há muito perigo no mundo.\\nNão esqueça seu propósito.",
+   "refs": [
+    "TEXT_INFO:829215994:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Você passou nos Desafios! Agora Umbopa pode começar os preparativos da <color:#1>Série Solosseum</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072855727531:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Ei, Umbopa, seu grande idiota!\\nEu não disse que isso era segredo?",
+   "refs": [
+    "TEXT_INFO:1410530321:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Ah! Perdão, Mestre Solomon! <color:#1>Série Solosseum</color>? Umbopa nem sabe o que é isso...",
+   "refs": [
+    "TEXT_INFO:588631175:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Bem-vindos de volta, pessoal! E então? O que acham? Anda bem animado por aqui ultimamente, não anda?",
+   "refs": [
+    "TEXT_INFO:344748595:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "É porque estou promovendo o torneio mais incrível do universo: a Série Solosseum!",
+   "refs": [
+    "TEXT_INFO:344748595:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Treinadores de familiares vieram do mundo inteiro para colocar suas melhores feras umas contra as outras!",
+   "refs": [
+    "TEXT_INFO:344748595:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "É o ingresso mais disputado dos quatro continentes!",
+   "refs": [
+    "TEXT_INFO:344748595:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Fale com Umbopa para saber todos os detalhes chatos.",
+   "refs": [
+    "TEXT_INFO:344748595:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Espero que vocês, frouxos, não passem muita vergonha!",
+   "refs": [
+    "TEXT_INFO:344748595:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Não Umbopa primeiro.\\nPor favor, fale com Mestre Solomon primeiro.",
+   "refs": [
+    "TEXT_INFO:18446744071788897161:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Meus familiares são os melhores do mundo inteiro!",
+   "refs": [
+    "TEXT_INFO:18446744072565770948:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Eu ainda sou pequeno. Não é surpresa que eu tenha perdido. Mas vou ser o melhor treinador de familiares do mundo inteiro, você vai ver!",
+   "refs": [
+    "TEXT_INFO:1787970946:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Se nos vencerem, daremos todas as nossas deliciosas babanas: é essa a nossa confiança na vitória!",
+   "refs": [
+    "TEXT_INFO:338825471:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Vocês enfrentaram nossos babana bunchers com a maior habilidade! De fato, seu conhecimento de babanas é inigualável!",
+   "refs": [
+    "TEXT_INFO:18446744073004197996:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "As melhores comidas e as jaulas mais luxuosas!\\nSó o melhor serve para meus preciosos familiares!",
+   "refs": [
+    "TEXT_INFO:602726605:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Minha nossa... Quer dizer que simplesmente gastar dinheiro com os familiares não basta para deixá-los fortes...? ",
+   "refs": [
+    "TEXT_INFO:18446744071692945355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Subestime o poder das forças felinas por sua conta e risco! Miauprepare-se para a derrota!",
+   "refs": [
+    "TEXT_INFO:2041544385:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Não é juuusto! Não estávamos miaupreparados! Se estivéssemos prontos, teríamos miauvencido fácil!",
+   "refs": [
+    "TEXT_INFO:18446744071809550667:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Hm? Deseja pedir minha mão?\\nSó aceito os pretendentes mais fortes!",
+   "refs": [
+    "TEXT_INFO:1114158969:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Você é eminentemente forte! Hi hi! Talvez me visite em breve na Enseada dos Náufragos?",
+   "refs": [
+    "TEXT_INFO:1521868236:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Eu não gosta daqui...",
+   "refs": [
+    "TEXT_INFO:1712566152:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Floresta......",
+   "refs": [
+    "TEXT_INFO:1712566152:1/2",
+    "TEXT_INFO:18446744072291874018:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 80,
+   "pt": "Eu precisa voltar......",
+   "refs": [
+    "TEXT_INFO:1712566152:2/2",
+    "TEXT_INFO:18446744072291874018:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Eu odeia aqui...",
+   "refs": [
+    "TEXT_INFO:18446744072291874018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Do meu ponto de vista, você não parece grande desafio...",
+   "refs": [
+    "TEXT_INFO:18446744072573325078:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Raios, rapaz! Você é bem melhor do que parece!\\nNão ia querer ensinar uma coisinha ou outra sobre treinar familiares pra gente, né?",
+   "refs": [
+    "TEXT_INFO:18446744072945655835:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Está sendo muito, muito quente aqui, sim?\\nNão está sendo justo com nós, pobres tomtes...",
+   "refs": [
+    "TEXT_INFO:1011888516:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Se estiver enfrentando nós na neve, vai estar vendo o verdadeiro poder tomte, sim?",
+   "refs": [
+    "TEXT_INFO:18446744072140012130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "A batalha entre familiares é como a batalha pelo coração de uma bela señorita!",
+   "refs": [
+    "TEXT_INFO:1622000716:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Perdemos a batalha, mas, com os chapéus intactos, as señoritas ainda nos amarão!",
+   "refs": [
+    "TEXT_INFO:18446744071948592799:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Você não passará!",
+   "refs": [
+    "TEXT_INFO:1222012667:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Nada mal, hein? Até pareço um guarda de verdade de Hamelin, não?",
+   "refs": [
+    "TEXT_INFO:1222012667:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Ha! Lutemos sem familiares!\\nCom esta armadura, você nem vai me arranhar!",
+   "refs": [
+    "TEXT_INFO:18446744072705536757:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "...Como disse? Você sabe usar magia? Ah, hã... Mil perdões. Quem sabe outro dia...",
+   "refs": [
+    "TEXT_INFO:18446744072705536757:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Gostou da minha roupa? Tenho certeza de que luto pelo menos dez vezes melhor com vestes tão finas!",
+   "refs": [
+    "TEXT_INFO:768956189:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Muito bem: da próxima vez, terei minha vingança no uniforme de um guarda de Xanadu!",
+   "refs": [
+    "TEXT_INFO:18446744073688941186:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Sábio Supremo Solomon",
+   "refs": [
+    "NOUN_INFO:717356483:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 96,
+   "pt": "Pássaro Monitor",
+   "refs": [
+    "NOUN_INFO:18446744071622269499:0/5",
+    "NOUN_INFO:446679937:0/5",
+    "NOUN_INFO:1838742295:0/5",
+    "NOUN_INFO:18446744073507991220:0/5",
+    "NOUN_INFO:18446744071645650466:0/5",
+    "NOUN_INFO:502402968:0/5",
+    "NOUN_INFO:1794457358:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 99,
+   "pt": "Sr. Guilderberg",
+   "refs": [
+    "NOUN_INFO:874907663:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 102,
+   "pt": "O Chefe",
+   "refs": [
+    "NOUN_INFO:1910064970:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 104,
+   "pt": "Meu Amigo Tomtoro",
+   "refs": [
+    "NOUN_INFO:731568454:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "O Duque de Ferro-Gusa",
+   "refs": [
+    "NOUN_INFO:1595704889:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

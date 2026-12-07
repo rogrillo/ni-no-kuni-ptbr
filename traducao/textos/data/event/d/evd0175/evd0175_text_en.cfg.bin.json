@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0175/evd0175_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "19cea96bfe5138e5d2865e3689a0525dc4816f549fd3f36b685c6b1b5a6eb0b6",
+  "bytes": 480
+ },
+ "beta": {
+  "sha256": "9a5b673ed94ecc9ab48a7a552137c387be0742ac9053d1d0fd6de3adcf1e9c64",
+  "bytes": 496
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Preparem-se para ficar impressionados, meninos e meninas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073596438204:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Heh heh.\\nLá vai...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072465197353:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

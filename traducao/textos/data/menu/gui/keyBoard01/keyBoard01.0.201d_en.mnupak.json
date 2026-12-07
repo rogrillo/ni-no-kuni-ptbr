@@ -1,0 +1,146 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/keyBoard01/keyBoard01.0.201d_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/keyBoard01/text/bin/kb01_en.cfg.bin",
+ "original": {
+  "sha256": "a23b8460f7156e4dc5fb7b0a3e45e8f1549b7c6f0131abbe2892d407a1eb0188",
+  "bytes": 387984,
+  "membroSha256": "ebd0874dbbca451369fa9b56e2c915a246dab424b7f37b74fba8ab2c24061838"
+ },
+ "beta": {
+  "sha256": "9b702a1f0af8903cf4967363462761bb582789183fa5f73f221b1b4f180c1d41",
+  "bytes": 387984
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Digite um nome.",
+   "refs": [
+    "TEXT_INFO:18446744073295002965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Digite um nome válido.",
+   "refs": [
+    "TEXT_INFO:18446744073643903448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Confirmar",
+   "refs": [
+    "TEXT_INFO:18446744073348803876:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Sair",
+   "refs": [
+    "TEXT_INFO:18446744072056495538:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Alfabeto",
+   "refs": [
+    "TEXT_INFO:18446744073538982372:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Apagar",
+   "refs": [
+    "TEXT_INFO:1937128606:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Outra Sugestão",
+   "refs": [
+    "TEXT_INFO:18446744073392007485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Latino maiúsculo <color:#11>(AÀ)</color>",
+   "refs": [
+    "TEXT_INFO:18446744072449170504:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Latino minúsculo <color:#11>(aà)</color>",
+   "refs": [
+    "TEXT_INFO:770264562:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Símbolos <color:#11>(@ª)</color>",
+   "refs": [
+    "TEXT_INFO:1525579108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Cirílico <color:#11>(АБ)</color>",
+   "refs": [
+    "TEXT_INFO:18446744072712022215:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "0123456789'\"　\\nABCDEFGHIJKLM\\nNOPQRSTUVWXYZ\\nÀÁÂÃÄÇÈÉÊËÌÍÎ\\nÏÑÒÓÔÕÖØ ÙÚÛÜ\\n¡¿!?（）+-—&,. ",
+   "refs": [
+    "TEXT_INFO:18446744073436122471:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "0123456789'\"　\\nabcdefghijklm\\nnopqrstuvwxyz\\nàáâãäçèéêëìíî\\nïñòóôõöøßùúûü\\n¡¿!?（）+-—&,. ",
+   "refs": [
+    "TEXT_INFO:1991941341:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

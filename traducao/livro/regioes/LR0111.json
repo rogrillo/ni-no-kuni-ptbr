@@ -1,0 +1,533 @@
+{
+ "spread": "LR0111",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Vermes): Oroboros e Incy",
+ "atlasOwn": false,
+ "skeleton": "66d7194fe99c2b04",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    229,
+    120,
+    96,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Vermes (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    630,
+    214,
+    166,
+    40
+   ],
+   "motivo": "nome da espécie Oroboros (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    492,
+    279,
+    448,
+    73
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    508,
+    394,
+    337,
+    185
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Vermes (preservada)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    182,
+    937,
+    143,
+    30
+   ],
+   "motivo": "nome da forma Chloroboros (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    452,
+    937,
+    158,
+    30
+   ],
+   "motivo": "nome da forma Obscuroboros (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    742,
+    937,
+    137,
+    30
+   ],
+   "motivo": "nome da forma Fluoroboros (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    123,
+    996,
+    817,
+    98
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    402,
+    1101,
+    167,
+    17
+   ],
+   "motivo": "(texto em @x105)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    136,
+    1154,
+    193,
+    182
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    429,
+    1154,
+    190,
+    185
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    696,
+    1154,
+    226,
+    182
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1736,
+    120,
+    96,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Vermes (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    225,
+    449,
+    130
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1150,
+    394,
+    304,
+    185
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1122,
+    528,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Vermes (preservada)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1211,
+    938,
+    81,
+    35
+   ],
+   "motivo": "nome da forma Wincy (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1458,
+    937,
+    147,
+    30
+   ],
+   "motivo": "nome da forma Web Master (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1733,
+    937,
+    153,
+    30
+   ],
+   "motivo": "nome da forma Weaver Diva (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1122,
+    1126,
+    71,
+    17
+   ],
+   "motivo": "(texto em @x114)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1122,
+    1155,
+    807,
+    181
+   ],
+   "motivo": "(texto em @x117, @x118, @x119)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1434,
+    1344,
+    70,
+    16
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1709,
+    1155,
+    221,
+    157
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0111:ab:r5"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0111:ab:r19"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0111:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0111:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0111:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0111:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0111:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0111:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0111:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0111:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0111:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0111:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0111:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0111:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0111:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0111:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0111:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0111:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0111:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0111:ab:rx119"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0260/evw0260_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c544cbdc469d5776d5493b8e255953688b18528f4984e56f383bcefff600d899",
+  "bytes": 464
+ },
+ "beta": {
+  "sha256": "af1fdbd9bdb3a51bf6befdf91611a4ea586aba73092d9068461b2fd392e13c79",
+  "bytes": 480
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Que azar, chico. Da próxima vez, que tal usar um chapéu?\\nNão vai ajudar a ganhar, mas pelo menos você perde com estilo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

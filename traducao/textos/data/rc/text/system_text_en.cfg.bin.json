@@ -1,0 +1,3581 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/system_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "291688ee24d39240148484e4883864d730a5c12400686d0754c9e05ed338345b",
+  "bytes": 51984
+ },
+ "beta": {
+  "sha256": "51cdffcf5f27bca12708de3e72f581fd7f0fe6f090416b1d4ac5e0e9ec8e9651",
+  "bytes": 52512
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Você obteve <INDEF_ART_SGL_I_NAME>!",
+   "refs": [
+    "TEXT_INFO:999226957:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Você obteve <NUM_I> <PLR_I_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744072644321875:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Você não pode carregar mais <PLR_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:566067871:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Seus HP e MP foram totalmente restaurados!",
+   "refs": [
+    "TEXT_INFO:332746961:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Você recebeu <AMOUNT_OF_MONEY> guilders!",
+   "refs": [
+    "TEXT_INFO:18446744072169228860:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Você recebeu 1 guilder!",
+   "refs": [
+    "TEXT_INFO:18446744071741495020:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Parece estar selado por algum tipo de magia...",
+   "refs": [
+    "TEXT_INFO:487840942:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Parece estar selado por uma magia bem potente...",
+   "refs": [
+    "TEXT_INFO:2038520940:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "A varinha atual do Oliver não é forte o suficiente para abrir este baú.",
+   "refs": [
+    "TEXT_INFO:1509969113:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "A Mornstar ainda não é forte o suficiente para abrir este baú.",
+   "refs": [
+    "TEXT_INFO:18446744072110962509:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Sapos não abrem baús!",
+   "refs": [
+    "TEXT_INFO:18446744072691584974:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Você não pode usar isso aqui.",
+   "refs": [
+    "TEXT_INFO:2096506990:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Nada acontece.",
+   "refs": [
+    "TEXT_INFO:18446744073273309652:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Você não tem MP suficiente.",
+   "refs": [
+    "TEXT_INFO:18446744071880329538:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Você não consegue lançar magias no momento.",
+   "refs": [
+    "TEXT_INFO:211606753:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Sapos não lançam magias!",
+   "refs": [
+    "TEXT_INFO:2073816183:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Isso não parece funcionar no momento.",
+   "refs": [
+    "TEXT_INFO:18446744073215851981:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Você não precisa fazer isso agora.",
+   "refs": [
+    "TEXT_INFO:18446744071924190555:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Os efeitos de <MAGIC_NAME> acabaram.",
+   "refs": [
+    "TEXT_INFO:259296557:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Você não pode usar isso agora.",
+   "refs": [
+    "TEXT_INFO:18446744072443676647:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Não parece haver nenhum baú por perto.",
+   "refs": [
+    "TEXT_INFO:18446744073071583912:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Os baús próximos agora aparecem no minimapa.",
+   "refs": [
+    "TEXT_INFO:1796251275:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Você voltou à sua verdadeira forma!",
+   "refs": [
+    "TEXT_INFO:2109225977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Você acionou uma armadilha de nix!",
+   "refs": [
+    "TEXT_INFO:968333635:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Você acionou uma armadilha de maldição!",
+   "refs": [
+    "TEXT_INFO:838328782:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Você foi envenenado!",
+   "refs": [
+    "TEXT_INFO:18446744073163774798:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "O Medalhão está vazio no momento.",
+   "refs": [
+    "TEXT_INFO:551006439:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Você obteve um pouco de <HEART_TYPE>!",
+   "refs": [
+    "TEXT_INFO:317938137:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Você doou <HEART_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744073607419672:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Oliver e seus amigos se erguem levemente do chão e flutuam em segurança sobre as armadilhas.",
+   "refs": [
+    "TEXT_INFO:18446744073698574876:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Oliver e seus amigos ficam envoltos por uma névoa que os torna invisíveis para criaturas hostis.",
+   "refs": [
+    "TEXT_INFO:18446744072502789091:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Oliver e seus amigos ficam envoltos por uma luz mágica.",
+   "refs": [
+    "TEXT_INFO:1598662895:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Salvar seu progresso?",
+   "refs": [
+    "TEXT_INFO:208510100:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Seu progresso foi salvo!",
+   "refs": [
+    "TEXT_INFO:83795357:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "[ico_att]Agora você pode criar um salvamento de jogo concluído.",
+   "refs": [
+    "TEXT_INFO:18446744072228400860:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "Carregar um salvamento de jogo concluído levará você ao ponto logo antes da batalha final com a Bruxa Branca.",
+   "refs": [
+    "TEXT_INFO:1052655462:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "Vários recursos de pós-jogo estarão disponíveis para você aproveitar.",
+   "refs": [
+    "TEXT_INFO:1236865008:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Criar um salvamento de jogo concluído?",
+   "refs": [
+    "TEXT_INFO:18446744071656237024:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "[ico_att]Salvamento de jogo concluído carregado.",
+   "refs": [
+    "TEXT_INFO:18446744072557370631:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Você voltará à ação no ponto\\nlogo antes da batalha final contra a Bruxa Branca.",
+   "refs": [
+    "TEXT_INFO:576343229:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Vários recursos de pós-jogo\\nagora estarão disponíveis para você aproveitar.",
+   "refs": [
+    "TEXT_INFO:1432189995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Novos desafios foram adicionados ao\\ncassino e à Série Solosseum!",
+   "refs": [
+    "TEXT_INFO:18446744072824154504:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Novas tarefas estão disponíveis!",
+   "refs": [
+    "TEXT_INFO:18446744072572819742:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Aceitar esta tarefa?",
+   "refs": [
+    "TEXT_INFO:18446744072752436207:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Você aceitou a seguinte tarefa:\\n<QUEST_NAME>.\\n[ico_m07]Confira os detalhes no seu Diário!",
+   "refs": [
+    "TEXT_INFO:1610269269:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Você concluiu a tarefa <QUEST_NAME>!\\nVolte a quem pediu a tarefa para receber sua recompensa!",
+   "refs": [
+    "TEXT_INFO:687731395:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Você ganhou a seguinte recompensa:\\n<QUEST_REWARD>",
+   "refs": [
+    "TEXT_INFO:18446744072478091104:0/2",
+    "TEXT_INFO:18446744072126216301:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "[ico_att]Você recebeu <REWARD_STAMPS> carimbos de mérito!",
+   "refs": [
+    "TEXT_INFO:18446744072662964214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "[ico_att]Você recebeu um carimbo de mérito!",
+   "refs": [
+    "TEXT_INFO:1137058543:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "[ico_att]Você recebeu <REWARD_STAMPS> carimbos de mérito!\\n...E mais <BONUS_STAMPS> de bônus!",
+   "refs": [
+    "TEXT_INFO:1486292556:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "[ico_att]Você recebeu um carimbo de mérito!\\n...E mais um de bônus!",
+   "refs": [
+    "TEXT_INFO:18446744073362454179:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "[ico_att]Você recebeu um carimbo de mérito!\\n...E mais <BONUS_STAMPS> de bônus!",
+   "refs": [
+    "TEXT_INFO:1917249305:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "[ico_att]Você recebeu <REWARD_STAMPS> carimbos de mérito!\\n...E mais um de bônus!",
+   "refs": [
+    "TEXT_INFO:18446744072642291040:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Novas tarefas estão disponíveis!",
+   "refs": [
+    "TEXT_INFO:797980378:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "Os detalhes das novas tarefas foram adicionados ao seu [ico_m07]Diário!",
+   "refs": [
+    "TEXT_INFO:18446744072622123851:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 58,
+   "pt": "Aceitar <C_NAME>?",
+   "refs": [
+    "TEXT_INFO:18446744072248857144:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 59,
+   "pt": "<START_MSG_ARG1> já foram, faltam <START_MSG_ARG2>!",
+   "refs": [
+    "TEXT_INFO:18446744073171149486:0/2",
+    "TEXT_INFO:1274587050:0/2",
+    "TEXT_INFO:18446744072953656848:0/2",
+    "TEXT_INFO:1624634473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Você cumpriu as condições da seguinte tarefa:\\n<QUEST_NAME:START_MSG_ARG1>\\nVolte a quem pediu a tarefa para receber sua recompensa!",
+   "refs": [
+    "TEXT_INFO:1189212948:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Beleza! Parece que a porta da <color:#1>Sala das Rosas</color> foi destrancada!",
+   "refs": [
+    "TEXT_INFO:1702512413:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Beleza! Parece que a porta da <color:#1>Sala das Tulipas</color> foi destrancada!",
+   "refs": [
+    "TEXT_INFO:18446744073136816442:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Beleza! Parece que a porta da <color:#1>Sala dos Narcisos</color> foi destrancada!",
+   "refs": [
+    "TEXT_INFO:18446744073568392221:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Beleza! Parece que a porta da <color:#1>Sala das Violetas</color> foi destrancada!",
+   "refs": [
+    "TEXT_INFO:1820763643:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Ei, Ollie!\\nAqui!",
+   "refs": [
+    "TEXT_INFO:18446744072371062493:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Este não é o caminho para a <color:#1>garagem do Phil</color>...",
+   "refs": [
+    "TEXT_INFO:18446744073319475255:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Preciso ver se a barra está limpa na <color:#1>rua ao sul</color>...",
+   "refs": [
+    "TEXT_INFO:18446744073081031349:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Segura a onda, Bunting!\\nVamos procurar uma <color:#1>vara bem comprida</color>\\npor aqui, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744071727338037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Ali é a estrada principal, rapaz!\\nNão vamos achar uma <color:#1>vara bem comprida</color>\\npor lá, né?",
+   "refs": [
+    "TEXT_INFO:282100623:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Essa garota...\\nÉ a mesma que vi antes...",
+   "refs": [
+    "TEXT_INFO:18446744073093767298:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 75,
+   "pt": "Por aí não, Ollie!",
+   "refs": [
+    "TEXT_INFO:550734072:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Por aí não, Ollie!\\nEsse é o caminho da escola!\\nNão me diga que quer ir pra lá!",
+   "refs": [
+    "TEXT_INFO:18446744072532711746:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Por aí não, Ollie!\\nÉ a praça da cidade, né?",
+   "refs": [
+    "TEXT_INFO:18446744072885234132:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "O que você pensa que está fazendo, rapaz?\\nQue tipo de maluco tenta fugir\\nnuma hora dessas! Francamente!",
+   "refs": [
+    "TEXT_INFO:1354333303:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Ei, Ollie! <color:#1>Ding Dong Dell</color> fica pro outro lado, rapaz!",
+   "refs": [
+    "TEXT_INFO:1572397451:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Eu disse <color:#1>Floresta Profunda e Escura</color>, não disse? Tá com a cabeça virada pra trás, rapaz?",
+   "refs": [
+    "TEXT_INFO:18446744072004078876:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Este não é o caminho pra bendita <color:#1>Ding Dong Dell</color>, rapaz! Não sabe ler mapa, não?",
+   "refs": [
+    "TEXT_INFO:18446744073397058954:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "O que você está fazendo, rapaz? O Velho da Floresta está logo ali!",
+   "refs": [
+    "TEXT_INFO:666782945:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Aonde você vai? Essa é a saída da floresta, rapaz! A gente devia ter ido pela esquerda, pras Cachoeiras Sussurrantes!",
+   "refs": [
+    "TEXT_INFO:18446744073247918065:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Esse é o caminho das Cachoeiras Sussurrantes, né? Pra que você quer ir lá? É um tédio!",
+   "refs": [
+    "TEXT_INFO:18446744073002169936:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Vamos, rapaz! No que você está pensando? Nunca vamos chegar ao <color:#1>palácio</color> por esse caminho!",
+   "refs": [
+    "TEXT_INFO:460555933:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Dá pra gente se apressar e entregar esse peixe velho fedido pro <color:#1>guarda do palácio</color>? Pesa uma tonelada, essa coisa!",
+   "refs": [
+    "TEXT_INFO:18446744072310441609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "A Pea deve saber onde o Timmy está!\\nTemos que segui-la!",
+   "refs": [
+    "TEXT_INFO:18446744073625897784:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Ei, anda logo e conserta essa <color:#1>Fonte da Vida</color>, vai! Você não tem uma magia que possa ajudar? Pensa, rapaz!",
+   "refs": [
+    "TEXT_INFO:1322223919:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Ei! Aonde você pensa que vai?\\nEu falei pra conversar com o Umbopa, não falei?",
+   "refs": [
+    "TEXT_INFO:252809997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "O Solomon ainda não terminou de te explicar\\ncomo é que funciona, seu pateta! Volta lá e\\naprende a <color:#1>domar familiares</color>, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744073307023310:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "O Solomon ainda não terminou de te explicar\\ncomo é que funciona, seu pateta! Volta lá e\\naprende sobre <color:#1>metamorfose</color>, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744073075656012:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Cadê os seus modos? O Solomon ainda tem coisa pra te contar! Essas crianças de hoje, rapaz...",
+   "refs": [
+    "TEXT_INFO:18446744072689071117:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "O que a gente está fazendo aqui embaixo, rapaz? Não temos nada pra fazer neste fim de mundo!",
+   "refs": [
+    "TEXT_INFO:411871313:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Se acha que vou levar este pote pra qualquer lugar que não seja de volta pra <color:#1>aquele vendedor</color>, está muito enganado, rapaz!",
+   "refs": [
+    "TEXT_INFO:1130260058:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Todo esse vai e vem, pra lá e pra cá,\\nme deixou um trapo, rapaz. Preciso do meu\\nsono de beleza. Vamos, todo mundo pra Pousada.",
+   "refs": [
+    "TEXT_INFO:18446744073425162619:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Tá vendo algum baú verde aqui?\\nEu não. Vamos voltar e ver o truquezinho\\ndaquele cleptomaníaco, que tal?",
+   "refs": [
+    "TEXT_INFO:330002418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "P-Pra que você vai por aí,\\nrapaz!? Não tem nada lá!\\nNadica de nada, tô te falando!",
+   "refs": [
+    "TEXT_INFO:18446744072505506136:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Ei, aonde você pensa que vai, hein?\\nTem pequeninos pra encontrar!\\nAo trabalho, preguiçoso!",
+   "refs": [
+    "TEXT_INFO:18446744072976620455:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "Não dá pra sair de fininho ainda, rapaz!\\nAinda tem pequeninos pra encontrar!\\nTemos que chocar todos, né?",
+   "refs": [
+    "TEXT_INFO:1297680925:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "E se a gente abrir a porta e der\\nde cara com um soldado, hein? Vamos,\\njá chegamos até aqui, vamos continuar.",
+   "refs": [
+    "TEXT_INFO:725068447:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "Se acha que vou entrar aí, você\\nestá muito enganado, rapaz!\\nParece assustador demais, isso sim!",
+   "refs": [
+    "TEXT_INFO:18446744072837104846:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "Ih, este lugar está todo errado. Sinto\\nisso nos ossos, sinto mesmo. Vamos logo\\nprocurar esse sábio, que tal?",
+   "refs": [
+    "TEXT_INFO:1391908212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Para com isso, rapaz! Tem um montão\\nde soldados cabeças-duras\\nlá fora!",
+   "refs": [
+    "TEXT_INFO:21777661:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Aaah! Estão em todo lugar! Tem\\nsoldado saindo até dos benditos\\nbueiros, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744071969250631:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Espera aí! A gente não devia pegar um pouco de <color:#1>fé</color> daquele rapaz, o Marcassin?",
+   "refs": [
+    "TEXT_INFO:18446744073601437974:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Espera aí! A gente não devia devolver a <color:#1>fé</color> daquele principezinho bonitão?",
+   "refs": [
+    "TEXT_INFO:18446744072145729114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Rarebit!? RRRarebit!\\n(Você perdeu o juízo!?\\nVamos ser levados pela água, rapaz!)",
+   "refs": [
+    "TEXT_INFO:18446744072705690977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "RRRarebit! Rarebit?\\n(Se a gente cair, já era, rapaz! Vamos\\nvoltar ao normal primeiro, que tal?)",
+   "refs": [
+    "TEXT_INFO:18446744072216926131:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "É fundo demais pro meu gosto, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072074952718:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "Rarebit! RRRarebit! Rarebit!\\n(Vamos, rapaz! Vamos atrás daquele <color:#1>sapo colorido como arco-íris</color>, né!)",
+   "refs": [
+    "TEXT_INFO:969456057:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "Rarebit! Rarebit! RRRarebit!\\n(Caramba, que escuro! Vão pisar na gente!\\nVamos pular de volta pro outro lado!)",
+   "refs": [
+    "TEXT_INFO:18446744072351740674:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Então você só pretende deixar\\no coitado do cara de sapo na mão,\\né? Que heroico.",
+   "refs": [
+    "TEXT_INFO:1342305291:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "Rarebit! RRRarebit! RRRarebit!\\n(Vai pulando pra lá sem\\nvoltar ao normal, é? Pois eu não vou!)",
+   "refs": [
+    "TEXT_INFO:18446744071963283754:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "É melhor a gente fazer a Khulan voltar\\nao normal, ou o Kublai vai arrancar\\no nosso couro, rapaz!",
+   "refs": [
+    "TEXT_INFO:1741388372:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 115,
+   "pt": "Temos que fazer aquela cerimônia\\nda Mornstar, né? Vamos lá, rapaz,\\nvamos ver a Khulan!",
+   "refs": [
+    "TEXT_INFO:247119770:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "Você não estava ouvindo, não? Precisamos do <color:#1>Clarion</color> antes de atravessar os Pântanos do Miasma, rapaz!",
+   "refs": [
+    "TEXT_INFO:337992373:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Ainda não podemos atravessar os pântanos...",
+   "refs": [
+    "TEXT_INFO:18446744073045912591:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 118,
+   "pt": "Caso não tenha percebido, tem uma festa rolando,\\ne é em sua homenagem! Volta pra lá!",
+   "refs": [
+    "TEXT_INFO:1645122545:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Não é hora de enrolar, rapaz!\\nPrecisamos achar aquele cristal preto, e\\nprecisamos achar bem rápido!",
+   "refs": [
+    "TEXT_INFO:676795218:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 120,
+   "pt": "Não vá incomodar o Rei, Ollie.\\nEle é um homem muito ocupado... hã, gato...\\nhum, sujeito...",
+   "refs": [
+    "TEXT_INFO:18446744073007353000:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 121,
+   "pt": "Aonde você vai, hein?\\nA gente acabou de chegar!",
+   "refs": [
+    "TEXT_INFO:1328291090:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 122,
+   "pt": "Olha só! Que útil!\\nCom sorte, um dia você vai poder usar isso...",
+   "refs": [
+    "TEXT_INFO:1889902367:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 123,
+   "pt": "Já se passaram três minutos, rapaz!\\nAí vem... O grandão...\\nDROOOOOOGAAAAA!!!",
+   "refs": [
+    "TEXT_INFO:18446744072265104371:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 124,
+   "pt": "Aprender sobre os Desafios?",
+   "refs": [
+    "TEXT_INFO:18446744071866447837:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 125,
+   "pt": "Fazer o Teste de Força?",
+   "refs": [
+    "TEXT_INFO:18446744072544448624:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 126,
+   "pt": "Já decidiu qual criatura quer domar?",
+   "refs": [
+    "TEXT_INFO:18446744072296388478:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 127,
+   "pt": "Entregar as peças de arte?",
+   "refs": [
+    "TEXT_INFO:18446744073479860555:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 128,
+   "pt": "Tem coragem de fazer a Fada Madrinha\\nrir e viajar até o fundo\\ndas entranhas dela?",
+   "refs": [
+    "TEXT_INFO:575660085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 129,
+   "pt": "Dar uma volta no Tidy Slidy?",
+   "refs": [
+    "TEXT_INFO:1597510768:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 130,
+   "pt": "Deixar o Drippy para trás em Teeheeti?",
+   "refs": [
+    "TEXT_INFO:306134254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 131,
+   "pt": "Descer pelo bueiro?",
+   "refs": [
+    "TEXT_INFO:1760729647:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 132,
+   "pt": "Usar a chave da serpente?",
+   "refs": [
+    "TEXT_INFO:18446744072768153758:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 133,
+   "pt": "Está pronto para começar a cerimônia\\nque vai restaurar a Mornstar?",
+   "refs": [
+    "TEXT_INFO:1300205354:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 134,
+   "pt": "A Flor da Juventude está brilhando.\\nOferecê-la à Ara Memoriae?",
+   "refs": [
+    "TEXT_INFO:18446744071796770104:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 135,
+   "pt": "A Flor da Fé está brilhando.\\nOferecê-la à Ara Memoriae?",
+   "refs": [
+    "TEXT_INFO:351540354:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 136,
+   "pt": "A Flor da Esperança está brilhando.\\nOferecê-la à Ara Memoriae?",
+   "refs": [
+    "TEXT_INFO:1676878868:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 137,
+   "pt": "Deixar todo mundo para trás e\\nvoltar pra casa em Motorville?",
+   "refs": [
+    "TEXT_INFO:566993729:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 138,
+   "pt": "Descansar para a batalha final?",
+   "refs": [
+    "TEXT_INFO:1436537124:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 139,
+   "pt": "Está pronto para o confronto final?",
+   "refs": [
+    "TEXT_INFO:1739174822:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 140,
+   "pt": "Fazer o Teste de Inteligência?",
+   "refs": [
+    "TEXT_INFO:18446744073549969135:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 141,
+   "pt": "Do que você precisa?",
+   "refs": [
+    "TEXT_INFO:18446744073127699756:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 142,
+   "pt": "Ouvir uma Dica",
+   "refs": [
+    "TEXT_INFO:18446744071707644082:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 143,
+   "pt": "Abandonar o Teste",
+   "refs": [
+    "TEXT_INFO:1396724600:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 144,
+   "pt": "Desistir do Teste de Inteligência?",
+   "refs": [
+    "TEXT_INFO:18446744072707806317:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 145,
+   "pt": "Fazer o Teste de Amizade?",
+   "refs": [
+    "TEXT_INFO:18446744072061540118:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 146,
+   "pt": "Desistir do Teste de Amizade?",
+   "refs": [
+    "TEXT_INFO:18446744072483243221:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 147,
+   "pt": "Sair do Iron Wyvern?",
+   "refs": [
+    "TEXT_INFO:18446744073529882747:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 148,
+   "pt": "Sair da Torre de Marfim?",
+   "refs": [
+    "TEXT_INFO:337951958:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 149,
+   "pt": "Abrir a porta da sala do trono?",
+   "refs": [
+    "TEXT_INFO:450775011:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 150,
+   "pt": "Aprender como funcionam os caça-níqueis?",
+   "refs": [
+    "TEXT_INFO:508571003:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 151,
+   "pt": "Voltar para o outro mundo?",
+   "refs": [
+    "TEXT_INFO:41324043:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 152,
+   "pt": "Voltar à entrada da Floresta Profunda e Escura?",
+   "refs": [
+    "TEXT_INFO:311924902:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 153,
+   "pt": "Voltar à entrada do Poço Ding Dong?",
+   "refs": [
+    "TEXT_INFO:18446744071779323141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 154,
+   "pt": "Voltar ao pé do Velho Fumegante?",
+   "refs": [
+    "TEXT_INFO:18446744073641672083:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 155,
+   "pt": "Voltar à entrada do Cofre das Lágrimas?",
+   "refs": [
+    "TEXT_INFO:368729279:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 156,
+   "pt": "Voltar ao início da Trilha das Lápides?",
+   "refs": [
+    "TEXT_INFO:18446744071650492718:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 157,
+   "pt": "Voltar à entrada da Gruta Cintilante?",
+   "refs": [
+    "TEXT_INFO:18446744071872837725:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 158,
+   "pt": "Voltar para o outro lado dos Pântanos do Miasma?",
+   "refs": [
+    "TEXT_INFO:18446744073265137867:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 159,
+   "pt": "Voltar à entrada de Nevermore?",
+   "refs": [
+    "TEXT_INFO:2089523569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 160,
+   "pt": "Ir para a entrada do palácio?",
+   "refs": [
+    "TEXT_INFO:2105492051:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 161,
+   "pt": "Ir para a entrada de Hamelin?",
+   "refs": [
+    "TEXT_INFO:18446744073247527913:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 162,
+   "pt": "Ir para a rua principal de Hamelin?",
+   "refs": [
+    "TEXT_INFO:18446744071888249727:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 163,
+   "pt": "Agora você pode usar o <color:#1>Menu Principal</color>!",
+   "refs": [
+    "TEXT_INFO:1516460866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 164,
+   "pt": "Agora você pode usar o <color:#1>Menu de Magias</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073107834949:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 165,
+   "pt": "A <color:#1>Bolsa sem Fundo</color> agora pode ser acessada pelo Menu Principal!",
+   "refs": [
+    "TEXT_INFO:1967446467:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 166,
+   "pt": "O <color:#1>Medalhão</color> agora pode ser acessado pelo Menu Principal!",
+   "refs": [
+    "TEXT_INFO:18446744072093187175:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 167,
+   "pt": "O <color:#1>Caldeirão</color> agora está acessível no Menu Principal!",
+   "refs": [
+    "TEXT_INFO:18446744073031084195:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 168,
+   "pt": "O <color:#1>Diário</color> agora está acessível no Menu Principal!",
+   "refs": [
+    "TEXT_INFO:18446744071650088170:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 169,
+   "pt": "Seus <color:#1>Amigos e Familiares</color> agora podem ser acessados pelo Menu Principal!",
+   "refs": [
+    "TEXT_INFO:18446744072159711480:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 170,
+   "pt": "A <color:#1>Jaula de Criaturas</color> agora pode ser acessada pelo Menu Principal!",
+   "refs": [
+    "TEXT_INFO:18446744072088357274:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 171,
+   "pt": "A opção <color:#1>Salvar</color> agora está disponível no Menu Principal!",
+   "refs": [
+    "TEXT_INFO:1060750851:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 172,
+   "pt": "A opção <color:#1>Configurações</color> agora está disponível no Menu Principal!",
+   "refs": [
+    "TEXT_INFO:1917823312:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 173,
+   "pt": "A <color:#1>Pedra Falante</color> agora pode ser acessada pelo Menu Principal!",
+   "refs": [
+    "TEXT_INFO:529203928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 174,
+   "pt": "Você fez o Juramento do Mago e agora tem acesso à\\nsabedoria eterna do <color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073659600691:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 175,
+   "pt": "Agora você pode usar o <color:#1>mapa-múndi</color>!",
+   "refs": [
+    "TEXT_INFO:1508135868:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 176,
+   "pt": "O Drippy finalmente tomou jeito e agora pode usar a habilidade <color:#8>Lágrimas de Beleza</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072076586494:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 177,
+   "pt": "O Tengri agora pode pousar nas <color:#1>planícies de Nazcaän</color>!",
+   "refs": [
+    "TEXT_INFO:1394568626:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 178,
+   "pt": "Você recebeu novas fórmulas de alquimia!\\nVá até o caldeirão para testá-las!",
+   "refs": [
+    "TEXT_INFO:18446744073360283723:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 179,
+   "pt": "Você recebeu uma nova fórmula de alquimia!\\nVá até o caldeirão para testá-la!",
+   "refs": [
+    "TEXT_INFO:427165579:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 180,
+   "pt": "Você recebeu a fórmula: Harpa do Arauto!",
+   "refs": [
+    "TEXT_INFO:1171586808:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 181,
+   "pt": "Você recebeu a fórmula: Harpa da Musa!",
+   "refs": [
+    "TEXT_INFO:18446744072995201897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 182,
+   "pt": "Você recebeu a fórmula: Harpa do Bardo!",
+   "refs": [
+    "TEXT_INFO:18446744072139625471:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 183,
+   "pt": "Você recebeu a fórmula: Revólver do Vigarista!",
+   "refs": [
+    "TEXT_INFO:18446744072680593946:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 184,
+   "pt": "Você recebeu a fórmula: Arma do Salteador!",
+   "refs": [
+    "TEXT_INFO:18446744072462559884:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 185,
+   "pt": "Você recebeu a fórmula: Canhão do Patife!",
+   "refs": [
+    "TEXT_INFO:749026102:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 186,
+   "pt": "Você recebeu a fórmula: Magnum do Mestre-ladrão!",
+   "refs": [
+    "TEXT_INFO:1537346464:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 187,
+   "pt": "O Drippy entrou no seu grupo!",
+   "refs": [
+    "TEXT_INFO:402627435:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 188,
+   "pt": "A Esther e o familiar dela entraram no seu grupo!",
+   "refs": [
+    "TEXT_INFO:1594469001:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 189,
+   "pt": "O Rashaad agora está viajando com você!",
+   "refs": [
+    "TEXT_INFO:699803366:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 190,
+   "pt": "O Rashaad não está mais viajando com você.",
+   "refs": [
+    "TEXT_INFO:996503437:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 191,
+   "pt": "O Swaine e o familiar dele entraram no seu grupo!",
+   "refs": [
+    "TEXT_INFO:18446744071717630877:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 192,
+   "pt": "O Drippy foi levado!",
+   "refs": [
+    "TEXT_INFO:18446744071693243032:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 193,
+   "pt": "O Drippy voltou!",
+   "refs": [
+    "TEXT_INFO:18446744072316830043:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 194,
+   "pt": "O pequenino agora está seguindo você!",
+   "refs": [
+    "TEXT_INFO:18446744072909053737:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 195,
+   "pt": "Você resgatou todos os pequeninos!",
+   "refs": [
+    "TEXT_INFO:18446744072082737646:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 196,
+   "pt": "O Drippy deixou você.",
+   "refs": [
+    "TEXT_INFO:18446744073176450034:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 197,
+   "pt": "O Drippy voltou a acompanhar você!",
+   "refs": [
+    "TEXT_INFO:18446744072938840432:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 198,
+   "pt": "O Swaine saiu do seu grupo.",
+   "refs": [
+    "TEXT_INFO:18446744072167959884:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 199,
+   "pt": "O Swaine voltou para o seu grupo!",
+   "refs": [
+    "TEXT_INFO:18446744073062242569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 200,
+   "pt": "Os dois príncipes agora estão viajando com você!",
+   "refs": [
+    "TEXT_INFO:18446744073087618407:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 201,
+   "pt": "O Gascon e o Marcassin não estão mais viajando com você.",
+   "refs": [
+    "TEXT_INFO:18446744072702213158:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 202,
+   "pt": "O Gascon e o Marcassin agora estão viajando com você!",
+   "refs": [
+    "TEXT_INFO:18446744071904817559:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 203,
+   "pt": "O Gascon não está mais viajando com você.",
+   "refs": [
+    "TEXT_INFO:18446744072150615440:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 204,
+   "pt": "A Myrtle vai com você!",
+   "refs": [
+    "TEXT_INFO:18446744071589617546:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 205,
+   "pt": "Você se separou da Myrtle.",
+   "refs": [
+    "TEXT_INFO:18446744072427289864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 206,
+   "pt": "O Príncipe Ali vai com você!",
+   "refs": [
+    "TEXT_INFO:18446744072819255396:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 207,
+   "pt": "Você se separou do Príncipe Ali.",
+   "refs": [
+    "TEXT_INFO:834841305:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 208,
+   "pt": "O verdadeiro poder da Mornstar foi\\nliberado pela pureza do coração do Oliver!",
+   "refs": [
+    "TEXT_INFO:143781922:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 209,
+   "pt": "A magia mais temível do Djinn das Trevas foi\\nadicionada ao Compêndio do Mago.",
+   "refs": [
+    "TEXT_INFO:18446744071924222402:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 210,
+   "pt": "O Marcassin e o familiar dele entraram no seu grupo!",
+   "refs": [
+    "TEXT_INFO:18446744072346069016:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 211,
+   "pt": "Agora você pode trocar os personagens\\nda sua formação de batalha pela opção\\n<color:#1>Amigos e Familiares</color> do menu.",
+   "refs": [
+    "TEXT_INFO:18446744073251770626:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 212,
+   "pt": "A Pea agora está viajando com você!",
+   "refs": [
+    "TEXT_INFO:18446744072041040538:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 213,
+   "pt": "Smiley 'n' Surly abriram uma loja de armas\\na bordo do Iron Wyvern!",
+   "refs": [
+    "TEXT_INFO:18446744071907894053:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 214,
+   "pt": "A magia mais formidável da Bruxa Branca foi\\nadicionada ao Compêndio do Mago.",
+   "refs": [
+    "TEXT_INFO:18446744072197492833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 215,
+   "pt": "A serenidade do coração do Guardião da Floresta\\ndesbloqueou uma história no\\n<color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:985379018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 216,
+   "pt": "A audácia atrevida do coração da Fada das\\nLágrimas desbloqueou uma história\\nno <color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:1304199260:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 217,
+   "pt": "A lealdade inabalável de dois corações\\napaixonados desbloqueou uma história no\\n<color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072968738303:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 218,
+   "pt": "A violência turbilhonante no coração da\\ntempestade desbloqueou uma história\\nno <color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072180671849:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 219,
+   "pt": "A bondade inocente do coração da filha\\ndo Grande Sábio desbloqueou\\numa história no <color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:1037464787:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 220,
+   "pt": "A graça benevolente do coração da Rainha dos Céus desbloqueou uma história no <color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:1255228485:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 221,
+   "pt": "A pureza no coração da\\nFonte da Vida desbloqueou uma história\\nno <color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073079249364:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 222,
+   "pt": "O laço inquebrável entre os\\ncorações dos dois príncipes desbloqueou\\numa história no <color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072323950914:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 223,
+   "pt": "A sinceridade suprema do coração do\\nsonhador desbloqueou uma história no\\n<color:#1>Compêndio do Mago</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072865374375:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 224,
+   "pt": "Nova ideia: bastão cômico encharcado!",
+   "refs": [
+    "TEXT_INFO:61190908:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 225,
+   "pt": "Nova ideia: lança de ninar!",
+   "refs": [
+    "TEXT_INFO:18446744071782970655:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 226,
+   "pt": "Nova ideia: garras imperfeitas!",
+   "refs": [
+    "TEXT_INFO:1068014417:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 227,
+   "pt": "Nova ideia: frigideira da mamãe!",
+   "refs": [
+    "TEXT_INFO:714891931:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 228,
+   "pt": "Você caçou o manglerfish!\\nVolte ao tomte para receber sua recompensa!",
+   "refs": [
+    "TEXT_INFO:142707650:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 229,
+   "pt": "Lance as magias que o Oliver aprendeu.",
+   "refs": [
+    "TEXT_INFO:1961813004:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 230,
+   "pt": "Escreva seu nome no Compêndio do Mago!",
+   "refs": [
+    "TEXT_INFO:18446744072548718738:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 231,
+   "pt": "Lance <color:#8>Portal</color>!",
+   "refs": [
+    "TEXT_INFO:2019972681:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 232,
+   "pt": "Lance <color:#8>Criar Familiar</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073268508980:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 233,
+   "pt": "Dê um nome ao seu primeiro familiar!",
+   "refs": [
+    "TEXT_INFO:18446744072880876279:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 234,
+   "pt": "Dê um nome ao seu novo familiar!",
+   "refs": [
+    "TEXT_INFO:283648673:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 235,
+   "pt": "Lance <color:#8>Ruptura Temporal</color> para voltar\\nao futuro!",
+   "refs": [
+    "TEXT_INFO:237241961:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 236,
+   "pt": "Use magia para revelar o segredo do mapa!",
+   "refs": [
+    "TEXT_INFO:18446744071985340990:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 237,
+   "pt": "Tá de brincadeira, né?\\nTenta de novo, espertinho!",
+   "refs": [
+    "TEXT_INFO:18446744072064575643:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 238,
+   "pt": "Digite as palavras mágicas que destrancam o caldeirão!",
+   "refs": [
+    "TEXT_INFO:18446744071865261242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 240,
+   "pt": "Essas não são as palavras mágicas.",
+   "refs": [
+    "TEXT_INFO:1774729232:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 241,
+   "pt": "Tentar resolver o enigma do Horace?",
+   "refs": [
+    "TEXT_INFO:18446744073433999688:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 242,
+   "pt": "Resolva o enigma do Horace!",
+   "refs": [
+    "TEXT_INFO:1541162156:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 243,
+   "pt": "Resolva o enigma do mago fantasma!",
+   "refs": [
+    "TEXT_INFO:18446744073102760180:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 245,
+   "pt": "Desculpe. Essa não é a resposta certa.",
+   "refs": [
+    "TEXT_INFO:18446744072243787998:0/2",
+    "TEXT_INFO:669175166:0/2",
+    "TEXT_INFO:444785870:0/2",
+    "TEXT_INFO:1562549790:0/2",
+    "TEXT_INFO:1614985134:0/2",
+    "TEXT_INFO:18446744073207423103:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 247,
+   "pt": "Ops! Essa não é a resposta certa!",
+   "refs": [
+    "TEXT_INFO:18446744071927107950:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 248,
+   "pt": "Alface Crocante",
+   "refs": [
+    "TEXT_INFO:18446744073456952934:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 251,
+   "pt": "flor-nevasca",
+   "refs": [
+    "TEXT_INFO:18446744072414863643:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 252,
+   "pt": "flores-nevasca",
+   "refs": [
+    "TEXT_INFO:735965345:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 255,
+   "pt": "Velho Fumegante",
+   "refs": [
+    "TEXT_INFO:18446744071837892777:0/2",
+    "TEXT_INFO:18446744072616187129:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 256,
+   "pt": "Desencadear",
+   "refs": [
+    "TEXT_INFO:18446744073487211797:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 257,
+   "pt": "Manto de Mago",
+   "refs": [
+    "TEXT_INFO:18446744072902112421:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 260,
+   "pt": "Não é isso...",
+   "refs": [
+    "TEXT_INFO:18446744073163377103:0/2",
+    "TEXT_INFO:1650659374:0/2",
+    "TEXT_INFO:1893121984:0/2",
+    "TEXT_INFO:18446744072777029797:0/2",
+    "TEXT_INFO:1438507036:0/2",
+    "TEXT_INFO:18446744073390884729:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 271,
+   "pt": "Decifre o código gravado nos monumentos!",
+   "refs": [
+    "TEXT_INFO:18446744072578241102:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 275,
+   "pt": "Não! Essa não é a resposta!",
+   "refs": [
+    "TEXT_INFO:652257349:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 278,
+   "pt": "Sim",
+   "refs": [
+    "TEXT_INFO:1201692813:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 279,
+   "pt": "Não",
+   "refs": [
+    "TEXT_INFO:18446744073574915861:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 280,
+   "pt": "Você não pode chamar o Tengri daqui.",
+   "refs": [
+    "TEXT_INFO:18446744073242456172:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 281,
+   "pt": "Você não pode pousar aqui.",
+   "refs": [
+    "TEXT_INFO:2099372502:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 282,
+   "pt": "A névoa está densa demais para o Tengri pousar aqui.",
+   "refs": [
+    "TEXT_INFO:18446744072222300426:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 283,
+   "pt": "Uma força sinistra impede que o Tengri pouse aqui.",
+   "refs": [
+    "TEXT_INFO:1045629104:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 284,
+   "pt": "Você não pode dirigir o Philmobile aqui.",
+   "refs": [
+    "TEXT_INFO:610783958:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 285,
+   "pt": "Manter <DEF_ART_C_NAME>?",
+   "refs": [
+    "TEXT_INFO:2004816601:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 286,
+   "pt": "<Cap><DEF_ART_C_NAME> foi para o Retiro dos Familiares.",
+   "refs": [
+    "TEXT_INFO:18446744073415312227:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 287,
+   "pt": "O Retiro dos Familiares está cheio.\\nDevolver um dos seus familiares à natureza?",
+   "refs": [
+    "TEXT_INFO:18446744071988933621:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 288,
+   "pt": "<Cap><DEF_ART_C_NAME> some correndo no horizonte.",
+   "refs": [
+    "TEXT_INFO:118875734:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 289,
+   "pt": "Dê um apelido ao seu familiar!",
+   "refs": [
+    "TEXT_INFO:1880282816:0/2",
+    "TEXT_INFO:18446744072120132729:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 290,
+   "pt": "Tem certeza de que quer chamar\\n<DEF_ART_C_NAME> de \"<F_NAME>\"?",
+   "refs": [
+    "TEXT_INFO:18446744073325479802:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 291,
+   "pt": "<Cap><F_NAME> agora é seu familiar!",
+   "refs": [
+    "TEXT_INFO:18446744072067266540:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 292,
+   "pt": "Libertar <DEF_ART_C_NAME>?",
+   "refs": [
+    "TEXT_INFO:245607037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 293,
+   "pt": "<Cap><DEF_ART_C_NAME> vai se tornar seu familiar.\\nDigite um nome.",
+   "refs": [
+    "TEXT_INFO:2040830699:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 294,
+   "pt": "Tela do Retiro dos Familiares",
+   "refs": [
+    "TEXT_INFO:18446744073242182858:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 295,
+   "pt": "Tela de Nome",
+   "refs": [
+    "TEXT_INFO:2100155760:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 296,
+   "pt": "Tem certeza de que quer o nome <INPUT_NAME>?",
+   "refs": [
+    "TEXT_INFO:18446744072755058418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 306,
+   "pt": "Enseada dos Náufragos",
+   "refs": [
+    "TEXT_INFO:18446744072148367241:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 309,
+   "pt": "Terra das Fadas",
+   "refs": [
+    "TEXT_INFO:630035307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 310,
+   "pt": "Floresta Profunda e Escura",
+   "refs": [
+    "TEXT_INFO:1471623628:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 311,
+   "pt": "Poço Ding Dong",
+   "refs": [
+    "TEXT_INFO:18446744072800674927:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 312,
+   "pt": "Cofre das Lágrimas",
+   "refs": [
+    "TEXT_INFO:1356527061:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 313,
+   "pt": "Trilha das Lápides",
+   "refs": [
+    "TEXT_INFO:18446744072642488388:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 314,
+   "pt": "Gruta Cintilante",
+   "refs": [
+    "TEXT_INFO:18446744073032519991:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 315,
+   "pt": "Pântanos do Miasma",
+   "refs": [
+    "TEXT_INFO:18446744072109580705:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 317,
+   "pt": "Bosque Dourado",
+   "refs": [
+    "TEXT_INFO:1319895181:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 318,
+   "pt": "Templo dos Desafios",
+   "refs": [
+    "TEXT_INFO:18446744072917390638:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 319,
+   "pt": "Torre de Marfim",
+   "refs": [
+    "TEXT_INFO:18446744072229987768:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 321,
+   "pt": "Montanha da Caveira",
+   "refs": [
+    "TEXT_INFO:1237435540:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 322,
+   "pt": "Iron Wyvern",
+   "refs": [
+    "TEXT_INFO:18446744072797224695:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 324,
+   "pt": "Cassino da Cripta",
+   "refs": [
+    "TEXT_INFO:18446744073651356404:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 325,
+   "pt": "Soluções Andorinha",
+   "refs": [
+    "TEXT_INFO:18446744071740608755:0/2",
+    "TEXT_INFO:2061288583:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 326,
+   "pt": "Cama de Gato",
+   "refs": [
+    "TEXT_INFO:18446744073669927013:0/2",
+    "TEXT_INFO:18446744071793382634:0/2",
+    "TEXT_INFO:18446744073622430844:0/2",
+    "TEXT_INFO:348177744:0/2",
+    "TEXT_INFO:18446744073499371607:0/2",
+    "TEXT_INFO:18446744071893377458:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 327,
+   "pt": "Loja do Corvendedor",
+   "refs": [
+    "TEXT_INFO:1688875487:0/2",
+    "TEXT_INFO:232518673:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 328,
+   "pt": "Corujique",
+   "refs": [
+    "TEXT_INFO:330105161:0/2",
+    "TEXT_INFO:18446744072055220608:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 329,
+   "pt": "Mercado Negro",
+   "refs": [
+    "TEXT_INFO:1674048966:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 330,
+   "pt": "Vendedor",
+   "refs": [
+    "TEXT_INFO:18446744071637555393:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 331,
+   "pt": "Quadro de Tarefas",
+   "refs": [
+    "TEXT_INFO:18446744073251868964:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 332,
+   "pt": "Caixa",
+   "refs": [
+    "TEXT_INFO:2108752030:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 337,
+   "pt": "Sr. Genghis, senhor",
+   "refs": [
+    "TEXT_INFO:18446744073165745389:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 339,
+   "pt": "Príncipe Porcino",
+   "refs": [
+    "TEXT_INFO:18446744071897625833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 347,
+   "pt": "O Chefe",
+   "refs": [
+    "TEXT_INFO:18446744072378422677:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 355,
+   "pt": "Brigadeiro Bellicosiano",
+   "refs": [
+    "TEXT_INFO:18446744073519709234:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 357,
+   "pt": "Gerente",
+   "refs": [
+    "TEXT_INFO:18446744073184330250:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 360,
+   "pt": "Sábio Supremo Solomon",
+   "refs": [
+    "TEXT_INFO:18446744071844869765:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 361,
+   "pt": "Jogador: {PLAYER_NAME}\\nNível do Oliver: {CHARA_LEVEL}\\nLocal: {SAVE_PLACE}\\nObjetivo Atual: {PURPOSE}\\nTempo de Jogo: {HH99:02}:{MM:02}\\n{CLEAR}",
+   "refs": [
+    "TEXT_INFO:1883206763:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 362,
+   "pt": "Nível do Oliver: {CHARA_LEVEL} Local: {SAVE_PLACE}",
+   "refs": [
+    "TEXT_INFO:686493021:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 363,
+   "pt": "Nível do Oliver: {CHARA_LEVEL}\\nLocal: {SAVE_PLACE}\\nObjetivo Atual: {PURPOSE}\\nTempo de Jogo: {HH99:02}:{MM:02}\\n{CLEAR}",
+   "refs": [
+    "TEXT_INFO:1027900171:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 364,
+   "pt": "★ Salvamento de Jogo Concluído",
+   "refs": [
+    "TEXT_INFO:957605889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 366,
+   "pt": "Novo Salvamento",
+   "refs": [
+    "TEXT_INFO:18446744073098481942:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 367,
+   "pt": "Estes dados salvos pertencem a outro usuário.\\nSe continuar, não será possível salvar seu progresso.\\nAlém disso, não é possível ganhar troféus nem acessar conteúdo online ao jogar com dados salvos de outro usuário.",
+   "refs": [
+    "TEXT_INFO:294442069:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 368,
+   "pt": "Estes dados salvos são de outra versão do jogo.",
+   "refs": [
+    "TEXT_INFO:18446744071995758216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 369,
+   "pt": "Você está usando dados salvos que pertencem a outro usuário.\\nNão é possível salvar seu jogo.",
+   "refs": [
+    "TEXT_INFO:676552000:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 370,
+   "pt": "Estes dados salvos pertencem a outro usuário.\\nNão podem ser sobrescritos.",
+   "refs": [
+    "TEXT_INFO:18446744073663721008:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 371,
+   "pt": "Não há espaço livre suficiente no disco rígido.\\nPara salvar, você precisará sobrescrever dados existentes ou apagar os indesejados.\\nApagar os dados indesejados agora?",
+   "refs": [
+    "TEXT_INFO:1026401999:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 372,
+   "pt": "Você atingiu o número máximo de slots de salvamento.\\nNão é possível criar novos dados salvos.",
+   "refs": [
+    "TEXT_INFO:18446744072720730398:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 373,
+   "pt": "Ocorreu um erro durante a criação dos dados do sistema.\\nO disco rígido pode estar corrompido.\\nPressione o botão PS para fechar o jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072375008394:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 374,
+   "pt": "Erro do sistema. Pressione o botão PS para fechar o jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072374008494:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 375,
+   "pt": "Os dados do sistema estão corrompidos e não podem ser usados.\\nCriando novos arquivos do sistema...",
+   "refs": [
+    "TEXT_INFO:18446744071778567429:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 376,
+   "pt": "Dados do sistema carregados.",
+   "refs": [
+    "TEXT_INFO:18446744073462477042:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 377,
+   "pt": "Dados do sistema criados.",
+   "refs": [
+    "TEXT_INFO:18446744072851329433:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 378,
+   "pt": "Estes dados salvos pertencem a outro usuário.\\nNão é possível carregá-los.\\nCarregue outro salvamento ou comece o jogo do início.",
+   "refs": [
+    "TEXT_INFO:18446744072131688703:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 379,
+   "pt": "Estes dados salvos estão corrompidos.\\nNão podem ser sobrescritos.",
+   "refs": [
+    "TEXT_INFO:18446744072493544401:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 380,
+   "pt": "Salvando automaticamente os dados do sistema...",
+   "refs": [
+    "TEXT_INFO:533613813:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 381,
+   "pt": "Carregando automaticamente os dados do sistema...",
+   "refs": [
+    "TEXT_INFO:1657101192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 382,
+   "pt": "Iniciando instalação.\\nNão desligue o PlayStation®4 nem saia do jogo.\\n(A instalação levará cerca de 10 minutos.)",
+   "refs": [
+    "TEXT_INFO:1171235729:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 383,
+   "pt": "Instalando...\\nNão desligue o PlayStation®4 nem saia do jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072281783347:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 384,
+   "pt": "Instalação concluída.",
+   "refs": [
+    "TEXT_INFO:2031812293:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 385,
+   "pt": "Os dados do jogo estão corrompidos. Pressione o botão PS para fechar o jogo e apague os dados do jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072561609446:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 386,
+   "pt": "Você não tem as permissões corretas para acessar este jogo, então não pode prosseguir.\\nPressione o botão PS para fechar o jogo.",
+   "refs": [
+    "TEXT_INFO:18446744073706781326:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 387,
+   "pt": "Os dados do jogo não foram instalados corretamente.\\nPressione o botão PS para fechar o jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072973147349:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 388,
+   "pt": "Não há espaço livre suficiente no disco rígido. Atualmente, há {NOW_SIZE}{NOW_UNIT} de espaço livre, mas são necessários pelo menos {NEED_SIZE}{NEED_UNIT} para jogar.\\nPressione o botão PS para fechar o jogo e apague alguns dados indesejados.",
+   "refs": [
+    "TEXT_INFO:1766505179:0/2",
+    "TEXT_INFO:274589598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 389,
+   "pt": "Falha na instalação.\\nOs dados podem estar corrompidos.\\nPressione o botão PS para fechar o jogo e apague os dados do jogo antes de tentar instalar novamente.",
+   "refs": [
+    "TEXT_INFO:18446744073448433216:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 390,
+   "pt": "Download dos dados do jogo em andamento. Aguarde até que a instalação esteja totalmente concluída para prosseguir.",
+   "refs": [
+    "TEXT_INFO:161678484:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 391,
+   "pt": "Carregando dados de troféus...",
+   "refs": [
+    "TEXT_INFO:1356856382:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 392,
+   "pt": "Ocorreu um erro ao carregar os dados de troféus.",
+   "refs": [
+    "TEXT_INFO:18446744073170718398:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 393,
+   "pt": "Não há espaço livre suficiente no disco rígido.\\nSão necessários pelo menos {NEED_SIZE}{NEED_UNIT} de espaço livre para jogar.\\nPressione o botão PS para fechar o jogo e apague alguns dados indesejados.",
+   "refs": [
+    "TEXT_INFO:18446744072053546952:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 394,
+   "pt": "Conectando...",
+   "refs": [
+    "TEXT_INFO:18446744073133285830:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 395,
+   "pt": "[ico_war]Não foi possível estabelecer uma conexão.",
+   "refs": [
+    "TEXT_INFO:1152364668:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 396,
+   "pt": "[ico_war]Não foi possível concluir a atualização dos dados.",
+   "refs": [
+    "TEXT_INFO:866681066:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 397,
+   "pt": "Novo conteúdo baixado!",
+   "refs": [
+    "TEXT_INFO:18446744072330417481:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 398,
+   "pt": "Nenhum conteúdo novo foi encontrado.",
+   "refs": [
+    "TEXT_INFO:18446744073085330911:0/2",
+    "TEXT_INFO:18446744072429953041:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 399,
+   "pt": "<color:472100>Novo conteúdo disponível em</color> <color:12647F><month>/<day>/<year></color>.",
+   "refs": [
+    "TEXT_INFO:1136817253:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 400,
+   "pt": "<color:472100>A data da próxima atualização de conteúdo ainda não está definida.</color>",
+   "refs": [
+    "TEXT_INFO:885343475:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 401,
+   "pt": "<color:472100>Não há planos de oferecer novos conteúdos para este jogo.</color>",
+   "refs": [
+    "TEXT_INFO:18446744072174066018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 402,
+   "pt": "Conteúdo disponibilizado em <month>/<day>/<year>",
+   "refs": [
+    "TEXT_INFO:18446744072962796020:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 407,
+   "pt": "Viajar?",
+   "refs": [
+    "TEXT_INFO:18446744073417599153:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 408,
+   "pt": "Novo conteúdo obtido!",
+   "refs": [
+    "TEXT_INFO:18446744072481517618:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 410,
+   "pt": "Salvando as configurações de idioma do áudio no disco rígido...\\nNão desligue o PlayStation®4 nem saia do jogo.",
+   "refs": [
+    "TEXT_INFO:18446744072122109461:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 411,
+   "pt": "Ocorreu um erro ao salvar as configurações de idioma do áudio.",
+   "refs": [
+    "TEXT_INFO:18446744073011641987:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 412,
+   "pt": "Este recurso não pode ser usado na versão demo.",
+   "refs": [
+    "TEXT_INFO:18446744071689012752:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 419,
+   "pt": "Você obteve <DEF_ART_SGL_I_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744072145380700:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 420,
+   "pt": "Não há espaço livre suficiente no disco rígido.\\nSe iniciar o jogo sem antes liberar espaço, talvez não consiga criar novos dados salvos mais tarde.\\nSão necessários pelo menos {NEED_SIZE}{NEED_UNIT} de espaço livre para criar novos dados salvos.",
+   "refs": [
+    "TEXT_INFO:18446744071950241286:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 421,
+   "pt": "Não há espaço livre suficiente no disco rígido para criar os dados salvos necessários para jogar.\\nSão necessários pelo menos {NEED_SIZE}{NEED_UNIT} de espaço livre para criar novos dados salvos.\\nPressione o botão PS para fechar o jogo e apague alguns dados indesejados.",
+   "refs": [
+    "TEXT_INFO:1167393431:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 422,
+   "pt": "[btn_sta] Continuar",
+   "refs": [
+    "TEXT_INFO:545472661:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 423,
+   "pt": "[btn_tri] Pular",
+   "refs": [
+    "TEXT_INFO:18446744072155340326:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 424,
+   "pt": "[btn_tri] Sair do Jogo",
+   "refs": [
+    "TEXT_INFO:18446744071963184078:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 425,
+   "pt": "[btn_ok] Sim",
+   "refs": [
+    "TEXT_INFO:18446744071812154160:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 426,
+   "pt": "[btn_can] Não",
+   "refs": [
+    "TEXT_INFO:18446744072429937766:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 427,
+   "pt": "Áudio",
+   "refs": [
+    "TEXT_INFO:18446744072320999529:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 428,
+   "pt": "Driver de áudio não reconhecido",
+   "refs": [
+    "TEXT_INFO:1884290465:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 429,
+   "pt": "Erro do jogo",
+   "refs": [
+    "TEXT_INFO:18446744071585269002:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 430,
+   "pt": "Steam fechada",
+   "refs": [
+    "TEXT_INFO:18446744071601005747:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 431,
+   "pt": "Requisitos mínimos não atendidos. Placa de vídeo não reconhecida.",
+   "refs": [
+    "TEXT_INFO:18446744071992138628:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 432,
+   "pt": "Opções",
+   "refs": [
+    "TEXT_INFO:663026987:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

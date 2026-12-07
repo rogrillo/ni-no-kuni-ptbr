@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz4200/evz4200_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a139464b38640f1a57cc79d824298da4ce38ae887f9f6f6fa28aab89eb932898",
+  "bytes": 672
+ },
+ "beta": {
+  "sha256": "54c42d0fdbc2dfa27c85cdb66ab9ce5a29ee605fa06d98fb147c817a1f7f22ab",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba, parece que ela vai se jogar em cima de você! Cuidado, Ollie! Ela é pesada, sem dúvida!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Espera aí... Talvez, se a gente deixar ela ainda mais pesada, ela não consiga sair do chão! Vai, rapaz! Tenta um feitiço pra deixar ela mais pesada!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

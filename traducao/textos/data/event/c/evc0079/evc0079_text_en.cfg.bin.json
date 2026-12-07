@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0079/evc0079_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f3db68039781b629cfd473d575be3d62d090ffa18d5dcc561e202be41aace856",
+  "bytes": 832
+ },
+ "beta": {
+  "sha256": "6ec11231b7294b220b5b0217cf6a49d0d93b178d302cb31f3a31334c34f7d323",
+  "bytes": 816
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "...Está aberto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Mas como...!?\\nVocê fez outro feitiço nela ou algo assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Não. Não fui eu. Foi a Pea.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Hã?\\nOnde ela—?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Esquece isso! Vamos entrar logo, tá? Tem uma donzela em perigo lá em cima, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

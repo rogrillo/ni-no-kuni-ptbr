@@ -1,0 +1,239 @@
+{
+ "spread": "LR0066",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 3 — Equipamento: Lições para Aspirantes a Mago 6 (A Loja do Corvendedor; Armas e armaduras raras) / Capítulo 4 — Provisões (abertura)",
+ "manter": [
+  {
+   "rect": [
+    588,
+    1180,
+    206,
+    118
+   ],
+   "motivo": "cano da pistola ilustrada dentro da caixa do último parágrafo (sem tinta inglesa); o papel recuperado a apagava"
+  },
+  {
+   "rect": [
+    498,
+    166,
+    30,
+    24
+   ],
+   "motivo": "numeral \"6\" do título (arte); a caixa automática do numeral apagava a parte de cima"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "c4b2daa07a4420c6",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    502,
+    168,
+    19,
+    15
+   ],
+   "motivo": "numeral \"6\" do título (arte)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    360,
+    488,
+    256,
+    12
+   ],
+   "motivo": "borda da faixa do título (sem texto)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    314,
+    130,
+    392,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0066:ab:r1"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    338,
+    503,
+    318,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "unit": "book:LR0066:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    508,
+    64,
+    172
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0066:ab:r5"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    40,
+    696,
+    64,
+    416
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0066:ab:r9"
+  },
+  {
+   "id": "r6-7-8",
+   "rect": [
+    195,
+    600,
+    633,
+    365
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "residuoOk": "ilustração do corvo (preservada) toca a caixa à esquerda; sem tinta inglesa (inspeção 1:1)",
+   "shape": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "unit": "book:LR0066:ab:r6-7-8"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    225,
+    980,
+    566,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0066:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    218,
+    1037,
+    580,
+    272
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     6,
+     8
+    ]
+   ],
+   "unit": "book:LR0066:ab:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1426,
+    526,
+    255,
+    69
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 330,
+   "atlas": true,
+   "donors": {
+    "es": [
+     "Capítulo cuatro"
+    ],
+    "fr": [
+     "Chapitre quatrième"
+    ]
+   },
+   "unit": "book:LR0066:ab:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1389,
+    688,
+    336,
+    84
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "donors": {
+    "es": [
+     "Provisiones"
+    ],
+    "fr": [
+     "Provisions"
+    ]
+   },
+   "unit": "book:LR0066:ab:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    1419,
+    998,
+    272,
+    123
+   ],
+   "family": "texto",
+   "align": "center",
+   "limit": 330,
+   "atlas": true,
+   "unit": "book:LR0066:ab:r14"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/j/evj0060/evj0060_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b41ce634602db0c135b83abda5eae2d00e3e22b936146ba734675addb8842ae5",
+  "bytes": 608
+ },
+ "beta": {
+  "sha256": "03a29952874a608134dd6829bd10d285062cb5fe5b7ec0ca3b7ad9a76f6f8a86",
+  "bytes": 608
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Beleza! Que coisa mais aconchegante, viu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073037882007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ah! Ho ho ho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071590216977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

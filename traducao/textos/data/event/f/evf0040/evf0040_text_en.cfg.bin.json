@@ -1,0 +1,335 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0040/evf0040_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "fab39d8e22cb3d0c58e575bff893d16182fecd1f8c1a2b6532590444843e4188",
+  "bytes": 4560
+ },
+ "beta": {
+  "sha256": "a07140c0f34a2ebcf31489113300302fda80e2dcfa3fab405948844981dc53d1",
+  "bytes": 4448
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Swaine! Você consegue ser tão... tão... chato!\\nPra onde você foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071715746355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Tive uns assuntos a resolver. E um passarinho me contou uma coisa que pode interessar a vocês...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073679127205:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Hã?\\nQuer dizer...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1730581279:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "É. É sobre o Grande Sábio que vocês tanto querem encontrar.",
+   "refs": [
+    "EVENT_TEXT_INFO:270640009:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Beleza! Então, vamos! Onde ele está?\\nNão deixa a gente no suspense, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071801484842:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ah, pois é, aí é que está.\\nEle está no palácio...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073596438204:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "O palácio?",
+   "refs": [
+    "EVENT_TEXT_INFO:1615550214:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Viram como todo mundo aqui é obrigado a usar máscara de porco? Pois dizem que tem um sujeito que anda por aí\\nsem máscara.",
+   "refs": [
+    "EVENT_TEXT_INFO:390883216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Parece que ele se diz servo do Príncipe.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071695464961:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "E tem mais. Dizem que é um rapaz de cabelo comprido e traços finos...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073457126039:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Espera! Parece o garoto da imagem que a Cowlipha nos deu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Acertou na mosca!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073293591524:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Nossa! E eu achando que você era\\ncompletamente inútil!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Que maldade!\\nEla não tem papas na língua, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mas como você descobriu isso, Swaine?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Ah, foi só algo que ouvi enquanto andava pelo Mercado Negro...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "O Mercado Negro? Você parece conhecer bem esta cidade, Swaine...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Eu? Não, não. Nunca estive aqui na vida.\\nSó tenho bom faro para pistas...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ninguém ganha uma cara dessas sem ter vivido um pouco. Digamos que eu entendo de uma coisinha ou outra...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Então ele serve o Príncipe, é? Deve ser bem importante. Aquele desfile foi demais...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Agora, falando desse tal príncipe porco,\\no negócio é que—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Minha nossa! Que barulheira é essa!?\\nQuase pulei pra fora da minha roupa de fada, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "O que está acontecendo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "O Ministério da Conduta anuncia um novo decreto de emergência do Príncipe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072092609647:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Fica estabelecido que o artigo 2904 da constituição proíbe os transeuntes de fazer contato visual.",
+   "refs": [
+    "EVENT_TEXT_INFO:110509525:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Quem violar esta lei estará sujeito a multa de cinco mil guilders ou três anos de prisão.",
+   "refs": [
+    "EVENT_TEXT_INFO:1905331523:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Viva o Príncipe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073440434400:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Contato visual!?\\nQue raio de lei é essa!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Nunca ouvi nada igual!\\nO que está acontecendo aqui?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Isso é loucura!\\nComo ele pôde...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "Ei! Vocês querem achar o Grande Sábio, não querem?\\nEntão andem logo para o palácio!",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Tem razão! Vamos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

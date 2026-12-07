@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-e_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3aa84a1671dd39ad98bc99d9b9e42e30f063184823b21597d04f59ed93be46cd",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "977f12808b92d8e69ce3056fd81f4623f82b7be2251183cff0b5f3035184e363",
+  "bytes": 672
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá ao Cavity Club, a lendária casa de comédia da Terra das Fadas!",
+   "refs": [
+    "TEXT_INFO:18446744071630609514:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "package": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak",
+  "texture": "bt04_f07",
+  "domain": "batalha-hud",
+  "ops": [
+   {
+    "id": "bt04_f07.noeffect",
+    "rect": [
+     2,
+     10,
+     256,
+     80
+    ],
+    "en": "No effect!",
+    "pt": "Sem efeito!",
+    "langs": {
+     "en": "No effect!",
+     "es": "¡Sin efecto!",
+     "fr": "Aucun effet !"
+    },
+    "noBaseline": true,
+    "context": "estado em batalha"
+   },
+   {
+    "id": "bt04_f07.cursed",
+    "rect": [
+     262,
+     8,
+     248,
+     84
+    ],
+    "keep": [
+     [
+      262,
+      8,
+      75,
+      84
+     ]
+    ],
+    "srcRect": [
+     336,
+     8,
+     174,
+     84
+    ],
+    "align": "left",
+    "anchor": 340,
+    "maxWidth": 168,
+    "en": "Cursed!",
+    "pt": "Maldição!",
+    "langs": {
+     "en": "Cursed!",
+     "es": "¡Maldición!",
+     "fr": "Ensorcelé !",
+     "it": "Maledizione!",
+     "de": "Verflucht!"
+    },
+    "noBaseline": true,
+    "context": "estado (forma curta como es/it; menu usa Amaldiçoado)"
+   },
+   {
+    "id": "bt04_f07.stunned",
+    "rect": [
+     4,
+     104,
+     254,
+     80
+    ],
+    "keep": [
+     [
+      4,
+      104,
+      63,
+      80
+     ]
+    ],
+    "srcRect": [
+     66,
+     104,
+     192,
+     80
+    ],
+    "align": "left",
+    "anchor": 70,
+    "maxWidth": 186,
+    "en": "Stunned!",
+    "pt": "Atordoado!",
+    "langs": {
+     "en": "Stunned!",
+     "es": "¡Conmoción!",
+     "fr": "Étourdi !",
+     "it": "Stordimento!",
+     "de": "Betäubt!"
+    },
+    "noBaseline": true,
+    "context": "estado em batalha"
+   },
+   {
+    "id": "bt04_f07.blinded",
+    "rect": [
+     262,
+     104,
+     248,
+     80
+    ],
+    "keep": [
+     [
+      262,
+      104,
+      72,
+      80
+     ]
+    ],
+    "srcRect": [
+     328,
+     104,
+     182,
+     80
+    ],
+    "align": "left",
+    "anchor": 336,
+    "maxWidth": 172,
+    "en": "Blinded!",
+    "pt": "Cego!",
+    "langs": {
+     "en": "Blinded!",
+     "es": "¡Ceguera!",
+     "fr": "Aveuglé !",
+     "de": "Blind!"
+    },
+    "noBaseline": true,
+    "context": "estado em batalha (3S.1A: ícone inteiro preservado; fonte sem o C italiano colado ao ícone)"
+   },
+   {
+    "id": "bt04_f07.asleep",
+    "rect": [
+     4,
+     198,
+     254,
+     90
+    ],
+    "keep": [
+     [
+      4,
+      198,
+      85,
+      90
+     ]
+    ],
+    "srcRect": [
+     90,
+     198,
+     168,
+     90
+    ],
+    "align": "left",
+    "anchor": 92,
+    "maxWidth": 164,
+    "en": "Asleep!",
+    "pt": "Sono!",
+    "langs": {
+     "en": "Asleep!",
+     "es": "¡Sueño!",
+     "fr": "Endormi !",
+     "it": "Sonno!"
+    },
+    "noBaseline": true,
+    "context": "estado (forma curta como es/it: Sueño/Sonno)"
+   },
+   {
+    "id": "bt04_f07.nixed",
+    "rect": [
+     262,
+     198,
+     248,
+     90
+    ],
+    "keep": [
+     [
+      262,
+      198,
+      86,
+      90
+     ]
+    ],
+    "srcRect": [
+     348,
+     198,
+     162,
+     90
+    ],
+    "align": "left",
+    "anchor": 351,
+    "maxWidth": 158,
+    "en": "Nixed!",
+    "pt": "Anulado!",
+    "langs": {
+     "en": "Nixed!",
+     "es": "¡Veto!",
+     "de": "Blockiert!"
+    },
+    "noBaseline": true,
+    "context": "estado (termo do menu: Anulado)"
+   },
+   {
+    "id": "bt04_f07.confused",
+    "rect": [
+     2,
+     296,
+     256,
+     84
+    ],
+    "keep": [
+     [
+      2,
+      296,
+      66,
+      84
+     ]
+    ],
+    "srcRect": [
+     68,
+     296,
+     190,
+     84
+    ],
+    "align": "left",
+    "anchor": 71,
+    "maxWidth": 185,
+    "en": "Confused!",
+    "pt": "Confuso!",
+    "langs": {
+     "en": "Confused!",
+     "es": "¡Confusión!",
+     "fr": "Confus !",
+     "it": "Confusione!",
+     "de": "Verwirrt!"
+    },
+    "noBaseline": true,
+    "context": "estado em batalha"
+   },
+   {
+    "id": "bt04_f07.petrified",
+    "rect": [
+     260,
+     296,
+     250,
+     84
+    ],
+    "keep": [
+     [
+      260,
+      296,
+      67,
+      84
+     ]
+    ],
+    "srcRect": [
+     327,
+     296,
+     183,
+     84
+    ],
+    "align": "left",
+    "anchor": 330,
+    "maxWidth": 178,
+    "en": "Petrified!",
+    "pt": "Petrificado!",
+    "langs": {
+     "en": "Petrified!",
+     "es": "¡Estatua!",
+     "fr": "Pétrifié !",
+     "de": "Versteinert!"
+    },
+    "noBaseline": true,
+    "context": "estado em batalha",
+    "minScale": 0.78
+   },
+   {
+    "id": "bt04_f07.poisoned",
+    "rect": [
+     2,
+     390,
+     256,
+     84
+    ],
+    "keep": [
+     [
+      2,
+      390,
+      62,
+      84
+     ]
+    ],
+    "srcRect": [
+     64,
+     390,
+     194,
+     84
+    ],
+    "align": "left",
+    "anchor": 67,
+    "maxWidth": 188,
+    "en": "Poisoned!",
+    "pt": "Envenenado!",
+    "langs": {
+     "en": "Poisoned!",
+     "es": "¡Veneno!",
+     "fr": "Poison !",
+     "de": "Vergiftet!"
+    },
+    "noBaseline": true,
+    "context": "estado (termo do menu: Envenenado)",
+    "minScale": 0.78
+   },
+   {
+    "id": "bt04_f07.canceled",
+    "rect": [
+     260,
+     390,
+     252,
+     84
+    ],
+    "en": "Canceled!",
+    "pt": "Cancelado!",
+    "langs": {
+     "en": "Canceled!",
+     "es": "¡Anulado!",
+     "fr": "Contre !",
+     "de": "Abgebrochen!"
+    },
+    "noBaseline": true,
+    "context": "ação cancelada em batalha"
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak",
+  "texture": "bt04_f02",
+  "domain": "batalha-hud",
+  "ops": [
+   {
+    "id": "bt04_f02.miss",
+    "rect": [
+     650,
+     2,
+     370,
+     76
+    ],
+    "en": "Miss!",
+    "pt": "Errou!",
+    "langs": {
+     "en": "Miss!",
+     "es": "¡Fallo!",
+     "fr": "Raté !",
+     "it": "Mancato!",
+     "de": "Fehlschlag!"
+    },
+    "noBaseline": true,
+    "context": "ataque que erra (Miss!; decisão aprovada pelo Usuário: Errou!). E reconstruído do F oficial do estilo; r/u do mesmo tipo arredondado (\"Canceled!\")",
+    "recipes": {
+     "E": {
+      "from": "F",
+      "kind": "arm-to-bottom"
+     }
+    },
+    "donors": [
+     "missDonor"
+    ]
+   },
+   {
+    "id": "bt04_f02.allatk.s",
+    "rect": [
+     1020,
+     0,
+     260,
+     38
+    ],
+    "en": "All-Out Attack!",
+    "pt": "Ataque Total!",
+    "langs": {
+     "en": "All-Out Attack!",
+     "es": "¡Ataque total!",
+     "fr": "Attaque générale !",
+     "it": "Tutti all'attacco!"
+    },
+    "noBaseline": true,
+    "context": "comando de grupo (texto: Ataque Total!)"
+   },
+   {
+    "id": "bt04_f02.alldef.s",
+    "rect": [
+     1020,
+     39,
+     260,
+     38
+    ],
+    "en": "All-Out Defense!",
+    "pt": "Defesa Total!",
+    "langs": {
+     "en": "All-Out Defense!",
+     "es": "¡Defensa total!",
+     "fr": "Défense générale !",
+     "it": "Tutti in difesa!"
+    },
+    "noBaseline": true,
+    "context": "comando de grupo (texto: Defesa Total!)"
+   },
+   {
+    "id": "bt04_f02.allatk",
+    "rect": [
+     16,
+     84,
+     620,
+     92
+    ],
+    "en": "All-Out Attack!",
+    "pt": "Ataque Total!",
+    "langs": {
+     "en": "All-Out Attack!",
+     "es": "Ataque total",
+     "it": "Tutti all'attacco!"
+    },
+    "noBaseline": true,
+    "context": "anúncio do comando de grupo"
+   },
+   {
+    "id": "bt04_f02.alldef",
+    "rect": [
+     650,
+     84,
+     628,
+     92
+    ],
+    "en": "All-Out Defense!",
+    "pt": "Defesa Total!",
+    "langs": {
+     "en": "All-Out Defense!",
+     "es": "Defensa total",
+     "it": "Tutti in difesa!"
+    },
+    "noBaseline": true,
+    "context": "anúncio do comando de grupo"
+   }
+  ],
+  "engine": 2,
+  "styles": {
+   "missDonor": [
+    [
+     "en",
+     [
+      265,
+      404,
+      238,
+      64
+     ],
+     "Canceled!",
+     {
+      "src": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak|bt04_f07"
+     }
+    ],
+    [
+     "es",
+     [
+      264,
+      404,
+      242,
+      71
+     ],
+     "¡Anulado!",
+     {
+      "src": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak|bt04_f07"
+     }
+    ],
+    [
+     "fr",
+     [
+      286,
+      406,
+      196,
+      61
+     ],
+     "Contre !",
+     {
+      "src": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak|bt04_f07"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "package": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak",
+  "texture": "bt04_f01",
+  "domain": "batalha-hud",
+  "ops": [
+   {
+    "id": "bt04_f01.target",
+    "rect": [
+     0,
+     74,
+     200,
+     39
+    ],
+    "en": "OBJETIVO",
+    "pt": "ALVO",
+    "align": "left",
+    "langs": {
+     "en": "OBJETIVO",
+     "es": "OBJETIVO",
+     "fr": "CIBLE",
+     "it": "BERSAGLIO",
+     "de": "ZIEL"
+    },
+    "noBaseline": true,
+    "context": "marcador do alvo (backlog da 3P: OBJETIVO → ALVO)"
+   },
+   {
+    "id": "bt04_f01.leader",
+    "kind": "pixcopy",
+    "rect": [
+     255,
+     39,
+     194,
+     50
+    ],
+    "source": "es",
+    "en": "Leader",
+    "pt": "Líder",
+    "context": "líder do grupo (arte oficial em espanhol idêntica ao PT)"
+   },
+   {
+    "id": "bt04_f01.boss",
+    "rect": [
+     0,
+     112,
+     100,
+     38
+    ],
+    "en": "BOSS",
+    "pt": "CHEFE",
+    "langs": {
+     "en": "BOSS",
+     "es": "JEFE",
+     "it": "BOSS"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "donors": [
+     "cancelDE",
+     "*"
+    ]
+   },
+   {
+    "id": "bt04_f01.recharging",
+    "rect": [
+     28,
+     174,
+     183,
+     45
+    ],
+    "en": "Recharging...",
+    "pt": "Recarregando...",
+    "langs": {
+     "en": "Recharging...",
+     "es": "Recargando..."
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   }
+  ],
+  "engine": 2,
+  "styles": {
+   "cancelDE": [
+    [
+     "de",
+     [
+      0,
+      219,
+      140,
+      37
+     ],
+     "ABBRECHEN"
+    ]
+   ]
+  }
+ },
+ {
+  "package": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak",
+  "texture": "bt04_f03",
+  "domain": "batalha-hud",
+  "styles": {},
+  "ops": [],
+  "engine": 2
+ }
+]

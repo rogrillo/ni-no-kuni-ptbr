@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0185/evb0185_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "cb82f4daa170b31c52d961378539f37f74296c261268b4744146c34e5e3b450b",
+  "bytes": 1024
+ },
+ "beta": {
+  "sha256": "40bbe71dd13e0ea484e923dc6d582a475f8cbc8ee0815be1ab369ad9168a5102",
+  "bytes": 1024
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Desculpa, Ollie, mas por mais na moda que elas estejam lá em Motorville, suas roupas simplesmente não combinam com este lugar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "São tão estranhas assim?\\nMas é só o que eu tenho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Então a gente vai ter que comprar outras pra você, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Tem um monte de loja aqui em Ding Dong Dell, rapaz!\\nAlguma deve vender roupa, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Acho que sim...\\nTá bom, vamos procurar <color:#1>uma loja onde eu possa comprar uma roupa nova</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/shopMenu/shopMenu.0.201a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/shopMenu/text/bin/sh01_en.cfg.bin",
+ "original": {
+  "sha256": "93b5b9e59e0e7f96f4d8b5b2265a1c78b1a95e78182f2628dee2ac80f7dd7797",
+  "bytes": 1212848,
+  "membroSha256": "aac95746c9c357965517d4742dfa36331bf3cad0745d68c917ecb91699d7448a"
+ },
+ "beta": {
+  "sha256": "7f1aa17354b2e5decde1a49e07b1bed2a603648da3e701e2399872e33f030c10",
+  "bytes": 1212864
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Escolha uma tarefa para aceitar.",
+   "refs": [
+    "TEXT_INFO:1649229519:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Escolha um item para comprar.",
+   "refs": [
+    "TEXT_INFO:357174873:0/2",
+    "TEXT_INFO:164534522:0/2",
+    "TEXT_INFO:18446744072844060276:0/2",
+    "TEXT_INFO:1780395456:0/2",
+    "TEXT_INFO:1542895453:0/2",
+    "TEXT_INFO:18446744072329545652:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Escolha um item para vender.",
+   "refs": [
+    "TEXT_INFO:18446744071767810019:0/2",
+    "TEXT_INFO:18446744071959088473:0/2",
+    "TEXT_INFO:1376596951:0/2",
+    "TEXT_INFO:18446744073516234851:0/2",
+    "TEXT_INFO:18446744072729273086:0/2",
+    "TEXT_INFO:869945879:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Comprar",
+   "refs": [
+    "TEXT_INFO:1017031267:0/2",
+    "TEXT_INFO:1003251309:0/2",
+    "TEXT_INFO:1581213785:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Vender",
+   "refs": [
+    "TEXT_INFO:1268357877:0/2",
+    "TEXT_INFO:18446744072435173742:0/2",
+    "TEXT_INFO:18446744072756804067:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Dinheiro",
+   "refs": [
+    "TEXT_INFO:18446744073194449390:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Itens",
+   "refs": [
+    "TEXT_INFO:814709773:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Deseja equipar algum dos itens que comprou?",
+   "refs": [
+    "TEXT_INFO:423149794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Alternar",
+   "refs": [
+    "TEXT_INFO:1926654857:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Sim",
+   "refs": [
+    "TEXT_INFO:18446744071589908915:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Não",
+   "refs": [
+    "TEXT_INFO:18446744073500955439:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Cancelar",
+   "refs": [
+    "TEXT_INFO:2024928171:0/2",
+    "TEXT_INFO:18446744071731362740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Equipar",
+   "refs": [
+    "TEXT_INFO:1107144492:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Você comprou <NUM_I> <PLR_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:18446744072947288911:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Você comprou <INDEF_ART_SGL_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:18446744072192785369:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "<Cap><PLR_I_NAME>: <ITEM_PRICE> guilders cada. Tudo bem?",
+   "refs": [
+    "TEXT_INFO:1005809274:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "<NUM_I> <PLR_I_NAME> vão custar <ITEM_PRICE> guilders. Tudo bem?",
+   "refs": [
+    "TEXT_INFO:1291083500:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Você vendeu <NUM_I> <PLR_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:18446744073004715862:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Você vendeu <INDEF_ART_SGL_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:18446744072148893632:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Vender <INDEF_ART_I_NAME> por <ITEM_PRICE> guilders?",
+   "refs": [
+    "TEXT_INFO:843391569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Vender <NUM_I> <PLR_I_NAME> por <ITEM_PRICE> guilders?",
+   "refs": [
+    "TEXT_INFO:1161958087:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Você não pode carregar mais <PLR_I_NAME>.",
+   "refs": [
+    "TEXT_INFO:18446744072577927832:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Você não tem dinheiro suficiente.",
+   "refs": [
+    "TEXT_INFO:585654075:0/2",
+    "TEXT_INFO:18446744072867485599:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Itens equipados não podem ser vendidos.",
+   "refs": [
+    "TEXT_INFO:1441755053:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Provisões",
+   "refs": [
+    "TEXT_INFO:18446744072328905327:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Armas",
+   "refs": [
+    "TEXT_INFO:18446744073083695865:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Armadura",
+   "refs": [
+    "TEXT_INFO:1136354115:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Acessórios",
+   "refs": [
+    "TEXT_INFO:884757461:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Petiscos",
+   "refs": [
+    "TEXT_INFO:18446744072280917622:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Ingredientes",
+   "refs": [
+    "TEXT_INFO:18446744073137026784:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Não pode equipar.",
+   "refs": [
+    "TEXT_INFO:1591492825:0/2",
+    "TEXT_INFO:363656222:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Escolha quem vai equipar o item.",
+   "refs": [
+    "TEXT_INFO:629512994:0/2",
+    "TEXT_INFO:1384295348:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Concluir",
+   "refs": [
+    "TEXT_INFO:18446744073520011179:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "A Equipar",
+   "refs": [
+    "TEXT_INFO:18446744072946219203:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Formação",
+   "refs": [
+    "TEXT_INFO:589979439:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Reservas",
+   "refs": [
+    "TEXT_INFO:18446744072537443989:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Pernoite para recuperar todo o HP e MP.",
+   "refs": [
+    "TEXT_INFO:1102574178:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Sair da estalagem.",
+   "refs": [
+    "TEXT_INFO:18446744073050956760:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Ficar",
+   "refs": [
+    "TEXT_INFO:320760334:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Preço",
+   "refs": [
+    "TEXT_INFO:18446744072717396008:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Um quarto custa <INN_PRICE> guilders.\\nPassar a noite?",
+   "refs": [
+    "TEXT_INFO:1422280229:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Comprar itens.",
+   "refs": [
+    "TEXT_INFO:18446744073302768086:0/2",
+    "TEXT_INFO:577226584:0/2",
+    "TEXT_INFO:18446744071630277868:0/2",
+    "TEXT_INFO:18446744072467568241:0/2",
+    "TEXT_INFO:1135650456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Vender itens.",
+   "refs": [
+    "TEXT_INFO:2127145068:0/2",
+    "TEXT_INFO:18446744072559171298:0/2",
+    "TEXT_INFO:488217942:0/2",
+    "TEXT_INFO:754026443:0/2",
+    "TEXT_INFO:18446744073084204834:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

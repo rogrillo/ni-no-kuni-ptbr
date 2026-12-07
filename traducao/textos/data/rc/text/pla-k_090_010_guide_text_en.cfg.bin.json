@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_090_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a0f9bf12d91a375b74619853df875b13d5efd172fd587a798950145a46a0d1fa",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "e5054986015b31168cb49be82d33b1b372c8912e493a1d06ca516bae78327797",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá falar com o Pip em Ding Dong Dell!",
+   "refs": [
+    "TEXT_INFO:1396286009:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Peça ao Rei Tom para esculpir a madeira sagrada!",
+   "refs": [
+    "TEXT_INFO:18446744072806790019:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-b_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "38287bc6863071ebd7deeaa89375568ca305a017c11bc44948c2f3ef258a82dc",
+  "bytes": 1072
+ },
+ "beta": {
+  "sha256": "82ee99d5bef9756c069786cd8dd108faa0ab94470322923fccfbd52e6f9a7829",
+  "bytes": 1056
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá conhecer o Rei de Ding Dong Dell!",
+   "refs": [
+    "TEXT_INFO:521458544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Encontre uma loja para comprar roupas novas!",
+   "refs": [
+    "TEXT_INFO:18446744071664665290:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Visite a Soluções Andorinha!",
+   "refs": [
+    "TEXT_INFO:18446744073459642972:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Passe a noite na Cama de Gato enquanto espera sua roupa nova!",
+   "refs": [
+    "TEXT_INFO:1870538751:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Busque sua roupa nova na Corujique!",
+   "refs": [
+    "TEXT_INFO:410589033:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

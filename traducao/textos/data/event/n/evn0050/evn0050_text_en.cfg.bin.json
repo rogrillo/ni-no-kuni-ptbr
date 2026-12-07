@@ -1,0 +1,206 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0050/evn0050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5a38244f424677b458bda3cc76ab520890a7db0b2d5a40a3ec5663cb770db075",
+  "bytes": 2832
+ },
+ "beta": {
+  "sha256": "dee98aa639ccaaf53d59cb158426fca944a9432dbf1fe6b5d3afe5276781c2f2",
+  "bytes": 2848
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "O que foi aquilo!?\\nO que a gente acabou de ver!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "A Bruxa Branca...\\nCassiopeia...!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "...Quem diria que ela acabaria assim?\\nLá se foram as boas intenções...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas como—!? Ela estava lá! Com a Cassiopeia!\\nA Pea estava lá!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "A Cassiopeia está sozinha...\\nE ela está muito, muito triste.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Por favor, ajude.\\nAjude a Cassiopeia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Silêncio!",
+   "refs": [
+    "EVENT_TEXT_INFO:1732981570:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1281777793:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Olha! Lá em cima!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2",
+    "EVENT_TEXT_INFO:1434276288:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "É um castelo...",
+   "refs": [
+    "EVENT_TEXT_INFO:440190727:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Um castelo no céu...",
+   "refs": [
+    "EVENT_TEXT_INFO:52950598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Então, menininha... está causando problemas outra vez.",
+   "refs": [
+    "EVENT_TEXT_INFO:671786373:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Por que luta para salvar este mundo decaído\\nquando meu radiante maná poderia recomeçá-lo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072477050891:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Maná...? Você quer dizer—?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072360212810:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Sim, sou eu, a Bruxa Branca—árbitra do destino do mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:2081864794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "É minha decisão e meu direito dar fim a este mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1695386907:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "O veredito já foi proferido.",
+   "refs": [
+    "EVENT_TEXT_INFO:359102868:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Não será revogado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071770613806:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "A Bruxa Branca...",
+   "refs": [
+    "EVENT_TEXT_INFO:1310777048:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

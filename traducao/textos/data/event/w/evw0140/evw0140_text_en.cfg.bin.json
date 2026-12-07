@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0140/evw0140_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3f86cb34ae1795ceea68e69b38b954af11cb3bf16ce5b38ad7615e45b56a3f58",
+  "bytes": 432
+ },
+ "beta": {
+  "sha256": "ca060443c508ad066f443b90aeda5e87940bcf14bd560c982c3385c78d096f33",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Uau! Ganhei de você, Oliver! Parece que estou pegando o jeito de lidar com familiares, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

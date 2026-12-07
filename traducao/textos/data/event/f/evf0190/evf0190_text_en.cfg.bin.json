@@ -1,0 +1,225 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0190/evf0190_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "620174db61ff2d0c7fce4a8a0bcb7a81537a6fd91f32081a840cb97552083ed1",
+  "bytes": 2464
+ },
+ "beta": {
+  "sha256": "c4664380b7d95beb950c630f172ca7a7fda084074cb1f4d32cf4672e4f5befc1",
+  "bytes": 2528
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Eles foram por ali!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072172150352:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Não deixem eles escaparem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073475176918:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Por aqui! Atrás deles!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073359100055:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ei! Me esperem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072639077204:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Ugh! Tão... tão... horrendo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073058052629:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Por que sou tão...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073058052629:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "...feio!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073058052629:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "A-Alguém está vindo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1588786906:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Preciso... me apressar!",
+   "refs": [
+    "EVENT_TEXT_INFO:1588786906:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Q-Quem é você?",
+   "refs": [
+    "EVENT_TEXT_INFO:1202309019:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Mas você deve ser...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071733992214:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Você é o Príncipe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072116898005:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "C-Correto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072502196628:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Sou o Príncipe Marcassin, governante de Hamelin.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072502196628:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "E quem seriam vocês?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072502196628:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "O que pensam que estão fazendo aqui?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073413041682:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Hm? ...Oh! Nãooo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072728006097:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Eu não posso— Vocês não devem—",
+   "refs": [
+    "EVENT_TEXT_INFO:1543364703:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Grr! Não!",
+   "refs": [
+    "EVENT_TEXT_INFO:1543364703:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Afastem-se! Não olhem para mim!\\nSaiam daqui, ordeno! Não devem olhar para mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:1122423070:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Vão! Fora!",
+   "refs": [
+    "EVENT_TEXT_INFO:1122423070:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

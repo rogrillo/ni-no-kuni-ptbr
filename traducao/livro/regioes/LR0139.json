@@ -1,0 +1,139 @@
+{
+ "spread": "LR0139",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Quarto Conto: O Homem-Urso e as Lágrimas da Princesa (fim)",
+ "atlasOwn": false,
+ "skeleton": "0c4b7867b2155f82",
+ "preservadas": [
+  {
+   "id": "b5",
+   "rect": [
+    1169,
+    258,
+    834,
+    557
+   ],
+   "motivo": "corpo direito e aba juntos pela caixa automática (texto em @x110 e @x112)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    118,
+    186,
+    782,
+    436
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0139:b:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0139:b:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    44,
+    700,
+    52,
+    670
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0139:b:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    1360,
+    188,
+    388,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0139:b:r4"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    1964,
+    700,
+    40,
+    670
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0139:b:r6"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0139:b:rx110"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    254,
+    782,
+    566
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0139:b:rx112"
+  }
+ ]
+}

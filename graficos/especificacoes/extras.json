@@ -1,0 +1,32 @@
+[
+ {
+  "package": "data/menu/gui/extraMenu/ex01.0.35d_en.mnupak",
+  "texture": "ex01_01",
+  "domain": "tarefas",
+  "styles": {},
+  "ops": [
+   {
+    "id": "ex01_01.time",
+    "rect": [
+     36,
+     198,
+     283,
+     58
+    ],
+    "en": "Time Remaining:",
+    "pt": "Tempo restante:",
+    "langs": {
+     "en": "Time Remaining:",
+     "es": "Tiempo restante:",
+     "it": "Tempo rimanente:"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ }
+]

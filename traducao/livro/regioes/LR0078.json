@@ -1,0 +1,579 @@
+{
+ "spread": "LR0078",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Signos dos Familiares; Os oito signos e seus efeitos; Como os signos se relacionam",
+ "atlasOwn": false,
+ "skeleton": "d460e47e8e8715bb",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    120,
+    98,
+    256,
+    15
+   ],
+   "motivo": "fio do cabeçalho corrido (arte)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    262,
+    686,
+    528,
+    34
+   ],
+   "motivo": "título \"The Eight Signs and Their Effects\" com volutas (texto em @x61, só as palavras)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    275,
+    748,
+    237,
+    263
+   ],
+   "motivo": "nomes e descrições dos oito signos juntos pelas caixas automáticas (texto em @x801 a @x816; os ícones ficam na arte)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    654,
+    747,
+    237,
+    264
+   ],
+   "motivo": "nomes e descrições dos oito signos juntos pelas caixas automáticas (texto em @x801 a @x816; os ícones ficam na arte)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    275,
+    1042,
+    237,
+    116
+   ],
+   "motivo": "nomes e descrições dos oito signos juntos pelas caixas automáticas (texto em @x801 a @x816; os ícones ficam na arte)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    275,
+    1190,
+    237,
+    88
+   ],
+   "motivo": "nomes e descrições dos oito signos juntos pelas caixas automáticas (texto em @x801 a @x816; os ícones ficam na arte)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    275,
+    1287,
+    49,
+    21
+   ],
+   "motivo": "nomes e descrições dos oito signos juntos pelas caixas automáticas (texto em @x801 a @x816; os ícones ficam na arte)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    654,
+    1042,
+    237,
+    116
+   ],
+   "motivo": "nomes e descrições dos oito signos juntos pelas caixas automáticas (texto em @x801 a @x816; os ícones ficam na arte)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    654,
+    1189,
+    237,
+    119
+   ],
+   "motivo": "nomes e descrições dos oito signos juntos pelas caixas automáticas (texto em @x801 a @x816; os ícones ficam na arte)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1273,
+    182,
+    516,
+    33
+   ],
+   "motivo": "título \"How Signs Relate to Each Other\" com volutas (texto em @x151, só as palavras)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1341,
+    962,
+    401,
+    298
+   ],
+   "motivo": "poema (texto em @x231, versos 1–5 e 7–8, e @x232, verso 6)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    138,
+    70,
+    240,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.5,
+   "unit": "book:LR0078:ab:r1"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    330,
+    159,
+    390,
+    42
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0078:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    155,
+    258,
+    745,
+    267
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0078:ab:r5"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    44,
+    700,
+    56,
+    300
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 11.5,
+   "unit": "book:LR0078:ab:r7"
+  },
+  {
+   "id": "rx61",
+   "rect": [
+    347,
+    686,
+    358,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0078:ab:rx61"
+  },
+  {
+   "id": "rx151",
+   "rect": [
+    1360,
+    182,
+    340,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0078:ab:rx151"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1215,
+    271,
+    130,
+    25
+   ],
+   "family": "texto",
+   "xh": 8.8,
+   "unit": "book:LR0078:ab:r16"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1619,
+    346,
+    150,
+    50
+   ],
+   "family": "texto",
+   "xh": 8.8,
+   "unit": "book:LR0078:ab:r17"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1592,
+    610,
+    80,
+    25
+   ],
+   "family": "texto",
+   "xh": 8.8,
+   "unit": "book:LR0078:ab:r19"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1309,
+    839,
+    120,
+    50
+   ],
+   "family": "texto",
+   "xh": 8.8,
+   "unit": "book:LR0078:ab:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1699,
+    839,
+    140,
+    50
+   ],
+   "family": "texto",
+   "xh": 8.8,
+   "unit": "book:LR0078:ab:r22"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0078:ab:r18"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1964,
+    700,
+    56,
+    300
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 11.5,
+   "unit": "book:LR0078:ab:r20"
+  },
+  {
+   "id": "rx231",
+   "rect": [
+    1341,
+    960,
+    540,
+    146
+   ],
+   "family": "texto",
+   "xh": 9,
+   "ink": [
+    45,
+    32,
+    12
+   ],
+   "realce": [
+    165,
+    73,
+    57
+   ],
+   "unit": "book:LR0078:ab:rx231"
+  },
+  {
+   "id": "rx232",
+   "rect": [
+    1341,
+    1115,
+    540,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "ink": [
+    45,
+    32,
+    12
+   ],
+   "realce": [
+    165,
+    73,
+    57
+   ],
+   "unit": "book:LR0078:ab:rx232"
+  },
+  {
+   "id": "rx233",
+   "rect": [
+    1341,
+    1154,
+    540,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "ink": [
+    45,
+    32,
+    12
+   ],
+   "realce": [
+    82,
+    121,
+    99
+   ],
+   "unit": "book:LR0078:ab:rx233"
+  },
+  {
+   "id": "rx234",
+   "rect": [
+    1341,
+    1193,
+    540,
+    70
+   ],
+   "family": "texto",
+   "xh": 9,
+   "ink": [
+    45,
+    32,
+    12
+   ],
+   "realce": [
+    165,
+    73,
+    57
+   ],
+   "unit": "book:LR0078:ab:rx234"
+  },
+  {
+   "id": "rx801",
+   "rect": [
+    275,
+    746,
+    240,
+    30
+   ],
+   "family": "titulo",
+   "unit": "book:LR0078:ab:rx801"
+  },
+  {
+   "id": "rx802",
+   "rect": [
+    275,
+    788,
+    240,
+    82
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:rx802"
+  },
+  {
+   "id": "rx803",
+   "rect": [
+    275,
+    893,
+    240,
+    30
+   ],
+   "family": "titulo",
+   "unit": "book:LR0078:ab:rx803"
+  },
+  {
+   "id": "rx804",
+   "rect": [
+    275,
+    935,
+    240,
+    82
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:rx804"
+  },
+  {
+   "id": "rx805",
+   "rect": [
+    275,
+    1041,
+    240,
+    30
+   ],
+   "family": "titulo",
+   "unit": "book:LR0078:ab:rx805"
+  },
+  {
+   "id": "rx806",
+   "rect": [
+    275,
+    1083,
+    240,
+    82
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:rx806"
+  },
+  {
+   "id": "rx807",
+   "rect": [
+    275,
+    1188,
+    240,
+    30
+   ],
+   "family": "titulo",
+   "unit": "book:LR0078:ab:rx807"
+  },
+  {
+   "id": "rx808",
+   "rect": [
+    275,
+    1230,
+    240,
+    118
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:rx808"
+  },
+  {
+   "id": "rx809",
+   "rect": [
+    654,
+    746,
+    240,
+    30
+   ],
+   "family": "titulo",
+   "unit": "book:LR0078:ab:rx809"
+  },
+  {
+   "id": "rx810",
+   "rect": [
+    654,
+    788,
+    240,
+    82
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:rx810"
+  },
+  {
+   "id": "rx811",
+   "rect": [
+    654,
+    893,
+    240,
+    30
+   ],
+   "family": "titulo",
+   "unit": "book:LR0078:ab:rx811"
+  },
+  {
+   "id": "rx812",
+   "rect": [
+    654,
+    935,
+    240,
+    82
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:rx812"
+  },
+  {
+   "id": "rx813",
+   "rect": [
+    654,
+    1041,
+    240,
+    30
+   ],
+   "family": "titulo",
+   "unit": "book:LR0078:ab:rx813"
+  },
+  {
+   "id": "rx814",
+   "rect": [
+    654,
+    1083,
+    240,
+    82
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:rx814"
+  },
+  {
+   "id": "rx815",
+   "rect": [
+    654,
+    1188,
+    240,
+    30
+   ],
+   "family": "titulo",
+   "unit": "book:LR0078:ab:rx815"
+  },
+  {
+   "id": "rx816",
+   "rect": [
+    654,
+    1230,
+    240,
+    118
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0078:ab:rx816"
+  }
+ ]
+}

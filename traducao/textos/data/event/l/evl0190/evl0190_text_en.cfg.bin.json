@@ -1,0 +1,205 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/l/evl0190/evl0190_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c12f50e05a8c08aceacf70685b685aa5caaf5361286c5dcdd4c94a03ee496b06",
+  "bytes": 2288
+ },
+ "beta": {
+  "sha256": "f6c5b5f5a2efdd61dc4048a76505c2b9a85347b7393434b8ebc67b47f5348914",
+  "bytes": 2304
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Será que ele...?",
+   "refs": [
+    "EVENT_TEXT_INFO:2101749477:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Será que ele se foi mesmo?",
+   "refs": [
+    "EVENT_TEXT_INFO:2101749477:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Não... Não, não, não, nããão!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072230591121:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "...Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072615095248:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071930034195:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Você está inteiro, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073083498196:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Eu não estou sonhando, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073466445079:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Mas e o Shadar...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073316944982:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ele ainda pode estar aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073316944982:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Não está.",
+   "refs": [
+    "EVENT_TEXT_INFO:1862357145:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1981440472:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ele se foi.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072201351334:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "O quê? Mas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072619131367:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Ele queria proteger o mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071900549668:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Eu é que não percebi!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071783834469:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "É verdade. Eu vi o coração do Shadar. Vi tudo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072677127586:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Shadar... Não.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072677127586:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Quer dizer, Lucien...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072677127586:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "A verdade é...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072677127586:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

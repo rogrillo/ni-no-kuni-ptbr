@@ -1,0 +1,321 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d61/pla-d61_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "788c66e47d9d8cddf6e0855208a6931e38924858f0ba4bf9a4c1bc932af967a1",
+  "bytes": 5152
+ },
+ "beta": {
+  "sha256": "cf712913e1fa51491eb80129cf873faf68ccb411751f1c552bc67577d79e5453",
+  "bytes": 5168
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Nós protege nossa floresta!\\nFica segura e em paz!",
+   "refs": [
+    "TEXT_INFO:1573219051:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Isso mesmo, rapaz. Os monstros costumam passar longe dos moradores da floresta, sabe. Eu diria que eles é que são os verdadeiros guardiões daqui!",
+   "refs": [
+    "TEXT_INFO:18446744072716303185:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Puxa, acho que são!\\nMas por que será que as criaturas têm tanto medo deles?",
+   "refs": [
+    "TEXT_INFO:18446744072431012807:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Nós tem arma grande!\\nNome <color:#1>lança real</color>!",
+   "refs": [
+    "TEXT_INFO:766484068:0/2",
+    "TEXT_INFO:18446744072764914977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Uau! Parece bem legal!",
+   "refs": [
+    "TEXT_INFO:1521004274:0/2",
+    "TEXT_INFO:1589161115:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Nós usa caldeirão. Faz arma.\\nVocê quer fazer <color:#1>lança real</color> também?",
+   "refs": [
+    "TEXT_INFO:18446744072696758088:0/2",
+    "TEXT_INFO:700423181:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hã? Você pode ensinar a gente a fazer uma?",
+   "refs": [
+    "TEXT_INFO:18446744072445415390:0/2",
+    "TEXT_INFO:18446744072499169710:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Beleza! É uma boa chance de praticar sua alquimia, Ollie. Vamos pedir umas dicas pra ele,\\nque tal?",
+   "refs": [
+    "TEXT_INFO:605672015:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Bom. Eu diz... coisas precisa. Muito segredo.",
+   "refs": [
+    "TEXT_INFO:518036727:0/2",
+    "TEXT_INFO:18446744073254380127:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "<color:#1>Bola bonita. Como vidro</color>. Duas.\\n<color:#1>Metal preto. Sem ferrugem</color>. Dois.\\n<color:#1>Pedra preta. Brilha. Dura</color>. Duas.",
+   "refs": [
+    "TEXT_INFO:518036727:1/2",
+    "TEXT_INFO:18446744073254380127:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Isso é meio vago, né!?",
+   "refs": [
+    "TEXT_INFO:18446744071694830925:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Parece até um enigma, né... Tudo bem, vamos dar o nosso melhor! Vamos, Sr. Drippy, hora de achar uns materiais!",
+   "refs": [
+    "TEXT_INFO:18446744073456778715:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Você, fraco.\\nSem lança real. Perigoso.",
+   "refs": [
+    "TEXT_INFO:18446744073577876527:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Beleza! É uma boa chance de praticar sua alquimia, Ollie. Vamos pedir umas dicas pra ele, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072650242360:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Faz melhor!",
+   "refs": [
+    "TEXT_INFO:18446744073254380127:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ah! Lança real!\\nVocê fez também!",
+   "refs": [
+    "TEXT_INFO:18446744073390094833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Bom! Você grande fazedor de arma!",
+   "refs": [
+    "TEXT_INFO:18446744073390094833:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Puxa... Obrigado!",
+   "refs": [
+    "TEXT_INFO:1979459659:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Pega isto!\\nPõe no caldeirão!",
+   "refs": [
+    "TEXT_INFO:50010333:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Nós tem arma grande!\\nVocê faz também! Pega fórmula!",
+   "refs": [
+    "TEXT_INFO:422277359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Você... mestre do caldeirão!",
+   "refs": [
+    "TEXT_INFO:18446744072672422104:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Nós tem arma grande!\\nProteger nossa floresta!",
+   "refs": [
+    "TEXT_INFO:18446744073577579970:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Você recebeu novas fórmulas de alquimia!\\nVá ao caldeirão para experimentá-las!",
+   "refs": [
+    "TEXT_INFO:172022441:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Você fraco!",
+   "refs": [
+    "TEXT_INFO:18446744072651076570:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Arma grande... na caixa roxa!\\nNosso tesouro... agora seu!",
+   "refs": [
+    "TEXT_INFO:18446744072651076570:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "O sol tá batendo no meu olho, Ollie, deve estar baixando.\\nLogo vai escurecer...",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Que pilar mais esquisito, né?\\nO que será que tinha aqui antes...",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Olha lá em cima, Ollie!\\nLá em cima, rapaz! No topo daquele pilar!",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "O céu ficou bem estranho de repente...\\nTô meio nervoso...",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Um pôr do sol desses sempre me lembra da espera pra subir ao palco como atração principal do Festival de Comédia Tidy Titters... Eu tremia que nem vara verde!",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

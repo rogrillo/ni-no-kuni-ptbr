@@ -1,0 +1,43 @@
+{
+ "spread": "top_chap1",
+ "plane": "b",
+ "planes": [
+  "b",
+  "a"
+ ],
+ "secao": "Auxiliar: Índice do Capítulo 1 (Magia)",
+ "window": [
+  2900,
+  1500,
+  3800,
+  500
+ ],
+ "atlasOwn": false,
+ "regions": [
+  {
+   "id": "scroll",
+   "rect": [
+    3300,
+    1656,
+    680,
+    120
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 22,
+   "unit": "book:top_chap1:ab:scroll",
+   "atlas": true
+  },
+  {
+   "id": "sub",
+   "rect": [
+    4940,
+    1712,
+    700,
+    84
+   ],
+   "family": "titulo",
+   "unit": "book:top_chap1:ab:sub"
+  }
+ ]
+}

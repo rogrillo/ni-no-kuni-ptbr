@@ -1,0 +1,434 @@
+{
+ "spread": "LR0122",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Arcana): Auroralynx; Bestiário (Daemonia): introdução ao gênero; Feras Lendárias 12 (Luzes que Brilham na Noite Mais Escura)",
+ "atlasOwn": false,
+ "skeleton": "904c98d8ffd1a78b",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    316,
+    124,
+    24,
+    40
+   ],
+   "motivo": "cabeçalho do gênero Arcana (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    53,
+    453,
+    888,
+    182
+   ],
+   "motivo": "nomes das formas Umbralynx, Astralynx e Dualynx (preservados); descrições em @x104–@x106; aba esquerda em @x100"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    185,
+    453,
+    135,
+    35
+   ],
+   "motivo": "nome da forma Umbralynx (preservado)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    472,
+    453,
+    119,
+    35
+   ],
+   "motivo": "nome da forma Astralynx (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    759,
+    453,
+    102,
+    35
+   ],
+   "motivo": "nome da forma Dualynx (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    136,
+    669,
+    222,
+    182
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    429,
+    670,
+    207,
+    181
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    696,
+    670,
+    233,
+    158
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Arcana (preservada)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    613,
+    950,
+    206,
+    52
+   ],
+   "motivo": "nome da espécie Auroralynx (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    492,
+    1028,
+    450,
+    72
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    504,
+    1143,
+    319,
+    107
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    658,
+    1257,
+    72,
+    16
+   ],
+   "motivo": "(texto em @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    492,
+    1277,
+    392,
+    27
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    654,
+    1309,
+    103,
+    16
+   ],
+   "motivo": "(texto em @x103)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1326,
+    276,
+    16,
+    16
+   ],
+   "motivo": "ponto do i do cabeçalho Daemonia (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1304,
+    291,
+    67,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Daemonia (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1126,
+    394,
+    566,
+    152
+   ],
+   "motivo": "lema e descrição dos Daemonia juntos pela caixa automática (texto em @x111 e @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r20",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0122:ab:r20"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1960,
+    696,
+    48,
+    368
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0122:ab:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1375,
+    792,
+    231,
+    34
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 1398,
+   "unit": "book:LR0122:ab:r22"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    1230,
+    891,
+    386,
+    94
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0122:ab:r23"
+  },
+  {
+   "id": "r24-25",
+   "rect": [
+    1271,
+    999,
+    312,
+    72
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0122:ab:r24-25"
+  },
+  {
+   "id": "r26",
+   "rect": [
+    1201,
+    1073,
+    425,
+    202
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0122:ab:r26"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0122:ab:rx100"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1124,
+    390,
+    572,
+    38
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0122:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1124,
+    440,
+    572,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0122:ab:rx112"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0122:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0122:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0122:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0122:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0122:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0122:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0122:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0122:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0122:ab:rx109"
+  }
+ ]
+}

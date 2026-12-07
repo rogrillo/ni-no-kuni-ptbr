@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz2050/evz2050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7cfb4a613f5bf536fb20830ffadce52d627f97398a25c9da9ce36e169efffb00",
+  "bytes": 464
+ },
+ "beta": {
+  "sha256": "21270942e8e50357b1c9755b864a56ad55545e70170008221ce5ccdd58f6d522",
+  "bytes": 448
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba, ele vai mesmo tentar te espetar com aquele guarda-sol!? Agora é a sua chance de dar o troco, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

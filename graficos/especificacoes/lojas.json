@@ -1,0 +1,3704 @@
+[
+ {
+  "package": "data/menu/gui/casinoShop/casinoShop.0.201a_en.mnupak",
+  "texture": "cxs01_03",
+  "domain": "troca-de-premios/loja",
+  "styles": {},
+  "ops": [
+   {
+    "id": "cxs01_03.left",
+    "rect": [
+     276,
+     218,
+     221,
+     38
+    ],
+    "en": "Left to Equip",
+    "pt": "A equipar",
+    "langs": {
+     "en": "Left to Equip",
+     "es": "Por equipar",
+     "fr": "À disposition"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/shopMenu/shopMenu.0.201a_en.mnupak",
+  "texture": "sh01_04",
+  "domain": "troca-de-premios/loja",
+  "styles": {},
+  "ops": [
+   {
+    "id": "sh01_04.left",
+    "rect": [
+     284,
+     217,
+     224,
+     39
+    ],
+    "en": "Left to Equip",
+    "pt": "A equipar",
+    "langs": {
+     "en": "Left to Equip",
+     "es": "Por equipar",
+     "fr": "À disposition"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/casinoShop/casinoShop.0.201a_en.mnupak",
+  "texture": "mm01_f02",
+  "domain": "categorias de equipamento (textura compartilhada)",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f02.ingredient",
+    "kind": "pixcopy",
+    "rect": [
+     68,
+     15,
+     167,
+     39
+    ],
+    "source": "es",
+    "en": "Ingredient",
+    "pt": "Ingrediente",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.headgear",
+    "rect": [
+     312,
+     15,
+     176,
+     39
+    ],
+    "en": "Headgear",
+    "pt": "Capacete",
+    "langs": {
+     "en": "Headgear"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "es",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Capa"
+     ],
+     [
+      "fr",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Cape"
+     ],
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ],
+     [
+      "it",
+      [
+       87,
+       463,
+       115,
+       33
+      ],
+      "Scudo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.wand",
+    "rect": [
+     577,
+     15,
+     161,
+     39
+    ],
+    "en": "Wand",
+    "pt": "Varinha",
+    "langs": {
+     "en": "Wand",
+     "es": "Varita"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Umhang"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.blade",
+    "rect": [
+     55,
+     78,
+     183,
+     39
+    ],
+    "en": "Blade",
+    "pt": "Lâmina",
+    "langs": {
+     "en": "Blade",
+     "fr": "Lame",
+     "es": "Arma de filo",
+     "de": "Klinge"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.cloak",
+    "kind": "pixcopy",
+    "rect": [
+     335,
+     80,
+     130,
+     38
+    ],
+    "source": "es",
+    "en": "Cloak",
+    "pt": "Capa",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.harp",
+    "rect": [
+     610,
+     80,
+     93,
+     38
+    ],
+    "en": "Harp",
+    "pt": "Harpa",
+    "langs": {
+     "en": "Harp",
+     "fr": "Harpe",
+     "es": "Arpa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   },
+   {
+    "id": "mm01_f02.axe",
+    "rect": [
+     53,
+     142,
+     195,
+     33
+    ],
+    "en": "Ax/Hammer",
+    "pt": "Machado/martelo",
+    "langs": {
+     "en": "Ax/Hammer",
+     "de": "Axt/Hammer"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "maxWidth": 178,
+    "anchor": 150,
+    "minScale": 0.75,
+    "budgetException": "mesma condensação da arte oficial (es \"Hacha/martillo\"), dentro da área do texto da pílula",
+    "extraLines": [
+     [
+      "it",
+      [
+       55,
+       78,
+       183,
+       39
+      ],
+      "Spada/Coltello"
+     ],
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "it",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Mantello"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.fang",
+    "rect": [
+     332,
+     143,
+     134,
+     39
+    ],
+    "en": "Fang",
+    "pt": "Presa",
+    "langs": {
+     "en": "Fang",
+     "fr": "Croc",
+     "de": "Reißzahn"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "pairKern": {
+     "Pr": -1
+    },
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ],
+     [
+      "fr",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Insigne"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.pistol",
+    "kind": "pixcopy",
+    "rect": [
+     604,
+     143,
+     106,
+     33
+    ],
+    "source": "es",
+    "en": "Pistol",
+    "pt": "Pistola",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.scale",
+    "kind": "pixcopy",
+    "rect": [
+     337,
+     203,
+     126,
+     43
+    ],
+    "source": "es",
+    "en": "Scale",
+    "pt": "Escama",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.spear",
+    "rect": [
+     96,
+     208,
+     91,
+     37
+    ],
+    "en": "Spear",
+    "pt": "Lança",
+    "langs": {
+     "en": "Spear",
+     "it": "Lancia",
+     "es": "Lanza"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "cedilla": "hook"
+   },
+   {
+    "id": "mm01_f02.horn",
+    "rect": [
+     57,
+     271,
+     175,
+     38
+    ],
+    "en": "Horn/Claw",
+    "pt": "Chifre/garra",
+    "langs": {
+     "en": "Horn/Claw",
+     "es": "Cuerno/garra"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": false,
+    "opaque": true,
+    "bgMode": "row",
+    "decontaminate": true,
+    "extraLines": [
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "es",
+      [
+       577,
+       15,
+       161,
+       39
+      ],
+      "Varita"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.medal",
+    "rect": [
+     331,
+     271,
+     137,
+     39
+    ],
+    "en": "Medal",
+    "pt": "Medalha",
+    "langs": {
+     "en": "Medal"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.patch",
+    "rect": [
+     322,
+     334,
+     153,
+     38
+    ],
+    "en": "Patch",
+    "pt": "Remendo",
+    "langs": {
+     "en": "Patch",
+     "es": "Emblema"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Reißzahn"
+     ],
+     [
+      "en",
+      [
+       331,
+       271,
+       137,
+       39
+      ],
+      "Medal"
+     ],
+     [
+      "es",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Colmillo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.armor",
+    "kind": "pixcopy",
+    "rect": [
+     72,
+     335,
+     142,
+     39
+    ],
+    "source": "es",
+    "en": "Armor",
+    "pt": "Armadura",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.clothes",
+    "rect": [
+     59,
+     399,
+     172,
+     38
+    ],
+    "en": "Clothes",
+    "pt": "Roupa",
+    "langs": {
+     "en": "Clothes",
+     "es": "Ropa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "de",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Rüstung"
+     ],
+     [
+      "de",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Kleidung"
+     ],
+     [
+      "fr",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Armure"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.shield",
+    "kind": "pixcopy",
+    "rect": [
+     87,
+     463,
+     115,
+     33
+    ],
+    "source": "es",
+    "en": "Shield",
+    "pt": "Escudo",
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/mainMenu/mm01m01.0.37d_en.mnupak",
+  "texture": "mm01_f02",
+  "domain": "categorias de equipamento (textura compartilhada)",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f02.ingredient",
+    "kind": "pixcopy",
+    "rect": [
+     68,
+     15,
+     167,
+     39
+    ],
+    "source": "es",
+    "en": "Ingredient",
+    "pt": "Ingrediente",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.headgear",
+    "rect": [
+     312,
+     15,
+     176,
+     39
+    ],
+    "en": "Headgear",
+    "pt": "Capacete",
+    "langs": {
+     "en": "Headgear"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "es",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Capa"
+     ],
+     [
+      "fr",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Cape"
+     ],
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ],
+     [
+      "it",
+      [
+       87,
+       463,
+       115,
+       33
+      ],
+      "Scudo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.wand",
+    "rect": [
+     577,
+     15,
+     161,
+     39
+    ],
+    "en": "Wand",
+    "pt": "Varinha",
+    "langs": {
+     "en": "Wand",
+     "es": "Varita"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Umhang"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.blade",
+    "rect": [
+     55,
+     78,
+     183,
+     39
+    ],
+    "en": "Blade",
+    "pt": "Lâmina",
+    "langs": {
+     "en": "Blade",
+     "fr": "Lame",
+     "es": "Arma de filo",
+     "de": "Klinge"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.cloak",
+    "kind": "pixcopy",
+    "rect": [
+     335,
+     80,
+     130,
+     38
+    ],
+    "source": "es",
+    "en": "Cloak",
+    "pt": "Capa",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.harp",
+    "rect": [
+     610,
+     80,
+     93,
+     38
+    ],
+    "en": "Harp",
+    "pt": "Harpa",
+    "langs": {
+     "en": "Harp",
+     "fr": "Harpe",
+     "es": "Arpa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   },
+   {
+    "id": "mm01_f02.axe",
+    "rect": [
+     53,
+     142,
+     195,
+     33
+    ],
+    "en": "Ax/Hammer",
+    "pt": "Machado/martelo",
+    "langs": {
+     "en": "Ax/Hammer",
+     "de": "Axt/Hammer"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "maxWidth": 178,
+    "anchor": 150,
+    "minScale": 0.75,
+    "budgetException": "mesma condensação da arte oficial (es \"Hacha/martillo\"), dentro da área do texto da pílula",
+    "extraLines": [
+     [
+      "it",
+      [
+       55,
+       78,
+       183,
+       39
+      ],
+      "Spada/Coltello"
+     ],
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "it",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Mantello"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.fang",
+    "rect": [
+     332,
+     143,
+     134,
+     39
+    ],
+    "en": "Fang",
+    "pt": "Presa",
+    "langs": {
+     "en": "Fang",
+     "fr": "Croc",
+     "de": "Reißzahn"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "pairKern": {
+     "Pr": -1
+    },
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ],
+     [
+      "fr",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Insigne"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.pistol",
+    "kind": "pixcopy",
+    "rect": [
+     604,
+     143,
+     106,
+     33
+    ],
+    "source": "es",
+    "en": "Pistol",
+    "pt": "Pistola",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.scale",
+    "kind": "pixcopy",
+    "rect": [
+     337,
+     203,
+     126,
+     43
+    ],
+    "source": "es",
+    "en": "Scale",
+    "pt": "Escama",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.spear",
+    "rect": [
+     96,
+     208,
+     91,
+     37
+    ],
+    "en": "Spear",
+    "pt": "Lança",
+    "langs": {
+     "en": "Spear",
+     "it": "Lancia",
+     "es": "Lanza"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "cedilla": "hook"
+   },
+   {
+    "id": "mm01_f02.horn",
+    "rect": [
+     57,
+     271,
+     175,
+     38
+    ],
+    "en": "Horn/Claw",
+    "pt": "Chifre/garra",
+    "langs": {
+     "en": "Horn/Claw",
+     "es": "Cuerno/garra"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": false,
+    "opaque": true,
+    "bgMode": "row",
+    "decontaminate": true,
+    "extraLines": [
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "es",
+      [
+       577,
+       15,
+       161,
+       39
+      ],
+      "Varita"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.medal",
+    "rect": [
+     331,
+     271,
+     137,
+     39
+    ],
+    "en": "Medal",
+    "pt": "Medalha",
+    "langs": {
+     "en": "Medal"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.patch",
+    "rect": [
+     322,
+     334,
+     153,
+     38
+    ],
+    "en": "Patch",
+    "pt": "Remendo",
+    "langs": {
+     "en": "Patch",
+     "es": "Emblema"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Reißzahn"
+     ],
+     [
+      "en",
+      [
+       331,
+       271,
+       137,
+       39
+      ],
+      "Medal"
+     ],
+     [
+      "es",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Colmillo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.armor",
+    "kind": "pixcopy",
+    "rect": [
+     72,
+     335,
+     142,
+     39
+    ],
+    "source": "es",
+    "en": "Armor",
+    "pt": "Armadura",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.clothes",
+    "rect": [
+     59,
+     399,
+     172,
+     38
+    ],
+    "en": "Clothes",
+    "pt": "Roupa",
+    "langs": {
+     "en": "Clothes",
+     "es": "Ropa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "de",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Rüstung"
+     ],
+     [
+      "de",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Kleidung"
+     ],
+     [
+      "fr",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Armure"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.shield",
+    "kind": "pixcopy",
+    "rect": [
+     87,
+     463,
+     115,
+     33
+    ],
+    "source": "es",
+    "en": "Shield",
+    "pt": "Escudo",
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/mainMenu/mm01m02.0.201a_en.mnupak",
+  "texture": "mm01_f02",
+  "domain": "categorias de equipamento (textura compartilhada)",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f02.ingredient",
+    "kind": "pixcopy",
+    "rect": [
+     68,
+     15,
+     167,
+     39
+    ],
+    "source": "es",
+    "en": "Ingredient",
+    "pt": "Ingrediente",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.headgear",
+    "rect": [
+     312,
+     15,
+     176,
+     39
+    ],
+    "en": "Headgear",
+    "pt": "Capacete",
+    "langs": {
+     "en": "Headgear"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "es",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Capa"
+     ],
+     [
+      "fr",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Cape"
+     ],
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ],
+     [
+      "it",
+      [
+       87,
+       463,
+       115,
+       33
+      ],
+      "Scudo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.wand",
+    "rect": [
+     577,
+     15,
+     161,
+     39
+    ],
+    "en": "Wand",
+    "pt": "Varinha",
+    "langs": {
+     "en": "Wand",
+     "es": "Varita"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Umhang"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.blade",
+    "rect": [
+     55,
+     78,
+     183,
+     39
+    ],
+    "en": "Blade",
+    "pt": "Lâmina",
+    "langs": {
+     "en": "Blade",
+     "fr": "Lame",
+     "es": "Arma de filo",
+     "de": "Klinge"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.cloak",
+    "kind": "pixcopy",
+    "rect": [
+     335,
+     80,
+     130,
+     38
+    ],
+    "source": "es",
+    "en": "Cloak",
+    "pt": "Capa",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.harp",
+    "rect": [
+     610,
+     80,
+     93,
+     38
+    ],
+    "en": "Harp",
+    "pt": "Harpa",
+    "langs": {
+     "en": "Harp",
+     "fr": "Harpe",
+     "es": "Arpa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   },
+   {
+    "id": "mm01_f02.axe",
+    "rect": [
+     53,
+     142,
+     195,
+     33
+    ],
+    "en": "Ax/Hammer",
+    "pt": "Machado/martelo",
+    "langs": {
+     "en": "Ax/Hammer",
+     "de": "Axt/Hammer"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "maxWidth": 178,
+    "anchor": 150,
+    "minScale": 0.75,
+    "budgetException": "mesma condensação da arte oficial (es \"Hacha/martillo\"), dentro da área do texto da pílula",
+    "extraLines": [
+     [
+      "it",
+      [
+       55,
+       78,
+       183,
+       39
+      ],
+      "Spada/Coltello"
+     ],
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "it",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Mantello"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.fang",
+    "rect": [
+     332,
+     143,
+     134,
+     39
+    ],
+    "en": "Fang",
+    "pt": "Presa",
+    "langs": {
+     "en": "Fang",
+     "fr": "Croc",
+     "de": "Reißzahn"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "pairKern": {
+     "Pr": -1
+    },
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ],
+     [
+      "fr",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Insigne"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.pistol",
+    "kind": "pixcopy",
+    "rect": [
+     604,
+     143,
+     106,
+     33
+    ],
+    "source": "es",
+    "en": "Pistol",
+    "pt": "Pistola",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.scale",
+    "kind": "pixcopy",
+    "rect": [
+     337,
+     203,
+     126,
+     43
+    ],
+    "source": "es",
+    "en": "Scale",
+    "pt": "Escama",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.spear",
+    "rect": [
+     96,
+     208,
+     91,
+     37
+    ],
+    "en": "Spear",
+    "pt": "Lança",
+    "langs": {
+     "en": "Spear",
+     "it": "Lancia",
+     "es": "Lanza"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "cedilla": "hook"
+   },
+   {
+    "id": "mm01_f02.horn",
+    "rect": [
+     57,
+     271,
+     175,
+     38
+    ],
+    "en": "Horn/Claw",
+    "pt": "Chifre/garra",
+    "langs": {
+     "en": "Horn/Claw",
+     "es": "Cuerno/garra"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": false,
+    "opaque": true,
+    "bgMode": "row",
+    "decontaminate": true,
+    "extraLines": [
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "es",
+      [
+       577,
+       15,
+       161,
+       39
+      ],
+      "Varita"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.medal",
+    "rect": [
+     331,
+     271,
+     137,
+     39
+    ],
+    "en": "Medal",
+    "pt": "Medalha",
+    "langs": {
+     "en": "Medal"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.patch",
+    "rect": [
+     322,
+     334,
+     153,
+     38
+    ],
+    "en": "Patch",
+    "pt": "Remendo",
+    "langs": {
+     "en": "Patch",
+     "es": "Emblema"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Reißzahn"
+     ],
+     [
+      "en",
+      [
+       331,
+       271,
+       137,
+       39
+      ],
+      "Medal"
+     ],
+     [
+      "es",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Colmillo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.armor",
+    "kind": "pixcopy",
+    "rect": [
+     72,
+     335,
+     142,
+     39
+    ],
+    "source": "es",
+    "en": "Armor",
+    "pt": "Armadura",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.clothes",
+    "rect": [
+     59,
+     399,
+     172,
+     38
+    ],
+    "en": "Clothes",
+    "pt": "Roupa",
+    "langs": {
+     "en": "Clothes",
+     "es": "Ropa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "de",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Rüstung"
+     ],
+     [
+      "de",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Kleidung"
+     ],
+     [
+      "fr",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Armure"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.shield",
+    "kind": "pixcopy",
+    "rect": [
+     87,
+     463,
+     115,
+     33
+    ],
+    "source": "es",
+    "en": "Shield",
+    "pt": "Escudo",
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/mainMenu/mm01m05.0.201a_en.mnupak",
+  "texture": "mm01_f02",
+  "domain": "categorias de equipamento (textura compartilhada)",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f02.ingredient",
+    "kind": "pixcopy",
+    "rect": [
+     68,
+     15,
+     167,
+     39
+    ],
+    "source": "es",
+    "en": "Ingredient",
+    "pt": "Ingrediente",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.headgear",
+    "rect": [
+     312,
+     15,
+     176,
+     39
+    ],
+    "en": "Headgear",
+    "pt": "Capacete",
+    "langs": {
+     "en": "Headgear"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "es",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Capa"
+     ],
+     [
+      "fr",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Cape"
+     ],
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ],
+     [
+      "it",
+      [
+       87,
+       463,
+       115,
+       33
+      ],
+      "Scudo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.wand",
+    "rect": [
+     577,
+     15,
+     161,
+     39
+    ],
+    "en": "Wand",
+    "pt": "Varinha",
+    "langs": {
+     "en": "Wand",
+     "es": "Varita"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Umhang"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.blade",
+    "rect": [
+     55,
+     78,
+     183,
+     39
+    ],
+    "en": "Blade",
+    "pt": "Lâmina",
+    "langs": {
+     "en": "Blade",
+     "fr": "Lame",
+     "es": "Arma de filo",
+     "de": "Klinge"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.cloak",
+    "kind": "pixcopy",
+    "rect": [
+     335,
+     80,
+     130,
+     38
+    ],
+    "source": "es",
+    "en": "Cloak",
+    "pt": "Capa",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.harp",
+    "rect": [
+     610,
+     80,
+     93,
+     38
+    ],
+    "en": "Harp",
+    "pt": "Harpa",
+    "langs": {
+     "en": "Harp",
+     "fr": "Harpe",
+     "es": "Arpa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   },
+   {
+    "id": "mm01_f02.axe",
+    "rect": [
+     53,
+     142,
+     195,
+     33
+    ],
+    "en": "Ax/Hammer",
+    "pt": "Machado/martelo",
+    "langs": {
+     "en": "Ax/Hammer",
+     "de": "Axt/Hammer"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "maxWidth": 178,
+    "anchor": 150,
+    "minScale": 0.75,
+    "budgetException": "mesma condensação da arte oficial (es \"Hacha/martillo\"), dentro da área do texto da pílula",
+    "extraLines": [
+     [
+      "it",
+      [
+       55,
+       78,
+       183,
+       39
+      ],
+      "Spada/Coltello"
+     ],
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "it",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Mantello"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.fang",
+    "rect": [
+     332,
+     143,
+     134,
+     39
+    ],
+    "en": "Fang",
+    "pt": "Presa",
+    "langs": {
+     "en": "Fang",
+     "fr": "Croc",
+     "de": "Reißzahn"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "pairKern": {
+     "Pr": -1
+    },
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ],
+     [
+      "fr",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Insigne"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.pistol",
+    "kind": "pixcopy",
+    "rect": [
+     604,
+     143,
+     106,
+     33
+    ],
+    "source": "es",
+    "en": "Pistol",
+    "pt": "Pistola",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.scale",
+    "kind": "pixcopy",
+    "rect": [
+     337,
+     203,
+     126,
+     43
+    ],
+    "source": "es",
+    "en": "Scale",
+    "pt": "Escama",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.spear",
+    "rect": [
+     96,
+     208,
+     91,
+     37
+    ],
+    "en": "Spear",
+    "pt": "Lança",
+    "langs": {
+     "en": "Spear",
+     "it": "Lancia",
+     "es": "Lanza"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "cedilla": "hook"
+   },
+   {
+    "id": "mm01_f02.horn",
+    "rect": [
+     57,
+     271,
+     175,
+     38
+    ],
+    "en": "Horn/Claw",
+    "pt": "Chifre/garra",
+    "langs": {
+     "en": "Horn/Claw",
+     "es": "Cuerno/garra"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": false,
+    "opaque": true,
+    "bgMode": "row",
+    "decontaminate": true,
+    "extraLines": [
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "es",
+      [
+       577,
+       15,
+       161,
+       39
+      ],
+      "Varita"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.medal",
+    "rect": [
+     331,
+     271,
+     137,
+     39
+    ],
+    "en": "Medal",
+    "pt": "Medalha",
+    "langs": {
+     "en": "Medal"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.patch",
+    "rect": [
+     322,
+     334,
+     153,
+     38
+    ],
+    "en": "Patch",
+    "pt": "Remendo",
+    "langs": {
+     "en": "Patch",
+     "es": "Emblema"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Reißzahn"
+     ],
+     [
+      "en",
+      [
+       331,
+       271,
+       137,
+       39
+      ],
+      "Medal"
+     ],
+     [
+      "es",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Colmillo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.armor",
+    "kind": "pixcopy",
+    "rect": [
+     72,
+     335,
+     142,
+     39
+    ],
+    "source": "es",
+    "en": "Armor",
+    "pt": "Armadura",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.clothes",
+    "rect": [
+     59,
+     399,
+     172,
+     38
+    ],
+    "en": "Clothes",
+    "pt": "Roupa",
+    "langs": {
+     "en": "Clothes",
+     "es": "Ropa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "de",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Rüstung"
+     ],
+     [
+      "de",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Kleidung"
+     ],
+     [
+      "fr",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Armure"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.shield",
+    "kind": "pixcopy",
+    "rect": [
+     87,
+     463,
+     115,
+     33
+    ],
+    "source": "es",
+    "en": "Shield",
+    "pt": "Escudo",
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/mainMenu/mm01m09.0.201a_en.mnupak",
+  "texture": "mm01_f02",
+  "domain": "categorias de equipamento (textura compartilhada)",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f02.ingredient",
+    "kind": "pixcopy",
+    "rect": [
+     68,
+     15,
+     167,
+     39
+    ],
+    "source": "es",
+    "en": "Ingredient",
+    "pt": "Ingrediente",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.headgear",
+    "rect": [
+     312,
+     15,
+     176,
+     39
+    ],
+    "en": "Headgear",
+    "pt": "Capacete",
+    "langs": {
+     "en": "Headgear"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "es",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Capa"
+     ],
+     [
+      "fr",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Cape"
+     ],
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ],
+     [
+      "it",
+      [
+       87,
+       463,
+       115,
+       33
+      ],
+      "Scudo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.wand",
+    "rect": [
+     577,
+     15,
+     161,
+     39
+    ],
+    "en": "Wand",
+    "pt": "Varinha",
+    "langs": {
+     "en": "Wand",
+     "es": "Varita"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Umhang"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.blade",
+    "rect": [
+     55,
+     78,
+     183,
+     39
+    ],
+    "en": "Blade",
+    "pt": "Lâmina",
+    "langs": {
+     "en": "Blade",
+     "fr": "Lame",
+     "es": "Arma de filo",
+     "de": "Klinge"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.cloak",
+    "kind": "pixcopy",
+    "rect": [
+     335,
+     80,
+     130,
+     38
+    ],
+    "source": "es",
+    "en": "Cloak",
+    "pt": "Capa",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.harp",
+    "rect": [
+     610,
+     80,
+     93,
+     38
+    ],
+    "en": "Harp",
+    "pt": "Harpa",
+    "langs": {
+     "en": "Harp",
+     "fr": "Harpe",
+     "es": "Arpa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   },
+   {
+    "id": "mm01_f02.axe",
+    "rect": [
+     53,
+     142,
+     195,
+     33
+    ],
+    "en": "Ax/Hammer",
+    "pt": "Machado/martelo",
+    "langs": {
+     "en": "Ax/Hammer",
+     "de": "Axt/Hammer"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "maxWidth": 178,
+    "anchor": 150,
+    "minScale": 0.75,
+    "budgetException": "mesma condensação da arte oficial (es \"Hacha/martillo\"), dentro da área do texto da pílula",
+    "extraLines": [
+     [
+      "it",
+      [
+       55,
+       78,
+       183,
+       39
+      ],
+      "Spada/Coltello"
+     ],
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "it",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Mantello"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.fang",
+    "rect": [
+     332,
+     143,
+     134,
+     39
+    ],
+    "en": "Fang",
+    "pt": "Presa",
+    "langs": {
+     "en": "Fang",
+     "fr": "Croc",
+     "de": "Reißzahn"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "pairKern": {
+     "Pr": -1
+    },
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ],
+     [
+      "fr",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Insigne"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.pistol",
+    "kind": "pixcopy",
+    "rect": [
+     604,
+     143,
+     106,
+     33
+    ],
+    "source": "es",
+    "en": "Pistol",
+    "pt": "Pistola",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.scale",
+    "kind": "pixcopy",
+    "rect": [
+     337,
+     203,
+     126,
+     43
+    ],
+    "source": "es",
+    "en": "Scale",
+    "pt": "Escama",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.spear",
+    "rect": [
+     96,
+     208,
+     91,
+     37
+    ],
+    "en": "Spear",
+    "pt": "Lança",
+    "langs": {
+     "en": "Spear",
+     "it": "Lancia",
+     "es": "Lanza"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "cedilla": "hook"
+   },
+   {
+    "id": "mm01_f02.horn",
+    "rect": [
+     57,
+     271,
+     175,
+     38
+    ],
+    "en": "Horn/Claw",
+    "pt": "Chifre/garra",
+    "langs": {
+     "en": "Horn/Claw",
+     "es": "Cuerno/garra"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": false,
+    "opaque": true,
+    "bgMode": "row",
+    "decontaminate": true,
+    "extraLines": [
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "es",
+      [
+       577,
+       15,
+       161,
+       39
+      ],
+      "Varita"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.medal",
+    "rect": [
+     331,
+     271,
+     137,
+     39
+    ],
+    "en": "Medal",
+    "pt": "Medalha",
+    "langs": {
+     "en": "Medal"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.patch",
+    "rect": [
+     322,
+     334,
+     153,
+     38
+    ],
+    "en": "Patch",
+    "pt": "Remendo",
+    "langs": {
+     "en": "Patch",
+     "es": "Emblema"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Reißzahn"
+     ],
+     [
+      "en",
+      [
+       331,
+       271,
+       137,
+       39
+      ],
+      "Medal"
+     ],
+     [
+      "es",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Colmillo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.armor",
+    "kind": "pixcopy",
+    "rect": [
+     72,
+     335,
+     142,
+     39
+    ],
+    "source": "es",
+    "en": "Armor",
+    "pt": "Armadura",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.clothes",
+    "rect": [
+     59,
+     399,
+     172,
+     38
+    ],
+    "en": "Clothes",
+    "pt": "Roupa",
+    "langs": {
+     "en": "Clothes",
+     "es": "Ropa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "de",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Rüstung"
+     ],
+     [
+      "de",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Kleidung"
+     ],
+     [
+      "fr",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Armure"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.shield",
+    "kind": "pixcopy",
+    "rect": [
+     87,
+     463,
+     115,
+     33
+    ],
+    "source": "es",
+    "en": "Shield",
+    "pt": "Escudo",
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/shopMenu/shopMenu.0.201a_en.mnupak",
+  "texture": "mm01_f02",
+  "domain": "categorias de equipamento (textura compartilhada)",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f02.ingredient",
+    "kind": "pixcopy",
+    "rect": [
+     68,
+     15,
+     167,
+     39
+    ],
+    "source": "es",
+    "en": "Ingredient",
+    "pt": "Ingrediente",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.headgear",
+    "rect": [
+     312,
+     15,
+     176,
+     39
+    ],
+    "en": "Headgear",
+    "pt": "Capacete",
+    "langs": {
+     "en": "Headgear"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "es",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Capa"
+     ],
+     [
+      "fr",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Cape"
+     ],
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ],
+     [
+      "it",
+      [
+       87,
+       463,
+       115,
+       33
+      ],
+      "Scudo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.wand",
+    "rect": [
+     577,
+     15,
+     161,
+     39
+    ],
+    "en": "Wand",
+    "pt": "Varinha",
+    "langs": {
+     "en": "Wand",
+     "es": "Varita"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Umhang"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.blade",
+    "rect": [
+     55,
+     78,
+     183,
+     39
+    ],
+    "en": "Blade",
+    "pt": "Lâmina",
+    "langs": {
+     "en": "Blade",
+     "fr": "Lame",
+     "es": "Arma de filo",
+     "de": "Klinge"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "fr",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Vêtement"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.cloak",
+    "kind": "pixcopy",
+    "rect": [
+     335,
+     80,
+     130,
+     38
+    ],
+    "source": "es",
+    "en": "Cloak",
+    "pt": "Capa",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.harp",
+    "rect": [
+     610,
+     80,
+     93,
+     38
+    ],
+    "en": "Harp",
+    "pt": "Harpa",
+    "langs": {
+     "en": "Harp",
+     "fr": "Harpe",
+     "es": "Arpa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true
+   },
+   {
+    "id": "mm01_f02.axe",
+    "rect": [
+     53,
+     142,
+     195,
+     33
+    ],
+    "en": "Ax/Hammer",
+    "pt": "Machado/martelo",
+    "langs": {
+     "en": "Ax/Hammer",
+     "de": "Axt/Hammer"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "maxWidth": 178,
+    "anchor": 150,
+    "minScale": 0.75,
+    "budgetException": "mesma condensação da arte oficial (es \"Hacha/martillo\"), dentro da área do texto da pílula",
+    "extraLines": [
+     [
+      "it",
+      [
+       55,
+       78,
+       183,
+       39
+      ],
+      "Spada/Coltello"
+     ],
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "it",
+      [
+       335,
+       80,
+       130,
+       38
+      ],
+      "Mantello"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.fang",
+    "rect": [
+     332,
+     143,
+     134,
+     39
+    ],
+    "en": "Fang",
+    "pt": "Presa",
+    "langs": {
+     "en": "Fang",
+     "fr": "Croc",
+     "de": "Reißzahn"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "pairKern": {
+     "Pr": -1
+    },
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ],
+     [
+      "fr",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Insigne"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.pistol",
+    "kind": "pixcopy",
+    "rect": [
+     604,
+     143,
+     106,
+     33
+    ],
+    "source": "es",
+    "en": "Pistol",
+    "pt": "Pistola",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.scale",
+    "kind": "pixcopy",
+    "rect": [
+     337,
+     203,
+     126,
+     43
+    ],
+    "source": "es",
+    "en": "Scale",
+    "pt": "Escama",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.spear",
+    "rect": [
+     96,
+     208,
+     91,
+     37
+    ],
+    "en": "Spear",
+    "pt": "Lança",
+    "langs": {
+     "en": "Spear",
+     "it": "Lancia",
+     "es": "Lanza"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "cedilla": "hook"
+   },
+   {
+    "id": "mm01_f02.horn",
+    "rect": [
+     57,
+     271,
+     175,
+     38
+    ],
+    "en": "Horn/Claw",
+    "pt": "Chifre/garra",
+    "langs": {
+     "en": "Horn/Claw",
+     "es": "Cuerno/garra"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": false,
+    "opaque": true,
+    "bgMode": "row",
+    "decontaminate": true,
+    "extraLines": [
+     [
+      "fr",
+      [
+       312,
+       15,
+       176,
+       39
+      ],
+      "Couvre-chef"
+     ],
+     [
+      "es",
+      [
+       577,
+       15,
+       161,
+       39
+      ],
+      "Varita"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.medal",
+    "rect": [
+     331,
+     271,
+     137,
+     39
+    ],
+    "en": "Medal",
+    "pt": "Medalha",
+    "langs": {
+     "en": "Medal"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "en",
+      [
+       322,
+       334,
+       153,
+       38
+      ],
+      "Patch"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.patch",
+    "rect": [
+     322,
+     334,
+     153,
+     38
+    ],
+    "en": "Patch",
+    "pt": "Remendo",
+    "langs": {
+     "en": "Patch",
+     "es": "Emblema"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "isolate": true,
+    "decontaminate": true,
+    "normalizeColor": true,
+    "matte": [
+     10,
+     48
+    ],
+    "trueMetrics": true,
+    "pgap": 1,
+    "extraLines": [
+     [
+      "de",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Reißzahn"
+     ],
+     [
+      "en",
+      [
+       331,
+       271,
+       137,
+       39
+      ],
+      "Medal"
+     ],
+     [
+      "es",
+      [
+       332,
+       143,
+       134,
+       39
+      ],
+      "Colmillo"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.armor",
+    "kind": "pixcopy",
+    "rect": [
+     72,
+     335,
+     142,
+     39
+    ],
+    "source": "es",
+    "en": "Armor",
+    "pt": "Armadura",
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f02.clothes",
+    "rect": [
+     59,
+     399,
+     172,
+     38
+    ],
+    "en": "Clothes",
+    "pt": "Roupa",
+    "langs": {
+     "en": "Clothes",
+     "es": "Ropa"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "bgMode": "row",
+    "extraLines": [
+     [
+      "de",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Rüstung"
+     ],
+     [
+      "de",
+      [
+       59,
+       399,
+       172,
+       38
+      ],
+      "Kleidung"
+     ],
+     [
+      "fr",
+      [
+       72,
+       335,
+       142,
+       39
+      ],
+      "Armure"
+     ]
+    ]
+   },
+   {
+    "id": "mm01_f02.shield",
+    "kind": "pixcopy",
+    "rect": [
+     87,
+     463,
+     115,
+     33
+    ],
+    "source": "es",
+    "en": "Shield",
+    "pt": "Escudo",
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ }
+]

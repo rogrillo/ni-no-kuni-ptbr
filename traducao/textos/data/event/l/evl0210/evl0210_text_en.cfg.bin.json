@@ -1,0 +1,386 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/l/evl0210/evl0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d1f7dd39abcdece4f5baed6cf2617384b34b0eea09ad2197db9564e22d1c9cc0",
+  "bytes": 3968
+ },
+ "beta": {
+  "sha256": "99fc274ecc0a7faa218e23e51ddfb1b9b169fdcb019a0932d11fa2c71d4ef7ea",
+  "bytes": 4016
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "O... O castelo!",
+   "refs": [
+    "EVENT_TEXT_INFO:2002622225:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Sr. Drippy?",
+   "refs": [
+    "EVENT_TEXT_INFO:1850123856:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Onde vocês estão?",
+   "refs": [
+    "EVENT_TEXT_INFO:1850123856:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mãe?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073104054301:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Você cresceu tanto, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072685349212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Mãe!",
+   "refs": [
+    "EVENT_TEXT_INFO:377373840:0/2",
+    "EVENT_TEXT_INFO:1028855635:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Sei que agora você vai ficar bem.\\nNão precisa mais que eu cuide de você.",
+   "refs": [
+    "EVENT_TEXT_INFO:258307537:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "(suspira/arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:608708114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Oliver... Você se saiu tão bem, querido!",
+   "refs": [
+    "EVENT_TEXT_INFO:1913815444:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Este é um pingente que alguém me deu há muito tempo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1795797205:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Eu sei!",
+   "refs": [
+    "EVENT_TEXT_INFO:1076159254:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Quero que fique com ele.",
+   "refs": [
+    "EVENT_TEXT_INFO:1497354839:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Não chore, Oliver. Vai ficar tudo bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150123672:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Estou tão orgulhosa de você, meu filho lindo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072765636569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Adeus.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072765636569:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Obrigado...",
+   "refs": [
+    "EVENT_TEXT_INFO:398208679:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "...Mãe.",
+   "refs": [
+    "EVENT_TEXT_INFO:398208679:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Ei! Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:629820453:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "O que você está fazendo?",
+   "refs": [
+    "EVENT_TEXT_INFO:1016167780:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Dormiu bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:1943071651:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Estão todos aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:1791744738:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Onde mais poderíamos estar!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1105627425:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Você desmaiou de repente.",
+   "refs": [
+    "EVENT_TEXT_INFO:1493022816:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Estávamos preocupados!",
+   "refs": [
+    "EVENT_TEXT_INFO:1493022816:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "D-Desculpa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073162564783:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Olhem só isso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072744769006:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:368742654:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "É tão lindo!\\nÉ como se tudo tivesse acordado de um longo sono!",
+   "refs": [
+    "EVENT_TEXT_INFO:368742654:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:216113599:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Então nossa história chegou ao fim.",
+   "refs": [
+    "EVENT_TEXT_INFO:667742844:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Mãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:1054327613:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "Você me deu o maior presente de todos.",
+   "refs": [
+    "EVENT_TEXT_INFO:1054327613:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "...Minha vida.",
+   "refs": [
+    "EVENT_TEXT_INFO:1054327613:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "Certo, pessoal. E agora?",
+   "refs": [
+    "EVENT_TEXT_INFO:1905677818:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Vamos ver o que está acontecendo no mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1754096827:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "É, as coisas já devem ter voltado ao normal, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1134573432:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Só tem um jeito de saber!",
+   "refs": [
+    "EVENT_TEXT_INFO:1522206265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

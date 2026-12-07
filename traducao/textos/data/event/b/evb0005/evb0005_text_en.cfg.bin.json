@@ -1,0 +1,256 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0005/evb0005_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "545f9edba9c9ab62eaea7eb7b078b5b4bcc79fbc1f1f8c426389b65f449eff7e",
+  "bytes": 2848
+ },
+ "beta": {
+  "sha256": "37e7cc65da87f2585ca4f7ca562b23abbe3ea768718f1c9450b2ed2a469ff071",
+  "bytes": 2864
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Bom, vamos lá, tá?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2",
+    "EVENT_TEXT_INFO:264011933:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Ei, espera por mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Então este é...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "...o seu mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071605738711:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Hã!? Ei, espera por mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:380088796:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Ahh, finalmente em casa!",
+   "refs": [
+    "EVENT_TEXT_INFO:1032512031:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Mas ainda tem um bom caminho pela frente...",
+   "refs": [
+    "EVENT_TEXT_INFO:1032512031:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Ei, Sr. Drippy...",
+   "refs": [
+    "EVENT_TEXT_INFO:613536606:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Isso foi bem legal agora, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:613536606:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Ah, aquele rebanho de ulks? Curtiu seu primeiro encontro com a fauna majestosa do nosso mundo misterioso, foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:1808811417:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Uhum!",
+   "refs": [
+    "EVENT_TEXT_INFO:1925936344:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1508255515:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Nossa...",
+   "refs": [
+    "EVENT_TEXT_INFO:1090328154:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "(UIVO!!!)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072759872149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Ah, droga! De onde ele saiu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073147399124:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "E agora?",
+   "refs": [
+    "EVENT_TEXT_INFO:243198634:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Ele não é como aqueles grandalhões mansinhos de agora há pouco.",
+   "refs": [
+    "EVENT_TEXT_INFO:392551403:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Ele está doido pra brigar! Feroz de verdade!",
+   "refs": [
+    "EVENT_TEXT_INFO:392551403:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Vamos correr!",
+   "refs": [
+    "EVENT_TEXT_INFO:1011386408:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Nada disso, usa esse graveto que você tem aí!",
+   "refs": [
+    "EVENT_TEXT_INFO:626243945:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Dá uma surra nele e manda ele embora!",
+   "refs": [
+    "EVENT_TEXT_INFO:626243945:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Q— Hã!? Ohhhhhhhhhhhh!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1779576750:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Fica atento, ele está atacando!",
+   "refs": [
+    "EVENT_TEXT_INFO:1929977583:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

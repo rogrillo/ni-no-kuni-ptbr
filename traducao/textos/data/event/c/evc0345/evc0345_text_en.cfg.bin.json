@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0345/evc0345_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "416bfdac457993f4f23703736c11a0d34cb2707c73356b65b2309b2f2a52afdd",
+  "bytes": 1280
+ },
+ "beta": {
+  "sha256": "907c8477f66cf39ecbacd368b31edf82231a0f304000a8cd9e19e48e01edd40e",
+  "bytes": 1264
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "E onde vai ser o último Desafio, Mestre Solomon?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "No meu lugar secreto especial!\\nOlha só!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Porta, porta, sobe do chão!",
+   "refs": [
+    "EVENT_TEXT_INFO:1379823899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "...Abracaportabra!",
+   "refs": [
+    "EVENT_TEXT_INFO:1379823899:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Incrível!\\nEle conjurou uma porta do nada!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Vocês têm que passar por ela pra chegar aonde fazemos o Teste de Força. É um lugarzinho chamado... Solosseum!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Beleza! Está pronto pro teste final, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Temos que passar! Temos mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Estou pronto! Vamos lá, pessoal!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

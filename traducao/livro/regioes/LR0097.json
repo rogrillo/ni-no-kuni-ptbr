@@ -1,0 +1,439 @@
+{
+ "spread": "LR0097",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Minima): introdução ao gênero; Feras Lendárias 5 (Rei Hickory III); Floret",
+ "atlasOwn": false,
+ "skeleton": "a9ac5e99e3bd9af1",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    473,
+    276,
+    16,
+    16
+   ],
+   "motivo": "ponto do i do título Minima (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    456,
+    292,
+    107,
+    37
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    370,
+    394,
+    567,
+    126
+   ],
+   "motivo": "lema e descrição dos Minima juntos pela caixa automática (texto em @x100 e @x110)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    1730,
+    120,
+    103,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    1158,
+    452,
+    840,
+    32
+   ],
+   "motivo": "nomes das formas Flummox Floret, Horrid Floret e Florid Floret (preservados); aba direita em @x111"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    1122,
+    512,
+    874,
+    51
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1122,
+    560,
+    881,
+    76
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1976,
+    659,
+    20,
+    13
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1158,
+    453,
+    189,
+    29
+   ],
+   "motivo": "nome da forma Flummox Floret (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1451,
+    453,
+    160,
+    29
+   ],
+   "motivo": "nome da forma Horrid Floret (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1734,
+    453,
+    152,
+    29
+   ],
+   "motivo": "nome da forma Florid Floret (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1150,
+    669,
+    165,
+    184
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1401,
+    669,
+    232,
+    186
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1709,
+    669,
+    231,
+    158
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Minima (preservada)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1657,
+    950,
+    112,
+    42
+   ],
+   "motivo": "nome da espécie Floret (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1496,
+    1028,
+    448,
+    72
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1512,
+    1142,
+    348,
+    186
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1496,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r4",
+   "rect": [
+    40,
+    408,
+    64,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0097:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    696,
+    64,
+    352
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0097:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    460,
+    790,
+    240,
+    38
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 466,
+   "unit": "book:LR0097:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    380,
+    919,
+    374,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0097:ab:r7"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    341,
+    999,
+    443,
+    50
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0097:ab:r8"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    266,
+    1051,
+    602,
+    255
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     7,
+     11
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0097:ab:r9"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    370,
+    390,
+    566,
+    38
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0097:ab:rx100"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    370,
+    440,
+    566,
+    86
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0097:ab:rx110"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0097:ab:rx111"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    1492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0097:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    1519,
+    1137,
+    138,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0097:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    1651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0097:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0097:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0097:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0097:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0097:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0097:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0097:ab:rx109"
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/h_010_010-d07/pla-h_010_010-d07_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "073393fe911523d078411ed375d3a0e60732315a2bcd2f3edaf1cc108b8a62bc",
+  "bytes": 4976
+ },
+ "beta": {
+  "sha256": "337d18eda98eb04723d2a7ed6027d251f2a37066f4c8f727a54b88c7a3ce1a20",
+  "bytes": 4976
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "RRRarebit, rarebit...\\n(Acho que não dá pra abrir fechadura com esses dedões de sapo...)",
+   "refs": [
+    "TEXT_INFO:18446744073510615549:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Então o Rei das Cobras está logo adiante, é?\\nTodo mundo pronto, então?",
+   "refs": [
+    "TEXT_INFO:18446744073403122795:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Beleza! Vamos!",
+   "refs": [
+    "TEXT_INFO:1958024657:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Tá certo. Não tem pressa, garante que está bem preparado.",
+   "refs": [
+    "TEXT_INFO:62006599:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "A porta está firmemente trancada.",
+   "refs": [
+    "TEXT_INFO:18446744072062677220:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Tenho certeza de que um dos seus feitiços abre essa porta,\\nOllie!",
+   "refs": [
+    "TEXT_INFO:18446744073354182770:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Talvez seja preciso uma chave para abrir aquela porta.\\nMas não há chaves nestas ruínas, tenho certeza...",
+   "refs": [
+    "TEXT_INFO:1943589320:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "No entanto, havia algo escrito na parede da minha cela. Será algum tipo de pista...",
+   "refs": [
+    "TEXT_INFO:1943589320:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "\"<color:#1>Dois amigos fiéis brincam de pula-sela pelo chão...</color>\"",
+   "refs": [
+    "TEXT_INFO:1943589320:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Havia mais também, tenho certeza...",
+   "refs": [
+    "TEXT_INFO:1943589320:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Talvez entender aquelas palavras seja a chave para abrir a porta...",
+   "refs": [
+    "TEXT_INFO:1943589320:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Vocês seguiram as instruções, mas a porta continua fechada... Porém, tenho certeza de que ouvi algum tipo de ruído...",
+   "refs": [
+    "TEXT_INFO:81781086:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Oh! Vocês acharam a chave!?\\nO Aapep aguarda além daquela porta.\\nLutarei ao lado de vocês...",
+   "refs": [
+    "TEXT_INFO:18446744071903968463:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Deixa de bobagem, rapaz! Olha o seu estado!\\nDeixa ele com a gente, tá?",
+   "refs": [
+    "TEXT_INFO:18446744071665893700:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ah... Fala da minha condição... Sim... Sim, tem razão. Perdoe-me. Desejo a todos o melhor.",
+   "refs": [
+    "TEXT_INFO:523833598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ajude-o, por favor!",
+   "refs": [
+    "TEXT_INFO:18446744071622903228:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Parece que tem umas runas na parede aqui, Ollie...",
+   "refs": [
+    "TEXT_INFO:1108745669:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Mas a gente pode dar uma olhada depois, né!?\\nAntes a gente precisa fazer o Príncipe Ali voltar ao normal!",
+   "refs": [
+    "TEXT_INFO:1108745669:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "RRRarebit!\\n(Espera aí, Ollie!)",
+   "refs": [
+    "TEXT_INFO:101398133:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Rarebit? RRRarebit, rarebit!\\n(E se um monstro atacar a gente? Não temos condições de lutar, rapaz!)",
+   "refs": [
+    "TEXT_INFO:101398133:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Ribbit... Ribbit...!\\n(Bom, acho que não... Mas a gente precisa ir atrás daquele sapo arco-íris, Sr. Drippy...!)",
+   "refs": [
+    "TEXT_INFO:18446744072082319311:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Rarebit...\\n(Espera um pouco...)",
+   "refs": [
+    "TEXT_INFO:18446744073307248473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "RRRarebit, rarebit...rarebit!\\n(A gente pode estar meio sapo, mas seus familiares ainda podem estar bem! Dá uma olhada, vai?)",
+   "refs": [
+    "TEXT_INFO:18446744073307248473:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Ribbit! Ribbit!\\n(Puxa, é mesmo! Eles parecem ótimos!)",
+   "refs": [
+    "TEXT_INFO:1986118394:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Rarebit.\\n(Interessante, isso...)",
+   "refs": [
+    "TEXT_INFO:23523948:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Rarebit, rarebit.\\n(A maldição parece afetar só os humanos...\\ne as fadas, é claro.)",
+   "refs": [
+    "TEXT_INFO:23523948:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Rarebit, rrrarebit!?\\n(Bom, vamos agradecer pela sorte, que tal?)",
+   "refs": [
+    "TEXT_INFO:23523948:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Rarebit, rarebit, rrrarebit!\\n(Pelo menos a gente tem seus familiares pra proteger se um monstro quiser sapo no almoço!)",
+   "refs": [
+    "TEXT_INFO:23523948:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Ribbit! Ribbit!\\n(É, acho que você tem razão!)",
+   "refs": [
+    "TEXT_INFO:18446744071972037590:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Príncipe Ali",
+   "refs": [
+    "NOUN_INFO:1475072190:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Sapo Arco-Íris",
+   "refs": [
+    "NOUN_INFO:1163820880:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

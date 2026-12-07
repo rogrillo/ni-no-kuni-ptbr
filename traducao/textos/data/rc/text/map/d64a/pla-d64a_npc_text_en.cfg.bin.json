@@ -1,0 +1,200 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d64a/pla-d64a_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d26409cbaa2ba7a7bd604f99361b8e06b91faa45b865520353149c0c37bffafa",
+  "bytes": 3616
+ },
+ "beta": {
+  "sha256": "ea6cd9c7ffe45426dde83a98d86733246056faf55a3fedbd4ea2a2e5c80eb31a",
+  "bytes": 3648
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Floresta... Não frio.\\nÁrvore como pelo. Segura frio lá fora.",
+   "refs": [
+    "TEXT_INFO:18446744072524033844:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Leste é... vila dos tomtes.",
+   "refs": [
+    "TEXT_INFO:18446744071576441841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tomte, muito, muito bondoso.\\nCoração muito, muito quente.",
+   "refs": [
+    "TEXT_INFO:18446744071576441841:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Também, muito, muito, muito peludo.",
+   "refs": [
+    "TEXT_INFO:18446744071576441841:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Visita de novo?\\nBem-vindo, bem-vindo.",
+   "refs": [
+    "TEXT_INFO:18446744073458876384:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hã... De novo? Quer dizer que vocês receberam outras visitas além da gente?",
+   "refs": [
+    "TEXT_INFO:1745333850:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Homem veio. Roupa preta.\\nCaiu aqui perto. Eu ajudou.",
+   "refs": [
+    "TEXT_INFO:520134348:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Roupa preta, é? Por acaso aquele velho tonto não deixou cair alguma coisa, deixou?",
+   "refs": [
+    "TEXT_INFO:18446744071585401711:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Cair...?\\nIsto, ele deixou cair.",
+   "refs": [
+    "TEXT_INFO:18446744073548282873:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Puxa, é o diário daquele senhor!",
+   "refs": [
+    "TEXT_INFO:1869244995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Você leva.\\nPor favor, dá para ele.",
+   "refs": [
+    "TEXT_INFO:409819861:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Muito obrigado!",
+   "refs": [
+    "TEXT_INFO:18446744071710066500:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Raios, rapaz, ainda bem que nosso amigo aqui achou. Nessa neve toda a gente nunca ia encontrar! Certo, hora de voltar, né?",
+   "refs": [
+    "TEXT_INFO:18446744073706764242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "O que é que eles fazem vestidos desse jeito, rapaz!? Vão congelar até as partes!",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2",
+    "TEXT_INFO:759267192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Este lugar é famoso pela vista maravilhosa daquelas luzes esquisitas no céu. Bem romântico, né? Não que eu ligue, claro...",
+   "refs": [
+    "TEXT_INFO:707574625:0/2",
+    "TEXT_INFO:1514557422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Olha só aqueles dois, rapaz! Que casal estranho! ...Hã? É, agora que você falou, a gente também não é exatamente a dupla mais óbvia, né?",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2",
+    "TEXT_INFO:18446744072819921535:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Deve ter um baú verde em algum canto por aqui. Bota o nosso amigo de dedos leves pra trabalhar, vai?",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2",
+    "TEXT_INFO:18446744072602149609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Ahh, a floresta nevada... Me lembra de quando sobrevivi àquele terrível desastre natural... Ahh, aquilo foi de arrepiar...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2",
+    "TEXT_INFO:18446744073126144780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

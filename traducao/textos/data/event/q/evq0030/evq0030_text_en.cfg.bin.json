@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/q/evq0030/evq0030_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2278fa0a8f240dc271733e84bc17429fd73b5c6755284290b6ca0088ea9ac5ef",
+  "bytes": 1872
+ },
+ "beta": {
+  "sha256": "a31cb71fa5fa46c4ce1a8af4f315140c8676876e6fe0f169af4a38368ae8b86a",
+  "bytes": 1872
+ },
+ "entradas": [
+  {
+   "i": 6,
+   "pt": "…",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "……",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

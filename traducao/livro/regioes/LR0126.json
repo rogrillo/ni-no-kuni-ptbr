@@ -1,0 +1,563 @@
+{
+ "spread": "LR0126",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Mortui): Bougie e Wisp",
+ "atlasOwn": false,
+ "skeleton": "d244c438f470b4ea",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    268,
+    121,
+    52,
+    30
+   ],
+   "motivo": "cabeçalho do gênero Mortui (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    53,
+    451,
+    888,
+    185
+   ],
+   "motivo": "nomes das formas Boo-Bougie, Bougie-Woogie e Bougieman (preservados); descrições em @x104–@x106; aba esquerda em @x100"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    54,
+    642,
+    108,
+    17
+   ],
+   "motivo": "(texto em @x104); aba esquerda em @x100"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    183,
+    451,
+    137,
+    35
+   ],
+   "motivo": "nome da forma Boo-Bougie (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    442,
+    451,
+    179,
+    35
+   ],
+   "motivo": "nome da forma Bougie-Woogie (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    745,
+    451,
+    130,
+    35
+   ],
+   "motivo": "nome da forma Bougieman (preservado)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    136,
+    671,
+    234,
+    155
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    429,
+    669,
+    209,
+    186
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    696,
+    669,
+    224,
+    182
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Mortui (preservada)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    654,
+    950,
+    124,
+    51
+   ],
+   "motivo": "nome da espécie Bougie (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    492,
+    1028,
+    448,
+    75
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    500,
+    1143,
+    280,
+    185
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1742,
+    120,
+    90,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Mortui (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1160,
+    451,
+    838,
+    35
+   ],
+   "motivo": "nomes das formas Ghost Wisperer, Kill-o’-the-Wisp e Wispula (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    512,
+    874,
+    22
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    532,
+    881,
+    106
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1430,
+    451,
+    203,
+    36
+   ],
+   "motivo": "nome da forma Kill-o’-the-Wisp (preservado)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1160,
+    451,
+    188,
+    35
+   ],
+   "motivo": "nome da forma Ghost Wisperer (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1761,
+    451,
+    99,
+    36
+   ],
+   "motivo": "nome da forma Wispula (preservado)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1150,
+    669,
+    190,
+    207
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1401,
+    669,
+    233,
+    183
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1692,
+    669,
+    232,
+    182
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Mortui (preservada)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1296,
+    950,
+    98,
+    52
+   ],
+   "motivo": "nome da espécie Wisp (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1122,
+    1028,
+    448,
+    51
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1122,
+    1142,
+    399,
+    212
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1150,
+    1143,
+    68,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1122,
+    1301,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0126:ab:rx100"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0126:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0126:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0126:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0126:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0126:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0126:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0126:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0126:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0126:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0126:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0126:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    1137,
+    136,
+    204
+   ],
+   "family": "texto",
+   "unit": "book:LR0126:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    1137,
+    290,
+    224
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0126:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0126:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0126:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0126:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0126:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0126:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0126:ab:rx119"
+  }
+ ]
+}

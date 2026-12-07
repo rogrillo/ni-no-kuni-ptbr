@@ -1,0 +1,375 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0290/evb0290_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3d7fe358afbf17faaa0a17fec12d6ac335d48360659a2c8a8394ff0bc0eb586a",
+  "bytes": 5760
+ },
+ "beta": {
+  "sha256": "a0afb6400d75c22059eaaeaa730622a29c52b61fe48dae3dc3e4f9b93cbadba3",
+  "bytes": 5744
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "E aí, acha que funcionou?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071571196525:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Vamos ver, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072900762794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Hmm? O que diabos estávamos fazendo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073018666475:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Vossa Miaujestade!\\nPor favor, diga que voltou a ser o que era!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073675783720:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Miau?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073254965097:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Ora, estamos dez vezes mais enérgicos do que jamais estivemos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073254965097:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Mas nos sentimos... diferentes, de algum modo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073254965097:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Isto é obra sua, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1669305254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Então deve ser recompensado!",
+   "refs": [
+    "EVENT_TEXT_INFO:1669305254:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Vossa Miaujestade, parece que estes bravos aventureiros desfizeram a maldição lançada sobre o senhor.",
+   "refs": [
+    "EVENT_TEXT_INFO:1669305254:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mmm? O quê!?\\nÉ verdade?",
+   "refs": [
+    "EVENT_TEXT_INFO:2053415655:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Sim, Vossa Miaujestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072273294233:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Parece que o senhor foi amaldiçoado com\\numa falta de entusiasmo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072273294233:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Miiiau, é mesmo? De fato, não nos sentíamos nós mesmos havia algum tempo. Parece que estamos em dívida com você.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072426046168:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "O que deseja como miaucompensa, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Beleza! Você sabe o que pedir, né, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Ah, é, claro! A gente, hã...\\nPrecisamos de uma varinha mágica, Vossa Miaujestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Miiiau, é mesmo? Curioso, temos a sensação de já ter tido esta conversa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Pensando bem, há uma varinha que miaupreciávamos muito quando filhote, bem guardada em nossos aposentos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Há, é?\\nE...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "E estaríamos dispostos a nos desfazer dela. Mas primeiro teremos de encontrá-la. Volte mais tarde, e a miaupresentaremos a você.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Nossa! Muito obrigado, Vossa Miaujestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Então, garoto... Se procura uma varinha, devemos supor que você seja, miautalvez, um... mago?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "É sim, Vossa Miaujestade! Um aprendiz de mago novinho em folha! ...Que ainda não sabe exatamente muita magia... Ahem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Hmmm, é mesmo? Então permita-nos lhe miaufornecer um ou dois feitiços. Afinal, nossa varinha de pouco servirá sem feitiços para lançar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Sério, Vossa Miaujestade? Que gentileza sua!\\nMuito obrigado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Miau-ho-ho! Aproveite os feitiços que tanto nos inspiraram em nossa juventude!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Um que destranca coisas e um que restaura as coisas à antiga glória, né? O que o senhor aprontava com eles, Vossa Miaujestade?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Hmmm? Não é da sua conta, fada!\\nAgora, garoto, você viaja com um familiar, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Mandamos avisar a <color:#1>Loja do Corvendedor</color>, lá\\nna cidade, que você tem miaupermissão\\npara comprar lá.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "A Loja do Corvendedor?\\nQue lugar é esse, Vossa Miaujestade?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Miau, tem certeza de que é um aventureiro?\\nNão podemos deixar de temer pela segurança de\\nalguém tão inocente...",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Não importa. A Loja do Corvendedor fornece\\n<color:#1>armas e equipamentos</color> para uso dos familiares.",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Por que não vai dar uma olhada nos miauprodutos à venda enquanto procuramos nossa varinha, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Pode deixar, Vossa Miaujestade!\\nMuito obrigado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Agora, temos muito o que fazer. Voltem a se miaupresentar a nós daqui a pouco.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

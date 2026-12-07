@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz0352/evz0352_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6efb386e35de26ff4f5338240701182a93a674254be2b5a917d9cbf71a266278",
+  "bytes": 544
+ },
+ "beta": {
+  "sha256": "287a5f1580d97410f43eed032d405bed4eda70cf48b7628ba157f85d3f4b4f3a",
+  "bytes": 528
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Estou com um mau pressentimento, Ollie! Parece que ele vai ficar completamente furioso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Levante a guarda, garoto! Rápido!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

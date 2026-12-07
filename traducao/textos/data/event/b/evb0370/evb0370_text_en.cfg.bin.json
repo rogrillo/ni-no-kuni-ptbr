@@ -1,0 +1,85 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0370/evb0370_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4f09a8f9a9e821316d26483256ab89e38bc9e21a980c1f0d709cfa80bdbab06f",
+  "bytes": 1136
+ },
+ "beta": {
+  "sha256": "b811819566be6dfe04d17bdfa95b575531674f09963cf3839fea3b1421945a5d",
+  "bytes": 1104
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba, que umidade aqui embaixo!\\nMinha lanterna vai mofar inteira se eu não tomar cuidado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Ela ia mofar mesmo...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "...Xi! Fi-fá-fó-fum, sinto cheiro de um montão de feras bem bravas! Cuidado, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Daqui pra frente, é bom você se cuidar, rapaz. A coisa pode ficar feia...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tá bom, Sr. Drippy. Vou me cuidar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Droga! Lá vem o comitê de boas-vindas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Preparem-se pra briga!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

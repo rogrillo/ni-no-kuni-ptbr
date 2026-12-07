@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz0950/evz0950_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "96efa54024c0bff5164b978d1a48ab9a8580f9c0aa8e35989ea3b773af21a3c5",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "2e59a34f340e807f4dbeaf03d4346fb7464e855d96fc6169e72b13d8ed2ef26b",
+  "bytes": 480
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Sabe que os monstros de lugares frios não gostam de fogo, né, Ollie? Pois esse cachorrão não é diferente! Vai, garoto, assa ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

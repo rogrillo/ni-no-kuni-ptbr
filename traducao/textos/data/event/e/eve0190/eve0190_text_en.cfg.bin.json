@@ -1,0 +1,205 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0190/eve0190_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "993d2c3d166973bf98592b26c10a10e854767d58fc642246c9976d55344aa23d",
+  "bytes": 2656
+ },
+ "beta": {
+  "sha256": "ff230abb8d1334d09fe9be049fe94420f63aa2a0af4e3a8cb9c41018d7382b15",
+  "bytes": 2688
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Ah, Oliver... O que houve?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072237574425:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "É o Philip... Ele é malvado...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072389941336:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ai, ai...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072005946267:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ei, Ollie! Não chora, rapaz!\\nEu sou a fada das lágrimas, viu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072991579484:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Não gosto de ver elas desperdiçadas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072991579484:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Você é... uma fada?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073677688479:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Sou, e das boas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073290317790:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Você fala estranho...",
+   "refs": [
+    "EVENT_TEXT_INFO:1620763409:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "É assim que as fadas falam, querido.",
+   "refs": [
+    "EVENT_TEXT_INFO:2038551120:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Mas é bobo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072317861788:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Ah, é mesmo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072436010717:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Pois eu queria ter sabido disso antes de fazer ele pra você.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072436010717:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ninguém o fez.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072085970206:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Ele é meu amigo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072085970206:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Claro que é. Desculpe.\\nE tenho certeza de que ele sempre vai ser seu amigo, aconteça o que acontecer.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071664905311:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Vamos, não seja um Chorão de Carteirinha.\\nO que o Sr. Drippy ia pensar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071664905311:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Eu não sou um Chorão de Carteirinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072793143960:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Então é melhor secar essas lágrimas, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072912341977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072912341977:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

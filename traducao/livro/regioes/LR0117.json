@@ -1,0 +1,553 @@
+{
+ "spread": "LR0117",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Dracones): Teeny Bopper e Dinoceros",
+ "atlasOwn": false,
+ "skeleton": "df64dd41116b0823",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    312,
+    128,
+    35,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Dracones (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    219,
+    214,
+    257,
+    50
+   ],
+   "motivo": "nome da espécie Teeny Bopper (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    122,
+    279,
+    449,
+    223
+   ],
+   "motivo": "(texto em @x101, @x102, @x103)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    283,
+    508,
+    90,
+    17
+   ],
+   "motivo": "(texto em @x103)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    122,
+    529,
+    327,
+    50
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    122,
+    528,
+    86,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    44,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Dracones (preservada)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    185,
+    944,
+    133,
+    36
+   ],
+   "motivo": "nome da forma Big Bopper (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    415,
+    944,
+    233,
+    36
+   ],
+   "motivo": "nome da forma Duck-Billed Bopper (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    744,
+    944,
+    126,
+    36
+   ],
+   "motivo": "nome da forma Unibopper (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    136,
+    1155,
+    712,
+    24
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    132,
+    1188,
+    788,
+    148
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    433,
+    1344,
+    179,
+    16
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    429,
+    1155,
+    186,
+    206
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    696,
+    1154,
+    224,
+    157
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1714,
+    120,
+    118,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Dracones (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1623,
+    213,
+    183,
+    41
+   ],
+   "motivo": "nome da espécie Dinoceros (preservado)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1492,
+    279,
+    450,
+    77
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1520,
+    395,
+    318,
+    188
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1964,
+    704,
+    40,
+    116
+   ],
+   "motivo": "aba lateral do gênero Dracones (preservada)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1181,
+    944,
+    138,
+    30
+   ],
+   "motivo": "nome da forma Destroceros (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1456,
+    944,
+    146,
+    29
+   ],
+   "motivo": "nome da forma Demoliceros (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1731,
+    944,
+    157,
+    29
+   ],
+   "motivo": "nome da forma Catastroceros (preservado)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1150,
+    1155,
+    175,
+    159
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1416,
+    1154,
+    204,
+    161
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a31",
+   "rect": [
+    1709,
+    1154,
+    225,
+    182
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r6",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0117:ab:r6"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0117:ab:r22"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    271,
+    452,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0117:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0117:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0117:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0117:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0117:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0117:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0117:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0117:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0117:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0117:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0117:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0117:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0117:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0117:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0117:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0117:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0117:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0117:ab:rx119"
+  }
+ ]
+}

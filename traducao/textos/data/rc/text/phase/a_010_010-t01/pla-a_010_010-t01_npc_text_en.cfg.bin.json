@@ -1,0 +1,315 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/a_010_010-t01/pla-a_010_010-t01_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f13b2b5ae8c4e63a3394bcb62bf45f20dc43075abed2aea359c5bdb3006906eb",
+  "bytes": 9504
+ },
+ "beta": {
+  "sha256": "1439d895950a1719ad264af1d9b145eb5df0b169f22e0365a3a77adb10f56c53",
+  "bytes": 9392
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Viu o Philip, querido?\\nEle ainda deve estar por aí.",
+   "refs": [
+    "TEXT_INFO:18446744073234702223:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Vá para casa agora, Oliver.\\nSua mãe deve estar esperando.",
+   "refs": [
+    "TEXT_INFO:18446744071909502745:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Meu filho me contou que o Philip anda trabalhando em alguma coisa em segredo.",
+   "refs": [
+    "TEXT_INFO:18446744071903644600:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Sei que é bom vocês, jovens, terem seus passatempos, mas não vão arrumar confusão, ouviram?",
+   "refs": [
+    "TEXT_INFO:18446744071903644600:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Ei, Ollie! Sei que você e o Phil estão aprontando alguma!\\nPor que não me deixa entrar nessa?",
+   "refs": [
+    "TEXT_INFO:18446744071678043222:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Ora, bom dia, Oliver!\\nComo vai a sua mãe?",
+   "refs": [
+    "TEXT_INFO:1045807923:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Está falando do Coupe D-Lux, querido?\\nOra, é o carro de que todo mundo fala!",
+   "refs": [
+    "TEXT_INFO:18446744072157854602:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Ai, que inveja!",
+   "refs": [
+    "TEXT_INFO:18446744072157854602:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "O que foi, filho?\\nNunca viu um posto de gasolina?",
+   "refs": [
+    "TEXT_INFO:457088239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Ah, puxa... Tenho certeza de que estou esquecendo alguma coisa...\\nMas não consigo lembrar o quê...\\nAh, droga... E olha só a hora!",
+   "refs": [
+    "TEXT_INFO:160117505:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Os adultos aqui de Motorville são todos cidadãos de bem. Se você escutar sua mãe, também vai crescer um cidadão de bem!",
+   "refs": [
+    "TEXT_INFO:18446744072387777636:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Ufa! Minhas primeiras férias em meses! E vou aproveitar fazendo absolutamente nada! Nada! Neca! Necas de pitibiriba!",
+   "refs": [
+    "TEXT_INFO:18446744073329198130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Gostou do que fizeram com a praça?\\nLevo a esposa e as crianças lá com frequência. É bom ter um espaço tão aberto bem no centro da cidade.",
+   "refs": [
+    "TEXT_INFO:1374167895:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Mal posso esperar pela hora do jantar!\\nComprei uma deliciosa refeição congelada, sabe...",
+   "refs": [
+    "TEXT_INFO:293619053:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ah, minha nossa! Esqueci de comprar leite na loja da Miss Leila! O que é um jantar sem um belo copo de leite, né?",
+   "refs": [
+    "TEXT_INFO:293619053:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Puxa, essas batatas estão tão baratas! Talvez eu faça umas batatas fritas bem saudáveis para as crianças...",
+   "refs": [
+    "TEXT_INFO:18446744072253874696:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Gostou do meu carro envenenado?\\nÉ uma beleza, não é?\\nE novinho em folha!",
+   "refs": [
+    "TEXT_INFO:18446744072560938470:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Quem sabe um dia você tenha seu próprio carro e fique legal como eu, garoto!",
+   "refs": [
+    "TEXT_INFO:18446744072560938470:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Quando é que a lanchonete abre? Tenho uma fofoca séria pra ouvir escondido!",
+   "refs": [
+    "TEXT_INFO:1553917503:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Ora, se não é o jovem Oliver! Não se esqueça de olhar para os dois lados ao atravessar a rua, viu?",
+   "refs": [
+    "TEXT_INFO:1311459793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Desculpe incomodar tão cedo. Acho que vamos ter que engolir o sapo e comprar um novo logo, né?",
+   "refs": [
+    "TEXT_INFO:18446744072349826786:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Acho que sim. Mas, se tiver mais algum problema enquanto isso, é só me avisar. Chego num piscar de olhos!",
+   "refs": [
+    "TEXT_INFO:373840263:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Olá, jovem Oliver!\\nCuidado na rua, tá?",
+   "refs": [
+    "TEXT_INFO:1641852280:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Sabe como funciona um motor, garoto? He, claro que não. Mas um dia vai saber. Faz parte de viver nesta cidade!",
+   "refs": [
+    "TEXT_INFO:1936261782:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Cuidar dos carros do pessoal é um trabalho importante, sabe. Ora, um parafuso solto pode causar um acidente terrível!",
+   "refs": [
+    "TEXT_INFO:18446744072834344435:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Bom dia, Oliver!",
+   "refs": [
+    "TEXT_INFO:1442995530:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Ah, minha nossa! Olha só todas essas folhas e galhos pelo chão! Que bagunça horrível!",
+   "refs": [
+    "TEXT_INFO:1442995530:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Puxa... Mas que raio é isso?",
+   "refs": [
+    "TEXT_INFO:18446744073420028463:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "O tempo está ótimo! Acho que vou me sentar na praça e aproveitar um pouco...",
+   "refs": [
+    "TEXT_INFO:18446744073643201985:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Meu marido acabou de comprar um carro novo. Se chama, hã... Cupê Lux ou uma coisa doida dessas...",
+   "refs": [
+    "TEXT_INFO:1555858632:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

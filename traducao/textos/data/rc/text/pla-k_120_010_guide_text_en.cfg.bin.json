@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_120_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5a46fd2105d5e6549af2b7446eb103b08f4af8d4fa1fed20fb10b6a98441f4cd",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "09e2318f8cc14ee83ee350063638c9ca2159661a5b8a7967250c5f05c3092199",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Atravesse os Pântanos do Miasma e siga para Nevermore!",
+   "refs": [
+    "TEXT_INFO:704642284:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

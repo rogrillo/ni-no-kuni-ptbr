@@ -1,0 +1,76 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0370/evf0370_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7c1bff880bd71c5e60de46d56575c42f3929c6c14f4f8d2bd0a708371d69532c",
+  "bytes": 1408
+ },
+ "beta": {
+  "sha256": "1da827aa0d1f69b7d31fdd96c6b0e6d2acc881e144a3dfc70ac8880d90eba4bb",
+  "bytes": 1424
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1645369630:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Aaah! O que está acontecendo!?",
+   "refs": [
+    "EVENT_TEXT_INFO:906903745:0/2",
+    "EVENT_TEXT_INFO:906903745:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Aaaaaah! O que está acontecendo!?",
+   "refs": [
+    "EVENT_TEXT_INFO:488837890:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Essa vela gigante deve estar guardando a Mornstar!",
+   "refs": [
+    "EVENT_TEXT_INFO:1266267268:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Bom, então acho que vamos ter que provar que temos o necessário pra pegá-la!",
+   "refs": [
+    "EVENT_TEXT_INFO:1382188485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Todos prontos?",
+   "refs": [
+    "EVENT_TEXT_INFO:2035275270:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

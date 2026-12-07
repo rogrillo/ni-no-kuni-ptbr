@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0090/evw0090_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d4173e0fbd1b5f95ce53e7b8026b000ed83bb9079ffaa1ca14010dd904407d6e",
+  "bytes": 688
+ },
+ "beta": {
+  "sha256": "760e99a2ac5d2fc3ea7a604f65fffef16b67d113248b19f6e675c1241957044a",
+  "bytes": 672
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Minha nossa! Vocês são miaubem bons nisso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Parece que somos seus próximos oponentes.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Imagino que ver nossas roupas dê vontade de ir à praia, né? Pois nos vençam e vamos pensar em levar vocês! Hehe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,876 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/k_050_010-t09/pla-k_050_010-t09_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "51cf8281a19795f8e56e142163fc0cafaf3ff94befc30b1a518cfc5d0a49a4bb",
+  "bytes": 16784
+ },
+ "beta": {
+  "sha256": "1f3dfd9035fd6fc54bd8be373db3a1feaa0192af7672e830821aa311b6e5e89d",
+  "bytes": 16912
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Podemos começar a cerimônia, Oliver?",
+   "refs": [
+    "TEXT_INFO:18446744072952514706:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Hã... Claro! Quando quiser, Vossa Alteza!",
+   "refs": [
+    "TEXT_INFO:18446744072641390460:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hã... Se importaria de esperar mais um pouquinho, Vossa Alteza?",
+   "refs": [
+    "TEXT_INFO:1273616680:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Por favor, avise-me assim que estiver pronto para começar.",
+   "refs": [
+    "TEXT_INFO:1499231942:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Não é fácil reparar o que fiz.",
+   "refs": [
+    "TEXT_INFO:503492450:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Mas devo me esforçar ao máximo para trazer esperança a este lugar. E, desta vez, sem \"bênçãos\" duvidosas...",
+   "refs": [
+    "TEXT_INFO:503492450:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Então o Clarion está completo... É só questão de tempo até o véu de miasma se abrir.",
+   "refs": [
+    "TEXT_INFO:1761976308:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Então o Oliver continua inconsciente... Receio não saber como ajudá-lo.",
+   "refs": [
+    "TEXT_INFO:18446744073441955406:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Mas precisamos ter fé e rezar para que se recupere. O que mais podemos fazer?",
+   "refs": [
+    "TEXT_INFO:18446744073441955406:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Com a Mornstar restaurada, seus poderes estão maiores que nunca. Aliás, certos baús agora se abrirão ao seu comando. Ora, há um nesta mesma cidade.",
+   "refs": [
+    "TEXT_INFO:18446744071680294616:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Como poderemos agradecer o bastante?\\nVocês libertaram a Rainha Khulan das amarras do Shadar.",
+   "refs": [
+    "TEXT_INFO:18446744072340636985:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "O que o Shadar fez a Xanadu não pode ser desfeito, mas agora sinto que meus irmãos e irmãs podem descansar um pouco mais tranquilos.",
+   "refs": [
+    "TEXT_INFO:18446744072340636985:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Juro ficar ao lado da minha rainha e proteger esta cidade.",
+   "refs": [
+    "TEXT_INFO:18446744073062528431:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Então aquele pobre menino ainda não acordou...\\nA Rainha Khulan está muito preocupada com ele.",
+   "refs": [
+    "TEXT_INFO:1080452117:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Obrigado, Oliver!\\nOs corações de todo o povo estão inteiros de novo!",
+   "refs": [
+    "TEXT_INFO:1010805292:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Quando ouço a voz da Rainha Khulan, sei que tudo vai ficar bem.",
+   "refs": [
+    "TEXT_INFO:1262000826:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "O que há com o Oliver?\\nRezo para que acorde logo.",
+   "refs": [
+    "TEXT_INFO:18446744072941062912:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Não podemos deixar tudo nas mãos da Rainha Khulan. Precisamos enfrentar o Shadar. Senão, como dizer que esta cidade mudou de verdade?",
+   "refs": [
+    "TEXT_INFO:18446744072003035544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Precisamos ter esperança no coração.\\nÉ assim que se desafia o Shadar.",
+   "refs": [
+    "TEXT_INFO:18446744072003035544:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "A paz voltou à nossa cidade.\\nPor esta bênção, somos gratos à Rainha Khulan.",
+   "refs": [
+    "TEXT_INFO:18446744073395998990:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Este rapazinho afundou nas profundezas da tristeza e do desespero... Só nos resta esperar que saia delas ileso.",
+   "refs": [
+    "TEXT_INFO:1950793908:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Vamos, Ollie... Não deixa a gente assim, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072414858025:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Conheci a Rainha Khulan quando ela governava Xanadu, um reino construído numa ilha flutuante no céu.",
+   "refs": [
+    "TEXT_INFO:18446744072310923642:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Por acaso, minha tripulação e eu estávamos viajando quando o Shadar atacou. Quando voltamos, não restava nenhum vestígio de Xanadu.",
+   "refs": [
+    "TEXT_INFO:18446744072310923642:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "E pensar que eu reencontraria minha rainha aqui, no fim do mundo... Grahaharr! É de fazer este coração duro acreditar em milagres.",
+   "refs": [
+    "TEXT_INFO:18446744072310923642:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Ah, é realmente uma alegria ver o povo de Perdida de volta ao que era.",
+   "refs": [
+    "TEXT_INFO:226585561:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Esta gente nos abrigou quando fugimos das ruínas de Xanadu, com minha rainha gravemente ferida e de coração partido.",
+   "refs": [
+    "TEXT_INFO:226585561:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "E como retribuímos? Com \"bênçãos\" que não eram boas nem verdadeiras.",
+   "refs": [
+    "TEXT_INFO:226585561:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Mas não é culpa sua, senhor.\\nVocê só estava obedecendo à Rainha Khulan.",
+   "refs": [
+    "TEXT_INFO:18446744071906540131:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "A obediência não é desculpa.\\nEu poderia... eu deveria ter feito alguma coisa.",
+   "refs": [
+    "TEXT_INFO:18446744073232386805:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Não adianta chorar pelo leite derramado, rapaz!\\nA cidade voltou ao normal, então tudo está bem quando acaba bem, né?",
+   "refs": [
+    "TEXT_INFO:2112593750:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Tem razão, é claro. E agora farei tudo o que puder para proteger o povo desta cidade.",
+   "refs": [
+    "TEXT_INFO:183283648:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Que ótimo, senhor!",
+   "refs": [
+    "TEXT_INFO:18446744071895907962:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Têm minha gratidão. Obrigado a todos por salvarem minha rainha.",
+   "refs": [
+    "TEXT_INFO:18446744073254653676:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "O que o Shadar fez a Xanadu não pode ser desfeito, mas sinto que os que perderam a vida são gratos a vocês. Tenho certeza de que a guarda fantasma que conheceram concordaria...",
+   "refs": [
+    "TEXT_INFO:18446744073254653676:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Poucos artefatos de Xanadu ainda restam, mas guardei este. Tome. É seu.",
+   "refs": [
+    "TEXT_INFO:18446744073254653676:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "É difícil acreditar que a sombra do Shadar estava por trás das bênçãos da Rainha.",
+   "refs": [
+    "TEXT_INFO:1203310605:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Você pode achar Perdida pobre, mas contemple as montanhas. Veja como o sol se põe atrás delas. Não somos de fato abençoados com riquezas?",
+   "refs": [
+    "TEXT_INFO:817766555:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Nem uma cidade tranquila e pacífica como a nossa escapou da escuridão que o Shadar lançou sobre nossas terras.",
+   "refs": [
+    "TEXT_INFO:18446744072261955873:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Agora temo que o menino enfrente a mesma escuridão.\\nRezo para que escape dela logo.",
+   "refs": [
+    "TEXT_INFO:18446744072261955873:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Que futuro nos aguardaria se tivéssemos nos agarrado cegamente àquelas \"bênçãos\"?",
+   "refs": [
+    "TEXT_INFO:1426898915:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "(bocejo) Nunca acontece nada aqui!",
+   "refs": [
+    "TEXT_INFO:571182965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Queria, uma vez na vida, conhecer Hamelin. Lá deve estar sempre acontecendo alguma coisa.",
+   "refs": [
+    "TEXT_INFO:571182965:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Aquele menino... Ele está bem?",
+   "refs": [
+    "TEXT_INFO:18446744072552111823:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Acreditávamos que as bênçãos nos purificariam... Que nos fariam esquecer tudo.",
+   "refs": [
+    "TEXT_INFO:18446744073402374278:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Mas que vida é essa? Há coisas que nunca devem ser esquecidas, por mais tristes, por mais dolorosas que sejam.",
+   "refs": [
+    "TEXT_INFO:18446744073402374278:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Talvez se surpreenda ao saber que esta água límpida e pura vem dos Pântanos do Miasma.",
+   "refs": [
+    "TEXT_INFO:18446744072010328080:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Ah, por favor, me diga...\\nO que há além dos Pântanos do Miasma?",
+   "refs": [
+    "TEXT_INFO:62831018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Esta llapaca bebê não parava de balir. Será que era o jeito dela de tentar me despertar e me fazer ver a verdade?",
+   "refs": [
+    "TEXT_INFO:1885855807:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Esta llapaca nasceu só no mês passado. Agora cuido dela, e não nos separamos nunca!",
+   "refs": [
+    "TEXT_INFO:123785385:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Veja como ela é fofinha!",
+   "refs": [
+    "TEXT_INFO:123785385:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Por que minha llapaca bebê bale assim?\\nSerá que está tentando me dizer alguma coisa?",
+   "refs": [
+    "TEXT_INFO:18446744072072298771:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Que terrível!\\nA ração das llapacas acabou!",
+   "refs": [
+    "TEXT_INFO:18446744072784414554:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Não tenho tempo para conversar!\\nPreciso terminar meu trabalho antes do pôr do sol.",
+   "refs": [
+    "TEXT_INFO:18446744072633497548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Hum. Talvez seja hora de descansar por hoje.",
+   "refs": [
+    "TEXT_INFO:651552374:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Ah, que tontura.\\nTalvez seja hora de parar por hoje.",
+   "refs": [
+    "TEXT_INFO:1372772064:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "A Nina me contou. Disse que tinha medo da bênção da Rainha Khulan. Disse que tinha medo de todos os que foram abençoados.",
+   "refs": [
+    "TEXT_INFO:18446744073079236788:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Só agora entendo as palavras dela.",
+   "refs": [
+    "TEXT_INFO:18446744073079236788:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Hermana, você não pode ficar carregando a llapaca bebê o tempo todo. Como ela vai aprender a andar com as próprias pernas?",
+   "refs": [
+    "TEXT_INFO:18446744072323930146:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Como ele está agora? Ainda dormindo?\\nSe houver algo que possamos fazer, por favor, nos diga.",
+   "refs": [
+    "TEXT_INFO:878725528:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Olhe estas flores...\\nElas também estão fazendo o possível para viver a vida delas.",
+   "refs": [
+    "TEXT_INFO:1657950161:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Por que as flores têm um cheiro tão bom?\\nTalvez queiram que as pessoas as amem.",
+   "refs": [
+    "TEXT_INFO:366313287:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Talvez eu leve flores ao menino que está dormindo. Rezo para que acorde logo.",
+   "refs": [
+    "TEXT_INFO:18446744071777824509:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "A Nina vivia tão triste, e eu fingia não notar. Ah, como me arrependo!",
+   "refs": [
+    "TEXT_INFO:984702855:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Este é o lugar mais bonito da nossa cidade.\\n...Hã!? Você diz que não tem nada aqui!?",
+   "refs": [
+    "TEXT_INFO:1303801617:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Olhe para o céu!\\nVeja como o sol da tarde ilumina tudo lá embaixo.\\nAgora entende por que amamos este lugar?",
+   "refs": [
+    "TEXT_INFO:1303801617:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Quando tenho dúvidas ou medos, venho aqui ver o pôr do sol. É quando a paz me abençoa de verdade.",
+   "refs": [
+    "TEXT_INFO:18446744072983887531:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Faz algum tempo que a Rainha Khulan chegou aqui com sua guarda. Ela estava gravemente ferida, e demos abrigo a eles em nossa humilde cidade.",
+   "refs": [
+    "TEXT_INFO:18446744071596488930:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Mas, pensando bem, sempre houve algo frio nos olhos da Rainha.",
+   "refs": [
+    "TEXT_INFO:18446744071596488930:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Desde que me entendo por gente, os Pântanos do Miasma são um lugar de morte.",
+   "refs": [
+    "TEXT_INFO:18446744073525659764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Mas a água que vem de lá tem sido a salvação de Perdida. É tão pura e límpida. Não é estranho?",
+   "refs": [
+    "TEXT_INFO:18446744073525659764:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Ai-ai-ai... Minhas costas! Que dor! Que dor!\\nAh, não se preocupe comigo. É só a velhice.",
+   "refs": [
+    "TEXT_INFO:1812158926:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Talvez tenhamos trazido tudo isso para nós mesmos.\\nNão fomos fortes o bastante para resistir.",
+   "refs": [
+    "TEXT_INFO:18446744072676007640:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Toda criança transborda curiosidade. Meu neto me faz perguntas da manhã à noite.",
+   "refs": [
+    "TEXT_INFO:18446744072457711182:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Mas acredito que há sabedoria nas perguntas das crianças. Temos muito a aprender com elas.",
+   "refs": [
+    "TEXT_INFO:18446744072457711182:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Sei que tem medo, mas deve sempre ter fé no futuro.",
+   "refs": [
+    "TEXT_INFO:745226228:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Então o que a Rainha Khulan nos deu não era bênção nenhuma.",
+   "refs": [
+    "TEXT_INFO:2061056445:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Mas não resistimos. Só nos agarramos a ela. A culpa é nossa, não dela...",
+   "refs": [
+    "TEXT_INFO:2061056445:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Em Perdida, a vida segue devagar. Mas isso me agrada. É uma verdadeira bênção viver aqui.",
+   "refs": [
+    "TEXT_INFO:232655147:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Mas, para os nossos jovens, deve ser um pouco sossegado demais.",
+   "refs": [
+    "TEXT_INFO:232655147:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Que alvoroço é esse? O que está acontecendo?",
+   "refs": [
+    "TEXT_INFO:18446744071911725201:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Então o gigante que veio ajudar a Rainha Khulan se chama Kublai? É uma montanha de homem.",
+   "refs": [
+    "TEXT_INFO:1751946835:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Con permiso... Deixem-me passar, por favor!",
+   "refs": [
+    "TEXT_INFO:527148741:0/2",
+    "TEXT_INFO:18446744071669217151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Preciso entregar esta comida antes que esfrie!",
+   "refs": [
+    "TEXT_INFO:527148741:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Ah, não tenho um minuto de descanso!",
+   "refs": [
+    "TEXT_INFO:18446744071669217151:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Guarda de Xanadu",
+   "refs": [
+    "NOUN_INFO:18446744072915966050:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

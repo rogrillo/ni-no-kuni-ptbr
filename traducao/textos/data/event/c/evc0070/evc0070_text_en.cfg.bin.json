@@ -1,0 +1,115 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0070/evc0070_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "99d36c2fc29764464ed767f8d3a2c7b1d55e6b551eacd9c3e13e81a2205ba920",
+  "bytes": 1776
+ },
+ "beta": {
+  "sha256": "adcf3832f968522c6ccbaa3e544cb13b39221d844459028adb6d8aee4d2ce9cf",
+  "bytes": 1776
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Então, por onde começamos a procurar, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Você lembra como funciona, né, Ollie?\\nA questão é reparar nas semelhanças.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Em algum lugar por aqui tem alguém parecido de algum jeito com a jovem Esther. Então, que garotas você conhece?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "G-Garotas!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Hã, eu não converso muito com garotas...\\nFalo mais com o Phil...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Caramba, assim não dá, né?\\nComo a gente vai fazer, então?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Hã, tenho certeza de que ela me lembra alguém...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Não consegue lembrar quem, é?\\nDeixa pra lá.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Se a cabeça não ajuda, as pernas ajudam! Vamos dar uma volta pela cidade e ver se a gente acha a alma gêmea da Esther, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Tá bom, Sr. Drippy!\\nVamos encontrar essa garota!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

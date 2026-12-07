@@ -1,0 +1,538 @@
+{
+ "spread": "LR0114",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Nymphae): Toko e Potty",
+ "atlasOwn": false,
+ "skeleton": "1cad1cccbc0b793e",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    252,
+    120,
+    99,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Nymphae (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    53,
+    444,
+    813,
+    42
+   ],
+   "motivo": "nomes das formas Tokotoko, Tokotocold e Docotoko (preservados); aba esquerda em @x100"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    53,
+    511,
+    888,
+    125
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    198,
+    454,
+    110,
+    30
+   ],
+   "motivo": "nome da forma Tokotoko (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    466,
+    453,
+    131,
+    30
+   ],
+   "motivo": "nome da forma Tokotocold (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    754,
+    450,
+    113,
+    30
+   ],
+   "motivo": "nome da forma Docotoko (preservado)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    136,
+    671,
+    189,
+    205
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    430,
+    669,
+    207,
+    161
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    696,
+    669,
+    214,
+    159
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    44,
+    700,
+    56,
+    120
+   ],
+   "motivo": "aba lateral do gênero Nymphae (preservada)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    298,
+    950,
+    96,
+    41
+   ],
+   "motivo": "nome da espécie Toko (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    122,
+    1028,
+    448,
+    72
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    132,
+    1143,
+    410,
+    188
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    122,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1712,
+    120,
+    104,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Nymphae (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1122,
+    453,
+    876,
+    110
+   ],
+   "motivo": "nomes das formas Jackpotty, Crackpot e Hotpot (preservados); descrições em @x114–@x116; aba direita em @x110"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    560,
+    881,
+    76
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1195,
+    454,
+    113,
+    37
+   ],
+   "motivo": "nome da forma Jackpotty (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1478,
+    452,
+    108,
+    36
+   ],
+   "motivo": "nome da forma Crackpot (preservado)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1767,
+    453,
+    86,
+    35
+   ],
+   "motivo": "nome da forma Hotpot (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1122,
+    669,
+    245,
+    207
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1416,
+    671,
+    197,
+    181
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1709,
+    671,
+    210,
+    157
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1964,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Nymphae (preservada)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1668,
+    951,
+    97,
+    51
+   ],
+   "motivo": "nome da espécie Potty (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1492,
+    1028,
+    450,
+    72
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1492,
+    1142,
+    354,
+    211
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0114:ab:rx100"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0114:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0114:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0114:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    null,
+    null,
+    8.6
+   ],
+   "unit": "book:LR0114:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0114:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0114:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0114:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0114:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0114:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0114:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0114:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    1137,
+    136,
+    204
+   ],
+   "family": "texto",
+   "unit": "book:LR0114:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    1137,
+    290,
+    224
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0114:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0114:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0114:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0114:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0114:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0114:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0114:ab:rx119"
+  }
+ ]
+}

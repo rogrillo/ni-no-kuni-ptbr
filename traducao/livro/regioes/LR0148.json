@@ -1,0 +1,387 @@
+{
+ "spread": "LR0148",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Nono Conto: Os Fabricantes de Flautas (início)",
+ "atlasOwn": false,
+ "skeleton": "17b13a4bf6c46b40",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    59,
+    166,
+    892,
+    274
+   ],
+   "motivo": "faixa do título, subtítulo e aba juntos (texto em @x100, @x101, @x102, @x103)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    318,
+    274,
+    378,
+    54
+   ],
+   "motivo": "título na faixa (texto em @x102)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    376,
+    845,
+    72
+   ],
+   "motivo": "subtítulo e aba esquerda juntos (texto em @x103 e @x100)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    52,
+    473,
+    841,
+    874
+   ],
+   "motivo": "corpo esquerdo e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    344,
+    400,
+    12,
+    12
+   ],
+   "motivo": "marca residual perto do subtítulo (sem texto)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    44,
+    700,
+    40,
+    392
+   ],
+   "motivo": "aba inferior esquerda (texto em @x104)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1169,
+    190,
+    291,
+    86
+   ],
+   "motivo": "topo da coluna superior direita (texto em @x112)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    1169,
+    282,
+    834,
+    402
+   ],
+   "motivo": "meio da coluna superior direita e aba juntos (texto em @x112 e @x110)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1169,
+    686,
+    834,
+    64
+   ],
+   "motivo": "fim da coluna superior direita e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1976,
+    745,
+    20,
+    15
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1976,
+    765,
+    27,
+    23
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1976,
+    790,
+    20,
+    12
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1499,
+    797,
+    499,
+    19
+   ],
+   "motivo": "filete ornamental direito e aba (arte; aba em @x114)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1977,
+    817,
+    26,
+    34
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1976,
+    848,
+    27,
+    17
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1977,
+    860,
+    26,
+    12
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1656,
+    867,
+    347,
+    57
+   ],
+   "motivo": "subtítulo direito e aba juntos (texto em @x113 e @x114)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1562,
+    941,
+    442,
+    403
+   ],
+   "motivo": "corpo inferior direito e aba juntos (texto em @x115 e @x114)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1493,
+    188,
+    11,
+    12
+   ],
+   "motivo": "marca residual à direita da coluna superior (sem texto)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    1492,
+    276,
+    12,
+    12
+   ],
+   "motivo": "marca residual à direita da coluna superior (sem texto)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0148:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    540
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0148:b:rx104"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0148:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    540
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0148:b:rx114"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    438,
+    186,
+    140,
+    54
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 10.5,
+   "firstBase": 206,
+   "pitch": 23,
+   "unit": "book:LR0148:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    246,
+    246,
+    524,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 21,
+   "arco": 14,
+   "firstBase": 316,
+   "residuoOk": "voluta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0148:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    260,
+    406,
+    496,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "synth": "Q",
+   "unit": "book:LR0148:b:rx103"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    470,
+    782,
+    882
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0148:b:rx105"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    186,
+    336,
+    568
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "borda da ilustração dos irmãos (arte); sem tinta inglesa",
+   "unit": "book:LR0148:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1580,
+    866,
+    356,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0148:b:rx113"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1558,
+    936,
+    388,
+    414
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0148:b:rx115"
+  }
+ ]
+}

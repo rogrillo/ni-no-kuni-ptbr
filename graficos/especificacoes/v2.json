@@ -1,0 +1,819 @@
+[
+ {
+  "package": "data/menu/gui/mainMenu/mm01.0.201a_en.mnupak",
+  "texture": "qsh01_01",
+  "domain": "diario-merito",
+  "styles": {
+   "hunt7": {
+    "lines": [
+     [
+      "en",
+      [
+       161,
+       137,
+       136,
+       42
+      ],
+      "Hunted",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "fr",
+      [
+       161,
+       137,
+       136,
+       42
+      ],
+      "Débusqué",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "it",
+      [
+       161,
+       137,
+       136,
+       42
+      ],
+      "Sconfitto",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "de",
+      [
+       161,
+       137,
+       136,
+       42
+      ],
+      "Erjagt",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "es",
+      [
+       161,
+       137,
+       136,
+       42
+      ],
+      "Cazado",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ]
+    ],
+    "donors": [],
+    "sameSize": true,
+    "target": "Derrotado"
+   },
+   "under7": {
+    "lines": [
+     [
+      "en",
+      [
+       154,
+       85,
+       151,
+       49
+      ],
+      "Underway",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "fr",
+      [
+       154,
+       85,
+       151,
+       49
+      ],
+      "En cours",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "it",
+      [
+       154,
+       85,
+       151,
+       49
+      ],
+      "In corso",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "de",
+      [
+       154,
+       85,
+       151,
+       49
+      ],
+      "Im Gange",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ]
+    ],
+    "donors": [],
+    "sameSize": true,
+    "target": "Em curso"
+   }
+  },
+  "ops": [
+   {
+    "id": "qsh01_01.new",
+    "kind": "pixcopy",
+    "rect": [
+     0,
+     86,
+     148,
+     40
+    ],
+    "source": "it",
+    "en": "NEW",
+    "pt": "NOVO",
+    "cut": [
+     37,
+     64
+    ],
+    "noBorderCheck": true
+   },
+   {
+    "id": "qsh01_01.hunted",
+    "rect": [
+     140,
+     138,
+     166,
+     48
+    ],
+    "en": "Hunted",
+    "pt": "Derrotado",
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "segment": {
+     "coreSource": "sat-high"
+    },
+    "alphaRebuild": {
+     "mode": "stroked",
+     "strokeW": 3.35,
+     "pgap": 2,
+     "harmonize": true
+    },
+    "style": "hunt7"
+   },
+   {
+    "id": "qsh01_01.complete",
+    "rect": [
+     0,
+     189,
+     157,
+     49
+    ],
+    "en": "Complete!",
+    "pt": "Completa!",
+    "langs": {
+     "en": "Complete!",
+     "it": "Completata!"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "qsh01_01.underway",
+    "rect": [
+     150,
+     85,
+     156,
+     46
+    ],
+    "en": "Underway",
+    "pt": "Em curso",
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "segment": {
+     "coreSource": "sat-high"
+    },
+    "donors": [],
+    "style": "under7"
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/titleMenu02/titleMenu02.0.42d_en.mnupak",
+  "texture": "qsh01_01",
+  "domain": "diario-merito",
+  "styles": {
+   "under7": {
+    "lines": [
+     [
+      "en",
+      [
+       154,
+       85,
+       151,
+       49
+      ],
+      "Underway",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "fr",
+      [
+       154,
+       85,
+       151,
+       49
+      ],
+      "En cours",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "it",
+      [
+       154,
+       85,
+       151,
+       49
+      ],
+      "In corso",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ],
+     [
+      "de",
+      [
+       154,
+       85,
+       151,
+       49
+      ],
+      "Im Gange",
+      {
+       "src": "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak|qsh01_01",
+       "coreSource": "sat-high"
+      }
+     ]
+    ],
+    "donors": [],
+    "sameSize": true,
+    "target": "Em curso"
+   }
+  },
+  "ops": [
+   {
+    "id": "qsh01_01.new",
+    "kind": "pixcopy",
+    "rect": [
+     0,
+     86,
+     148,
+     40
+    ],
+    "source": "it",
+    "en": "NEW",
+    "pt": "NOVO",
+    "cut": [
+     37,
+     64
+    ],
+    "noBorderCheck": true
+   },
+   {
+    "id": "qsh01_01.complete",
+    "rect": [
+     0,
+     189,
+     157,
+     49
+    ],
+    "en": "Complete!",
+    "pt": "Completa!",
+    "langs": {
+     "en": "Complete!",
+     "it": "Completata!"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "qsh01_01.underway",
+    "rect": [
+     150,
+     85,
+     156,
+     46
+    ],
+    "en": "Underway",
+    "pt": "Em curso",
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "segment": {
+     "coreSource": "sat-high"
+    },
+    "donors": [],
+    "style": "under7"
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/titleMenu02/titleMenu02.0.42d_en.mnupak",
+  "texture": "t02_01",
+  "domain": "menu-de-titulo",
+  "styles": {},
+  "ops": [
+   {
+    "id": "t02_01.new0",
+    "rect": [
+     124,
+     17,
+     578,
+     100
+    ],
+    "en": "New Game",
+    "pt": "Novo jogo",
+    "langs": {
+     "en": "New Game",
+     "es": "Nueva partida",
+     "fr": "Nouvelle partie",
+     "it": "Nuova partita"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "alphaRebuild": {
+     "mode": "styled",
+     "strokeW": 3.5
+    },
+    "extraLines": [
+     [
+      "es",
+      [
+       74,
+       1338,
+       676,
+       100
+      ],
+      "Salir del juego"
+     ]
+    ]
+   },
+   {
+    "id": "t02_01.new1",
+    "rect": [
+     124,
+     137,
+     576,
+     99
+    ],
+    "en": "New Game",
+    "pt": "Novo jogo",
+    "langs": {
+     "en": "New Game",
+     "es": "Nueva partida",
+     "fr": "Nouvelle partie",
+     "it": "Nuova partita"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "alphaRebuild": {
+     "mode": "styled",
+     "strokeW": 3.5
+    },
+    "extraLines": [
+     [
+      "es",
+      [
+       74,
+       1458,
+       674,
+       99
+      ],
+      "Salir del juego"
+     ]
+    ]
+   },
+   {
+    "id": "t02_01.continue2",
+    "kind": "pixcopy",
+    "rect": [
+     210,
+     259,
+     407,
+     100
+    ],
+    "source": "es",
+    "en": "Continue",
+    "pt": "Continuar"
+   },
+   {
+    "id": "t02_01.continue3",
+    "kind": "pixcopy",
+    "rect": [
+     210,
+     379,
+     406,
+     99
+    ],
+    "source": "es",
+    "en": "Continue",
+    "pt": "Continuar"
+   },
+   {
+    "id": "t02_01.audio4",
+    "rect": [
+     48,
+     499,
+     730,
+     100
+    ],
+    "en": "Audio Language",
+    "pt": "Idioma do áudio",
+    "langs": {
+     "en": "Audio Language",
+     "es": "Idioma de las voces",
+     "fr": "Langue de l'audio",
+     "it": "Lingua audio"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "extraLines": [
+     [
+      "es",
+      [
+       28,
+       1818,
+       785,
+       100
+      ],
+      "Ajustes gráficos"
+     ]
+    ]
+   },
+   {
+    "id": "t02_01.audio5",
+    "rect": [
+     48,
+     619,
+     729,
+     99
+    ],
+    "en": "Audio Language",
+    "pt": "Idioma do áudio",
+    "langs": {
+     "en": "Audio Language",
+     "es": "Idioma de las voces",
+     "fr": "Langue de l'audio",
+     "it": "Lingua audio"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "extraLines": [
+     [
+      "es",
+      [
+       28,
+       1938,
+       783,
+       99
+      ],
+      "Ajustes gráficos"
+     ]
+    ]
+   },
+   {
+    "id": "t02_01.4k6",
+    "kind": "pixcopy",
+    "rect": [
+     52,
+     1099,
+     720,
+     100
+    ],
+    "source": "es",
+    "en": "4K Settings",
+    "pt": "Ajustes 4K"
+   },
+   {
+    "id": "t02_01.4k7",
+    "kind": "pixcopy",
+    "rect": [
+     52,
+     1219,
+     718,
+     99
+    ],
+    "source": "es",
+    "en": "4K Settings",
+    "pt": "Ajustes 4K"
+   },
+   {
+    "id": "t02_01.quit8",
+    "rect": [
+     74,
+     1338,
+     676,
+     100
+    ],
+    "en": "Quit Game",
+    "pt": "Sair do jogo",
+    "langs": {
+     "en": "Quit Game",
+     "es": "Salir del juego",
+     "fr": "Quitter la partie",
+     "it": "Esci dal gioco"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "alphaRebuild": {
+     "mode": "styled",
+     "strokeW": 3.5
+    }
+   },
+   {
+    "id": "t02_01.quit9",
+    "rect": [
+     74,
+     1458,
+     674,
+     99
+    ],
+    "en": "Quit Game",
+    "pt": "Sair do jogo",
+    "langs": {
+     "en": "Quit Game",
+     "es": "Salir del juego",
+     "fr": "Quitter la partie",
+     "it": "Esci dal gioco"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "alphaRebuild": {
+     "mode": "styled",
+     "strokeW": 3.5
+    }
+   },
+   {
+    "id": "t02_01.options10",
+    "rect": [
+     219,
+     1580,
+     391,
+     98
+    ],
+    "en": "Options",
+    "pt": "Opções",
+    "langs": {
+     "en": "Options",
+     "es": "Opciones"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "alphaRebuild": {
+     "mode": "styled",
+     "strokeW": 3.5
+    }
+   },
+   {
+    "id": "t02_01.options11",
+    "rect": [
+     219,
+     1700,
+     389,
+     97
+    ],
+    "en": "Options",
+    "pt": "Opções",
+    "langs": {
+     "en": "Options",
+     "es": "Opciones"
+    },
+    "runs": true,
+    "heal": false,
+    "fit": false,
+    "sameSize": true,
+    "alphaRebuild": {
+     "mode": "styled",
+     "strokeW": 3.5
+    }
+   },
+   {
+    "id": "t02_01.graphic12",
+    "kind": "pixcopy",
+    "rect": [
+     28,
+     1818,
+     785,
+     100
+    ],
+    "source": "es",
+    "en": "Graphic Settings",
+    "pt": "Ajustes gráficos"
+   },
+   {
+    "id": "t02_01.graphic13",
+    "kind": "pixcopy",
+    "rect": [
+     28,
+     1938,
+     783,
+     99
+    ],
+    "source": "es",
+    "en": "Graphic Settings",
+    "pt": "Ajustes gráficos"
+   },
+   {
+    "id": "t02_01.keys14",
+    "rect": [
+     14,
+     2057,
+     797,
+     100
+    ],
+    "en": "Key Bindings",
+    "pt": "Controles do teclado",
+    "langs": {
+     "en": "Key Bindings",
+     "es": "Asignación de teclas",
+     "fr": "Configuration des touches",
+     "it": "Assegnazione tasti"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "extraLines": [
+     [
+      "es",
+      [
+       6,
+       2297,
+       831,
+       100
+      ],
+      "Funciones del mando"
+     ]
+    ]
+   },
+   {
+    "id": "t02_01.keys15",
+    "rect": [
+     14,
+     2177,
+     795,
+     99
+    ],
+    "en": "Key Bindings",
+    "pt": "Controles do teclado",
+    "langs": {
+     "en": "Key Bindings",
+     "es": "Asignación de teclas",
+     "fr": "Configuration des touches",
+     "it": "Assegnazione tasti"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "extraLines": [
+     [
+      "es",
+      [
+       6,
+       2417,
+       830,
+       99
+      ],
+      "Funciones del mando"
+     ]
+    ]
+   },
+   {
+    "id": "t02_01.pad16",
+    "rect": [
+     6,
+     2297,
+     831,
+     100
+    ],
+    "en": "Gamepad Bindings",
+    "pt": "Controles do gamepad",
+    "langs": {
+     "en": "Gamepad Bindings",
+     "es": "Funciones del mando",
+     "fr": "Configuration manette",
+     "de": "Gamepad-Tastenbelegung"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "extraLines": [
+     [
+      "es",
+      [
+       14,
+       2057,
+       797,
+       100
+      ],
+      "Asignación de teclas"
+     ]
+    ]
+   },
+   {
+    "id": "t02_01.pad17",
+    "rect": [
+     6,
+     2417,
+     830,
+     99
+    ],
+    "en": "Gamepad Bindings",
+    "pt": "Controles do gamepad",
+    "langs": {
+     "en": "Gamepad Bindings",
+     "es": "Funciones del mando",
+     "fr": "Configuration manette",
+     "de": "Gamepad-Tastenbelegung"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "extraLines": [
+     [
+      "es",
+      [
+       14,
+       2177,
+       795,
+       99
+      ],
+      "Asignación de teclas"
+     ]
+    ]
+   }
+  ],
+  "engine": 2
+ }
+]

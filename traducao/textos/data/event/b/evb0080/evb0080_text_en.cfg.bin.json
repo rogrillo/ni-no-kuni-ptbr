@@ -1,0 +1,225 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0080/evb0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6d0352c23c0176f34c6c195065099240e55b0dffdf28066b9b8ce217a51d2b62",
+  "bytes": 2976
+ },
+ "beta": {
+  "sha256": "4c46d4eb4a3604c678df034b84f821c3e906407071373fbf70ab3fab8fd6ba77",
+  "bytes": 3008
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Então isso é um familiar, é...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "E ele vai com a gente?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Vai sim, Ollie! Quanto mais, melhor, né? Olha, é melhor você dar um nome pro pequeno, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Oliver... Não podemos deixar você partir para o mundo selvagem só com essa varinha murcha na mão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Deixe-me lhe dar algumas magias para ajudá-lo em batalha. A primeira é o encantamento restaurador conhecido como <color:#8>Toque Curativo</color>.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Beleza! É a magia mais útil que existe pra um aventureiro! Cortes, hematomas, torções, talhos, tudo some num instante com Toque Curativo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Puxa, do jeito que você fala, parece que vou me machucar demais, Sr. Drippy...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "A seguir, concedo-lhe o dom do inferno ardente.\\n<color:#8>Bola de Fogo</color>...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Essa aí lança uma bolinha de fogo! Bichos de planta odeiam fogo, garoto! Até o velho Cara de Tronco aqui tem medo de Bola de Fogo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Drippy! Como ousa! Você jamais apontaria uma magia dessas para mim, não é, garoto?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Puxa! Claro que não, Velho Pai Carvalho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "(Rosnado)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073224912423:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:2107626409:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Querendo briga, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1686430440:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "É melhor dar o que ele quer, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:1686430440:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Hã? Mas o que eu faço?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072367984420:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "É só... pensar no que você quer que ele faça, e ele faz.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072251145829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "É mais fácil que tirar doce de criança, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072251145829:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Tá bom.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071599762854:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "É só pensar no que eu quero que ele faça...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071599762854:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Lá vai!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071599762854:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

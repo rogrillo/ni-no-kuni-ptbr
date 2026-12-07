@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0096/eva0096_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "23e84de016d79546eba31d73d273c885238a972174dd76be813ff0160b6483eb",
+  "bytes": 1120
+ },
+ "beta": {
+  "sha256": "05a8736068e2d4fcd2aab6bef8a149980211e636a5135087fdfd734e9296a14d",
+  "bytes": 1104
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Tola sentimental.\\nSacrificou-se para salvar o filho...",
+   "refs": [
+    "EVENT_TEXT_INFO:232508929:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 1,
+   "pt": "E graças a ela,\\no garoto vive...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073136709503:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 2,
+   "pt": "É claro.\\nMas, sem o amor da mãe,\\na quem ele pode recorrer em busca de orientação?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072715513406:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 6,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

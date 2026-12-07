@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/h/evh0100/evh0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d7906522bcc77d76b8bddb769e7f34519b98f1b5d1e149ff5a97eafd4475db20",
+  "bytes": 432
+ },
+ "beta": {
+  "sha256": "39551e1c679d461c3c671839c483ff6377e9c8724861f6cc6b4e479bee765697",
+  "bytes": 416
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Mas o que—!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071848116659:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

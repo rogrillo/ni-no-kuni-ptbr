@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/h/evh0010/evh0010_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "13e872071bffb8de36da86e93ab19e719a6389bef402878d620e41910497ca6f",
+  "bytes": 1216
+ },
+ "beta": {
+  "sha256": "589e2dff14594157de063c3094ad09b91fcbca3d40b86fcf3f35c4defb348eed",
+  "bytes": 1168
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Gah... onde a gente foi parar dessa vez?\\nJá vi prisões mais convidativas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Outra ruína velha e úmida, é? Droga. Minha lanterna vai acabar coberta de mofo—mofada, vou te contar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Essa lanterna mofa mesmo...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Hã... Sabe, isso não é tão importante agora.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Tem razão, Ollie—parece que achamos o lugar que procurávamos! Uma daquelas <color:#1>pedras mágicas</color> deve estar aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

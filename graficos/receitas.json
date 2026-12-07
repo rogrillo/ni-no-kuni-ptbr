@@ -1,0 +1,81 @@
+{
+ "formato": "nnk-receitas-graficas-v1",
+ "pacotes": {
+  "data/menu/common-resource/cmn_img01.0.40d_en.imgpak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak": {
+   "base": "original",
+   "copias3p": true
+  },
+  "data/menu/gui/battleMenu/battleResultMenu_04.0.201a_en.mnupak": {
+   "base": "traduzida",
+   "copias3p": true
+  },
+  "data/menu/gui/casinoShop/casinoShop.0.201a_en.mnupak": {
+   "base": "traduzida",
+   "copias3p": false
+  },
+  "data/menu/gui/colosseum/colosseum.0.39b_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/extraMenu/ex01.0.35d_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01.0.201a_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01m01.0.37d_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01m02.0.201a_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01m04.0.39f_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01m05.0.201a_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01m06.0.39f_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01m07.0.201a_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01m08.0.43c_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/mainMenu/mm01m09.0.201a_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/questshopMenu/questshopMenu.0.201a_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/shopMenu/shopMenu.0.201a_en.mnupak": {
+   "base": "traduzida",
+   "copias3p": false
+  },
+  "data/menu/gui/titleMenu02/titleMenu02.0.42d_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  },
+  "data/menu/gui/titleMenu03/titleMenu03.2.06e_en.mnupak": {
+   "base": "original",
+   "copias3p": false
+  }
+ }
+}

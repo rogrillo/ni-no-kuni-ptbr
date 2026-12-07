@@ -1,0 +1,539 @@
+{
+ "spread": "LR0120",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Arcana): Pom Pom e Kipper",
+ "atlasOwn": false,
+ "skeleton": "cf87787661d4d39e",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    316,
+    124,
+    24,
+    40
+   ],
+   "motivo": "cabeçalho do gênero Arcana (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    627,
+    214,
+    174,
+    40
+   ],
+   "motivo": "nome da espécie Pom Pom (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    496,
+    280,
+    449,
+    51
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    524,
+    394,
+    349,
+    189
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    496,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Arcana (preservada)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    126,
+    945,
+    819,
+    152
+   ],
+   "motivo": "nome da forma Pond Pom (preservado); descrições em @x104–@x106"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    127,
+    1101,
+    651,
+    18
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    488,
+    944,
+    96,
+    36
+   ],
+   "motivo": "nome da forma Pompeii (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    741,
+    944,
+    147,
+    35
+   ],
+   "motivo": "nome da forma Pomagranite (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    136,
+    1154,
+    519,
+    232
+   ],
+   "motivo": "(texto em @x107, @x108)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    685,
+    1154,
+    257,
+    157
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1739,
+    121,
+    94,
+    30
+   ],
+   "motivo": "cabeçalho do gênero Arcana (preservado)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1277,
+    214,
+    45,
+    14
+   ],
+   "motivo": "parte superior do nome Kipper (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1276,
+    225,
+    127,
+    29
+   ],
+   "motivo": "nome da espécie Kipper (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1320,
+    251,
+    37,
+    13
+   ],
+   "motivo": "parte inferior do nome Kipper (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    279,
+    448,
+    77
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1122,
+    394,
+    408,
+    209
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Arcana (preservada)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1175,
+    944,
+    143,
+    36
+   ],
+   "motivo": "nome da forma Red Napper (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1449,
+    944,
+    155,
+    30
+   ],
+   "motivo": "nome da forma Sweet Bream (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1735,
+    944,
+    139,
+    29
+   ],
+   "motivo": "nome da forma Siestar Fish (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1122,
+    996,
+    819,
+    101
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1123,
+    1101,
+    366,
+    17
+   ],
+   "motivo": "(texto em @x114, @x115)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1122,
+    1154,
+    245,
+    186
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1401,
+    1154,
+    231,
+    235
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1709,
+    1155,
+    196,
+    206
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0120:ab:r5"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0120:ab:r20"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0120:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0120:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0120:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0120:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0120:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0120:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    8.5
+   ],
+   "unit": "book:LR0120:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    274
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    8.5
+   ],
+   "unit": "book:LR0120:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0120:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0120:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    389,
+    136,
+    204
+   ],
+   "family": "texto",
+   "unit": "book:LR0120:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    389,
+    290,
+    224
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0120:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0120:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0120:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0120:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0120:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    274
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0120:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0120:ab:rx119"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_040_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d82cdd20c77d397164ac701b78301f2946891cf1ac791ee0e0c018c0eca72686",
+  "bytes": 880
+ },
+ "beta": {
+  "sha256": "5e0ddfc93fa76b3879cc8b2b00fedd5ec10a7c7c5e508600620a900d0c231063",
+  "bytes": 880
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Siga a Nina e o Ancião da Vila!",
+   "refs": [
+    "TEXT_INFO:336970311:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Parece que o Kublai tem amor de sobra! Pegue um pouco!",
+   "refs": [
+    "TEXT_INFO:18446744071782044669:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Use o amor que pegou do Kublai para curar o coração partido da Khulan!",
+   "refs": [
+    "TEXT_INFO:18446744073610699627:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

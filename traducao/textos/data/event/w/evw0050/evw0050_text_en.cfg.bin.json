@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0050/evw0050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a45067200035a4204f4192934c84955428611105a63c4a889fbeddacaafe1af1",
+  "bytes": 464
+ },
+ "beta": {
+  "sha256": "6c0e701989a8d3d263c28a68d0886fd12dee1a73146bbe34a81464812fbcc7ee",
+  "bytes": 448
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Parece que a derrota deixou vocês bem abatidos... Numa hora dessas, nada como uma babana bem madura!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

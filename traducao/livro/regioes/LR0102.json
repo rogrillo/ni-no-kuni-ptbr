@@ -1,0 +1,523 @@
+{
+ "spread": "LR0102",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Automata): Monolith e Sprog Cog",
+ "atlasOwn": false,
+ "skeleton": "d0edfed5d3a1c589",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    312,
+    126,
+    42,
+    25
+   ],
+   "motivo": "cabeçalho do gênero Automata (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    627,
+    213,
+    172,
+    41
+   ],
+   "motivo": "nome da espécie Monolith (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    492,
+    279,
+    448,
+    73
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    508,
+    417,
+    320,
+    188
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    492,
+    550,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    44,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Automata (preservada)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    196,
+    942,
+    109,
+    35
+   ],
+   "motivo": "nome da forma Megalith (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    477,
+    942,
+    107,
+    29
+   ],
+   "motivo": "nome da forma Paleolith (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    762,
+    942,
+    92,
+    29
+   ],
+   "motivo": "nome da forma Neolith (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    132,
+    1156,
+    804,
+    179
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    136,
+    1154,
+    201,
+    182
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    696,
+    1154,
+    240,
+    157
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1709,
+    121,
+    124,
+    30
+   ],
+   "motivo": "cabeçalho do gênero Automata (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1253,
+    213,
+    190,
+    51
+   ],
+   "motivo": "nome da espécie Sprog Cog (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    279,
+    448,
+    73
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1128,
+    417,
+    288,
+    159
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1122,
+    550,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1964,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Automata (preservada)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1442,
+    942,
+    178,
+    36
+   ],
+   "motivo": "nome da forma Supercogductor (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1198,
+    942,
+    107,
+    35
+   ],
+   "motivo": "nome da forma Hot Cog (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1746,
+    942,
+    123,
+    35
+   ],
+   "motivo": "nome da forma Cogdenser (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1122,
+    996,
+    819,
+    122
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1150,
+    1154,
+    205,
+    182
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1416,
+    1154,
+    221,
+    158
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1696,
+    1154,
+    173,
+    182
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    412,
+    60,
+    268
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0102:ab:r5"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0102:ab:r19"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    271,
+    452,
+    111
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0102:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    411,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0102:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    411,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0102:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0102:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0102:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0102:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0102:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0102:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0102:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    271,
+    452,
+    111
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0102:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    411,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0102:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    411,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0102:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0102:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0102:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0102:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0102:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0102:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0102:ab:rx119"
+  }
+ ]
+}

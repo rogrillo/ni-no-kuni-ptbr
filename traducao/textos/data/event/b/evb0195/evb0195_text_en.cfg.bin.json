@@ -1,0 +1,186 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0195/evb0195_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f68bc946072cd3440953c94b41c427419c16d8dee3aba7269987dd8673881913",
+  "bytes": 2288
+ },
+ "beta": {
+  "sha256": "ad0927978645296e792fbd9950398a1618729d0a1ff49cf6739a377781b9348f",
+  "bytes": 2320
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072617510670:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Mãe?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071927338189:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Mãe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071777985932:0/2",
+    "EVENT_TEXT_INFO:18446744072562921867:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Você foi muito bem em chegar até aqui, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072696574795:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mãe... Isto é... um sonho?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073080668682:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Agora você precisa me ouvir, Oliver. Precisa ir até ele... Enfrentá-lo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073468989897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E, quando fizer isso... vai descobrir a verdade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073468989897:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Me prometa, por mais difícil que seja...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073468989897:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "\"Ele\"? Mãe, quem é \"ele\"?\\nMãe, do que você está falando?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073318588552:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ele é alguém muito... importante para nós dois.",
+   "refs": [
+    "EVENT_TEXT_INFO:1865055303:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Mas quem é ele?",
+   "refs": [
+    "EVENT_TEXT_INFO:1982942470:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "E para onde eu tenho que ir?",
+   "refs": [
+    "EVENT_TEXT_INFO:1982942470:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Está tudo bem, filho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072144871626:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Você já está a caminho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072144871626:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Não desista, Oliver, por mais difícil que fique...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072144871626:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Mãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072562921867:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Mãããe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072562921867:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

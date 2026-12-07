@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-b_070_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ef05a56e344ce0459b326bb75ece3390229327315cdd59e26e2b8c65884c12a1",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "698d4f13f9cbea68ef86de8ed5803eba2527805b4a38890579daa87984aa1fc6",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Procure ratinhos em Ding Dong Dell!",
+   "refs": [
+    "TEXT_INFO:18446744073167288806:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Vá até o fundo do Poço Ding Dong para resgatar o Rei!",
+   "refs": [
+    "TEXT_INFO:1185212508:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

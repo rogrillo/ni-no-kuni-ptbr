@@ -1,0 +1,156 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0170/eve0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "81574e0507a71a07976a183c890f24f0d7166c7b8972ac48a82c02610ec8c862",
+  "bytes": 1984
+ },
+ "beta": {
+  "sha256": "08964704cf6c101e52c2e82bb69d9d7b17371d110a33dbe55d3d716e6a6dcdbc",
+  "bytes": 2016
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah! Eles estão vindo! Ah! Estou sentindo!\\nAh, eles estão vindo! Até que enfim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071997349877:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Vamos, meus amorzinhos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071997349877:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "De novo nãooo!!!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071796420222:0/2",
+    "EVENT_TEXT_INFO:18446744072127740324:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Os pequeninos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073248582576:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Até que enfim!",
+   "refs": [
+    "EVENT_TEXT_INFO:1662924671:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Ebaaa!",
+   "refs": [
+    "EVENT_TEXT_INFO:2047149630:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Antes tarde do que nunca, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072258388782:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Vamos, pessoal!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072027070892:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "O último a entrar é um ovo podre!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072027070892:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Lá vou eu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071606915309:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Feliz aniversário!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072869496362:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Felis aniversário!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072987539307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Arroto aniversário!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073707168936:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Até quinta-feira!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073285965289:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

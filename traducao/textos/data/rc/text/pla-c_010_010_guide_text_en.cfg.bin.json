@@ -1,0 +1,48 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "57dcc1cc83984fb54aae9d084ed65cd2e63ebbe5940c203ff985e1a8f5a086ce",
+  "bytes": 1056
+ },
+ "beta": {
+  "sha256": "46324e5c552ef92c400cb61a08a845725b1e2f18554344677374e9780f487fb2",
+  "bytes": 1040
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Passe pelo Bosque Dourado e siga até Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:18446744072748252627:0/2",
+    "TEXT_INFO:1606085737:0/2",
+    "TEXT_INFO:683531519:0/2",
+    "TEXT_INFO:18446744072667167178:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Tente lançar uma magia na árvore murcha!",
+   "refs": [
+    "TEXT_INFO:18446744072482277724:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Tente seguir a criatura recém-nascida!",
+   "refs": [
+    "TEXT_INFO:1490495600:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

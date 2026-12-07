@@ -1,0 +1,215 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0060/evc0060_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "28d4f6d1a20c94d5ee41e809b12067e50910020282958dd91b16aa4415b2fd93",
+  "bytes": 2512
+ },
+ "beta": {
+  "sha256": "0dfcd54be990676666ea7536e6e7d5524fd144ca8818a358ebc9e7da7556f84f",
+  "bytes": 2576
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Bom, ele não estava errado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071847037671:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Parece que o Shadar roubou um pedaço do coração da coitadinha.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071847037671:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Mas temos que ajudá-la!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071728233382:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Temos que deixar o coração dela inteiro de novo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071728233382:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Nada disso.",
+   "refs": [
+    "EVENT_TEXT_INFO:243230569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "\"Parece\", eu disse. Isso aqui é diferente.",
+   "refs": [
+    "EVENT_TEXT_INFO:243230569:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:392451624:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "O coração dela não está só partido, está fechado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072701475812:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "\"Fechado\"?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073087928997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "O que isso significa?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073087928997:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "É o seguinte, olha...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073472547174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Não só roubaram um pedaço do coração dela, como ela também o trancou bem trancado—pra proteger o resto, sabe.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073472547174:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Então, antes de pensar em repor o que falta,\\na gente tem que abrir ele de novo, né.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073472547174:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "E como fazemos isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073319786535:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "A gente vai pro seu mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072225111776:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Se encontrarmos a pessoa ligada a ela por lá,\\ndá pra entender o que está acontecendo com ela aqui.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072225111776:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Então vamos lá pro seu lado encontrar a alma gêmea dela.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072225111776:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Tá bom!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072612614049:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Vamos nessa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072612614049:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Certo! De volta pro seu mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071926144098:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "spread": "LR0113",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Nymphae): Airhead e Seed Sprite",
+ "atlasOwn": false,
+ "skeleton": "8d21bbe6c4115d52",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    252,
+    120,
+    99,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Nymphae (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    53,
+    455,
+    887,
+    183
+   ],
+   "motivo": "nomes das formas Beachhead, Fountainhead e Thunderhead (preservados); descrições em @x104–@x106; aba esquerda em @x100"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    188,
+    458,
+    125,
+    29
+   ],
+   "motivo": "nome da forma Beachhead (preservado)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    452,
+    458,
+    156,
+    29
+   ],
+   "motivo": "nome da forma Fountainhead (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    732,
+    458,
+    156,
+    29
+   ],
+   "motivo": "nome da forma Thunderhead (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    132,
+    670,
+    377,
+    25
+   ],
+   "motivo": "(texto em @x107, @x108)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    52,
+    698,
+    604,
+    126
+   ],
+   "motivo": "(texto em @x107, @x108)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    122,
+    827,
+    504,
+    53
+   ],
+   "motivo": "(texto em @x107, @x108)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    696,
+    670,
+    238,
+    185
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    642,
+    950,
+    149,
+    42
+   ],
+   "motivo": "nome da espécie Airhead (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    492,
+    1028,
+    449,
+    72
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    492,
+    1144,
+    418,
+    160
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    654,
+    1311,
+    102,
+    16
+   ],
+   "motivo": "(texto em @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1712,
+    120,
+    104,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Nymphae (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1174,
+    458,
+    824,
+    35
+   ],
+   "motivo": "nomes das formas Sprout Sprite, Sweetpea Sprite e Sugarplum Sprite (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    512,
+    881,
+    149
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1173,
+    458,
+    157,
+    35
+   ],
+   "motivo": "nome da forma Sprout Sprite (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1438,
+    458,
+    187,
+    35
+   ],
+   "motivo": "nome da forma Sweetpea Sprite (preservado)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1709,
+    458,
+    202,
+    35
+   ],
+   "motivo": "nome da forma Sugarplum Sprite (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1140,
+    669,
+    230,
+    186
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1412,
+    669,
+    245,
+    161
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1709,
+    669,
+    136,
+    28
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1709,
+    699,
+    226,
+    129
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1964,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Nymphae (preservada)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1242,
+    950,
+    207,
+    51
+   ],
+   "motivo": "nome da espécie Seed Sprite (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1122,
+    1028,
+    449,
+    76
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1150,
+    1142,
+    392,
+    189
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1122,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0113:ab:rx100"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0113:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0113:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0113:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    null,
+    null,
+    8.6
+   ],
+   "unit": "book:LR0113:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0113:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0113:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0113:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0113:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0113:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0113:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0113:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0113:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    null,
+    null,
+    8.6
+   ],
+   "unit": "book:LR0113:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0113:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0113:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0113:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0113:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0113:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0113:ab:rx119"
+  }
+ ]
+}

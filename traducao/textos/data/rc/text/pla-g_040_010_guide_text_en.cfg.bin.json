@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-g_040_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "359a11ba23f5aaec56bdb39f0aac35e4811484c272a3fa69f035380c28dac628",
+  "bytes": 768
+ },
+ "beta": {
+  "sha256": "cc079b6b36e1b262450d536d6c9f073715452c4bce17b4a69e7037c0c4f5b1c5",
+  "bytes": 768
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Encontre um pouco de confiança para o pobre Denny!",
+   "refs": [
+    "TEXT_INFO:1373662115:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Volte a Motorville e devolva ao Denny a confiança perdida!",
+   "refs": [
+    "TEXT_INFO:18446744072785312281:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

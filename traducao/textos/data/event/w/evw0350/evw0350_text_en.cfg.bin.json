@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0350/evw0350_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f402b6982aa4f1aa5006d219001a925ee918ef2c413610fcde4b7594c94ec9a5",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "8a7d3400507d6fba26e556264626dc70cdfb6606b538ab32a5ea15a40ba63a2a",
+  "bytes": 512
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Como uma mera criança poderia esperar derrotar os orgulhosos soldados de Bellicosia? Aliás... onde estamos, exatamente?\\nPrecisamos retornar aos nossos postos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

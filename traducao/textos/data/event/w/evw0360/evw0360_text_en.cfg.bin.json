@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0360/evw0360_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d5e86b8678bd7ce2b0638588be06e47b86c3f4eaf994c1ed487d79e77cd6ded2",
+  "bytes": 480
+ },
+ "beta": {
+  "sha256": "6149da51775b3a3955adbff855a66be5302edce339f6fc6f70fa50d24d6d7140",
+  "bytes": 480
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Alegra-me ver como você se tornou poderoso!\\nComo previsto, as dificuldades que superou só\\nserviram para torná-lo mais forte!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

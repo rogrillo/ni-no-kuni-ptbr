@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0300/evw0300_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a42e67bf183b361b18bb26c3b02fe6ba8080e7d20f3a0ee9ae833d781ecfef13",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "bf2dccdb7c19a757ef6bd79481543838a7dc0695ac7d735281e0595d59fa5220",
+  "bytes": 736
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ho ho! Nada como uma máscara para esconder o rubor de uma derrota vergonhosa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Nós seremos seus próximos oponentes!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Ah, vejo que está admirando nossas asas. Nós mesmos as fizemos, por sinal. São nosso tributo a Xanadu e ao sonho de voar! Bonitas, não?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

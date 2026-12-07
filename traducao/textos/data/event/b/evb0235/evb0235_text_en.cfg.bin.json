@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0235/evb0235_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b02362b853323b13f91d941802ad1003ae00beb18607e0befafa2114401d08c6",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "bac7f83b8500b6ac5396e7424d2ffef1df3bd5c88bcae7b2fa024932694da934",
+  "bytes": 720
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Droga! Ele escapou!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "D-Desculpa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ele é bem espertinho, hein! Acho que foi na direção do palácio, Ollie! Atrás dele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

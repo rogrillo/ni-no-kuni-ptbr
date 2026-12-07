@@ -1,0 +1,560 @@
+{
+ "spread": "LR0081",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Milites): Hog-Goblin e Mite",
+ "limpar": [
+  {
+   "rect": [
+    152,
+    1212,
+    14,
+    20
+   ],
+   "motivo": "resto de letra verde no papel recuperado (linha dos itens do Gobfather; todas as edições têm texto ali)"
+  },
+  {
+   "rect": [
+    710,
+    1237,
+    26,
+    22
+   ],
+   "motivo": "resto de letra verde no papel recuperado (itens do Gobforsaken)"
+  },
+  {
+   "rect": [
+    1432,
+    1212,
+    14,
+    20
+   ],
+   "motivo": "resto de letra verde no papel recuperado (itens do Dynamite)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "c43323d3fe5eb46f",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    277,
+    121,
+    11,
+    12
+   ],
+   "motivo": "cabeçalho do gênero Milites (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    276,
+    128,
+    47,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Milites (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    232,
+    213,
+    222,
+    50
+   ],
+   "motivo": "nome da espécie Hog-Goblin (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    190,
+    942,
+    123,
+    29
+   ],
+   "motivo": "nome da forma Gobfather (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    473,
+    942,
+    116,
+    36
+   ],
+   "motivo": "nome da forma Gobspeed (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    736,
+    942,
+    147,
+    29
+   ],
+   "motivo": "nome da forma Gobforsaken (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1739,
+    120,
+    93,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Milites (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1670,
+    213,
+    92,
+    41
+   ],
+   "motivo": "nome da espécie Mite (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1174,
+    942,
+    154,
+    36
+   ],
+   "motivo": "nome da forma Mighty Mite (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1471,
+    942,
+    120,
+    36
+   ],
+   "motivo": "nome da forma Dynamite (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1756,
+    942,
+    106,
+    29
+   ],
+   "motivo": "nome da forma Mermite (preservado)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Milites (preservada)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Milites (preservada)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    122,
+    280,
+    449,
+    75
+   ],
+   "motivo": "descrição do Hog-Goblin (texto em @x101)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    136,
+    395,
+    336,
+    188
+   ],
+   "motivo": "rótulos e valores do Hog-Goblin (texto em @x102 e @x103)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    122,
+    528,
+    86,
+    26
+   ],
+   "motivo": "rótulo Tricks do Hog-Goblin (texto em @x102)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    122,
+    996,
+    818,
+    123
+   ],
+   "motivo": "descrições das formas do Hog-Goblin (texto em @x104–@x106)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    136,
+    1155,
+    212,
+    185
+   ],
+   "motivo": "dados do Gobfather (texto em @x107)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    429,
+    1155,
+    189,
+    184
+   ],
+   "motivo": "dados do Gobspeed (texto em @x108)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    696,
+    1154,
+    239,
+    182
+   ],
+   "motivo": "dados do Gobforsaken (texto em @x109)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1492,
+    279,
+    449,
+    73
+   ],
+   "motivo": "descrição do Mite (texto em @x111)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1520,
+    394,
+    309,
+    186
+   ],
+   "motivo": "rótulos e valores do Mite (texto em @x112 e @x113)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "rótulo Tricks do Mite (texto em @x112)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "descrições das formas do Mite (texto em @x114–@x116)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1150,
+    1154,
+    176,
+    186
+   ],
+   "motivo": "dados do Mighty Mite (texto em @x117)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1412,
+    1154,
+    217,
+    157
+   ],
+   "motivo": "dados do Dynamite (texto em @x118)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1709,
+    1154,
+    197,
+    158
+   ],
+   "motivo": "dados do Mermite (texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r6",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "unit": "book:LR0081:ab:r6"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "unit": "book:LR0081:ab:r20"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0081:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0081:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0081:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0081:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0081:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0081:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0081:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0081:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0081:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0081:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0081:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0081:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0081:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0081:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0081:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0081:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0081:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0081:ab:rx119"
+  }
+ ]
+}

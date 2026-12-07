@@ -1,0 +1,337 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0120/evn0120_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e114c402fd3643b1f34024afc7cad26ad56f8fadac16acc56295646731b94785",
+  "bytes": 4384
+ },
+ "beta": {
+  "sha256": "170836330e5a217c2d7d5815a389231da56c9b9127831f493fe0bf97fc48854d",
+  "bytes": 4416
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Amigos, a hora chegou!",
+   "refs": [
+    "EVENT_TEXT_INFO:1463545753:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Preparem-se para atacar o covil da Bruxa Branca!",
+   "refs": [
+    "EVENT_TEXT_INFO:410679646:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "(brado de concordância)",
+   "refs": [
+    "EVENT_TEXT_INFO:23152671:0/2",
+    "EVENT_TEXT_INFO:709630940:0/2",
+    "EVENT_TEXT_INFO:861350557:0/2",
+    "EVENT_TEXT_INFO:18446744072448063058:0/2",
+    "EVENT_TEXT_INFO:18446744072330938131:0/2",
+    "EVENT_TEXT_INFO:1691346732:0/2",
+    "EVENT_TEXT_INFO:1340257519:0/2",
+    "EVENT_TEXT_INFO:1459193262:0/2",
+    "EVENT_TEXT_INFO:431493993:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Não se preocupe, Pea...",
+   "refs": [
+    "EVENT_TEXT_INFO:2023473384:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Vai dar certo—você vai ver!",
+   "refs": [
+    "EVENT_TEXT_INFO:2023473384:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Agora, homens!",
+   "refs": [
+    "EVENT_TEXT_INFO:1635840425:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Preparem os canhões! Fogo à vontade!",
+   "refs": [
+    "EVENT_TEXT_INFO:1635840425:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Toma essa, Cara de Bruxa!",
+   "refs": [
+    "EVENT_TEXT_INFO:1252893290:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Continuem assim, rapazes!",
+   "refs": [
+    "EVENT_TEXT_INFO:1252893290:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mais alguém acha que isso está fácil demais?",
+   "refs": [
+    "EVENT_TEXT_INFO:1404474155:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "É estranho.",
+   "refs": [
+    "EVENT_TEXT_INFO:485950956:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Por que ninguém está revidando?",
+   "refs": [
+    "EVENT_TEXT_INFO:485950956:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Eu vou!",
+   "refs": [
+    "EVENT_TEXT_INFO:99366061:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Espera! Eu também vou!",
+   "refs": [
+    "EVENT_TEXT_INFO:784426862:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "E eu também!",
+   "refs": [
+    "EVENT_TEXT_INFO:937055791:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Mas—! Aaah! Esperem por mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072371718880:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Espera aí!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072255798177:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Não deixem o herói para trás!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072255798177:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Todo mundo está pronto?",
+   "refs": [
+    "EVENT_TEXT_INFO:2035919583:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Pretendem voar no meio dessa chuva de\\ntiros de canhão, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1614977950:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Todo mundo pronto?",
+   "refs": [
+    "EVENT_TEXT_INFO:1265616989:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Não, claro que não!",
+   "refs": [
+    "EVENT_TEXT_INFO:1383397660:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Espera!",
+   "refs": [
+    "EVENT_TEXT_INFO:490041307:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Tem lugar pra mais um?",
+   "refs": [
+    "EVENT_TEXT_INFO:70147738:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Porque pretendo ir até o fim!",
+   "refs": [
+    "EVENT_TEXT_INFO:70147738:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Príncipe Marcassin...?",
+   "refs": [
+    "EVENT_TEXT_INFO:788729177:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "...T-Tá bom! Sobe aí!",
+   "refs": [
+    "EVENT_TEXT_INFO:788729177:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Magnífico!",
+   "refs": [
+    "EVENT_TEXT_INFO:907557912:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Estamos prontos, Tengri!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072392548567:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "(rugido de dragão)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072243319190:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Uauuuu!",
+   "refs": [
+    "EVENT_TEXT_INFO:2065634438:0/2",
+    "EVENT_TEXT_INFO:1644438983:0/2",
+    "EVENT_TEXT_INFO:1227453956:0/2",
+    "EVENT_TEXT_INFO:1345472325:0/2",
+    "EVENT_TEXT_INFO:527683970:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

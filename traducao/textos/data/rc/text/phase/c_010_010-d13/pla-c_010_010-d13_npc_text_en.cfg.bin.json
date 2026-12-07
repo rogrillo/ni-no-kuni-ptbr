@@ -1,0 +1,205 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/c_010_010-d13/pla-c_010_010-d13_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "37599741202cd8cd00b17f583d9fe0241fbd4c112899a242faee5b412c90a39f",
+  "bytes": 3712
+ },
+ "beta": {
+  "sha256": "a8e2a9ec7b1e6b012fd03f1d2bd5f260e6947a79e76db62f9a8cdbe6f1190818",
+  "bytes": 3616
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Ei, Ollie! Você tem um feitiço que faz o tempo das coisas voltar, né?",
+   "refs": [
+    "TEXT_INFO:1691332838:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Não dá pra pular nesse cogumelo.\\nA gente vai ter que achar outro caminho.",
+   "refs": [
+    "TEXT_INFO:1987714824:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "...Espera aí! Tive uma ideia!\\nA gente pode fazer esses cogumelos crescerem com magia, né?",
+   "refs": [
+    "TEXT_INFO:18446744072883697773:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Você precisa usar aquele feitiço de antes, né? Sabe, aquele que deixou a árvore seca com o ovo toda viçosa de novo.",
+   "refs": [
+    "TEXT_INFO:1393639636:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ei... Isso parece meio familiar...",
+   "refs": [
+    "TEXT_INFO:1914545001:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Claro que parece, seu pateta: é uma página do Compêndio do Mago!",
+   "refs": [
+    "TEXT_INFO:85627903:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E por aqui vale o achado não é roubado. É a lei da selv... hã, da floresta... Você entendeu, só\\npega.",
+   "refs": [
+    "TEXT_INFO:85627903:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Legal!",
+   "refs": [
+    "TEXT_INFO:18446744072033124933:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Agora são três familiares, né, Ollie? E olha só: esse aqui sabe <color:#1>esquivar</color> dos ataques e tudo!",
+   "refs": [
+    "TEXT_INFO:2020435898:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "\"Esquivar\"...?\\nÉ algum tipo de truque?",
+   "refs": [
+    "TEXT_INFO:18446744073196025344:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "É, acho que dá pra chamar assim. É que nem <color:#1>defender</color>, só que você não leva dano nenhum.",
+   "refs": [
+    "TEXT_INFO:18446744071937656470:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "O único problema é que é bem rapidinho, então você precisa acertar o tempo direitinho.",
+   "refs": [
+    "TEXT_INFO:18446744071937656470:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mas você já tá ficando bem bom nesse negócio de luta, né? Aliás, já que a gente tá aqui, vou te contar mais um truquezinho do ofício.",
+   "refs": [
+    "TEXT_INFO:18446744071937656470:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Legal! Qual?",
+   "refs": [
+    "TEXT_INFO:134714165:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Bom, é o seguinte: se você atacar no exato momento em que o inimigo te ataca, revida com o que a gente chama de <color:#1>contra-ataque</color>.",
+   "refs": [
+    "TEXT_INFO:2130748323:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "E, se funcionar, o inimigo fica tão atordoado que só fica lá parado deixando você bater ainda mais! Beleza, né?",
+   "refs": [
+    "TEXT_INFO:2130748323:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Dá pra saber a hora perfeita de contra-atacar porque <color:#1>o balãozinho de \"Atacar\" no canto vai piscar em azul</color>.",
+   "refs": [
+    "TEXT_INFO:2130748323:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Parece meio complicado...\\nMas vou fazer o meu melhor, Sr. Drippy!",
+   "refs": [
+    "TEXT_INFO:18446744073273995801:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Espírito da Semente",
+   "refs": [
+    "NOUN_INFO:18446744073603182134:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

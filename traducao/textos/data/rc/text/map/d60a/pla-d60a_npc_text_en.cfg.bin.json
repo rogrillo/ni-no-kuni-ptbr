@@ -1,0 +1,185 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d60a/pla-d60a_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "bba5cc53096146daf7ae6fcf107b27df175e13b8b717e8b24397f6f01746c5a2",
+  "bytes": 3472
+ },
+ "beta": {
+  "sha256": "8f0c9eac06d17960b6abdd149185da77909f8cfc70af9100aa12751d0cd2b042",
+  "bytes": 3520
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Aqui está! Entrega especial!\\nUm curry bem quentinho!",
+   "refs": [
+    "TEXT_INFO:18446744072116272245:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Menino de cabelo vermelho... Traz \"curry\" para nós...\\nComida de fogo... Só ouvir em lendas...",
+   "refs": [
+    "TEXT_INFO:939601359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "T-Tá bom! Bom, espero que goste!",
+   "refs": [
+    "TEXT_INFO:1325800793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Comida de fogo... Cheiro bom! Muito bom!\\nQuero comer... agora!",
+   "refs": [
+    "TEXT_INFO:18446744072927480058:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Aqui está! E, se gostar, não deixe de pedir mais!",
+   "refs": [
+    "TEXT_INFO:18446744072206268524:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Oh... Minha barriga ronca... Barulho forte como trovão... Homem não caça com barriga vazia...",
+   "refs": [
+    "TEXT_INFO:18446744071627914546:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Diz, menino de cabelo vermelho...\\nVocê conhece \"curry\"?\\nEu quero comer.",
+   "refs": [
+    "TEXT_INFO:451275912:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Hmm! Curry bom!\\nMinha boca queima!",
+   "refs": [
+    "TEXT_INFO:1027966286:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Aqui antes... Fadas brincam... Nós rir muito!\\nAgora fadas vão... Agora sem riso...",
+   "refs": [
+    "TEXT_INFO:226099430:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Eu sei tudo... Sei por que estrelas aparecem...\\nSei por que lua é comida...",
+   "refs": [
+    "TEXT_INFO:18446744072464263043:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Eu dizer coisa boa... Vai para leste...\\nLeste da floresta... Acha terra dos gatos...",
+   "refs": [
+    "TEXT_INFO:18446744072464263043:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Eu não disse? Eu sei tudo...",
+   "refs": [
+    "TEXT_INFO:18446744072464263043:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Aqui não é como a Floresta Profunda e Escura, né? Isso só mostra a diferença que o velho Cara de Tronco faz.",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Olha só! Gente da floresta de verdade! Bem animados pra quem dorme em árvore. Que povo resistente!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Que estátua é aquela ali, rapaz?\\nNão gostei da cara dela. Se eu der o sinal, você desce a mão nela, tá?",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Olha só! Tem alguma coisa em cima daquela estátua ali, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ahh, que beleza! Este lugar me lembra minha juventude despreocupada, rapaz! Correndo entre as árvores, com flores nos meus longos cabelos ao vento...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

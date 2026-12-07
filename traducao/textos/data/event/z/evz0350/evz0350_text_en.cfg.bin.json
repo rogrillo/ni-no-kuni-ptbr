@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz0350/evz0350_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3b62eb68b7625be9fb6a4013c2d999dc21508c275a870f17161ca5b0fbc04ae2",
+  "bytes": 576
+ },
+ "beta": {
+  "sha256": "94f79835130cee6ecbbd587e4bb533199322895af530e02fce64704327ab0831",
+  "bytes": 592
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "...Oooh! Já sei!\\nEspera um pouquinho, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Toma essa, seu grandalhão valentão!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Beleza! É a sua chance, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

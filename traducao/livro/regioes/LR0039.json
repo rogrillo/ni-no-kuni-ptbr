@@ -1,0 +1,973 @@
+{
+ "spread": "LR0039",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 2 — Alquimia: Fórmulas alquímicas (Espadas e adagas; Machados e martelos)",
+ "atlasOwn": false,
+ "skeleton": "b28804f2b1d130ed",
+ "preservadas": [
+  {
+   "id": "b8",
+   "rect": [
+    124,
+    451,
+    207,
+    102
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x1 e @x2; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    541,
+    451,
+    212,
+    103
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x3 e @x4; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    124,
+    864,
+    151,
+    103
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x5 e @x6; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    541,
+    865,
+    241,
+    102
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x7 e @x8; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b21",
+   "rect": [
+    541,
+    1071,
+    146,
+    74
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x9 e @x10; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b26",
+   "rect": [
+    124,
+    1278,
+    213,
+    102
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x11 e @x12; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b27",
+   "rect": [
+    541,
+    1278,
+    211,
+    77
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x13 e @x14; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b33",
+   "rect": [
+    1171,
+    451,
+    215,
+    103
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x15 e @x16; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b34",
+   "rect": [
+    1589,
+    451,
+    110,
+    78
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x17 e @x18; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b41",
+   "rect": [
+    1171,
+    865,
+    213,
+    102
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x19 e @x20; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b42",
+   "rect": [
+    1588,
+    865,
+    186,
+    102
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x21 e @x22; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b47",
+   "rect": [
+    1171,
+    1278,
+    134,
+    103
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x23 e @x24; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "b48",
+   "rect": [
+    1588,
+    1278,
+    214,
+    103
+   ],
+   "motivo": "receita: \"Materials:\" e nomes (texto em @x25 e @x26; marcadores e quantidades ficam na arte)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    738,
+    182,
+    65,
+    14
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    562,
+    192,
+    325,
+    33
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    564,
+    228,
+    328,
+    36
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    561,
+    267,
+    331,
+    64
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    556,
+    326,
+    338,
+    135
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    568,
+    456,
+    320,
+    32
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    870,
+    484,
+    17,
+    12
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    566,
+    508,
+    319,
+    16
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    582,
+    524,
+    293,
+    26
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    553,
+    592,
+    341,
+    280
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    560,
+    868,
+    331,
+    92
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a47",
+   "rect": [
+    1165,
+    1004,
+    355,
+    366
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a48",
+   "rect": [
+    1649,
+    1159,
+    253,
+    53
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "a49",
+   "rect": [
+    1636,
+    1356,
+    64,
+    16
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    111,
+    153,
+    249,
+    15
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    855,
+    405,
+    33,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    438,
+    405,
+    27,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    705,
+    793,
+    10,
+    13
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    438,
+    818,
+    30,
+    23
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    855,
+    818,
+    33,
+    23
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    848,
+    1025,
+    23,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b24",
+   "rect": [
+    438,
+    1232,
+    30,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b25",
+   "rect": [
+    848,
+    1232,
+    23,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b31",
+   "rect": [
+    1478,
+    405,
+    34,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b32",
+   "rect": [
+    1896,
+    405,
+    32,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b39",
+   "rect": [
+    1481,
+    819,
+    27,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b40",
+   "rect": [
+    1896,
+    818,
+    32,
+    23
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b45",
+   "rect": [
+    1896,
+    1232,
+    32,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  },
+  {
+   "id": "b46",
+   "rect": [
+    1481,
+    1232,
+    27,
+    22
+   ],
+   "motivo": "número de página da receita (p98…) ou ornamento"
+  }
+ ],
+ "destino": "composta",
+ "motivo": "número de página da receita (p98…) ou ornamento",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    120,
+    124,
+    236,
+    33
+   ],
+   "family": "titulo",
+   "peso": 1.35,
+   "unit": "book:LR0039:ab:r1"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    156,
+    238,
+    289,
+    58
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0039:ab:r3"
+  },
+  {
+   "id": "r28",
+   "rect": [
+    1623,
+    238,
+    284,
+    51
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0039:ab:r28"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    40,
+    568,
+    64,
+    112
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0039:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    40,
+    696,
+    64,
+    256
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0039:ab:r11"
+  },
+  {
+   "id": "r35",
+   "rect": [
+    1960,
+    568,
+    48,
+    112
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0039:ab:r35"
+  },
+  {
+   "id": "r36",
+   "rect": [
+    1960,
+    700,
+    48,
+    252
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0039:ab:r36"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    119,
+    385,
+    321,
+    56
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:ab:r4"
+  },
+  {
+   "id": "rx1",
+   "rect": [
+    120,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx1"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    158,
+    466,
+    349,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx2"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    536,
+    385,
+    317,
+    56
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:b:r5"
+  },
+  {
+   "id": "rx3",
+   "rect": [
+    537,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:b:rx3"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    575,
+    466,
+    345,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:b:rx4"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    118,
+    800,
+    322,
+    49
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:ab:r12"
+  },
+  {
+   "id": "rx5",
+   "rect": [
+    120,
+    857,
+    120,
+    26
+   ],
+   "family": "texto",
+   "residuoOk": "linha divisória da célula toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0039:ab:rx5"
+  },
+  {
+   "id": "rx6",
+   "rect": [
+    158,
+    879,
+    349,
+    88
+   ],
+   "family": "texto",
+   "residuoOk": "linha divisória da célula toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0039:ab:rx6"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    536,
+    800,
+    317,
+    49
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:b:r14"
+  },
+  {
+   "id": "rx7",
+   "rect": [
+    537,
+    858,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:b:rx7"
+  },
+  {
+   "id": "rx8",
+   "rect": [
+    575,
+    880,
+    345,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:b:rx8"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    536,
+    1007,
+    317,
+    49
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "residuoOk": "número de página (igual nas edições, recuperado intacto) toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0039:ab:r19"
+  },
+  {
+   "id": "rx9",
+   "rect": [
+    537,
+    1064,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx9"
+  },
+  {
+   "id": "rx10",
+   "rect": [
+    575,
+    1086,
+    345,
+    63
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx10"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    119,
+    1212,
+    321,
+    49
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:ab:r22"
+  },
+  {
+   "id": "rx11",
+   "rect": [
+    120,
+    1271,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx11"
+  },
+  {
+   "id": "rx12",
+   "rect": [
+    158,
+    1293,
+    349,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx12"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    536,
+    1212,
+    317,
+    55
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "residuoOk": "número de página (igual nas edições, recuperado intacto) toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0039:ab:r23"
+  },
+  {
+   "id": "rx13",
+   "rect": [
+    537,
+    1271,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx13"
+  },
+  {
+   "id": "rx14",
+   "rect": [
+    575,
+    1293,
+    345,
+    63
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx14"
+  },
+  {
+   "id": "r29",
+   "rect": [
+    1165,
+    386,
+    318,
+    58
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "dy": -6,
+   "residuoOk": "número de página (igual nas edições, recuperado intacto) toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0039:ab:r29"
+  },
+  {
+   "id": "rx15",
+   "rect": [
+    1167,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx15"
+  },
+  {
+   "id": "rx16",
+   "rect": [
+    1205,
+    466,
+    345,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx16"
+  },
+  {
+   "id": "r30",
+   "rect": [
+    1583,
+    385,
+    314,
+    49
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:ab:r30"
+  },
+  {
+   "id": "rx17",
+   "rect": [
+    1585,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx17"
+  },
+  {
+   "id": "rx18",
+   "rect": [
+    1623,
+    466,
+    317,
+    63
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx18"
+  },
+  {
+   "id": "r37",
+   "rect": [
+    1166,
+    800,
+    317,
+    55
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:ab:r37"
+  },
+  {
+   "id": "rx19",
+   "rect": [
+    1167,
+    858,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx19"
+  },
+  {
+   "id": "rx20",
+   "rect": [
+    1205,
+    880,
+    345,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx20"
+  },
+  {
+   "id": "r38",
+   "rect": [
+    1583,
+    800,
+    314,
+    49
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:ab:r38"
+  },
+  {
+   "id": "rx21",
+   "rect": [
+    1584,
+    858,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx21"
+  },
+  {
+   "id": "rx22",
+   "rect": [
+    1622,
+    880,
+    318,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:ab:rx22"
+  },
+  {
+   "id": "r43",
+   "rect": [
+    1166,
+    1212,
+    317,
+    59
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:b:r43"
+  },
+  {
+   "id": "rx23",
+   "rect": [
+    1167,
+    1271,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:b:rx23"
+  },
+  {
+   "id": "rx24",
+   "rect": [
+    1205,
+    1293,
+    345,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:b:rx24"
+  },
+  {
+   "id": "r44",
+   "rect": [
+    1582,
+    1214,
+    315,
+    49
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0039:b:r44"
+  },
+  {
+   "id": "rx25",
+   "rect": [
+    1584,
+    1271,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:b:rx25"
+  },
+  {
+   "id": "rx26",
+   "rect": [
+    1622,
+    1293,
+    318,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0039:b:rx26"
+  }
+ ]
+}

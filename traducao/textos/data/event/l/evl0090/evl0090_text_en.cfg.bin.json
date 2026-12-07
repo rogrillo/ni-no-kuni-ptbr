@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/l/evl0090/evl0090_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "53817623d33329a7034b46c6fec9daa53fc02ad46cc309995514010a17c903d3",
+  "bytes": 1360
+ },
+ "beta": {
+  "sha256": "3fd4fbafaa8b925fe062ad3628190ecd45673c3de6b30e5dd8c45e823c4e36c4",
+  "bytes": 1376
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Então você repeliu o soldado da minha alma...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072945646983:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Impressionante. Mas, quando o desespero consome o coração, dá origem a um poder ainda mais terrível...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072945646983:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "É o desespero que vai derrotá-lo—a você e a todo o resto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072945646983:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Sou o Executor, encarregado de trazer a destruição\\na este mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072945646983:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Contemplem o poder do Djinn das Trevas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072945646983:11/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

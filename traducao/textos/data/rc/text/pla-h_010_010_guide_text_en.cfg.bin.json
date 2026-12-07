@@ -1,0 +1,96 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-h_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8c89acfe50e4cc7ab3c32bf7ddc36465e61228c81db7f6a4977830174225867f",
+  "bytes": 1456
+ },
+ "beta": {
+  "sha256": "c3f8995779af3d031464e5bf5d7b4fcc75fed6573c94756081ad3aec74c5eb04",
+  "bytes": 1488
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Tem uma pedra mágica aqui? Só há um jeito de descobrir!",
+   "refs": [
+    "TEXT_INFO:407313197:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Siga o sapo colorido como arco-íris!",
+   "refs": [
+    "TEXT_INFO:18446744071583976087:0/2",
+    "TEXT_INFO:18446744073546594817:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Continue procurando a pedra mágica nas ruínas!",
+   "refs": [
+    "TEXT_INFO:1747840930:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Use uma magia para abrir a porta da cela!",
+   "refs": [
+    "TEXT_INFO:522903348:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Livre o Príncipe Ali da maldição!",
+   "refs": [
+    "TEXT_INFO:18446744071665061518:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Procure nas ruínas por Aapep, o Rei das Cobras!",
+   "refs": [
+    "TEXT_INFO:18446744073460301336:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Use o mapa para encontrar as outras duas pedras mágicas!",
+   "refs": [
+    "TEXT_INFO:1637589897:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Use o mapa para encontrar a última pedra mágica!",
+   "refs": [
+    "TEXT_INFO:379360031:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

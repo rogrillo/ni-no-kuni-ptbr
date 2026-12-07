@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5b4a2557edffec7081f1b0d942a79f2008b4045815d8920a9685151c201a728e",
+  "bytes": 992
+ },
+ "beta": {
+  "sha256": "58c64c882af3781aaaf577b2b044479197e2949748da9fbe4c7b9b1520456915",
+  "bytes": 992
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá à Enseada dos Náufragos e arrume um navio!",
+   "refs": [
+    "TEXT_INFO:1571992265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Alguém roubou o pote do vendedor! Não deixe o ladrão escapar!",
+   "refs": [
+    "TEXT_INFO:18446744072715232115:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Devolva o pote roubado ao vendedor!",
+   "refs": [
+    "TEXT_INFO:18446744072430080997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Abra o caldeirão dizendo as palavras mágicas!",
+   "refs": [
+    "TEXT_INFO:769148486:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

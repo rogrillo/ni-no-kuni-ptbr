@@ -1,0 +1,553 @@
+{
+ "spread": "LR0099",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Minima): Turbandit e Idler",
+ "atlasOwn": false,
+ "skeleton": "d2c3a996a531365f",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    283,
+    121,
+    11,
+    12
+   ],
+   "motivo": "ponto do i do cabeçalho Minima (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    266,
+    128,
+    66,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    253,
+    213,
+    184,
+    41
+   ],
+   "motivo": "nome da espécie Turbandit (preservado)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    122,
+    280,
+    448,
+    75
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    136,
+    394,
+    325,
+    109
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    283,
+    504,
+    89,
+    21
+   ],
+   "motivo": "(texto em @x103)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    132,
+    529,
+    372,
+    48
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    122,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Minima (preservada)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    199,
+    940,
+    102,
+    30
+   ],
+   "motivo": "nome da forma Turburn (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    449,
+    940,
+    161,
+    36
+   ],
+   "motivo": "nome da forma Turban Myth (preservado)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    718,
+    940,
+    182,
+    35
+   ],
+   "motivo": "nome da forma Turban Legend (preservado)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    152,
+    1154,
+    697,
+    25
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    132,
+    1188,
+    778,
+    148
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    429,
+    1154,
+    182,
+    183
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    696,
+    1154,
+    215,
+    182
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1730,
+    120,
+    103,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1668,
+    213,
+    91,
+    41
+   ],
+   "motivo": "nome da espécie Idler (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1492,
+    279,
+    450,
+    52
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1520,
+    394,
+    329,
+    158
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Minima (preservada)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1187,
+    940,
+    128,
+    30
+   ],
+   "motivo": "nome da forma Wild Idler (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1434,
+    940,
+    195,
+    35
+   ],
+   "motivo": "nome da forma All-Seeing Idler (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1750,
+    940,
+    118,
+    30
+   ],
+   "motivo": "nome da forma Evil Idler (preservado)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1150,
+    1154,
+    223,
+    157
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1416,
+    1154,
+    214,
+    158
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a31",
+   "rect": [
+    1692,
+    1154,
+    241,
+    157
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r8",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0099:ab:r8"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0099:ab:r23"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0099:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0099:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0099:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0099:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0099:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0099:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0099:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0099:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0099:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0099:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0099:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0099:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0099:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0099:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0099:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0099:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0099:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0099:ab:rx119"
+  }
+ ]
+}

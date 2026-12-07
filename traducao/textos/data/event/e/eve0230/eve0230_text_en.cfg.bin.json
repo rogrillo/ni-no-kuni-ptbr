@@ -1,0 +1,295 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0230/eve0230_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e930aad4cd392adad8345e42cc78d94c7a51becee13e650beab352e235bc52ac",
+  "bytes": 4240
+ },
+ "beta": {
+  "sha256": "e5f19c458d0dce36389a13a36cf9118622b6a400d48476996dc742b89a08ccfb",
+  "bytes": 4256
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Fizemos a coisa certa... não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:680502295:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Claro. A família é o que mais importa.\\nTodos nós sabemos disso...",
+   "refs": [
+    "EVENT_TEXT_INFO:61011924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "E, além disso, ele já não é nenhum garoto.\\nJá deve estar na hora de sossegar.",
+   "refs": [
+    "EVENT_TEXT_INFO:448382613:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "E você ainda tem a gente, Oliver!\\nNós três conseguimos, se trabalharmos juntos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1442336850:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Acho que sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:1289969939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hm? Você ouviu isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:2127889297:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073597165406:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Sr. Drippy?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071694403176:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Não estão esquecendo de alguém?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072629903417:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Haa... Haa...\\nUfa! Estou exausto, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Estão tentando ir embora sem mim, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Mas... Drippy... A gente achou que você queria ficar lá na Terra das Fadas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Quem te disse isso, rapaz? E quando exatamente?\\nQuero nomes, datas e horas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "A gente só achou... Todos os seus amigos estão lá.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Claro que estão, rapaz! E gosto muito deles,\\naté dos bobos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Mas você e eu somos uma equipe desde que você era pequenininho e eu era só um boneco, né, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Estive ao seu lado nas horas boas e nas ruins!\\nLembra do que você disse?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Você disse que eu era seu amigo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Todos vocês são meus amigos! Meus companheiros!\\nMeus irmãos e irmãs! Minha família.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Argh. Vou vomitar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Cala a boca, você! O que eu quero dizer é: vocês vão ter que me aguentar, querendo ou não, então enfiem isso nessas cabeças duras, tá?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Sim, senhor, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Hmph! A gente só quis ser legal depois de ouvir o que você disse aos seus amigos ontem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Ah, então agora a culpa é minha, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Já entendi! Vocês acham que eu não ando fazendo a minha parte, é? Beleza! Vou começar a usar um truquezinho que vai explodir essas mentes minúsculas de vocês!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071662180558:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Heh. Mal posso esperar para ver. Enfim, parece que a turma está toda aqui. Vamos voltar ao que deveríamos estar fazendo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Isso aí! Para <color:#1>Hamelin</color> e o próximo Grande Sábio!\\nAutumnia, lá vamos nós!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Vamos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

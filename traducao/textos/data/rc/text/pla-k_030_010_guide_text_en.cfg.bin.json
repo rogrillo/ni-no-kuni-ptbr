@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "911b298576be7daaa0ed9c781b694f202933414dbe465a03ca52ec39ff4e968b",
+  "bytes": 768
+ },
+ "beta": {
+  "sha256": "7d9b3214cae3b43e0584b8304fd736eeb6ccf642507a14faaffdac894b7cbfaf",
+  "bytes": 784
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Procure por Khulan, a Feiticeira dos Céus!",
+   "refs": [
+    "TEXT_INFO:1768342559:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Parece que a Khulan está em Perdida... Peça mais informações aos moradores!",
+   "refs": [
+    "TEXT_INFO:18446744073448428965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

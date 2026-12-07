@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1852/evz1852_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f46a0bd446a0af2c95c087ff0612c2f8e80039e90fe8397aaf414efe5c9ea6c4",
+  "bytes": 464
+ },
+ "beta": {
+  "sha256": "a9cc7c0d50adaaa960f183c6a34bcdcae8ff1fb6b92c400d5ac35abc9ac1cc88",
+  "bytes": 448
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ha ha! O bobalhão peludo tropeçou nos próprios pés! Agora é a sua chance de dar uma boa surra nele, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

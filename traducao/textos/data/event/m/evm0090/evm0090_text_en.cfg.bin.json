@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0090/evm0090_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "efb63df3a007d42d522044f64234d5675fe4f632ec1d3aa39986fadb9b3fa526",
+  "bytes": 992
+ },
+ "beta": {
+  "sha256": "7aff3b1187f7e8ba20263c1e985c676b2c440e1f99c4ac944d2de12e7d40e1fa",
+  "bytes": 976
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Olha! É um cristal!",
+   "refs": [
+    "EVENT_TEXT_INFO:809534392:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "É! Temos que quebrar!",
+   "refs": [
+    "EVENT_TEXT_INFO:693875449:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Parece que ele tem outras ideias.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072346644022:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Pobre Rei Tom...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764943352:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Vamos ter que dar uma surra real nele!",
+   "refs": [
+    "EVENT_TEXT_INFO:1742229001:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

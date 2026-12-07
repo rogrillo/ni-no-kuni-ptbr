@@ -1,0 +1,495 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0040/evb0040_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "428dd5e9bde7b43c84f4553b99785b6d3b434571d2f1278f27322594209e1d12",
+  "bytes": 6688
+ },
+ "beta": {
+  "sha256": "9eefa5ef127bc4fdbb31951d836582dc38abca8dfcf451f6efa2673853df0812",
+  "bytes": 6704
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Bum-bum, bum-bum, bum! Lá-lá, láaa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073063076616:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Sr. Drippy! Espera por mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:275542839:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Ahh! Uh! (Ele tropeça.)",
+   "refs": [
+    "EVENT_TEXT_INFO:994124020:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "...Caramba.",
+   "refs": [
+    "EVENT_TEXT_INFO:1596843504:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Ollie, este é o Velho Pai Carvalho!",
+   "refs": [
+    "EVENT_TEXT_INFO:1177998513:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Quem está aí?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073050388799:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Como vai, Vossa Folhosidade?",
+   "refs": [
+    "EVENT_TEXT_INFO:187825199:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Oh, Drippy. É você.\\nE a que devo essa honra?",
+   "refs": [
+    "EVENT_TEXT_INFO:304794990:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Bem, trouxe aqui uma visita de outro mundo, sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:956800685:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "E o negócio é o seguinte: eu queria saber se você\\nnão podia dar uma mãozinha pra gente.",
+   "refs": [
+    "EVENT_TEXT_INFO:956800685:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ah, eu devia imaginar.",
+   "refs": [
+    "EVENT_TEXT_INFO:538750956:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Você só vem me ver quando precisa.",
+   "refs": [
+    "EVENT_TEXT_INFO:538750956:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Desculpa, Vossa Altura. Você sabe que sou sempre muito grato.",
+   "refs": [
+    "EVENT_TEXT_INFO:1868380459:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "...Hmmm? Esse garoto...",
+   "refs": [
+    "EVENT_TEXT_INFO:183735832:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Ah, percebeu, foi, Vossa Casquência?",
+   "refs": [
+    "EVENT_TEXT_INFO:334014297:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Bem, bem. O Puro de Coração...",
+   "refs": [
+    "EVENT_TEXT_INFO:952497306:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Aquele que expulsará as trevas...",
+   "refs": [
+    "EVENT_TEXT_INFO:952497306:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "E você, Drippy, pretende...?",
+   "refs": [
+    "EVENT_TEXT_INFO:952497306:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Isso mesmo, Vossa Anciência—\\nvamos dar uma surra daquelas no Shadar!",
+   "refs": [
+    "EVENT_TEXT_INFO:568247771:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Você...? Ora... Ha ha ha ha ha!\\nImprudente como sempre, pelo visto.",
+   "refs": [
+    "EVENT_TEXT_INFO:1855935260:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Muito bem. Você terá minha ajuda.",
+   "refs": [
+    "EVENT_TEXT_INFO:2005164637:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Mas antes, é melhor darmos um familiar\\nao garoto, não acha?",
+   "refs": [
+    "EVENT_TEXT_INFO:2005164637:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Ah, é. Esqueci completamente!",
+   "refs": [
+    "EVENT_TEXT_INFO:1554592158:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Ele tem razão, Ollie.",
+   "refs": [
+    "EVENT_TEXT_INFO:1169293535:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Pode ser meio cedo, mas acho melhor\\nensinar você a conjurar familiares, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1169293535:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "\"Familiares\"?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072672123920:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "É, familiares.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073092017489:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Aqui no nosso mundo, você pode criar pequenas criaturas guerreiras a partir do seu coração, sabe? Elas são chamadas de familiares.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073092017489:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Pra onde a gente vai, os bichos só ficam maiores e mais malvados, então você vai precisar de uma mãozinha.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073092017489:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Ou garra, ou bico, ou... tentáculo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073092017489:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "Eu consigo mesmo fazer isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:28299557:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "Bem, só tem um jeito de descobrir.\\nVocê quer ajudar sua mãe, não quer?",
+   "refs": [
+    "EVENT_TEXT_INFO:414507108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Hã... Claro que quero.",
+   "refs": [
+    "EVENT_TEXT_INFO:865711015:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Bom, então pegue o seu Compêndio do Mago\\ne vire para a página marcada \"Criar Familiar\"!",
+   "refs": [
+    "EVENT_TEXT_INFO:713196262:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Mas, Sr. Drippy... não tem nenhuma magia chamada\\n<color:#8>Criar Familiar</color> aqui...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "O quê!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "O garoto tem razão. Veja o Compêndio do Mago dele...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Parece que faltam bem mais do que algumas\\npáginas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Sério? Ah, caramba!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Então quer dizer que não posso lançar a magia?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Ho ho ho! Não sou tão impotente assim, meu jovem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Oliver, não é? Deixe-me ver...<color:#8>Criar Familiar</color>... Ahh, sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Um presente meu para você, jovem Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Muito obrigado, Velho Pai Carvalho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 50,
+   "pt": "Mas ter a página de uma magia não garante que você conseguirá usá-la.",
+   "refs": [
+    "EVENT_TEXT_INFO:300140990:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Algumas magias simplesmente não são feitas para certos magos.\\nÉ a vida...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071665946678:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Não se preocupe com isso agora, garoto.\\nExperimenta logo <color:#8>Criar Familiar</color>, tá?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Com certeza, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

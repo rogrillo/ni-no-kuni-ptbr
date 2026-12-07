@@ -1,0 +1,42 @@
+{
+ "spread": "top_chap4",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Auxiliar: Índice do Capítulo 4 (Provisões)",
+ "window": [
+  2900,
+  1500,
+  3800,
+  500
+ ],
+ "atlasOwn": false,
+ "regions": [
+  {
+   "id": "scroll",
+   "rect": [
+    3260,
+    1652,
+    770,
+    118
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 22,
+   "unit": "book:top_chap4:a:scroll",
+   "xh": 38
+  },
+  {
+   "id": "sub",
+   "rect": [
+    4942,
+    1674,
+    960,
+    80
+   ],
+   "family": "titulo",
+   "unit": "book:top_chap4:a:sub"
+  }
+ ]
+}

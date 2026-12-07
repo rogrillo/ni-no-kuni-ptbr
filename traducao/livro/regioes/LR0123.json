@@ -1,0 +1,563 @@
+{
+ "spread": "LR0123",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Daemonia): Ice Maiden e Lightshade",
+ "atlasOwn": false,
+ "skeleton": "0559894838fa3052",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    330,
+    121,
+    12,
+    12
+   ],
+   "motivo": "ponto do i do cabeçalho Daemonia (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    313,
+    128,
+    44,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Daemonia (preservado)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    189,
+    453,
+    127,
+    38
+   ],
+   "motivo": "nome da forma Ice Queen (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    430,
+    453,
+    204,
+    35
+   ],
+   "motivo": "nome da forma Eldritch Empress (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    705,
+    453,
+    211,
+    35
+   ],
+   "motivo": "nome da forma Sinister Sovereign (preservado)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    122,
+    512,
+    819,
+    122
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    136,
+    669,
+    239,
+    183
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    429,
+    671,
+    191,
+    181
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    696,
+    671,
+    182,
+    157
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    44,
+    700,
+    40,
+    136
+   ],
+   "motivo": "aba lateral do gênero Daemonia (preservada)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    240,
+    950,
+    211,
+    42
+   ],
+   "motivo": "nome da espécie Ice Maiden (preservado)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    122,
+    1028,
+    449,
+    299
+   ],
+   "motivo": "(texto em @x101, @x102, @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    122,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1705,
+    120,
+    128,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Daemonia (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1199,
+    452,
+    799,
+    33
+   ],
+   "motivo": "nomes das formas Sunshade, Starshade e Nightshade (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    512,
+    874,
+    51
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    560,
+    881,
+    56
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1122,
+    612,
+    881,
+    24
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1681,
+    642,
+    316,
+    19
+   ],
+   "motivo": "(texto em @x116); aba direita em @x110"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1198,
+    453,
+    111,
+    29
+   ],
+   "motivo": "nome da forma Sunshade (preservado)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1475,
+    453,
+    113,
+    29
+   ],
+   "motivo": "nome da forma Starshade (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1744,
+    452,
+    133,
+    36
+   ],
+   "motivo": "nome da forma Nightshade (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1150,
+    671,
+    185,
+    184
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1416,
+    671,
+    176,
+    181
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1709,
+    671,
+    190,
+    184
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1964,
+    704,
+    40,
+    128
+   ],
+   "motivo": "aba lateral do gênero Daemonia (preservada)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1616,
+    950,
+    199,
+    51
+   ],
+   "motivo": "nome da espécie Lightshade (preservado)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1492,
+    1028,
+    449,
+    76
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1520,
+    1143,
+    311,
+    185
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a31",
+   "rect": [
+    1492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r3",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0123:ab:r3"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0123:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    1020,
+    452,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0123:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0123:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0123:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0123:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0123:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0123:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0123:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0123:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0123:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0123:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0123:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0123:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0123:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0123:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0123:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0123:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0123:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0123:ab:rx119"
+  }
+ ]
+}

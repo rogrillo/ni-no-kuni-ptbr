@@ -1,0 +1,1259 @@
+[
+ {
+  "package": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak",
+  "texture": "cmn01_f01",
+  "domain": "batalha-hud",
+  "styles": {
+   "lvA": [
+    [
+     "es",
+     [
+      448,
+      65,
+      49,
+      29
+     ],
+     "Niv."
+    ],
+    [
+     "en",
+     [
+      449,
+      65,
+      45,
+      29
+     ],
+     "Lv."
+    ]
+   ],
+   "lvB": [
+    [
+     "es",
+     [
+      366,
+      112,
+      51,
+      30
+     ],
+     "Niv."
+    ],
+    [
+     "en",
+     [
+      366,
+      112,
+      45,
+      30
+     ],
+     "Lv."
+    ]
+   ]
+  },
+  "ops": [
+   {
+    "id": "cmn01_f01.sep1",
+    "kind": "pixcopy",
+    "rect": [
+     451,
+     27,
+     18,
+     18
+    ],
+    "source": "es",
+    "en": ",",
+    "pt": ".",
+    "context": "separador de milhar (números brancos)"
+   },
+   {
+    "id": "cmn01_f01.sep2",
+    "kind": "copy",
+    "rect": [
+     944,
+     60,
+     76,
+     52
+    ],
+    "source": "es",
+    "en": ",",
+    "pt": ".",
+    "context": "separador de milhar (dinheiro, números grandes)"
+   },
+   {
+    "id": "cmn01_f01.sep3",
+    "kind": "pixcopy",
+    "rect": [
+     515,
+     127,
+     18,
+     25
+    ],
+    "source": "es",
+    "en": ",",
+    "pt": ".",
+    "context": "separador de milhar (dinheiro, números amarelos)"
+   },
+   {
+    "id": "cmn01_f01.lv1",
+    "rect": [
+     446,
+     63,
+     52,
+     35
+    ],
+    "en": "Lv.",
+    "pt": "Nv.",
+    "style": "lvA",
+    "align": "left",
+    "context": "nível (painel dos familiares)"
+   },
+   {
+    "id": "cmn01_f01.lv2",
+    "rect": [
+     363,
+     111,
+     55,
+     34
+    ],
+    "en": "Lv.",
+    "pt": "Nv.",
+    "style": "lvB",
+    "align": "left",
+    "context": "nível (números amarelos)"
+   },
+   {
+    "id": "cmn01_f01.lv3",
+    "rect": [
+     439,
+     209,
+     58,
+     33
+    ],
+    "en": "Lv.",
+    "pt": "Nv.",
+    "langs": {
+     "en": "Lv.",
+     "es": "Niv.",
+     "fr": "Niv."
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak",
+  "texture": "cmn01_f02",
+  "domain": "retiro-familiares",
+  "styles": {
+   "gray": [
+    [
+     "en",
+     [
+      4,
+      4,
+      204,
+      42
+     ],
+     "Equipment"
+    ],
+    [
+     "en",
+     [
+      3,
+      99,
+      208,
+      35
+     ],
+     "Commands"
+    ],
+    [
+     "en",
+     [
+      3,
+      147,
+      265,
+      35
+     ],
+     "Current Tricks"
+    ],
+    [
+     "en",
+     [
+      4,
+      244,
+      247,
+      35
+     ],
+     "Miracle Move"
+    ],
+    [
+     "fr",
+     [
+      4,
+      3,
+      225,
+      44
+     ],
+     "Équipement"
+    ],
+    [
+     "es",
+     [
+      4,
+      147,
+      330,
+      35
+     ],
+     "Poderes actuales"
+    ],
+    [
+     "it",
+     [
+      2,
+      148,
+      258,
+      34
+     ],
+     "Abilità attuali"
+    ],
+    [
+     "fr",
+     [
+      3,
+      247,
+      251,
+      35
+     ],
+     "Botte secrète"
+    ],
+    [
+     "de",
+     [
+      2,
+      147,
+      282,
+      35
+     ],
+     "Aktuelle Tricks"
+    ]
+   ],
+   "yellowL": {
+    "lines": [
+     [
+      "en",
+      [
+       4,
+       196,
+       307,
+       35
+      ],
+      "Learnable Tricks"
+     ],
+     [
+      "es",
+      [
+       4,
+       196,
+       378,
+       41
+      ],
+      "Poderes potenciales"
+     ],
+     [
+      "fr",
+      [
+       3,
+       198,
+       337,
+       40
+      ],
+      "Talents potentiels"
+     ],
+     [
+      "de",
+      [
+       4,
+       196,
+       288,
+       35
+      ],
+      "Lernbare Tricks"
+     ]
+    ],
+    "donors": [
+     "gray"
+    ]
+   },
+   "stam": [
+    [
+     "en",
+     [
+      32,
+      116,
+      129,
+      29
+     ],
+     "Stamina",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f03"
+     }
+    ],
+    [
+     "es",
+     [
+      34,
+      116,
+      124,
+      34
+     ],
+     "Energía",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f03"
+     }
+    ],
+    [
+     "fr",
+     [
+      10,
+      116,
+      173,
+      29
+     ],
+     "Endurance",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f03"
+     }
+    ],
+    [
+     "it",
+     [
+      8,
+      116,
+      176,
+      29
+     ],
+     "Resistenza",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f03"
+     }
+    ]
+   ],
+   "cr2": [
+    [
+     "es",
+     [
+      372,
+      224,
+      109,
+      24
+     ],
+     "Precisión",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f03"
+     }
+    ],
+    [
+     "fr",
+     [
+      229,
+      224,
+      95,
+      29
+     ],
+     "Esquive",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f03"
+     }
+    ],
+    [
+     "en",
+     [
+      372,
+      152,
+      98,
+      24
+     ],
+     "Defense",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f03"
+     }
+    ]
+   ],
+   "yellowS": {
+    "lines": [
+     [
+      "en",
+      [
+       10,
+       289,
+       170,
+       28
+      ],
+      "Movement"
+     ],
+     [
+      "en",
+      [
+       40,
+       317,
+       110,
+       32
+      ],
+      "Speed"
+     ],
+     [
+      "en",
+      [
+       40,
+       349,
+       112,
+       28
+      ],
+      "Attack"
+     ],
+     [
+      "it",
+      [
+       6,
+       288,
+       175,
+       32
+      ],
+      "Velocità di"
+     ],
+     [
+      "it",
+      [
+       6,
+       320,
+       175,
+       22
+      ],
+      "movimento"
+     ],
+     [
+      "es",
+      [
+       62,
+       288,
+       62,
+       32
+      ],
+      "Vel."
+     ],
+     [
+      "es",
+      [
+       5,
+       320,
+       178,
+       22
+      ],
+      "movimiento"
+     ],
+     [
+      "es",
+      [
+       7,
+       362,
+       180,
+       36
+      ],
+      "Vel. ataque"
+     ]
+    ],
+    "donors": [
+     "stam",
+     "cr2"
+    ]
+   }
+  },
+  "ops": [
+   {
+    "id": "cmn01_f02.equip1",
+    "rect": [
+     0,
+     1,
+     250,
+     48
+    ],
+    "area": [
+     0,
+     0,
+     400,
+     48
+    ],
+    "en": "Equipment",
+    "pt": "Equipamento",
+    "style": "gray",
+    "align": "left",
+    "context": "aba de equipamento do familiar"
+   },
+   {
+    "id": "cmn01_f02.equip2",
+    "rect": [
+     0,
+     50,
+     250,
+     46
+    ],
+    "area": [
+     0,
+     49,
+     400,
+     47
+    ],
+    "en": "Equipment",
+    "pt": "Equipamento",
+    "style": "gray",
+    "align": "left",
+    "context": "aba de equipamento do familiar"
+   },
+   {
+    "id": "cmn01_f02.commands",
+    "rect": [
+     0,
+     96,
+     260,
+     42
+    ],
+    "area": [
+     0,
+     96,
+     400,
+     42
+    ],
+    "en": "Commands",
+    "pt": "Comandos",
+    "style": "gray",
+    "align": "left",
+    "context": "aba de comandos"
+   },
+   {
+    "id": "cmn01_f02.current",
+    "rect": [
+     0,
+     144,
+     300,
+     42
+    ],
+    "area": [
+     0,
+     144,
+     400,
+     42
+    ],
+    "en": "Current Tricks",
+    "pt": "Truques atuais",
+    "style": "gray",
+    "align": "left",
+    "context": "truques atuais do familiar"
+   },
+   {
+    "id": "cmn01_f02.learnable",
+    "rect": [
+     0,
+     192,
+     340,
+     46
+    ],
+    "area": [
+     0,
+     192,
+     400,
+     46
+    ],
+    "en": "Learnable Tricks",
+    "pt": "Truques a aprender",
+    "style": "yellowL",
+    "align": "left",
+    "context": "truques que o familiar pode aprender"
+   },
+   {
+    "id": "cmn01_f02.movespeed",
+    "rect": [
+     4,
+     286,
+     190,
+     63
+    ],
+    "en": "Movement Speed",
+    "pt": "Vel. de\nmovimento",
+    "style": "yellowS",
+    "noBorderCheck": true,
+    "context": "atributo do familiar (duas linhas; termo dos tutoriais: Velocidade de Movimento)",
+    "space": 10,
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "dy": -1
+   },
+   {
+    "id": "cmn01_f02.atkspeed",
+    "rect": [
+     4,
+     349,
+     190,
+     62
+    ],
+    "en": "Attack Speed",
+    "pt": "Vel. de\nataque",
+    "style": "yellowS",
+    "noBorderCheck": true,
+    "context": "atributo do familiar (duas linhas)",
+    "space": 10,
+    "runs": true,
+    "heal": true,
+    "fit": "tracking"
+   },
+   {
+    "id": "cmn01_f02.new",
+    "kind": "pixcopy",
+    "rect": [
+     386,
+     464,
+     126,
+     48
+    ],
+    "source": "it",
+    "en": "NEW",
+    "pt": "NOVO",
+    "cut": [
+     420,
+     440
+    ],
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak",
+  "texture": "cmn01_f03",
+  "domain": "retiro-familiares",
+  "styles": {
+   "cream": {
+    "lines": [
+     [
+      "en",
+      [
+       288,
+       1,
+       197,
+       33
+      ],
+      "Number in Bag"
+     ],
+     [
+      "en",
+      [
+       275,
+       37,
+       220,
+       33
+      ],
+      "Equipped/In Bag"
+     ],
+     [
+      "en",
+      [
+       311,
+       73,
+       148,
+       27
+      ],
+      "Learned at"
+     ],
+     [
+      "es",
+      [
+       312,
+       2,
+       148,
+       26
+      ],
+      "Existencias"
+     ],
+     [
+      "es",
+      [
+       313,
+       74,
+       143,
+       32
+      ],
+      "Requisitos"
+     ],
+     [
+      "it",
+      [
+       281,
+       37,
+       209,
+       27
+      ],
+      "In uso/In borsa"
+     ],
+     [
+      "it",
+      [
+       301,
+       74,
+       167,
+       32
+      ],
+      "Prerequisito"
+     ],
+     [
+      "it",
+      [
+       288,
+       109,
+       191,
+       27
+      ],
+      "Limite di crescita"
+     ]
+    ],
+    "donors": [
+     "grayX"
+    ]
+   },
+   "cream2": {
+    "lines": [
+     [
+      "en",
+      [
+       226,
+       151,
+       78,
+       25
+      ],
+      "Attack"
+     ],
+     [
+      "en",
+      [
+       372,
+       152,
+       98,
+       24
+      ],
+      "Defense"
+     ],
+     [
+      "en",
+      [
+       228,
+       188,
+       113,
+       29
+      ],
+      "Mag. Atk."
+     ],
+     [
+      "en",
+      [
+       372,
+       188,
+       113,
+       29
+      ],
+      "Mag. Def."
+     ],
+     [
+      "en",
+      [
+       228,
+       224,
+       93,
+       24
+      ],
+      "Evasion"
+     ],
+     [
+      "en",
+      [
+       370,
+       225,
+       112,
+       28
+      ],
+      "Accuracy"
+     ],
+     [
+      "es",
+      [
+       226,
+       153,
+       88,
+       28
+      ],
+      "Ataque"
+     ],
+     [
+      "es",
+      [
+       372,
+       224,
+       109,
+       24
+      ],
+      "Precisión"
+     ],
+     [
+      "fr",
+      [
+       229,
+       224,
+       95,
+       29
+      ],
+      "Esquive"
+     ],
+     [
+      "fr",
+      [
+       373,
+       188,
+       113,
+       29
+      ],
+      "Déf. mag."
+     ],
+     [
+      "fr",
+      [
+       373,
+       152,
+       98,
+       24
+      ],
+      "Défense"
+     ]
+    ],
+    "donors": [
+     "grayX"
+    ]
+   },
+   "yellow": {
+    "lines": [
+     [
+      "en",
+      [
+       32,
+       116,
+       129,
+       29
+      ],
+      "Stamina"
+     ],
+     [
+      "es",
+      [
+       34,
+       116,
+       124,
+       34
+      ],
+      "Energía"
+     ],
+     [
+      "fr",
+      [
+       10,
+       116,
+       173,
+       29
+      ],
+      "Endurance"
+     ],
+     [
+      "it",
+      [
+       8,
+       116,
+       176,
+       29
+      ],
+      "Resistenza"
+     ],
+     [
+      "de",
+      [
+       18,
+       117,
+       157,
+       29
+      ],
+      "Ausdauer"
+     ],
+     [
+      "en",
+      [
+       1,
+       154,
+       158,
+       30
+      ],
+      "Exp. to"
+     ],
+     [
+      "en",
+      [
+       1,
+       184,
+       160,
+       27
+      ],
+      "Next Level"
+     ],
+     [
+      "es",
+      [
+       1,
+       152,
+       130,
+       30
+      ],
+      "Exp. para"
+     ],
+     [
+      "es",
+      [
+       0,
+       182,
+       190,
+       31
+      ],
+      "siguiente nivel"
+     ]
+    ],
+    "donors": [
+     "cream2",
+     "cream",
+     "grayX"
+    ]
+   },
+   "red": [
+    [
+     "en",
+     [
+      21,
+      226,
+      84,
+      25
+     ],
+     "NEW"
+    ],
+    [
+     "it",
+     [
+      10,
+      226,
+      110,
+      26
+     ],
+     "NUOVO"
+    ],
+    [
+     "es",
+     [
+      5,
+      226,
+      116,
+      26
+     ],
+     "NOVEDAD"
+    ]
+   ],
+   "grayX": [
+    [
+     "en",
+     [
+      4,
+      4,
+      204,
+      42
+     ],
+     "Equipment",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f02"
+     }
+    ],
+    [
+     "en",
+     [
+      3,
+      99,
+      208,
+      35
+     ],
+     "Commands",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f02"
+     }
+    ],
+    [
+     "en",
+     [
+      4,
+      244,
+      247,
+      35
+     ],
+     "Miracle Move",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f02"
+     }
+    ],
+    [
+     "it",
+     [
+      2,
+      148,
+      258,
+      34
+     ],
+     "Abilità attuali",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f02"
+     }
+    ],
+    [
+     "en",
+     [
+      3,
+      147,
+      265,
+      35
+     ],
+     "Current Tricks",
+     {
+      "src": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak|cmn01_f02"
+     }
+    ]
+   ]
+  },
+  "ops": [
+   {
+    "id": "cmn01_f03.bag",
+    "rect": [
+     262,
+     0,
+     250,
+     36
+    ],
+    "en": "Number in Bag",
+    "pt": "Na bolsa",
+    "style": "cream",
+    "context": "quantidade na bolsa (catálogo do cassino, bilhetes, Caldeirão)"
+   },
+   {
+    "id": "cmn01_f03.equipped",
+    "rect": [
+     262,
+     36,
+     250,
+     36
+    ],
+    "en": "Equipped/In Bag",
+    "pt": "Equipado/Na bolsa",
+    "style": "cream",
+    "context": "equipado/na bolsa"
+   },
+   {
+    "id": "cmn01_f03.learned",
+    "rect": [
+     262,
+     72,
+     250,
+     34
+    ],
+    "en": "Learned at",
+    "pt": "Requisito",
+    "style": "cream",
+    "context": "nível em que o truque é aprendido (cabeçalho)"
+   },
+   {
+    "id": "cmn01_f03.growth",
+    "rect": [
+     262,
+     107,
+     250,
+     32
+    ],
+    "en": "Growth Limit",
+    "pt": "Limite",
+    "style": "cream",
+    "context": "limite de crescimento (cabeçalho; decisão aprovada pelo Usuário: Limite)"
+   },
+   {
+    "id": "cmn01_f03.stamina",
+    "rect": [
+     0,
+     112,
+     210,
+     38
+    ],
+    "en": "Stamina",
+    "pt": "Resistência",
+    "style": "yellow",
+    "context": "medidor do familiar (termo dos tutoriais: medidor de resistência)",
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "maxWidth": 178,
+    "budgetException": "largura oficial máxima 176 px (it); 178 px = +2 px (cerca de 0,75 px por lado na tela), dentro do retângulo livre de 210 px; a alternativa (comprimir por reamostragem ou apertar as junções para 1 px) deixa o rótulo borrado ou com letras coladas"
+   },
+   {
+    "id": "cmn01_f03.nextlevel",
+    "rect": [
+     0,
+     150,
+     205,
+     63
+    ],
+    "area": [
+     0,
+     150,
+     200,
+     63
+    ],
+    "en": "Exp. to Next Level",
+    "pt": "Exp. para\npróximo nível",
+    "style": "yellow",
+    "context": "experiência para o próximo nível (duas linhas)",
+    "align": "left",
+    "anchor": 2,
+    "runs": true,
+    "heal": true,
+    "fit": "tracking"
+   },
+   {
+    "id": "cmn01_f03.new",
+    "rect": [
+     0,
+     220,
+     200,
+     34
+    ],
+    "en": "NEW",
+    "pt": "NOVO",
+    "style": "red",
+    "context": "marcador de novidade"
+   },
+   {
+    "id": "cmn01_f03.attack",
+    "kind": "pixcopy",
+    "rect": [
+     225,
+     150,
+     100,
+     33
+    ],
+    "source": "es",
+    "en": "Attack",
+    "pt": "Ataque",
+    "context": "atributo (arte oficial em espanhol idêntica ao PT)"
+   },
+   {
+    "id": "cmn01_f03.defense",
+    "rect": [
+     366,
+     148,
+     146,
+     36
+    ],
+    "en": "Defense",
+    "pt": "Defesa",
+    "style": "cream2",
+    "align": "left",
+    "context": "atributo"
+   },
+   {
+    "id": "cmn01_f03.matk",
+    "rect": [
+     224,
+     185,
+     140,
+     34
+    ],
+    "en": "Mag. Atk.",
+    "pt": "Atq. Mág.",
+    "style": "cream2",
+    "align": "left",
+    "context": "atributo (termo do menu principal)"
+   },
+   {
+    "id": "cmn01_f03.mdef",
+    "rect": [
+     366,
+     185,
+     146,
+     34
+    ],
+    "en": "Mag. Def.",
+    "pt": "Def. Mág.",
+    "style": "cream2",
+    "align": "left",
+    "context": "atributo (termo do menu principal)"
+   },
+   {
+    "id": "cmn01_f03.evasion",
+    "rect": [
+     224,
+     221,
+     140,
+     35
+    ],
+    "en": "Evasion",
+    "pt": "Esquiva",
+    "style": "cream2",
+    "align": "left",
+    "context": "atributo (termo do menu principal)"
+   },
+   {
+    "id": "cmn01_f03.accuracy",
+    "rect": [
+     366,
+     221,
+     146,
+     35
+    ],
+    "en": "Accuracy",
+    "pt": "Precisão",
+    "style": "cream2",
+    "align": "left",
+    "context": "atributo"
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/common-resource/cmn_img01.0.40d_en.imgpak",
+  "texture": "cmn01_f04",
+  "domain": "batalha-hud",
+  "styles": {},
+  "ops": [
+   {
+    "id": "cmn01_f04.poisoned",
+    "kind": "pixcopy",
+    "rect": [
+     4,
+     38,
+     128,
+     46
+    ],
+    "source": "es",
+    "en": "Poisoned",
+    "pt": "Veneno",
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ }
+]

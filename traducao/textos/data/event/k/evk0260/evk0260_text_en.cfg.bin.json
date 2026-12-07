@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0260/evk0260_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6e7c5af2d71251ebc5ae69d079c870cc2eb8bc14b7a2d3039a298831378a896b",
+  "bytes": 704
+ },
+ "beta": {
+  "sha256": "f7f26f506ec73104e249adb6e002e5fbe4114cc301d8604ba4e5723337851937",
+  "bytes": 688
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Nossa! Que sensação estranha. Acho que é assim que todo mundo que nos ajudou se sentiu, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073125817324:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Boa, Ollie!\\nEu disse que valia a pena tentar, não disse?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072706054829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Espera, Phil! Tem uma coisa que preciso dividir com você...",
+   "refs": [
+    "EVENT_TEXT_INFO:1136117346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

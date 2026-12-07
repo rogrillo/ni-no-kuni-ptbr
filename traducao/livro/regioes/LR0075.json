@@ -1,0 +1,210 @@
+{
+ "spread": "LR0075",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 4 — Provisões: Lições para Aspirantes a Mago 8 (A Corujique; Tipos de baú do tesouro) / Capítulo 5 — Criaturas e Familiares (abertura)",
+ "manter": [
+  {
+   "rect": [
+    496,
+    166,
+    32,
+    24
+   ],
+   "motivo": "numeral \"8\" do título (arte); a caixa do título apagava a parte de cima (começa abaixo do pé do \"r\" de \"Aspiring\", que desce até y 165)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "db2e68872d7ffae8",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    501,
+    167,
+    21,
+    17
+   ],
+   "motivo": "numeral \"8\" do título (arte)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    242,
+    976,
+    531,
+    35
+   ],
+   "motivo": "título \"Types of Treasure Chest\" com volutas (texto em @x71, só as palavras)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    314,
+    130,
+    392,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0075:ab:r1"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    40,
+    456,
+    48,
+    224
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0075:ab:r3"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    40,
+    696,
+    64,
+    416
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0075:ab:r6"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    380,
+    499,
+    240,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "unit": "book:LR0075:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    195,
+    600,
+    633,
+    288
+   ],
+   "family": "texto",
+   "align": "justify",
+   "shape": [
+    [
+     7,
+     0
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0075:ab:r5"
+  },
+  {
+   "id": "rx71",
+   "rect": [
+    350,
+    976,
+    316,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0075:ab:rx71"
+  },
+  {
+   "id": "r8-9",
+   "rect": [
+    218,
+    1027,
+    579,
+    288
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     5,
+     10
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0075:ab:r8-9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1429,
+    526,
+    249,
+    69
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 330,
+   "donors": {
+    "es": [
+     "Capítulo cinco"
+    ]
+   },
+   "unit": "book:LR0075:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1397,
+    643,
+    321,
+    85
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": [
+     "Criaturas"
+    ]
+   },
+   "unit": "book:LR0075:ab:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1315,
+    731,
+    467,
+    86
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0075:ab:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1354,
+    997,
+    401,
+    125
+   ],
+   "family": "texto",
+   "align": "center",
+   "limit": 400,
+   "atlas": true,
+   "unit": "book:LR0075:ab:r13"
+  }
+ ]
+}

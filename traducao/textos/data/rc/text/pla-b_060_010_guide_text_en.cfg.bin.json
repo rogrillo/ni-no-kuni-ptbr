@@ -1,0 +1,46 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-b_060_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8cc44bf3dc1c5823f8037f94430a2123da68c00b1f0d3171da9faba7dee949b2",
+  "bytes": 912
+ },
+ "beta": {
+  "sha256": "36169e193ea4d79eaa00692ba0aa559df3f37a587a348633cce37ba94f8c66d0",
+  "bytes": 896
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Procure o gato Timmy em Motorville!",
+   "refs": [
+    "TEXT_INFO:37445731:0/2",
+    "TEXT_INFO:18446744072018342361:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Siga a garota misteriosa que se chama Pea!",
+   "refs": [
+    "TEXT_INFO:18446744073377481039:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Leve o Timmy à loja da Leila!",
+   "refs": [
+    "TEXT_INFO:1917949164:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

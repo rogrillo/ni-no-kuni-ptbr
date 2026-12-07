@@ -1,0 +1,104 @@
+{
+ "spread": "LR0042",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "regions": [
+  {
+   "id": "alch",
+   "rect": [
+    120,
+    124,
+    236,
+    40
+   ],
+   "family": "titulo",
+   "pt": [
+    "Fórmulas alquímicas"
+   ]
+  },
+  {
+   "id": "h1",
+   "rect": [
+    124,
+    380,
+    280,
+    56
+   ],
+   "family": "titulo",
+   "pt": [
+    "Escudo titânico"
+   ]
+  },
+  {
+   "id": "h2",
+   "rect": [
+    540,
+    380,
+    228,
+    56
+   ],
+   "family": "titulo",
+   "pt": [
+    "Manto de mago"
+   ]
+  },
+  {
+   "id": "m1t",
+   "rect": [
+    120,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "pt": [
+    "Materiais:"
+   ]
+  },
+  {
+   "id": "m1",
+   "rect": [
+    158,
+    466,
+    230,
+    98
+   ],
+   "family": "texto",
+   "pt": [
+    "Escudo do campeão",
+    "Caleidopedras",
+    "Pergaminhos da verdade"
+   ]
+  },
+  {
+   "id": "m2t",
+   "rect": [
+    536,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "pt": [
+    "Materiais:"
+   ]
+  },
+  {
+   "id": "m2",
+   "rect": [
+    574,
+    466,
+    310,
+    98
+   ],
+   "family": "texto",
+   "pt": [
+    "Maços de folhas de carvalho velho",
+    "Pedras rituais",
+    "Sementes da discórdia"
+   ]
+  }
+ ]
+}

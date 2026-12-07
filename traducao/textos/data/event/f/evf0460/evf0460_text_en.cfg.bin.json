@@ -1,0 +1,147 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0460/evf0460_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d541cd6140923448b37a9a979d6e5d9edecd68775cdcbf8972662e5c31067ddf",
+  "bytes": 1888
+ },
+ "beta": {
+  "sha256": "a29af3249f61e2e789b330102a745ce1045c395b51f6b62d153968754fcac0aa",
+  "bytes": 1920
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Certo! Todos juntos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1420379950:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Hoje, amanhã, ontem também!\\nLeve-nos a salvo, e leve-nos bem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071704083629:0/2",
+    "EVENT_TEXT_INFO:18446744073189931363:0/2",
+    "EVENT_TEXT_INFO:18446744073577170978:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "(arqueja)",
+   "refs": [
+    "EVENT_TEXT_INFO:579007574:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "O Oliver sumiu...",
+   "refs": [
+    "EVENT_TEXT_INFO:999933207:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Todos sumiram...",
+   "refs": [
+    "EVENT_TEXT_INFO:999933207:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "...Deu certo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hã? A gente não continua no mesmo lugar...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "De jeito nenhum, rapaz. Isso é impossível.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Eu sei quando um feitiço funciona, e esse funcionou direitinho. Estamos de volta ao nosso tempo, sem dúvida nenhuma.",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "É. Este lugar está... diferente, de algum jeito.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Conseguimos voltar. É isso que importa.\\nAgora, não tem alguém que a gente devia ajudar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "C-Claro! Vamos, Oliver, vamos achar o Marcassin!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Com certeza! Vamos devolver a <color:#1>fé</color> dele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

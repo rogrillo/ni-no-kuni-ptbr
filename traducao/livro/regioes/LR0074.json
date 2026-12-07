@@ -1,0 +1,839 @@
+{
+ "spread": "LR0074",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 3 — Provisões: Gemas e gotas / Lições para Aspirantes a Mago 7 (Meios de transporte, parte 2: navios, barcos alados, Porco Grosso)",
+ "manter": [
+  {
+   "rect": [
+    1546,
+    168,
+    28,
+    32
+   ],
+   "motivo": "numeral \"7\" do título (arte); a caixa do título apagava a parte de cima (começa abaixo do pé do \"p\" de \"Aspiring\", que desce até y 165)"
+  },
+  {
+   "rect": [
+    1715,
+    274,
+    22,
+    30
+   ],
+   "motivo": "\"2)\" original da faixa, no fim do arco (o numeral não existe no atlas da família; o PT termina em \"(parte\" antes dele)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "04ababe652f5f1b6",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    244,
+    252,
+    649,
+    192
+   ],
+   "motivo": "parágrafo de abertura, cabeçalho \"Gems that Confer Tricks\" e dois primeiros nomes da coluna direita juntos pela caixa automática (texto em @x131, @x132, @x116 e @x117)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    168,
+    376,
+    181,
+    68
+   ],
+   "motivo": "nomes das gemas da coluna esquerda (texto em @x101 a @x115)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    168,
+    463,
+    188,
+    155
+   ],
+   "motivo": "nomes das gemas da coluna esquerda (texto em @x101 a @x115)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    168,
+    636,
+    194,
+    112
+   ],
+   "motivo": "nomes das gemas da coluna esquerda (texto em @x101 a @x115)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    168,
+    766,
+    224,
+    112
+   ],
+   "motivo": "nomes das gemas da coluna esquerda (texto em @x101 a @x115)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    168,
+    896,
+    272,
+    120
+   ],
+   "motivo": "nomes das gemas da coluna esquerda (texto em @x101 a @x115)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    541,
+    463,
+    162,
+    25
+   ],
+   "motivo": "nomes das gemas da coluna direita (texto em @x118 a @x130)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    536,
+    506,
+    220,
+    33
+   ],
+   "motivo": "nomes das gemas da coluna direita (texto em @x118 a @x130)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    541,
+    550,
+    112,
+    25
+   ],
+   "motivo": "nomes das gemas da coluna direita (texto em @x118 a @x130)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    536,
+    593,
+    208,
+    33
+   ],
+   "motivo": "nomes das gemas da coluna direita (texto em @x118 a @x130)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    541,
+    636,
+    173,
+    112
+   ],
+   "motivo": "nomes das gemas da coluna direita (texto em @x118 a @x130)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    541,
+    766,
+    147,
+    112
+   ],
+   "motivo": "nomes das gemas da coluna direita (texto em @x118 a @x130)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    541,
+    896,
+    191,
+    68
+   ],
+   "motivo": "nomes das gemas da coluna direita (texto em @x118 a @x130)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    536,
+    983,
+    256,
+    33
+   ],
+   "motivo": "nomes das gemas da coluna direita (texto em @x118 a @x130)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    156,
+    1219,
+    498,
+    25
+   ],
+   "motivo": "cabeçalhos e textos das duas colunas de gotas juntos pela caixa automática (texto em @x133 a @x136)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    296,
+    1239,
+    346,
+    13
+   ],
+   "motivo": "cabeçalhos e textos das duas colunas de gotas juntos pela caixa automática (texto em @x133 a @x136)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    174,
+    1254,
+    686,
+    128
+   ],
+   "motivo": "cabeçalhos e textos das duas colunas de gotas juntos pela caixa automática (texto em @x133 a @x136)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1547,
+    170,
+    21,
+    12
+   ],
+   "motivo": "numeral \"7\" do título (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1349,
+    307,
+    339,
+    20
+   ],
+   "motivo": "borda inferior da faixa (arte)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1286,
+    383,
+    305,
+    38
+   ],
+   "motivo": "título \"Ships\" (texto em @x137, só a palavra, entre as volutas)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1432,
+    740,
+    404,
+    39
+   ],
+   "motivo": "título \"Flying Boats\" (texto em @x138, só as palavras, entre as volutas)"
+  },
+  {
+   "id": "a32",
+   "rect": [
+    1256,
+    1019,
+    380,
+    35
+   ],
+   "motivo": "título \"Porco Grosso\" com volutas (nome próprio mantido; original preservado)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    362,
+    121,
+    292,
+    66
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0074:ab:r1"
+  },
+  {
+   "id": "rx131",
+   "rect": [
+    264,
+    250,
+    628,
+    56
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0074:ab:rx131"
+  },
+  {
+   "id": "rx132",
+   "rect": [
+    350,
+    320,
+    316,
+    32
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 13.3,
+   "unit": "book:LR0074:ab:rx132"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    40,
+    456,
+    48,
+    224
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0074:ab:r4"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    40,
+    700,
+    60,
+    252
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0074:ab:r12"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    258,
+    1045,
+    642,
+    150
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0074:ab:r18"
+  },
+  {
+   "id": "rx133",
+   "rect": [
+    174,
+    1219,
+    320,
+    26
+   ],
+   "family": "titulo",
+   "xh": 10.4,
+   "unit": "book:LR0074:ab:rx133"
+  },
+  {
+   "id": "rx134",
+   "rect": [
+    531,
+    1219,
+    322,
+    26
+   ],
+   "family": "titulo",
+   "xh": 10.4,
+   "unit": "book:LR0074:ab:rx134"
+  },
+  {
+   "id": "rx135",
+   "rect": [
+    174,
+    1252,
+    327,
+    131
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0074:ab:rx135"
+  },
+  {
+   "id": "rx136",
+   "rect": [
+    531,
+    1252,
+    328,
+    131
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0074:ab:rx136"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1361,
+    130,
+    392,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0074:ab:r22"
+  },
+  {
+   "id": "r24",
+   "rect": [
+    1352,
+    262,
+    392,
+    48
+   ],
+   "family": "titulo",
+   "xh": 14,
+   "arco": 12,
+   "left": 1393,
+   "residuoOk": "dobra esquerda da faixa (x 1350–1351) encostada na caixa; arte, sem tinta inglesa",
+   "unit": "book:LR0074:ab:r24"
+  },
+  {
+   "id": "rx137",
+   "rect": [
+    1400,
+    383,
+    77,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12.4,
+   "tracking": -0.02,
+   "unit": "book:LR0074:ab:rx137"
+  },
+  {
+   "id": "r27",
+   "rect": [
+    1250,
+    438,
+    372,
+    239
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     1,
+     8
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0074:ab:r27"
+  },
+  {
+   "id": "r28",
+   "rect": [
+    1960,
+    456,
+    48,
+    224
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0074:ab:r28"
+  },
+  {
+   "id": "r29",
+   "rect": [
+    1964,
+    700,
+    48,
+    408
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0074:ab:r29"
+  },
+  {
+   "id": "rx138",
+   "rect": [
+    1567,
+    740,
+    166,
+    39
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 13.7,
+   "residuoOk": "volutas do cabeçalho encostadas na caixa (arte comum às edições; sem tinta inglesa fora da caixa, inspeção 2:1)",
+   "unit": "book:LR0074:ab:rx138"
+  },
+  {
+   "id": "r31",
+   "rect": [
+    1436,
+    792,
+    426,
+    150
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0074:ab:r31"
+  },
+  {
+   "id": "r33",
+   "rect": [
+    1250,
+    1073,
+    395,
+    254
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0074:ab:r33"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    184,
+    377,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx101"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    542,
+    377,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx116"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    184,
+    420,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx102"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    542,
+    420,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx117"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    184,
+    463,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx103"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    542,
+    463,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx118"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    184,
+    507,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx104"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    542,
+    507,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx119"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    184,
+    550,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx105"
+  },
+  {
+   "id": "rx120",
+   "rect": [
+    542,
+    550,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx120"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    184,
+    593,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx106"
+  },
+  {
+   "id": "rx121",
+   "rect": [
+    542,
+    593,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx121"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    184,
+    637,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx107"
+  },
+  {
+   "id": "rx122",
+   "rect": [
+    542,
+    637,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx122"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    184,
+    680,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx108"
+  },
+  {
+   "id": "rx123",
+   "rect": [
+    542,
+    680,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx123"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    184,
+    723,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx109"
+  },
+  {
+   "id": "rx124",
+   "rect": [
+    542,
+    723,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx124"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    184,
+    767,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx110"
+  },
+  {
+   "id": "rx125",
+   "rect": [
+    542,
+    767,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx125"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    184,
+    810,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx111"
+  },
+  {
+   "id": "rx126",
+   "rect": [
+    542,
+    810,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx126"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    184,
+    854,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx112"
+  },
+  {
+   "id": "rx127",
+   "rect": [
+    542,
+    854,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx127"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    184,
+    897,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx113"
+  },
+  {
+   "id": "rx128",
+   "rect": [
+    542,
+    897,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx128"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    184,
+    940,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx114"
+  },
+  {
+   "id": "rx129",
+   "rect": [
+    542,
+    940,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx129"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    184,
+    983,
+    315,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx115"
+  },
+  {
+   "id": "rx130",
+   "rect": [
+    542,
+    983,
+    316,
+    26
+   ],
+   "family": "titulo",
+   "unit": "book:LR0074:ab:rx130"
+  }
+ ]
+}

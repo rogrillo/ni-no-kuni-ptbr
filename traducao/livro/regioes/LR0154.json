@@ -1,0 +1,246 @@
+{
+ "spread": "LR0154",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Décimo Primeiro Conto: A Árvore e a Pedra (fim)",
+ "atlasOwn": false,
+ "skeleton": "9062fc6f2b317f9d",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    53,
+    190,
+    840,
+    512
+   ],
+   "motivo": "corpo esquerdo superior e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    60,
+    717,
+    509,
+    19
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    751,
+    840,
+    96
+   ],
+   "motivo": "subtítulo inferior esquerdo, primeira linha e aba juntos (texto em @x106, @x107 e @x104)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    53,
+    842,
+    841,
+    505
+   ],
+   "motivo": "corpo esquerdo inferior e aba juntos (texto em @x107 e @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    1169,
+    190,
+    834,
+    668
+   ],
+   "motivo": "corpo direito superior, subtítulo e início inferior juntos (texto em @x112, @x113 e @x114)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    1170,
+    858,
+    833,
+    60
+   ],
+   "motivo": "trecho intermediário direito (texto em @x114)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1169,
+    918,
+    834,
+    441
+   ],
+   "motivo": "resto do corpo direito e aba juntos (texto em @x114 e @x116)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r8",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0154:b:r8"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0154:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    610
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0154:b:rx104"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1964,
+    700,
+    40,
+    610
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0154:b:rx116"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    186,
+    782,
+    520
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0154:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    260,
+    746,
+    496,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0154:b:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    118,
+    808,
+    782,
+    544
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0154:b:rx107"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    186,
+    782,
+    404
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     1,
+     11
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0154:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1310,
+    632,
+    480,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0154:b:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1164,
+    692,
+    782,
+    668
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0154:b:rx114"
+  }
+ ]
+}

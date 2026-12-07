@@ -1,0 +1,165 @@
+[
+ {
+  "package": "data/menu/gui/titleMenu03/titleMenu03.2.06e_en.mnupak",
+  "texture": "t03_11",
+  "domain": "outros-menus",
+  "styles": {},
+  "ops": [
+   {
+    "id": "t03_11.journey0",
+    "rect": [
+     0,
+     30,
+     846,
+     85
+    ],
+    "en": "Journey to Another World",
+    "pt": "Viagem a outro mundo",
+    "langs": {
+     "en": "Journey to Another World",
+     "es": "Viajar a otro mundo",
+     "fr": "Voyager vers un autre monde"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "t03_11.journey1",
+    "rect": [
+     0,
+     150,
+     843,
+     83
+    ],
+    "en": "Journey to Another World",
+    "pt": "Viagem a outro mundo",
+    "langs": {
+     "en": "Journey to Another World",
+     "es": "Viajar a otro mundo",
+     "fr": "Voyager vers un autre monde"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "t03_11.language2",
+    "rect": [
+     82,
+     273,
+     683,
+     81
+    ],
+    "en": "Language Selection",
+    "pt": "Seleção de idioma",
+    "langs": {
+     "en": "Language Selection",
+     "es": "Selección del idioma"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "t03_11.language3",
+    "rect": [
+     82,
+     393,
+     681,
+     79
+    ],
+    "en": "Language Selection",
+    "pt": "Seleção de idioma",
+    "langs": {
+     "en": "Language Selection",
+     "es": "Selección del idioma"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "t03_11.english4",
+    "rect": [
+     232,
+     494,
+     389,
+     107
+    ],
+    "en": "English",
+    "pt": "Inglês",
+    "langs": {
+     "en": "English",
+     "es": "Inglés"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "t03_11.english5",
+    "rect": [
+     232,
+     614,
+     388,
+     106
+    ],
+    "en": "English",
+    "pt": "Inglês",
+    "langs": {
+     "en": "English",
+     "es": "Inglés"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "t03_11.japanese6",
+    "rect": [
+     147,
+     734,
+     530,
+     107
+    ],
+    "en": "Japanese",
+    "pt": "Japonês",
+    "langs": {
+     "en": "Japanese",
+     "es": "Japonés"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "t03_11.japanese7",
+    "rect": [
+     149,
+     854,
+     528,
+     106
+    ],
+    "en": "Japanese",
+    "pt": "Japonês",
+    "langs": {
+     "en": "Japanese",
+     "es": "Japonés"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   }
+  ],
+  "engine": 2
+ }
+]

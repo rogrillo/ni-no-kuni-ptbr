@@ -1,0 +1,195 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/license_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3b58ad164ce5d1cc1107d993b81c8e0bcc4c5fa6d37d384d8d360274520c09ad",
+  "bytes": 6176
+ },
+ "beta": {
+  "sha256": "9b73420e505f73e8599d860fd32fabe41f5395932c0b96e3467df781809c1e0c",
+  "bytes": 6080
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Permite pular pressionando [gameplay][btn_can] enquanto corre. Não é muito útil, mas é muito divertido!",
+   "refs": [
+    "TEXT_INFO:18446744073236748552:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Permite correr um pouco mais rápido pelas colinas e planícies do vasto mundo.",
+   "refs": [
+    "TEXT_INFO:2061027506:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Às vezes torna sua coleta mais proveitosa.",
+   "refs": [
+    "TEXT_INFO:232781860:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Facilita chegar de surpresa pelas costas dos inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744071893118343:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Acelera seu navio pelos sete mares.",
+   "refs": [
+    "TEXT_INFO:18446744073252134161:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Permite comprar itens nas lojas por um preço um pouco menor.",
+   "refs": [
+    "TEXT_INFO:2109017259:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Faz surgir glims restauradores adicionais durante a batalha.",
+   "refs": [
+    "TEXT_INFO:179452989:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Aumenta a experiência ganha ao participar de batalhas.",
+   "refs": [
+    "TEXT_INFO:18446744071999136172:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Reduz o custo de continuar o jogo após uma derrota em batalha.",
+   "refs": [
+    "TEXT_INFO:18446744073391444282:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Permite dar um impulso de velocidade a Tengri pressionando [gameplay][btn_can] durante o voo.",
+   "refs": [
+    "TEXT_INFO:18446744071793645791:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Melhora suas chances de fazer amizade com criaturas e torná-las seus familiares.",
+   "refs": [
+    "TEXT_INFO:18446744073622169673:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Permite recuperar vida ao caminhar. Quanto mais você explora, mais recupera!",
+   "refs": [
+    "TEXT_INFO:1673787891:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Reduz o poder mágico necessário para usar magias, truques, canções e tiros especiais.",
+   "refs": [
+    "TEXT_INFO:348440933:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ajuda você a amedrontar os inimigos, fazendo com que soltem mais itens.",
+   "refs": [
+    "TEXT_INFO:18446744071740349638:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Libera todo o potencial de Oliver como mago e herói!",
+   "refs": [
+    "TEXT_INFO:18446744073670192208:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Permite coletar automaticamente os glims que restarem no fim da batalha.",
+   "refs": [
+    "TEXT_INFO:1689140714:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Aumenta ainda mais a experiência ganha ao participar de batalhas.",
+   "refs": [
+    "TEXT_INFO:329846140:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Permite aterrorizar ainda mais os inimigos, fazendo com que soltem itens raros e valiosos.",
+   "refs": [
+    "TEXT_INFO:18446744071613845741:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

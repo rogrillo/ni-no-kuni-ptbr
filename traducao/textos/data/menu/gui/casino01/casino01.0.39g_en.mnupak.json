@@ -1,0 +1,36 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/casino01/casino01.0.39g_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/casino01/text/bin/cx01_en.cfg.bin",
+ "original": {
+  "sha256": "9f5810ec0a276dadb667a6076bc4bdd0d19247d74f39d0e2040ab8a42db59793",
+  "bytes": 3640368,
+  "membroSha256": "54e483dd2610f4cda1c7a58769cce39f6f28bdba5d44765fbb201b926456c374"
+ },
+ "beta": {
+  "sha256": "579da8fd1591a5ee734420847b3ecd598a632bd68555d4682f1ab535c52022fa",
+  "bytes": 3640384
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Você não tem fichas suficientes.\\nPrecisa de pelo menos <NUM_CHIPS> fichas para jogar nos caça-níqueis.",
+   "refs": [
+    "TEXT_INFO:18446744072652020076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Parar de jogar nos caça-níqueis?",
+   "refs": [
+    "TEXT_INFO:18446744072139289733:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

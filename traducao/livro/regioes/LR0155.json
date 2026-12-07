@@ -1,0 +1,372 @@
+{
+ "spread": "LR0155",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Décimo Segundo Conto: O Diário da Jovem (início)",
+ "atlasOwn": false,
+ "skeleton": "d1f2ae8f94a9f609",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    59,
+    166,
+    892,
+    274
+   ],
+   "motivo": "faixa do título e aba juntos (texto em @x100, @x101, @x102)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    59,
+    380,
+    838,
+    51
+   ],
+   "motivo": "faixa do título e aba (coberto por @x102 e @x100)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    52,
+    456,
+    842,
+    372
+   ],
+   "motivo": "corpo esquerdo e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    53,
+    823,
+    27,
+    59
+   ],
+   "motivo": "trecho da aba esquerda (coberto por @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    375,
+    412,
+    13,
+    15
+   ],
+   "motivo": "marca residual abaixo da faixa (sem texto)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    44,
+    700,
+    56,
+    520
+   ],
+   "motivo": "aba inferior esquerda (texto em @x104)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1185,
+    267,
+    741,
+    13
+   ],
+   "motivo": "borda superior da moldura do diário (arte)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    1217,
+    336,
+    675,
+    27
+   ],
+   "motivo": "entrada 1 linha 1 (texto em @x111)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1269,
+    369,
+    226,
+    18
+   ],
+   "motivo": "entrada 1 linha 2 (texto em @x111)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1217,
+    429,
+    674,
+    79
+   ],
+   "motivo": "entrada 2 (texto em @x112)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1216,
+    847,
+    675,
+    23
+   ],
+   "motivo": "entrada 5 linha 1 (texto em @x115)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1270,
+    880,
+    161,
+    18
+   ],
+   "motivo": "entrada 5 linha 2 (texto em @x115)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1216,
+    940,
+    675,
+    190
+   ],
+   "motivo": "entrada 6 parágrafo 1 (texto em @x116)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1185,
+    1264,
+    741,
+    12
+   ],
+   "motivo": "borda inferior da moldura do diário (arte)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r11",
+   "rect": [
+    1269,
+    544,
+    631,
+    94
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ponta do traço da entrada do diário (arte); sem tinta inglesa",
+   "unit": "book:LR0155:b:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1269,
+    666,
+    631,
+    146
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ponta do traço da entrada do diário (arte); sem tinta inglesa",
+   "unit": "book:LR0155:b:r12"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1266,
+    1158,
+    634,
+    60
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0155:b:r16"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0155:b:r18"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1964,
+    700,
+    40,
+    560
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0155:b:r19"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0155:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    560
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0155:b:rx104"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    424,
+    186,
+    168,
+    54
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 9.2,
+   "firstBase": 206,
+   "pitch": 23,
+   "residuoOk": "voluta da cartela do título (arte); sem tinta inglesa",
+   "unit": "book:LR0155:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    246,
+    246,
+    524,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 22,
+   "arco": 14,
+   "firstBase": 292,
+   "pitch": 48,
+   "residuoOk": "voluta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0155:b:rx102"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    452,
+    782,
+    380
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0155:b:rx105"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1269,
+    332,
+    631,
+    64
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ponta do traço da entrada do diário (arte); sem tinta inglesa",
+   "unit": "book:LR0155:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1269,
+    424,
+    631,
+    90
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ponta do traço da entrada do diário (arte); sem tinta inglesa",
+   "unit": "book:LR0155:b:rx112"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1269,
+    842,
+    631,
+    64
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ponta do traço da entrada do diário (arte); sem tinta inglesa",
+   "unit": "book:LR0155:b:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1269,
+    936,
+    631,
+    200
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ponta do traço da entrada do diário (arte); sem tinta inglesa",
+   "unit": "book:LR0155:b:rx116"
+  }
+ ]
+}

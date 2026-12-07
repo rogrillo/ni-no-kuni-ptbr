@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_050_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "caefedba723540dbcd7411709766c23dc3f99a9c873cca39c80d95a469c06f18",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "fef6eb27f2b821e74dd89206451e9e1449980daccba56b4b8ea88d2d14aaec0a",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Peça à Khulan que restaure o poder da Mornstar!",
+   "refs": [
+    "TEXT_INFO:18446744072795397058:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

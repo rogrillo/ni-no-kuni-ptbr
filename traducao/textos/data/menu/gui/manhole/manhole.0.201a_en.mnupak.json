@@ -1,0 +1,399 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/manhole/manhole.0.201a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/manhole/text/bin/mh01_en.cfg.bin",
+ "original": {
+  "sha256": "dcc9aeb8a4dcfea4ba8c77656e9feaba8fe4ed4a44fe066cbd4b584f78eac4fe",
+  "bytes": 4114832,
+  "membroSha256": "fa6e0491e48922656fa88af626cb61d5e9397263b83daeb0aad7f1cf80516c10"
+ },
+ "beta": {
+  "sha256": "4eb3bc067c92689de06fbb9934d40e49662e64decddee4618814291bab79dc3d",
+  "bytes": 4114832
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Retiro",
+   "refs": [
+    "TEXT_INFO:18446744072292139497:0/2",
+    "TEXT_INFO:474393519:0/2",
+    "TEXT_INFO:18446744071570070096:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Envie um familiar ao Retiro dos Familiares.",
+   "refs": [
+    "TEXT_INFO:18446744072162260502:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Busque um familiar no Retiro dos Familiares.",
+   "refs": [
+    "TEXT_INFO:986671020:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Escolha um familiar para enviar ao Retiro dos Familiares.",
+   "refs": [
+    "TEXT_INFO:1304975162:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Escolha um familiar para trazer do Retiro dos Familiares.",
+   "refs": [
+    "TEXT_INFO:18446744072965898905:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Receba o conteúdo bônus.",
+   "refs": [
+    "TEXT_INFO:18446744072177316367:0/2",
+    "TEXT_INFO:1034068917:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Digite um nome.",
+   "refs": [
+    "TEXT_INFO:1252365091:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Confirmar",
+   "refs": [
+    "TEXT_INFO:2042251541:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Deixar",
+   "refs": [
+    "TEXT_INFO:18446744073184417967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Buscar",
+   "refs": [
+    "TEXT_INFO:18446744071959750713:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Libertar",
+   "refs": [
+    "TEXT_INFO:164674970:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Renomear",
+   "refs": [
+    "TEXT_INFO:2128055564:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Virar Página",
+   "refs": [
+    "TEXT_INFO:396773570:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Deixar familiar",
+   "refs": [
+    "TEXT_INFO:1771750969:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Buscar familiar",
+   "refs": [
+    "TEXT_INFO:18446744073450788739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Conteúdo Bônus",
+   "refs": [
+    "TEXT_INFO:18446744071689250581:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Formação",
+   "refs": [
+    "TEXT_INFO:18446744071651195413:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Reservas",
+   "refs": [
+    "TEXT_INFO:18446744073479441027:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Enviar <F_NAME> ao Retiro dos Familiares?\\n[ico_war]Os itens equipados serão removidos.",
+   "refs": [
+    "TEXT_INFO:2108678440:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Tem certeza de que quer devolver <F_NAME> à natureza?",
+   "refs": [
+    "TEXT_INFO:18446744073250713746:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "<Cap><F_NAME> sai correndo rumo ao horizonte.",
+   "refs": [
+    "TEXT_INFO:18446744071891419140:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Você não pode libertar <F_NAME>.",
+   "refs": [
+    "TEXT_INFO:231019943:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Tem certeza de que quer mudar o nome\\nde <F_NAME> para \"<NICK_NAME>\"?",
+   "refs": [
+    "TEXT_INFO:2059543857:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Você escolheu o nome \"<NICK_NAME>\".",
+   "refs": [
+    "TEXT_INFO:18446744073236345995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "O Retiro dos Familiares está cheio!",
+   "refs": [
+    "TEXT_INFO:18446744071910999069:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Não há espaço no seu grupo!",
+   "refs": [
+    "TEXT_INFO:74668428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Ver Bônus Anteriores",
+   "refs": [
+    "TEXT_INFO:1958876533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Voltar",
+   "refs": [
+    "TEXT_INFO:18446744072059203648:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Próximo",
+   "refs": [
+    "TEXT_INFO:18446744073351364822:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "\"Ferramentas em Ordem\"\\n・A tarefa <color:#1>Ferramentas em Ordem</color> foi adicionada!\\n・A caçada <color:#1>Cantora Escaldante</color> foi adicionada!\\n・Você recebeu o kit <color:#1>Sacola Festiva das Fadas</color>!\\n(As tarefas e caçadas aparecem depois que a história principal for concluída.)",
+   "refs": [
+    "TEXT_INFO:588059990:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "\"Tesouros do Reino Antigo\"\\n・A tarefa <color:#1>Ordem da Ilusão</color> foi adicionada!\\n・A caçada <color:#1>Túmulo dos Marinheiros</color> foi adicionada!\\n・Você recebeu o kit <color:#1>Tesouros dos Anciões</color>!\\n(As tarefas e caçadas aparecem depois que a história principal for concluída.)",
+   "refs": [
+    "TEXT_INFO:974529559:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "\"Presentes dos Grandes Sábios\"\\n・A tarefa <color:#1>Tetravô Sábio</color> foi adicionada!\\n・As caçadas <color:#1>Ulk Incrível</color> e <color:#1>Ave de Guerra</color> foram adicionadas!\\n・Você recebeu o kit <color:#1>Presentes dos Grandes Sábios</color>!\\n(As tarefas e caçadas aparecem depois que a história principal for concluída.)",
+   "refs": [
+    "TEXT_INFO:289109972:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Ordenar",
+   "refs": [
+    "TEXT_INFO:1167109964:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Ordenado: <color:#11>Gênero</color>",
+   "refs": [
+    "TEXT_INFO:848797658:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Ordenado: <color:#11>Nome</color>",
+   "refs": [
+    "TEXT_INFO:18446744072293895776:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Ordenado: <color:#11>Menor Nível</color>",
+   "refs": [
+    "TEXT_INFO:18446744073115664118:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Ordenado: <color:#11>Maior Nível</color>",
+   "refs": [
+    "TEXT_INFO:1123904341:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Receba todo o conteúdo bônus disponível.",
+   "refs": [
+    "TEXT_INFO:18446744072781391842:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

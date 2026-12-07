@@ -1,0 +1,154 @@
+{
+ "spread": "top0001",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Auxiliar: Menu principal do Compêndio",
+ "window": [
+  1400,
+  240,
+  4600,
+  2700
+ ],
+ "atlasOwn": false,
+ "regions": [
+  {
+   "id": "c1",
+   "rect": [
+    1680,
+    385,
+    780,
+    105
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:c1",
+   "atlas": true
+  },
+  {
+   "id": "c2",
+   "rect": [
+    2820,
+    385,
+    810,
+    105
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:c2",
+   "atlas": true
+  },
+  {
+   "id": "c3",
+   "rect": [
+    3960,
+    385,
+    820,
+    105
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:c3"
+  },
+  {
+   "id": "c4",
+   "rect": [
+    1680,
+    1328,
+    820,
+    96
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:c4"
+  },
+  {
+   "id": "read",
+   "rect": [
+    2720,
+    1255,
+    1000,
+    135
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:read"
+  },
+  {
+   "id": "c5",
+   "rect": [
+    3850,
+    1328,
+    1020,
+    96
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:c5",
+   "atlas": true
+  },
+  {
+   "id": "c6",
+   "rect": [
+    1580,
+    2272,
+    1040,
+    96
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:c6",
+   "atlas": true
+  },
+  {
+   "id": "c7",
+   "rect": [
+    2760,
+    2272,
+    940,
+    96
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:c7",
+   "atlas": true
+  },
+  {
+   "id": "all",
+   "rect": [
+    4000,
+    2272,
+    720,
+    96
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:all"
+  },
+  {
+   "id": "pledge",
+   "rect": [
+    4980,
+    2100,
+    900,
+    128
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:pledge"
+  },
+  {
+   "id": "alpha",
+   "rect": [
+    4960,
+    2620,
+    940,
+    120
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:top0001:a:alpha"
+  }
+ ]
+}

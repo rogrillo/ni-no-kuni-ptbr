@@ -1,0 +1,155 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0010/evc0010_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c63c040c0b526f19a5ca524b2214eee250b9ad4c946d566d7dcf14c266481813",
+  "bytes": 2624
+ },
+ "beta": {
+  "sha256": "99f1d816b6cd2d80f29becbf1cdae879e036eb4ff65d732d6bed30e67e0c3205",
+  "bytes": 2592
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Chegamos—Bosque Dourado! Uma caminhada rápida por aqui e logo estaremos do outro lado, entrando no deserto. Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Nossa, olha só esses cogumelos gigantes!\\nÉ tão diferente da Floresta Profunda e Escura...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Tem razão, Ollie—é outro tipo de floresta, essa aqui! Sem ofensa ao velho Cara de Tronco, mas a terra por aqui é simplesmente... melhor.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Bem fértil, ela é. As árvores ficam carregadas de frutas e nozes o ano todo. Por isso chamam de Floresta da Fartura, sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Floresta da Fartura, hein...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Ahh, faz tempo que não passo por aqui.\\nQue nostalgia! Cheio de fadas, esse lugar velho.\\nVou dar um grito pros rapazes?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Sim, por favor, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Oooooooi! Como vão, rapaziada?\\nTem alguém aí? Sou eu—o Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "...Não tem ninguém em casa.",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "O quê!? Nenhuma comissão de boas-vindas para o Grão-Senhor das Fadas? Algo bem estranho está acontecendo, garoto...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Nenhuma fada na cidade, nem na floresta.\\nO que aconteceu com elas?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Talvez a gente devesse ir mais fundo na floresta.\\nPode ser que descubra mais coisa lá...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Bom, já que vamos por ali mesmo... Vamos seguir até Al Mamoon e ver o que a gente descobre,\\nque tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Tá bom! Puxa, espero mesmo conhecer alguns dos seus amigos fadas, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,755 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0370/evk0370_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0c422b3dc80f44437d159640c6a1b750e31e0cceda2a111300ac00b86fe50289",
+  "bytes": 9696
+ },
+ "beta": {
+  "sha256": "8202f640472cbc1dc40bae0cc1331f857d2c7b94d61f8f00caf35e9a561bbe1d",
+  "bytes": 9664
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Me conta, mãe.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073479729617:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tudo o que passei...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073479729617:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Foi tudo em vão?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073479729617:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Quem está aí?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073362866320:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Como você conseguiu entrar aqui?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072643892051:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Moleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073061556754:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Posso ir aonde eu quiser!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073061556754:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Nossa...",
+   "refs": [
+    "EVENT_TEXT_INFO:1593343709:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Eu já te disse!",
+   "refs": [
+    "EVENT_TEXT_INFO:1206079388:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Estou sempre aqui, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:1206079388:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Cuidando de você!",
+   "refs": [
+    "EVENT_TEXT_INFO:1206079388:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Eu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071904381580:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Não consegui salvar minha mãe.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071904381580:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Tudo o que passei...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071904381580:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "...foi tudo em vão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071788329933:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Não foi!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072204920846:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072623888719:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Você deu algo especial a todas aquelas pessoas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073441873800:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Você está pronto, Oliver?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073324773065:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Fecha os olhos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073324773065:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Sem espiar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073324773065:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Tá bom...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072673422602:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Segura firme!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073091341387:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Para de trabalhar tanto, tá?\\nVocê está me fazendo passar vergonha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073091341387:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Mas eu nunca tive tanta disposição!",
+   "refs": [
+    "EVENT_TEXT_INFO:1556004996:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Pensar que, naquela época, eu mal tinha\\nforça para sair da cama!",
+   "refs": [
+    "EVENT_TEXT_INFO:1556004996:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "As coisas realmente mudaram por aqui, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1168503237:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "O Rei Tom anda com mais entusiasmo do que\\nconsegue dar conta!",
+   "refs": [
+    "EVENT_TEXT_INFO:1168503237:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Pois é! Parece até outro lugar!\\nE devemos tudo àquele garoto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071925211323:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "São os guardas de Ding Dong Dell!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071775851002:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Foram as primeiras pessoas que você ajudou!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072226030137:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Um deles estava de coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072226030137:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "Eu lembro.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072611197816:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "Tem mais! Escuta!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073471124927:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Mmmyuh!? O Hickory Dock voltou às velhas artimanhas?\\nLogo poremos juízo na cabeça desse patife!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073320715518:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Adivinha, Miss Leila!\\nMeu pai acordou cedo pra fazer o café da manhã! E não é só isso...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072702887741:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "Sirva-se de mais um pouco, por favor.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073087006332:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Há comida de sobra na despensa do palácio para todos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073087006332:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Nem sempre precisamos repetir três vezes, sabia?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073087006332:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Pequeninos! Quem sabe dizer pra sua velha mãe o que uma fada não pode deixar de ter?",
+   "refs": [
+    "EVENT_TEXT_INFO:1568451251:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Isso! Você aí!",
+   "refs": [
+    "EVENT_TEXT_INFO:1568451251:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "O que foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:1568451251:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "Rá! Errou feio! É a risada, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1568451251:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "O motivo de nós, fadas, sermos tão fofas\\né dar a esses humanos uma boa risada!",
+   "refs": [
+    "EVENT_TEXT_INFO:1568451251:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "A magia do Oliver ainda pode estar um pouco crua...",
+   "refs": [
+    "EVENT_TEXT_INFO:1147640818:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Talvez ainda falte um caminho para igualar a nossa habilidade...",
+   "refs": [
+    "EVENT_TEXT_INFO:1147640818:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Mas eu acredito nele.",
+   "refs": [
+    "EVENT_TEXT_INFO:1147640818:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 52,
+   "pt": "Eu acredito no dom dele...",
+   "refs": [
+    "EVENT_TEXT_INFO:1147640818:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "Anda logo, Genghis!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071845852734:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Acelera o passo, garoto!\\nEi! Não puxa a coleira!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071845852734:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Escutem, homens!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071728859007:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "A partir de hoje, voltamos a voar!\\nE não lutamos por reino nenhum.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071728859007:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Lutamos por todos que se erguem contra Shadar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071728859007:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Não há motivo para medo.\\nSaibam que sempre estarei ao lado de vocês.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072146932924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Eu protegerei vocês da fúria de Shadar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072146932924:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Então este pistão vai aqui. E este vai ali...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072564991485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Yah! Sinto que meu cérebro vai explodir!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072564991485:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 62,
+   "pt": "Mas eu vou resolver isso! Você vai ver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072564991485:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Aquele que cura os de coração partido...\\nO salvador deste mundo de tristeza...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073517069114:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 64,
+   "pt": "Estou falando de você, querido.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073517069114:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 65,
+   "pt": "Foi você quem esteve ao lado de todos eles.\\nFoi você quem curou o coração deles.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073517069114:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Tenho tanto orgulho de você, meu Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073517069114:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Todos estavam...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073401123451:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 68,
+   "pt": "Foi...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073401123451:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 69,
+   "pt": "Veja só, Oliver?\\nVocê deu algo especial a todas aquelas pessoas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072748044728:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 70,
+   "pt": "Fui eu... Fui eu quem...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073167151353:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Obrigado... Obrigado, Pea.",
+   "refs": [
+    "EVENT_TEXT_INFO:1479785526:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 72,
+   "pt": "De nada!",
+   "refs": [
+    "EVENT_TEXT_INFO:1093176695:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 73,
+   "pt": "Tenho que ir!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071849925641:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 74,
+   "pt": "Tem gente que precisa de mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071699656008:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 75,
+   "pt": "Eba!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072151252619:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Esse é o seu dom...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072535478218:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Esse é o seu poder...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072535478218:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "O poder do seu coração.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072535478218:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

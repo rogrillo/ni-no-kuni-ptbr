@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/y/evy0105/evy0105_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "940a1e8f86a9852db19e01691c548e7bf9ee4e7e4614b5749a6732ac071daa7f",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "1203fb5014744a866ae2316b16ccaae7c727561c1999b1630983d6210fe5ba0c",
+  "bytes": 496
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ei! Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072492345156:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072340755973:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071650444742:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

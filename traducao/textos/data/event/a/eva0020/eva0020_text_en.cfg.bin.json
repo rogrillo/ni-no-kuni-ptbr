@@ -1,0 +1,165 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0020/eva0020_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1f4e31063252ea9f1041d08e8e55d4729661a41e82a6ae70e210d7ffbb67de72",
+  "bytes": 1760
+ },
+ "beta": {
+  "sha256": "c97c5f9b6be861b80b5ccfecde66e27485936cd5a02be96388f11882a6690125",
+  "bytes": 1776
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Desculpa, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 2,
+   "pt": "Bom dia, senhora Leila!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 3,
+   "pt": "Ora, bom dia, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "Suas compras estão por ali, querido.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 5,
+   "pt": "Obrigado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 6,
+   "pt": "Ah, quase esqueci—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 7,
+   "pt": "O Philip te encontrou?\\nEle disse que tinha algo pra te mostrar, querido.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 8,
+   "pt": "S-Sério!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 9,
+   "pt": "Então ele finalmente terminou, hein...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 10,
+   "pt": "Você sabe onde ele está agora?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:2/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 11,
+   "pt": "Ele acabou de sair com algumas entregas para mim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 12,
+   "pt": "Duvido que ele tenha andado muito.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 13,
+   "pt": "Obrigado, senhora Leila!",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 14,
+   "pt": "Ah! Manda um oi pra sua mãe por mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 15,
+   "pt": "Com certeza, senhora Leila!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071753845866:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

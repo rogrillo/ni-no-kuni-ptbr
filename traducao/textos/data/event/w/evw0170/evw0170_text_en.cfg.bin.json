@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0170/evw0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "86df5cd946c4fac0ef3c5a95ab7203ab117ba20d41dd633dbc0139b970caa800",
+  "bytes": 368
+ },
+ "beta": {
+  "sha256": "c23bde738fecb1155218f845698a75a5983b9ff7624b82b6b8aa882ce2ad1587",
+  "bytes": 368
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Floresta está... onde?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

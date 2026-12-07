@@ -1,0 +1,266 @@
+{
+ "spread": "LR0135",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Segundo Conto: Os Esquilos e o Espinheiro (fim)",
+ "atlasOwn": false,
+ "skeleton": "6ba805b3ae975cdb",
+ "preservadas": [
+  {
+   "id": "b3",
+   "rect": [
+    454,
+    380,
+    117,
+    15
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    53,
+    456,
+    841,
+    412
+   ],
+   "motivo": "subtítulo, corpo esquerdo e aba juntos pela caixa automática (texto em @x101, @x102 e @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    60,
+    948,
+    27,
+    15
+   ],
+   "motivo": "fragmento da aba esquerda (coberto por @x104)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    1501,
+    388,
+    115,
+    15
+   ],
+   "motivo": "filete ornamental direito (arte)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1977,
+    424,
+    26,
+    12
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1170,
+    468,
+    826,
+    95
+   ],
+   "motivo": "subtítulo direito e primeira linha juntos (texto em @x111 e @x112)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1170,
+    565,
+    833,
+    25
+   ],
+   "motivo": "segunda linha do corpo direito (texto em @x112)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1169,
+    600,
+    834,
+    246
+   ],
+   "motivo": "resto do corpo direito e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1977,
+    955,
+    26,
+    12
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1166,
+    1113,
+    502,
+    47
+   ],
+   "motivo": "mancha residual abaixo do texto (sem texto inglês)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1-2",
+   "rect": [
+    118,
+    186,
+    782,
+    138
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0135:b:r1-2"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    44,
+    380,
+    52,
+    300
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0135:b:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    1164,
+    186,
+    782,
+    148
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0135:b:r7"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    552
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0135:b:rx104"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0135:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    552
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0135:b:rx114"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    350,
+    454,
+    320,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "residuoOk": "pontas de descendente/papel da faixa (inspecionado); sem tinta inglesa",
+   "unit": "book:LR0135:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    118,
+    522,
+    782,
+    350
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0135:b:rx102"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1360,
+    464,
+    388,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0135:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    528,
+    782,
+    330
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0135:b:rx112"
+  }
+ ]
+}

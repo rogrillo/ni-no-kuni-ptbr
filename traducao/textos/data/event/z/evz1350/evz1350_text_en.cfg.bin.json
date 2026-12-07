@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1350/evz1350_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "63cf271bae812b6b5b0fa61d5aec6ad62d4fbf0467ebdfadf3133da6b14ac6c2",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "156d4fd79ff9a2eae9a1f307db4b4616d1d2b3dce9f169f4e693845146668a14",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Pode acreditar, garoto—você não vai nem arranhar essa monstruosidade mecânica sem magia ou um dos truques dos seus familiares!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Um pouquinho de magia de tempestade deve resolver. Esses tipos mecânicos não gostam nada de raios, sabe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

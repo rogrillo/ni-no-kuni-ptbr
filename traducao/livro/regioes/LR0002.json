@@ -1,0 +1,449 @@
+{
+ "spread": "LR0002",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "pages": [
+  2,
+  3
+ ],
+ "secao": "Juramento do Mago",
+ "regions": [
+  {
+   "id": "titulo",
+   "rect": [
+    268,
+    408,
+    488,
+    60
+   ],
+   "family": "titulo",
+   "align": "center",
+   "catalogo": "system_text#174",
+   "donors": {
+    "es": [
+     "Juramento del mago"
+    ],
+    "fr": [
+     "Le serment du magicien"
+    ],
+    "it": [
+     "Il giuramento del mago"
+    ]
+   },
+   "unit": "book:LR0002:ab:titulo"
+  },
+  {
+   "id": "j1",
+   "rect": [
+    188,
+    700,
+    632,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": {
+     "lines": [
+      "Ego, que viajo inter duos mundos en busca"
+     ],
+     "rect": [
+      180,
+      700,
+      660,
+      56
+     ]
+    },
+    "fr": {
+     "lines": [
+      "Moi qui arpente les mondes à la recherche des"
+     ],
+     "rect": [
+      180,
+      700,
+      660,
+      56
+     ]
+    },
+    "it": {
+     "lines": [
+      "Prima di intraprendere lo viaggio mio tra"
+     ],
+     "rect": [
+      180,
+      700,
+      660,
+      56
+     ]
+    }
+   },
+   "unit": "book:LR0002:ab:j1"
+  },
+  {
+   "id": "j2",
+   "rect": [
+    220,
+    780,
+    568,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": {
+     "lines": [
+      "de mysteria de aqueste art nobilis, IURO"
+     ],
+     "rect": [
+      180,
+      780,
+      660,
+      56
+     ]
+    },
+    "fr": {
+     "lines": [
+      "mystères du noble art de magie"
+     ],
+     "rect": [
+      180,
+      780,
+      660,
+      56
+     ]
+    },
+    "it": {
+     "lines": [
+      "i mondi per apprendere le nobili et arcane"
+     ],
+     "rect": [
+      180,
+      780,
+      660,
+      56
+     ]
+    }
+   },
+   "unit": "book:LR0002:ab:j2"
+  },
+  {
+   "id": "j3",
+   "rect": [
+    192,
+    862,
+    632,
+    66
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": {
+     "lines": [
+      "SOLEMNEMENTE aceptar las TRES"
+     ],
+     "rect": [
+      180,
+      862,
+      660,
+      66
+     ]
+    },
+    "fr": {
+     "lines": [
+      "JE FAIS LE SOLENNEL SERMENT"
+     ],
+     "rect": [
+      180,
+      862,
+      660,
+      66
+     ]
+    },
+    "it": {
+     "lines": [
+      "arti magiche, JURO SOLEMNEMENTE"
+     ],
+     "rect": [
+      180,
+      862,
+      660,
+      66
+     ]
+    }
+   },
+   "unit": "book:LR0002:ab:j3"
+  },
+  {
+   "id": "j4",
+   "rect": [
+    200,
+    944,
+    620,
+    66
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": {
+     "lines": [
+      "REGULAS aquí inscritas et FACERE AD"
+     ],
+     "rect": [
+      180,
+      944,
+      660,
+      66
+     ]
+    },
+    "fr": {
+     "lines": [
+      "d’obéir aux TROIS RÈGLES ci-inscrites"
+     ],
+     "rect": [
+      180,
+      944,
+      660,
+      66
+     ]
+    },
+    "it": {
+     "lines": [
+      "di seguire le TRE LEGGI qui vergate, et di"
+     ],
+     "rect": [
+      180,
+      944,
+      660,
+      66
+     ]
+    }
+   },
+   "unit": "book:LR0002:ab:j4"
+  },
+  {
+   "id": "j5",
+   "rect": [
+    188,
+    1036,
+    632,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": {
+     "lines": [
+      "OMNES TEMPORIBUS lo posible per ser"
+     ],
+     "rect": [
+      180,
+      1036,
+      660,
+      56
+     ]
+    },
+    "fr": {
+     "lines": [
+      "et de M’EFFORCER EN TOUT TEMPS"
+     ],
+     "rect": [
+      180,
+      1036,
+      660,
+      56
+     ]
+    },
+    "it": {
+     "lines": [
+      "prodigarmi sempre et in ogni modo per essere"
+     ],
+     "rect": [
+      180,
+      1036,
+      660,
+      56
+     ]
+    }
+   },
+   "unit": "book:LR0002:ab:j5"
+  },
+  {
+   "id": "j6",
+   "rect": [
+    204,
+    1128,
+    600,
+    62
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": {
+     "lines": [
+      "dignus de habere nomen «Magus»."
+     ],
+     "rect": [
+      180,
+      1128,
+      660,
+      62
+     ]
+    },
+    "fr": {
+     "lines": [
+      "d’être digne du titre de « MAGICIEN »."
+     ],
+     "rect": [
+      180,
+      1128,
+      660,
+      62
+     ]
+    },
+    "it": {
+     "lines": [
+      "degno dello titulo di “MAGO”."
+     ],
+     "rect": [
+      180,
+      1128,
+      660,
+      62
+     ]
+    }
+   },
+   "unit": "book:LR0002:ab:j6"
+  },
+  {
+   "id": "regras",
+   "rect": [
+    1308,
+    538,
+    424,
+    58
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": [
+     "Regulas magicae"
+    ],
+    "fr": [
+     "Les règles de l’Art magique"
+    ],
+    "it": [
+     "Le leggi della magia"
+    ]
+   },
+   "unit": "book:LR0002:ab:regras"
+  },
+  {
+   "id": "r1",
+   "rect": [
+    1274,
+    684,
+    604,
+    80
+   ],
+   "family": "titulo",
+   "donors": {
+    "es": [
+     "MAGUS deberá dezir siempre veritas, et no dize",
+     "falsus tetimonium."
+    ],
+    "fr": [
+     "UN MAGICIEN point ne mentira ni ne tolérera la",
+     "fausserie d’aucun ordre."
+    ],
+    "it": [
+     "Un mago mai pronunzia menzogna né diffonde",
+     "falsità alcuna."
+    ]
+   },
+   "unit": "book:LR0002:ab:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    1274,
+    786,
+    604,
+    82
+   ],
+   "family": "titulo",
+   "donors": {
+    "es": [
+     "MAGUS non avanza sine vigilare suos pasos."
+    ],
+    "fr": [
+     "UN MAGICIEN point ne lèvera la chausse gauche",
+     "avant d’avoir posé la droite au sol."
+    ],
+    "it": [
+     "Un mago non muove in avanti lo piede sinistro",
+     "prima che lo destro sia ben saldo al suolo."
+    ]
+   },
+   "unit": "book:LR0002:ab:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    1274,
+    890,
+    604,
+    84
+   ],
+   "family": "titulo",
+   "donors": {
+    "es": {
+     "lines": [
+      "MAGUS no travesa portae quando ha fortes",
+      "tempestas."
+     ],
+     "rect": [
+      1274,
+      856,
+      604,
+      84
+     ]
+    },
+    "fr": [
+     "UN MAGICIEN point ne s’aventurera au-dehors",
+     "lorsque la tempeste fait rage."
+    ],
+    "it": [
+     "Un mago non varca l’uscio de la casa sua se la",
+     "tempesta spazza la via."
+    ]
+   },
+   "unit": "book:LR0002:ab:r3"
+  },
+  {
+   "id": "assin",
+   "rect": [
+    1148,
+    1196,
+    152,
+    56
+   ],
+   "family": "titulo",
+   "align": "right",
+   "donors": {
+    "es": [
+     "Firmado:"
+    ],
+    "fr": [
+     "Signature :"
+    ],
+    "it": [
+     "Firmato:"
+    ]
+   },
+   "limit": 200,
+   "unit": "book:LR0002:ab:assin"
+  }
+ ]
+}

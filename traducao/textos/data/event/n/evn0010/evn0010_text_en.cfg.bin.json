@@ -1,0 +1,85 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0010/evn0010_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b177f9ae98b16f9695dd335024e19779aac165804a398abb70bcf3ea466a8715",
+  "bytes": 1216
+ },
+ "beta": {
+  "sha256": "5cf874e3bb260567c549422f623c12c93c3e32b330f886059f0d71edeb274737",
+  "bytes": 1232
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Isso é... um altar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Não, bobo! São meus vasos de flor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "...Vasos de flor!?\\nMas não tem nem uma única flor neles, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Talvez... a gente precise colocar alguma coisa neles?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "É isso mesmo!\\nFlores nos vasos de flor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Bom, dá pra tentar enfiar alguma coisa ali, acho. Mal não faz, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "De fato. Devem servir para alguma coisa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

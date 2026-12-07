@@ -1,0 +1,216 @@
+{
+ "spread": "LR0145",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Sétimo Conto: Como a Menininha Virou Rainha (fim)",
+ "atlasOwn": false,
+ "skeleton": "507cfc22a131f62a",
+ "preservadas": [
+  {
+   "id": "b2",
+   "rect": [
+    53,
+    258,
+    841,
+    318
+   ],
+   "motivo": "corpo esquerdo superior e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    618,
+    521,
+    21
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    53,
+    692,
+    840,
+    638
+   ],
+   "motivo": "subtítulo inferior, corpo esquerdo e aba juntos (texto em @x106, @x107 e @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    122,
+    1333,
+    75,
+    24
+   ],
+   "motivo": "última linha \"doing?\" (texto em @x107)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    1977,
+    600,
+    26,
+    13
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1169,
+    612,
+    834,
+    704
+   ],
+   "motivo": "corpo direito e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    310,
+    188,
+    400,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0145:b:r1"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0145:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    620
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0145:b:rx104"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0145:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    620
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0145:b:rx114"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    254,
+    782,
+    328
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0145:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    310,
+    686,
+    400,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0145:b:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    118,
+    750,
+    782,
+    612
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0145:b:rx107"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    608,
+    782,
+    714
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0145:b:rx112"
+  }
+ ]
+}

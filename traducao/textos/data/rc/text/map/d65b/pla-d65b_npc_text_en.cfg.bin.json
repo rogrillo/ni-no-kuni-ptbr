@@ -1,0 +1,175 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d65b/pla-d65b_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9e91f8a2e4dcbfc3c4cc748e7dc645bbaa28bdab39200be4ab14e988adc7ae3e",
+  "bytes": 3824
+ },
+ "beta": {
+  "sha256": "8af91adaecc9d9347946103c4550dd1e3a76b0bf65b87d9a853430b03782f82c",
+  "bytes": 3808
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Pai foi pescar!\\nMar longe... mas muito peixe!",
+   "refs": [
+    "TEXT_INFO:18446744073102945700:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Vovô e vovó,\\ne mamãe e papai...",
+   "refs": [
+    "TEXT_INFO:18446744072793244234:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "...e irmão e irmã,\\ne eu!",
+   "refs": [
+    "TEXT_INFO:18446744072793244234:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Todos amigos.\\nTodos família feliz!",
+   "refs": [
+    "TEXT_INFO:18446744072793244234:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ahh... Água fria boa.\\nMuito, muito gostoso.",
+   "refs": [
+    "TEXT_INFO:1910383919:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Oh! Visita! Aproveita!\\nE... fica quieto.",
+   "refs": [
+    "TEXT_INFO:18446744073374604694:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Você quer... presente?\\nEntão eu dá. Presente da caixa.",
+   "refs": [
+    "TEXT_INFO:18446744073374604694:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "É hora de jantar?\\nNão?",
+   "refs": [
+    "TEXT_INFO:1421179635:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Muito tempo na água...\\nPega resfriado. Eu preocupa...",
+   "refs": [
+    "TEXT_INFO:1174459677:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Mar longe... Perigoso.\\nMuito peixe... Mas muito monstro!",
+   "refs": [
+    "TEXT_INFO:18446744073688363640:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Você já jantou!\\nEsqueceu de novo!?",
+   "refs": [
+    "TEXT_INFO:18446744072214258222:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Caramba, olha só quanta gente da floresta! Será que aqui é a capital, hã... a vila deles?",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Isso é que é família feliz! Tem gente que não acaba mais! Deviam montar um coral!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ei, Ollie! Olha lá em cima daquela estátua, rapaz!",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Não foi essa turma que esculpiu as estátuas daqui, né? Mas, se não foram eles, quem foi? Que mistério...",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ahh, ver uma família grande e feliz assim me lembra de todos os pequeninos que criei ao longo dos anos... Inclusive você, Ollie...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

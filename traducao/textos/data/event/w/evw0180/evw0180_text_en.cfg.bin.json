@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0180/evw0180_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b7104e5a856b19e6f2cb231b0a24e57e1c5e19ef405d433273087e1f692a585e",
+  "bytes": 848
+ },
+ "beta": {
+  "sha256": "6457ffa5047dec18669febdd04fa547c846451e28ccb87366b84f8d19e52ce27",
+  "bytes": 864
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba, rapaz. Primeiro o Smiley 'n' Surly rouba a nossa cena no palco, e agora você dá uma surra na gente!\\nA Mam nunca mais vai parar de falar disso...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "C'est moi, o único e inigualável Automateur!\\nE você será meu próximo adversaire, n'est-ce pas?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Observe ao meu lado a maior création robotique que o mundo já viu! A força, a grâce... Acha mesmo que vai triompher sobre ele?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

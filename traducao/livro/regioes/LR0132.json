@@ -1,0 +1,111 @@
+{
+ "spread": "LR0132",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "pages": [
+  262,
+  263
+ ],
+ "secao": "Doze Contos Maravilhosos",
+ "regions": [
+  {
+   "id": "abaE1",
+   "rect": [
+    44,
+    380,
+    56,
+    310
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "unit": "book:LR0132:b:abaE1"
+  },
+  {
+   "id": "abaE2",
+   "rect": [
+    44,
+    700,
+    56,
+    552
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "residuoOk": "1 px do arabesco verde da aba (arte); sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0132:b:abaE2"
+  },
+  {
+   "id": "abaD1",
+   "rect": [
+    1964,
+    400,
+    40,
+    298
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "unit": "book:LR0132:b:abaD1"
+  },
+  {
+   "id": "abaD2",
+   "rect": [
+    1964,
+    700,
+    40,
+    552
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "unit": "book:LR0132:b:abaD2"
+  },
+  {
+   "id": "esq",
+   "rect": [
+    118,
+    182,
+    784,
+    578
+   ],
+   "family": "texto",
+   "maxBase": 790,
+   "unit": "book:LR0132:b:esq"
+  },
+  {
+   "id": "dir1",
+   "rect": [
+    1160,
+    182,
+    790,
+    452
+   ],
+   "family": "texto",
+   "maxBase": 650,
+   "unit": "book:LR0132:b:dir1"
+  },
+  {
+   "id": "tit",
+   "rect": [
+    1380,
+    755,
+    340,
+    64
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0132:b:tit"
+  },
+  {
+   "id": "dir2",
+   "rect": [
+    1160,
+    830,
+    790,
+    512
+   ],
+   "family": "texto",
+   "maxBase": 1372,
+   "unit": "book:LR0132:b:dir2"
+  }
+ ]
+}

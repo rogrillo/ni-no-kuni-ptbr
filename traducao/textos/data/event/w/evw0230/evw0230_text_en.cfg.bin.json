@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0230/evw0230_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "145f0cf77745e36cb6f74844407748d8a759d9ed39c3d5ae7d8215d9e22e1c3c",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "3d813bb07ab5d2c87965de129257bcdc4c009630521e4b0bbc8c5c1678ffcbbb",
+  "bytes": 688
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Você está fazendo a luta muito boa.\\nAh... mas eu estou sendo ainda mais quente que antes!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Agora é nós, não?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Você olha nossos chapéus estilosos, eu acho?\\nHa! O que conta é o que tem embaixo deles, chico!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

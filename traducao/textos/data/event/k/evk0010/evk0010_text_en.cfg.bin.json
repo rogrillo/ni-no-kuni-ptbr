@@ -1,0 +1,235 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0010/evk0010_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "65c220795f91105a78440ae72c293a68610350b15a975be7bd9fc01d8e8eabca",
+  "bytes": 3440
+ },
+ "beta": {
+  "sha256": "9ad0c70aeb1f99b918117e7c484df15c6d6adb3b377278a0a90d8db7f02b0e65",
+  "bytes": 3520
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Este lugar passou por algumas mudanças.",
+   "refs": [
+    "EVENT_TEXT_INFO:794818951:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Seus dias de glória em Halcyon parecem ter ficado para trás.",
+   "refs": [
+    "EVENT_TEXT_INFO:794818951:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "...Halcyon? Tudo o que resta desse reino e de seu povo é a cidadela vazia que você vê à frente.",
+   "refs": [
+    "EVENT_TEXT_INFO:910477510:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Você tem arrependimentos? A destruição era o destino que aqueles tolos mereciam. A escolha que você fez estava correta.",
+   "refs": [
+    "EVENT_TEXT_INFO:493460229:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Bem, bem. Nunca imaginei que ouviria você dizer isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:74623556:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Agora, Conselheiro... a que devo esse prazer?",
+   "refs": [
+    "EVENT_TEXT_INFO:74623556:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Vim perguntar sobre... suas intenções.",
+   "refs": [
+    "EVENT_TEXT_INFO:1261649027:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "...Minhas intenções?",
+   "refs": [
+    "EVENT_TEXT_INFO:1378356674:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Suas intenções para este mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:2030394881:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Um mundo que acredito que você protegeria.\\nNão estou certo, Djinn das Trevas?",
+   "refs": [
+    "EVENT_TEXT_INFO:2030394881:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "É só questão de tempo até que\\na Magia Proibida seja usada de novo.",
+   "refs": [
+    "EVENT_TEXT_INFO:2030394881:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "A ideia não lhe parece... desagradável?",
+   "refs": [
+    "EVENT_TEXT_INFO:2030394881:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Todos compartilhamos a mesma visão sobre os miseráveis habitantes deste mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1612607296:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "A vida deles já não tem o menor valor.",
+   "refs": [
+    "EVENT_TEXT_INFO:1612607296:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "...Entendo. E você tem certeza disso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073298932623:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Meus atos mostrarão que falo sério.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073686303438:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Veja as frágeis esperanças do povo deste mundo\\nserem arrancadas e transformadas no mais negro desespero.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073686303438:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Então quer que eles compartilhem do seu destino?",
+   "refs": [
+    "EVENT_TEXT_INFO:782078896:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "...Muito bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:782078896:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Conselheiro...",
+   "refs": [
+    "EVENT_TEXT_INFO:931570417:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Quais são, afinal, as suas intenções?",
+   "refs": [
+    "EVENT_TEXT_INFO:931570417:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Isso vai ficar interessante!",
+   "refs": [
+    "EVENT_TEXT_INFO:481030450:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

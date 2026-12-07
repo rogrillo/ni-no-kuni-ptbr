@@ -1,0 +1,326 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d62a/pla-d62a_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9aaa8c9d54bf8828e9e73da18bf7711d5f52224edda2aef41a79a064b2bfd7f3",
+  "bytes": 5552
+ },
+ "beta": {
+  "sha256": "bab755c4892c776983a7a9efbd38f6930716c9de9b5bc4dac3289279de167b50",
+  "bytes": 5520
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Hmm? Eu pode ajudar?",
+   "refs": [
+    "TEXT_INFO:18446744072418006293:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Espero que sim! Estamos procurando um fungo do bem-estar. Ouvi dizer que tem aqui na sua floresta...",
+   "refs": [
+    "TEXT_INFO:705545391:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Feel-good... fungus?\\nEu sabe onde acha.",
+   "refs": [
+    "TEXT_INFO:1560998969:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Puxa, sério!?\\nEntão... você se importaria de contar?",
+   "refs": [
+    "TEXT_INFO:18446744072693375386:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Pegar fungo do bem-estar... perigoso.\\nSó acha em cima de árvore grande.",
+   "refs": [
+    "TEXT_INFO:18446744072441385228:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Só meu povo pode ir.\\nEu pega para você.",
+   "refs": [
+    "TEXT_INFO:18446744072441385228:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Uau! Sério!?\\nQue gentileza sua!",
+   "refs": [
+    "TEXT_INFO:761266358:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Mas eu tem pedido.",
+   "refs": [
+    "TEXT_INFO:1516711968:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Ah, claro.\\nO que podemos fazer pela senhora?",
+   "refs": [
+    "TEXT_INFO:18446744072817749425:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Eu quer comida especial.\\nEu quer... <color:#1>car-rock-ache</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072600100135:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Meu povo ouve muito boato: isso muito, muito gostoso.",
+   "refs": [
+    "TEXT_INFO:18446744072268784724:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Eu troca por fungo do bem-estar.\\nUm car-rock-ache, um fungo.",
+   "refs": [
+    "TEXT_INFO:18446744072268784724:1/2",
+    "TEXT_INFO:18446744072988121834:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Hã... tá bom! Combinado!\\nA gente volta com o seu, hã... negócio num instante!",
+   "refs": [
+    "TEXT_INFO:857142766:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Eu com fome!\\nQuer comer <color:#1>car-rock-ache</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072988121834:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Mas eu não sei o que é car-rock-ache, Sr. Drippy...",
+   "refs": [
+    "TEXT_INFO:1308003152:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "É, eu também não entendi. Mas deve ser um item, né? Por que não dá uma fuçada na sua bolsa pra ver o que tem?",
+   "refs": [
+    "TEXT_INFO:988920774:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Aqui está! Trouxe o bolo de cenoura que você queria!",
+   "refs": [
+    "TEXT_INFO:36996623:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Parece muito, muito gostoso!\\nObrigada!",
+   "refs": [
+    "TEXT_INFO:18446744072019105717:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Eu pegou fungo do bem-estar para você.\\nHora de trocar!",
+   "refs": [
+    "TEXT_INFO:18446744072019105717:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Car-rock-ache muito, muito gostoso.\\nQuer comer mais!",
+   "refs": [
+    "TEXT_INFO:18446744072057222924:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Muita erva e cogumelo na floresta.\\nMuita gente vem colher aqui.",
+   "refs": [
+    "TEXT_INFO:18446744073112248052:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Você come car-rock-ache?",
+   "refs": [
+    "TEXT_INFO:596387936:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Eu come muitas vezes!\\nDesculpa... Eu se gaba!",
+   "refs": [
+    "TEXT_INFO:596387936:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Você quer cogumelo? Da floresta?\\nOu erva, talvez?",
+   "refs": [
+    "TEXT_INFO:18446744072018218757:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Leste daqui... lugar grande de metal.\\nGente faz buraco. Buraco grande no chão.",
+   "refs": [
+    "TEXT_INFO:115832764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Esta floresta... cheia de erva e cogumelo...\\nMuita gente... vem aqui pegar...",
+   "refs": [
+    "TEXT_INFO:18446744072608223449:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Um lugar assim no meio da floresta...\\nQuem diria, rapaz!?",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Aquele baú vermelho ali chama mesmo a atenção, rapaz!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Não se preocupe se a floresta escurecer um pouco, Ollie. Com esta lanterna no nariz, vai ser a minha vez de brilhar, literalmente, rapaz! ",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Olha, Ollie, um baú verde!\\nVamos nos posicionar direitinho e tentar, né?",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Meio solitária esta floresta, né?\\nMe lembra das minhas primeiras apresentações...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-g_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "788c18afe587b8455cad24522d2dc272c0c7157dac13ac0faa24200251b5db29",
+  "bytes": 912
+ },
+ "beta": {
+  "sha256": "e6769b0cb7ecd8d487d9dd32980ab7c4d3a31ef3c08f8701976e2734f3ad8b7b",
+  "bytes": 928
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Encontre a alma gêmea do Tengri em Motorville!",
+   "refs": [
+    "TEXT_INFO:747859451:0/2",
+    "TEXT_INFO:18446744072461368385:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Lance uma magia para falar com o cachorro Genghis!",
+   "refs": [
+    "TEXT_INFO:18446744072679656663:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Vá com a Myrtle à casa do Denny!",
+   "refs": [
+    "TEXT_INFO:1559861620:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

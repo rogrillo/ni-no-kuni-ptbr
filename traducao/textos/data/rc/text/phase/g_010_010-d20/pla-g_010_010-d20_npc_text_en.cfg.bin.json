@@ -1,0 +1,943 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/g_010_010-d20/pla-g_010_010-d20_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "49de90eca4297a6b7cae271ba186f79f068de1b5206f5924c155a66107c2dfe9",
+  "bytes": 16752
+ },
+ "beta": {
+  "sha256": "2397abb66cbfbadf80c304804c0076a364417fe24dc94a321142a9ecb7a08a47",
+  "bytes": 16544
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Esta é a mesa de Blackjack-ck-ck-ck!",
+   "refs": [
+    "TEXT_INFO:1370399304:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Fale-le-le com a crupiê se quiser jogar: ela está bem aqui do meu lado! Muahahahaha!",
+   "refs": [
+    "TEXT_INFO:1370399304:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Bem-vindo à mesa de Blackjack!",
+   "refs": [
+    "TEXT_INFO:1125846438:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Vai desistir...!? Bem, volte logo para outra partida!\\n",
+   "refs": [
+    "TEXT_INFO:874265904:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Olá!\\nSou a bruxa responsável pelo Double Cross.",
+   "refs": [
+    "TEXT_INFO:18446744073636637379:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Ah, não quer mais jogar?\\nFica para outra vez, então.",
+   "refs": [
+    "TEXT_INFO:18446744071773903445:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Bem-vindo à mesa de Platoon!",
+   "refs": [
+    "TEXT_INFO:1718637178:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Vai desistir?\\nBem, estou aqui sempre que quiser jogar!",
+   "refs": [
+    "TEXT_INFO:293036780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Muahahaha! Eu sou o c-c-c-caixa!\\nSe quiser trocar dinheiro por fichas ou fichas por prêmios, é c-c-comigo mesmo!",
+   "refs": [
+    "TEXT_INFO:963031025:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Obriga-ga-ga-gado! Muahahaha!",
+   "refs": [
+    "TEXT_INFO:810591784:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Sabe, meu jogo favorito sempre foi Platoon.",
+   "refs": [
+    "TEXT_INFO:18446744072845105905:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Nada como ter um Bispo e um Mago na mão ao mesmo tempo. Que baita emoç-ç-ção!",
+   "refs": [
+    "TEXT_INFO:18446744072845105905:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Se quer uma partida de Platoon, esta é a\\nsua mesa!",
+   "refs": [
+    "TEXT_INFO:1959132564:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Fale-le-le com a crupiê se quiser jogar: ela está bem aqui do meu lado! Muahahaha!",
+   "refs": [
+    "TEXT_INFO:1959132564:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Quer que eu explique um pouco como funcionam estes c-c-caça-níqueis?",
+   "refs": [
+    "TEXT_INFO:298239090:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Excelente!",
+   "refs": [
+    "TEXT_INFO:18446744073705923934:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Entendo...\\nBem, se tiver alguma dú-dú-dú-dúvida sobre os caça-níqueis, não hesite em perguntar. Muahaha!",
+   "refs": [
+    "TEXT_INFO:18446744071709889992:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Bem-vindo ao Salão RIP, onde uma variedade de filmes foi preparada exclusivamente para o deleite de nossos mais estimados convidados.",
+   "refs": [
+    "TEXT_INFO:18446744072065702363:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Para ampliar a variedade de filmes disponíveis, você precisará de certos <color:#1>ingressos</color> especiais. Eles podem ser ganhos aqui no cassino.",
+   "refs": [
+    "TEXT_INFO:18446744072065702363:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Há quatro ingressos para colecionar: bronze, prata, ouro e platina.",
+   "refs": [
+    "TEXT_INFO:18446744072065702363:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Cada tipo de ingresso permite ver filmes diferentes.",
+   "refs": [
+    "TEXT_INFO:18446744072065702363:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Por que não tenta colecionar todos os ingressos e assistir a tudo!?",
+   "refs": [
+    "TEXT_INFO:18446744072065702363:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Quando estiver pronto para ver um filme, sente-se logo ali.",
+   "refs": [
+    "TEXT_INFO:18446744072065702363:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Bom espetáculo!",
+   "refs": [
+    "TEXT_INFO:18446744072065702363:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Parece que você ainda não tem nenhum <color:#1>ingresso</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073323931981:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Você precisa de ingressos para ampliar a variedade de filmes que pode assistir.",
+   "refs": [
+    "TEXT_INFO:18446744073323931981:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Pode trocar fichas por ingressos no balcão do caixa.",
+   "refs": [
+    "TEXT_INFO:18446744073323931981:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Espero vê-lo de novo, de preferência com ingressos na mão!",
+   "refs": [
+    "TEXT_INFO:18446744073323931981:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Ah! Isso é um ingresso?",
+   "refs": [
+    "TEXT_INFO:1879750903:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Quanto mais ingressos ganhar, maior a variedade de filmes disponíveis.",
+   "refs": [
+    "TEXT_INFO:1879750903:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Agora, por favor, sente-se e bom espetáculo!",
+   "refs": [
+    "TEXT_INFO:1879750903:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Sinto muito, camarada. Por aqui, só RIPs.\\nOu seja, Realmente Importantes Pessoas, e não você.\\nC-C-Capisce?",
+   "refs": [
+    "TEXT_INFO:1441405765:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Parece que você arranjou um passe RIP.\\nPode en-en-entrar, então...",
+   "refs": [
+    "TEXT_INFO:18446744072852032255:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Bem-v-v-vindos ao C-C-Crypt C-C-Casino!\\nTemos c-c-certeza de que vão se divertir de morrer!",
+   "refs": [
+    "TEXT_INFO:1596901176:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Ei, olha! É o esqueleto simpático que deu aquela chave pra gente, né!?",
+   "refs": [
+    "TEXT_INFO:18446744072739067522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Muahahaha! Vocês se lembram de mim!?\\nQue honra!",
+   "refs": [
+    "TEXT_INFO:18446744072386291220:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Então você construiu mesmo um cassino, é?\\nQue legal!",
+   "refs": [
+    "TEXT_INFO:792998839:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Muahahahaha! Obriga-ga-gado!\\nCertamente é a maior conquista da minha morte até agora... Espero que aproveitem tudo o que ele tem a oferecer!",
+   "refs": [
+    "TEXT_INFO:1480786721:0/2",
+    "TEXT_INFO:18446744071780589976:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Mas, antes, algumas dicas...",
+   "refs": [
+    "TEXT_INFO:1480786721:1/2",
+    "TEXT_INFO:18446744071780589976:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Temos quatro tipos de jogo aqui no C-C-C-Crypt: caça-níqueis, Black-ck-ckjack-ck-ck, Platoon e Double C-C-C-Cross.",
+   "refs": [
+    "TEXT_INFO:1480786721:2/2",
+    "TEXT_INFO:18446744071780589976:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Jogando, você ganha fichas, e as fichas p-p-podem ser trocadas por prêmios raros e magníficos!",
+   "refs": [
+    "TEXT_INFO:1480786721:3/2",
+    "TEXT_INFO:18446744071780589976:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Alguns são tão raros, aliás, que não se c-c-conseguem em nenhum outro lugar! Muahahaha!",
+   "refs": [
+    "TEXT_INFO:1480786721:4/2",
+    "TEXT_INFO:18446744071780589976:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Certo, acho que é tudo!\\nAgora, vão em frente, divirtam-se! Morram um pouquinho!",
+   "refs": [
+    "TEXT_INFO:1480786721:5/2",
+    "TEXT_INFO:18446744071780589976:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Se divertindo, espero? Muahahaha!",
+   "refs": [
+    "TEXT_INFO:18446744072657457819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Alguns dos nossos prêmios principais são de viver por eles, sabe. Boa sorte-te-te!",
+   "refs": [
+    "TEXT_INFO:18446744072657457819:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Ah! Aí está o senhor, Sr. Oliver! Muahahaha!\\nEstive proc-c-curando o senhor por toda parte!",
+   "refs": [
+    "TEXT_INFO:18446744073188135697:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "P-Por mim...?",
+   "refs": [
+    "TEXT_INFO:2044887723:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Isso mesmo!\\nHá algo que eu queria lhe dar: seu próprio passe RIP!",
+   "refs": [
+    "TEXT_INFO:249934397:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Um passe RIP...?",
+   "refs": [
+    "TEXT_INFO:18446744071838967710:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "O senhor sabe o quanto sua preferência é valorizada aqui no C-C-Crypt C-C-Casino, Sr. Oliver...",
+   "refs": [
+    "TEXT_INFO:18446744073298908936:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Este passe RIP é só nossa forma de agradec-c-cer! Muahaha!",
+   "refs": [
+    "TEXT_INFO:18446744073298908936:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Com ele, terá acesso às inúmeras delícias do Salão RIP! Por favor, ac-c-ceite!",
+   "refs": [
+    "TEXT_INFO:2123318962:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Um passe RIP... pra mim?\\nNão sei se devo aceitar...",
+   "refs": [
+    "TEXT_INFO:159938084:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Do que você tá falando, rapaz!?\\nClaro que deve, raios!",
+   "refs": [
+    "TEXT_INFO:18446744071985130421:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Não é todo dia que alguém te convida pro Salão RIP, viu!",
+   "refs": [
+    "TEXT_INFO:18446744071985130421:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "É, acho que sim...\\nBom, muito obrigado, Sr. Esqueleto!",
+   "refs": [
+    "TEXT_INFO:18446744073410730787:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "A porta do Salão RIP fica à sua direita.",
+   "refs": [
+    "TEXT_INFO:18446744071813190342:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Por favor, vá ver o que ele tem a oferecer! Tenho c-c-certeza de que achará a experiência... memorável!",
+   "refs": [
+    "TEXT_INFO:18446744071813190342:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "A porta do Salão RIP fica à sua direita.\\nVá ver o que ele tem a oferecer!",
+   "refs": [
+    "TEXT_INFO:18446744073607897680:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Além disso, vou lhe dar este passe RIP!",
+   "refs": [
+    "TEXT_INFO:18446744071780589976:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Com ele, você poderá desfrutar das inúmeras delícias do Salão RIP, que fica à sua direita.",
+   "refs": [
+    "TEXT_INFO:18446744071780589976:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "É uma oportunidade única na morte, então não deixe de dar uma olhada-da-da!",
+   "refs": [
+    "TEXT_INFO:18446744071780589976:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "C-C-Corrija-me se eu estiver errado, mas você e seus amigos nunca foram derrotados por completo numa batalha de verdade, foram?",
+   "refs": [
+    "TEXT_INFO:1418672816:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Bem, agradeça a sua sorte!\\nUma derrota dessas é um destino pior que a vida! Buahahaha!",
+   "refs": [
+    "TEXT_INFO:1418672816:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Minha nossa! Você tem cara de quem já sentiu a dor de ser derrotado por completo em batalha...",
+   "refs": [
+    "TEXT_INFO:18446744073699957548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Bem, não se p-p-preocupe demais com isso. Essa aflição ainda vai ser a sua vida! Buahaha!",
+   "refs": [
+    "TEXT_INFO:18446744073699957548:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Aliás, sinta-se à vontade para ser derrotado quantas vezes quiser. Não se preocupe: eu vou manter a c-c-c-contagem!",
+   "refs": [
+    "TEXT_INFO:18446744073699957548:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Hã... Obrigado, acho...",
+   "refs": [
+    "TEXT_INFO:1717881494:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Não precisa me agradec-c-cer, meu caro! É um prazer! Agora, o número de derrotas que sofreu até aqui é...",
+   "refs": [
+    "TEXT_INFO:291764736:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Muaha! Que bom revê-lo! Agora, o número de vezes que foi derrotado por completo em batalha até aqui é...",
+   "refs": [
+    "TEXT_INFO:1175793748:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Apenas <color:#1><global_short:count_retry_num></color>!",
+   "refs": [
+    "TEXT_INFO:144036018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Muito impressionante! Talvez você não se encaixe entre nós, vivaldinos, afinal, hein? Buahahaha!",
+   "refs": [
+    "TEXT_INFO:144036018:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "C-c-caramba!\\nVocê está mesmo ac-c-cumulando derrotas! Pena que não dá pra ganhar a morte perdendo!",
+   "refs": [
+    "TEXT_INFO:2054784086:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Minha nossa! <color:#1><global_short:count_retry_num></color> vezes!",
+   "refs": [
+    "TEXT_INFO:18446744072218695598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Talvez devesse c-c-considerar jogar Platoon em vez de lutar...? Brinc-c-cadeirinha! Quem se cansa de lutar se cansa da morte!",
+   "refs": [
+    "TEXT_INFO:18446744072218695598:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Deseja tentar a sorte nos caça-níqueis, é?\\nEntão devo aconselhá-lo a escolher a máquina com o máximo c-c-c-cuidado.",
+   "refs": [
+    "TEXT_INFO:18446744071899351719:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Algumas máquinas soltam fichas como se não houvesse amanhã, enquanto outras não dão nem o cheiro de um prêmio! Muuhaha!",
+   "refs": [
+    "TEXT_INFO:18446744071899351719:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "C-c-c-caramba! Isso é um ingresso de platina? Quer dizer que você pode ver a maior c-c-c-cena de comédia de todas!",
+   "refs": [
+    "TEXT_INFO:18446744073224960561:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Da primeira vez que vi, ri tanto que meu maxilar c-c-c-caiu!",
+   "refs": [
+    "TEXT_INFO:18446744073224960561:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Minha adorada esposa e eu selamos nossa união eterna jogando Double C-C-C-Cross!",
+   "refs": [
+    "TEXT_INFO:18446744072978885789:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "A sensação de conquista quando chegamos à meta ao mesmo tempo... Ora, é a cola que nos mantém unidos!",
+   "refs": [
+    "TEXT_INFO:1825475576:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "O segredo de ganhar alto nos caça-níqueis é usar os itens na hora certa!",
+   "refs": [
+    "TEXT_INFO:2121999382:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Kyahahahaha! BUAHAHAHA!\\nQue tal, hein!?\\nDois Black-ck-ckjack-ck-cks seguidos!",
+   "refs": [
+    "TEXT_INFO:18446744072749532019:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Quem diria que os mortos têm instalações tão fabulosas? Talvez morrer não seja o fim do mundo, afinal!",
+   "refs": [
+    "TEXT_INFO:739724124:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 88,
+   "pt": "Quer ganhar alto, é? Hi hi! Eu, pessoalmente, só vim passar o tempo. Afinal, tenho de sobra!",
+   "refs": [
+    "TEXT_INFO:18446744071908830265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Arrr! Mais um belo butim!\\nÉ bem mais fácil que saquear, isso é certo!",
+   "refs": [
+    "TEXT_INFO:18446744073459577665:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Garrr! Que vá para o fundo esse jogo maldito! Perdi de novo! Por que não ficamos só na honesta pilhagem...?",
+   "refs": [
+    "TEXT_INFO:1235604516:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "Funcionário do Cassino",
+   "refs": [
+    "NOUN_INFO:614652953:0/5",
+    "NOUN_INFO:18446744072866593068:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 92,
+   "pt": "Crupiê",
+   "refs": [
+    "NOUN_INFO:18446744072596721059:0/5",
+    "NOUN_INFO:1422403734:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Agente Duplo",
+   "refs": [
+    "NOUN_INFO:18446744072814902581:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Caixa",
+   "refs": [
+    "NOUN_INFO:600774656:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 96,
+   "pt": "Atendente da Área RIP",
+   "refs": [
+    "NOUN_INFO:974633584:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0160/evb0160_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4dc85ceac80b1906481ff7b4674ef5d76cc6f3b9149389754aa76957a7188ffe",
+  "bytes": 624
+ },
+ "beta": {
+  "sha256": "d533c9a80261d4fc1b3dd6b81443df02373986b256b1db18b84098946e7d409f",
+  "bytes": 608
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Beleza! Parece que você conseguiu\\num medalhão cheio de entusiasmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073051225171:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Agora é só entregar\\npro nosso amigo ali.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073051225171:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Tá bom, lá vai!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073507172240:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

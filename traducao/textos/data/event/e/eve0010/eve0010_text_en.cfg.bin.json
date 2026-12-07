@@ -1,0 +1,85 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0010/eve0010_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ab8c93db5701ac0a04edec832aea1b631d3ab2c27eef19ed3ece00182fa94bf7",
+  "bytes": 1248
+ },
+ "beta": {
+  "sha256": "31c90be01cc15ac491344302e14cbc9462d4c4ca720abe0e2ba085550efbe0cc",
+  "bytes": 1264
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha ela ali!\\nAutumnia!",
+   "refs": [
+    "EVENT_TEXT_INFO:314159141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Não vai demorar pra gente encontrar o próximo Grande Sábio, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:195199332:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Receio que não, garoto.\\nEmbora você tenha vindo de tão longe...",
+   "refs": [
+    "EVENT_TEXT_INFO:546296487:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Então, mostre-me seu poder...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072694205292:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Quem é esse aí!?",
+   "refs": [
+    "EVENT_TEXT_INFO:326883858:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "É...",
+   "refs": [
+    "EVENT_TEXT_INFO:174123859:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "o próprio Djinn das Trevas...",
+   "refs": [
+    "EVENT_TEXT_INFO:174123859:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

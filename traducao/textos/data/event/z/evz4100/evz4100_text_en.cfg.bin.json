@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz4100/evz4100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f9f94900c6c3f46d9b5ad7a0c713b9ea0c284f25ea172219a5166c2f3dcd816f",
+  "bytes": 512
+ },
+ "beta": {
+  "sha256": "e10ddd4dc3fb0199ed4f2788e9f7de0a7dc3f1ae4b486fea1f7b40fe0abf5791",
+  "bytes": 480
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah, droga! Ele ficou de pé! Você sabe o que isso significa, Ollie! Acerta ele com força antes que use essas garras e desequilibra o bicho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

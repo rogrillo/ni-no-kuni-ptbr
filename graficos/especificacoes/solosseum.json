@@ -1,0 +1,24 @@
+[
+ {
+  "package": "data/menu/gui/colosseum/colosseum.0.39b_en.mnupak",
+  "texture": "cl01_01",
+  "domain": "solosseum",
+  "styles": {},
+  "ops": [
+   {
+    "id": "cl01_01.clear",
+    "kind": "pixcopy",
+    "rect": [
+     640,
+     1919,
+     297,
+     43
+    ],
+    "source": "es",
+    "en": "CLEAR",
+    "pt": "SUPERADO"
+   }
+  ],
+  "engine": 2
+ }
+]

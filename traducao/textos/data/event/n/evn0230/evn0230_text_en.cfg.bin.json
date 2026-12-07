@@ -1,0 +1,135 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0230/evn0230_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2cc5348fc17b19223ef55347f9a5231e74a74c06efaf747baa82ec2933763265",
+  "bytes": 1584
+ },
+ "beta": {
+  "sha256": "1a89a1d5dc5cede16a243c04ec1ed23ef4979e92478dabfdbc677c8d2016e2e6",
+  "bytes": 1568
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Nossa, como você madruga!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072400364987:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Bom dia, Miss Leila!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072248644858:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "É uma ajuda e tanto ter você por aqui, meu bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071625049913:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Adoro meu trabalho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072012576376:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Então você pega este pistão...",
+   "refs": [
+    "EVENT_TEXT_INFO:490875575:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "E conecta aqui...",
+   "refs": [
+    "EVENT_TEXT_INFO:490875575:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:490875575:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Dessa vez eu resolvo!",
+   "refs": [
+    "EVENT_TEXT_INFO:490875575:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Você vai ver!",
+   "refs": [
+    "EVENT_TEXT_INFO:490875575:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "(solta o ar ao pousar)",
+   "refs": [
+    "EVENT_TEXT_INFO:72948726:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Mãe, vou seguir com a minha vida...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072977238664:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "E sei que você sempre vai olhar por mim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072155494942:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

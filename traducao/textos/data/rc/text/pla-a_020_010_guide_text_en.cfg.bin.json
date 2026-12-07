@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-a_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5ac629d09372bbe5a13d510c4c93cb187fb356f98a43b6b64955252028b92951",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "25961f2561f35cd4795a55595901b4b429608652db81d6361a61bdee48410f74",
+  "bytes": 736
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá até a garagem do Phil!",
+   "refs": [
+    "TEXT_INFO:18446744072971313292:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Hora do test-drive! Veja se a barra está limpa!",
+   "refs": [
+    "TEXT_INFO:1257648438:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

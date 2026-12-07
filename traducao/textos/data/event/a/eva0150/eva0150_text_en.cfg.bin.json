@@ -1,0 +1,125 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0150/eva0150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d96854e0db211febd5ab89bb9574bd7723be5d700049363714f2ff193aa9d8c9",
+  "bytes": 1664
+ },
+ "beta": {
+  "sha256": "dd3cb22534d2d37116f00c81a929b46eee5d9da278d080b5e3f30aaec113ad44",
+  "bytes": 1696
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "O que pode estar escondido num lugar assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:875125313:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Um livro de feitiços poderoso!",
+   "refs": [
+    "EVENT_TEXT_INFO:520358274:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Hã? Um livro?",
+   "refs": [
+    "EVENT_TEXT_INFO:102709443:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Mas ele ia queimar lá dentro!",
+   "refs": [
+    "EVENT_TEXT_INFO:102709443:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Não este livro!",
+   "refs": [
+    "EVENT_TEXT_INFO:1230941700:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "O Compêndio do Mago ri na cara do fogo!\\nNão seria grande coisa como livro de feitiços se não risse, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1230941700:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Sério?",
+   "refs": [
+    "EVENT_TEXT_INFO:1346740037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Ah-há! Peguei você!",
+   "refs": [
+    "EVENT_TEXT_INFO:2070465670:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Isso é um livro de feitiços?",
+   "refs": [
+    "EVENT_TEXT_INFO:1651768775:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Esse aí é o Compêndio do Mago—\\na fonte de todo o conhecimento mágico!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073272025352:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "O Compêndio do Mago...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073658224713:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

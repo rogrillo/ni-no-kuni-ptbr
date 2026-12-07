@@ -1,0 +1,117 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0220/eva0220_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3aa26a63640960a1d35020a8a0ef16f14e9a88b296c532705f6bddfc7fe78e23",
+  "bytes": 1520
+ },
+ "beta": {
+  "sha256": "f9b70d09ee285169aeeea1f932320f55ad6a77f59aba95b426b9b4e5345c5726",
+  "bytes": 1504
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Nossa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072612962214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Que lugar é esse?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073472756065:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Aaaah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073323280416:0/2",
+    "EVENT_TEXT_INFO:1566017133:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Por aqui, Ollie, vamos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072700079075:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "V-vou!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073085622946:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Sr. Drippy! Espera por mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071902619218:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "(Som de falta de ar.)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072207598800:0/2",
+    "EVENT_TEXT_INFO:18446744072625403281:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Bem-vindo ao meu mundo, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073443255126:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Um outro mundo inteirinho, completamente diferente do seu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073443255126:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Outro mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073327579671:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

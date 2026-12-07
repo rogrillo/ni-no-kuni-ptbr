@@ -1,0 +1,146 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/battleMenu/battleResultMenu_04.0.201a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/battleMenu/text/bin/bt04rs01_en.cfg.bin",
+ "original": {
+  "sha256": "92c30b7d392fd81ba7e06657161ad685963eb2f4042243502104f6cd44fd3fc4",
+  "bytes": 1013920,
+  "membroSha256": "b6db8b38b5f9dc37eac544a161c4d62c245f71eb77d406baefd1d094b7e8af5d"
+ },
+ "beta": {
+  "sha256": "78c98319054d509ddcbc12475086701c319774e21bb73cb6f907adf0c9dad75f",
+  "bytes": 1013936
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "[btn_ok]Avançar",
+   "refs": [
+    "TEXT_INFO:18446744072802945176:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "<Cap><C_NAME> chegou ao nível <LEVEL>!",
+   "refs": [
+    "TEXT_INFO:18446744071961652378:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "<Cap><F_NAME> chegou ao nível <LEVEL> e já pode se metamorfosear!",
+   "refs": [
+    "TEXT_INFO:18446744072611608159:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "<Cap><F_NAME> chegou ao nível <LEVEL> e ganhou um espaço de truque!",
+   "refs": [
+    "TEXT_INFO:18446744073509325708:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "<Cap><F_NAME> chegou ao nível <LEVEL>, ganhou um espaço de truque e já pode se metamorfosear!",
+   "refs": [
+    "TEXT_INFO:18446744072511036031:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "<Cap><C_NAME> chegou ao nível <LEVEL>, o máximo para este personagem!",
+   "refs": [
+    "TEXT_INFO:18446744072326628374:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "<Cap><F_NAME> chegou ao nível <LEVEL>, o máximo da espécie, e já pode se metamorfosear!",
+   "refs": [
+    "TEXT_INFO:235750270:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "<Cap><F_NAME> chegou ao nível <LEVEL>, o máximo da espécie, e ganhou um espaço de truque!",
+   "refs": [
+    "TEXT_INFO:702653459:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "<Cap><F_NAME> atingiu o nível máximo (<LEVEL>), ganhou um espaço de truque e pode se metamorfosear!",
+   "refs": [
+    "TEXT_INFO:18446744072038510970:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "<Cap><C_NAME> aprendeu <SKILL_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744071624033802:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "<Cap><F_NAME> chegou ao nível <LEVEL>!",
+   "refs": [
+    "TEXT_INFO:18446744072606976547:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "<Cap><F_NAME> chegou ao nível <LEVEL>, o máximo da espécie!",
+   "refs": [
+    "TEXT_INFO:18446744073393211737:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "<Cap><F_NAME> aprendeu <SKILL_NAME>!",
+   "refs": [
+    "TEXT_INFO:1554104113:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

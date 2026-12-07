@@ -1,0 +1,759 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b397497a0be57d14fb323d150f73a5c5af3a5f6098504582c300f420855201b1",
+  "bytes": 17824
+ },
+ "beta": {
+  "sha256": "c66e99ff6ca3b72ad25a5310f665389610c9c2ef28d15d2e66700c7213a8f332",
+  "bytes": 17904
+ },
+ "entradas": [
+  {
+   "i": 39,
+   "pt": "Motorville, Onde Tudo Começa",
+   "refs": [
+    "TEXT_INFO:743272706:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "Saindo Escondido à Noite",
+   "refs": [
+    "TEXT_INFO:123740865:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "A Fada e o Livro de Magia",
+   "refs": [
+    "TEXT_INFO:511382400:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "A Menininha Misteriosa",
+   "refs": [
+    "TEXT_INFO:1362789703:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Bem-vindo a Outro Mundo",
+   "refs": [
+    "TEXT_INFO:1056497388:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 44,
+   "pt": "Conhecendo o Velho Pai Carvalho",
+   "refs": [
+    "TEXT_INFO:366316847:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Entrando em Ding Dong Dell",
+   "refs": [
+    "TEXT_INFO:214875246:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Uma Audiência com o Rei",
+   "refs": [
+    "TEXT_INFO:1133456041:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "A Nova Vida do Rei Tom",
+   "refs": [
+    "TEXT_INFO:1519655912:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "O Rei Desaparecido",
+   "refs": [
+    "TEXT_INFO:1907968043:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 50,
+   "pt": "Lá Embaixo, no Poço Ding Dong",
+   "refs": [
+    "TEXT_INFO:18446744073428166053:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Passando pelo Bosque Dourado",
+   "refs": [
+    "TEXT_INFO:18446744071667235209:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 52,
+   "pt": "Uma Criatura Recém-Nascida",
+   "refs": [
+    "TEXT_INFO:18446744072323983946:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "A Majestade de Al Mamoon",
+   "refs": [
+    "TEXT_INFO:18446744072442010379:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 54,
+   "pt": "A Garota de Coração Partido",
+   "refs": [
+    "TEXT_INFO:18446744073629027788:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Corações Conectados",
+   "refs": [
+    "TEXT_INFO:18446744073208888461:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "Conselho Sábio",
+   "refs": [
+    "TEXT_INFO:18446744072787144526:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 57,
+   "pt": "O Templo dos Desafios",
+   "refs": [
+    "TEXT_INFO:18446744072906219023:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Tempos de Prova",
+   "refs": [
+    "TEXT_INFO:1468400320:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 59,
+   "pt": "O Teste de Força",
+   "refs": [
+    "TEXT_INFO:1318925185:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 60,
+   "pt": "Triunfo no Templo dos Desafios",
+   "refs": [
+    "TEXT_INFO:18446744072404815761:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 61,
+   "pt": "Solomon, o Sábio Supremo",
+   "refs": [
+    "TEXT_INFO:18446744072285617872:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Superando os Desafios",
+   "refs": [
+    "TEXT_INFO:18446744071562931475:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 63,
+   "pt": "De volta a Al Mamoon",
+   "refs": [
+    "TEXT_INFO:18446744071982947410:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 64,
+   "pt": "Bem-vindo à Enseada dos Náufragos",
+   "refs": [
+    "TEXT_INFO:462651696:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 65,
+   "pt": "Em Busca de um Navio",
+   "refs": [
+    "TEXT_INFO:817812211:0/2",
+    "TEXT_INFO:698737586:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "A Cowlipha de Al Mamoon",
+   "refs": [
+    "TEXT_INFO:1726248309:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 67,
+   "pt": "Uma Necessidade de Queijo",
+   "refs": [
+    "TEXT_INFO:2147435572:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Um Coração Cheio de Moderação",
+   "refs": [
+    "TEXT_INFO:1423054839:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "A Carta de Passagem",
+   "refs": [
+    "TEXT_INFO:1305028278:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 70,
+   "pt": "Um Personagem Suspeito",
+   "refs": [
+    "TEXT_INFO:18446744072808905337:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 71,
+   "pt": "O Alto-Mar nos Espera!",
+   "refs": [
+    "TEXT_INFO:18446744072959429432:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Rumo a Autumnia",
+   "refs": [
+    "TEXT_INFO:18446744072152409685:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Uma Ilha Deserta?",
+   "refs": [
+    "TEXT_INFO:18446744071696463254:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 74,
+   "pt": "A Fada Madrinha",
+   "refs": [
+    "TEXT_INFO:18446744071848953047:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Peças de Arte",
+   "refs": [
+    "TEXT_INFO:18446744073144898064:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 76,
+   "pt": "Dentro do Mummy's Tummy",
+   "refs": [
+    "TEXT_INFO:18446744072757650257:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Despedida do Drippy",
+   "refs": [
+    "TEXT_INFO:18446744073381245074:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Hamelin, Berço da Indústria",
+   "refs": [
+    "TEXT_INFO:18446744072394262971:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 79,
+   "pt": "O Palácio Porcino",
+   "refs": [
+    "TEXT_INFO:18446744072010275448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Entrando no Palácio Porcino",
+   "refs": [
+    "TEXT_INFO:18446744071623682873:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Saindo do Palácio Porcino",
+   "refs": [
+    "TEXT_INFO:18446744072852717054:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Hamelin Histórica",
+   "refs": [
+    "TEXT_INFO:18446744073004289215:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Um Coração Além do Tempo",
+   "refs": [
+    "TEXT_INFO:18446744073690406780:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 84,
+   "pt": "O Rei dos Piratas do Céu",
+   "refs": [
+    "TEXT_INFO:153497310:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 85,
+   "pt": "O Dragão que Não Voava",
+   "refs": [
+    "TEXT_INFO:571178269:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 86,
+   "pt": "Um Dragão em Apuros",
+   "refs": [
+    "TEXT_INFO:990923868:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 87,
+   "pt": "O Menino Sem Confiança",
+   "refs": [
+    "TEXT_INFO:1951521435:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 88,
+   "pt": "A Loja de Leila e Myrtle",
+   "refs": [
+    "TEXT_INFO:1833626586:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Um Dragão Renascido",
+   "refs": [
+    "TEXT_INFO:1181202457:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 90,
+   "pt": "Ilha Solitária",
+   "refs": [
+    "TEXT_INFO:1601997144:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 91,
+   "pt": "Em Busca das Pedras",
+   "refs": [
+    "TEXT_INFO:18446744072155111467:0/2",
+    "TEXT_INFO:18446744071703917544:0/2",
+    "TEXT_INFO:18446744073340017133:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 92,
+   "pt": "Rumo ao Cofre das Lágrimas",
+   "refs": [
+    "TEXT_INFO:1363492488:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Rumo à Gruta Cintilante",
+   "refs": [
+    "TEXT_INFO:18446744073630709251:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "A Varinha e as Pedras",
+   "refs": [
+    "TEXT_INFO:1139839334:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Em Busca de Pistas",
+   "refs": [
+    "TEXT_INFO:1759363749:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "A Rainha dos Céus",
+   "refs": [
+    "TEXT_INFO:1908863972:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 97,
+   "pt": "Perdida, a Vila dos Perdidos",
+   "refs": [
+    "TEXT_INFO:1049060643:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "O Amor Perdido de Khulan",
+   "refs": [
+    "TEXT_INFO:664556642:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 99,
+   "pt": "A Mornstar Renascida",
+   "refs": [
+    "TEXT_INFO:212928417:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "A Madeira Sagrada",
+   "refs": [
+    "TEXT_INFO:363476704:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "Pip e Phil",
+   "refs": [
+    "TEXT_INFO:18446744071867345455:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 102,
+   "pt": "A Ambição de Phil",
+   "refs": [
+    "TEXT_INFO:18446744071749311342:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 103,
+   "pt": "O Clarion",
+   "refs": [
+    "TEXT_INFO:18446744071600538704:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Desafiando os Pântanos do Miasma",
+   "refs": [
+    "TEXT_INFO:18446744072020309265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "O Plano de Shadar",
+   "refs": [
+    "TEXT_INFO:18446744072375592658:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 106,
+   "pt": "Que Lugar É Este?",
+   "refs": [
+    "TEXT_INFO:18446744072256640915:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 107,
+   "pt": "O Menino Que Não Acordava",
+   "refs": [
+    "TEXT_INFO:18446744073275949396:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 108,
+   "pt": "O Castelo do Djinn das Trevas",
+   "refs": [
+    "TEXT_INFO:18446744073141725663:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 109,
+   "pt": "Adeus ao Outro Mundo",
+   "refs": [
+    "TEXT_INFO:1721487034:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 110,
+   "pt": "Esperanças Viram Cinzas",
+   "refs": [
+    "TEXT_INFO:1303813497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "O Poder de Pea",
+   "refs": [
+    "TEXT_INFO:1420667960:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Caos nos Três Reinos",
+   "refs": [
+    "TEXT_INFO:468466431:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 113,
+   "pt": "A Bruxa Branca",
+   "refs": [
+    "TEXT_INFO:1949196628:0/2",
+    "TEXT_INFO:1594045079:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "spread": "LR0157",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Mapa-múndi (páginas 312–313)",
+ "limpar": [
+  {
+   "rect": [
+    1843,
+    448,
+    50,
+    20
+   ],
+   "motivo": "restos claros de \"Marshes\"/\"Marais\" comuns às edições, no fim da pincelada de Pântanos do Miasma (3S.2C; o caminho claro não os remove)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "9dac3c5ddf17629b",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    168,
+    104,
+    316,
+    96
+   ],
+   "motivo": "faixa superior em escrita fictícia nazcaana (preservada)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    408,
+    424,
+    114,
+    157
+   ],
+   "motivo": "rótulo diagonal \"The Winter Isles\" (texto em @x104)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    392,
+    576,
+    58,
+    50
+   ],
+   "motivo": "trecho inferior de \"The Winter Isles\" (texto em @x104)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    408,
+    628,
+    19,
+    16
+   ],
+   "motivo": "fragmento inferior de \"The Winter Isles\" (texto em @x104)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    213,
+    457,
+    99,
+    59
+   ],
+   "motivo": "nome preservado Yule"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    1595,
+    203,
+    134,
+    36
+   ],
+   "motivo": "nome preservado Autumnia"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    1500,
+    296,
+    188,
+    64
+   ],
+   "motivo": "nome preservado Nevermore"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1718,
+    472,
+    163,
+    16
+   ],
+   "motivo": "borda inferior da pílula de Pântanos do Miasma (arte)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1576,
+    516,
+    329,
+    81
+   ],
+   "motivo": "pílulas Perdida (preservada) e Tombstone Trail juntas (texto em @x101)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1080,
+    616,
+    181,
+    64
+   ],
+   "motivo": "nome preservado Ding Dong Dell"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1714,
+    680,
+    143,
+    64
+   ],
+   "motivo": "nome preservado Hamelin"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1208,
+    904,
+    139,
+    50
+   ],
+   "motivo": "nome preservado Al Mamoon"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1276,
+    996,
+    338,
+    100
+   ],
+   "motivo": "pílulas Shipwreck Shore e Vault of Tears juntas (texto em @x102 e @x103)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1726,
+    1110,
+    122,
+    38
+   ],
+   "motivo": "nome preservado Teeheeti"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1160,
+    1192,
+    99,
+    20
+   ],
+   "motivo": "borda superior da pílula de Castaway Cove (arte)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r2",
+   "rect": [
+    288,
+    376,
+    228,
+    46
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 10.5,
+   "firstBase": 408,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    792,
+    388,
+    218,
+    46
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 8.2,
+   "center": 912,
+   "firstBase": 418,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r3"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    824,
+    700,
+    208,
+    46
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 8.6,
+   "center": 928,
+   "firstBase": 732,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r8"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    696,
+    984,
+    190,
+    34
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 8.2,
+   "center": 785,
+   "contrasteOk": "parênteses nas pontas da pincelada, como os do inglês (3S.2C, inspeção 1:1)",
+   "firstBase": 1008,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r9"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1684,
+    430,
+    224,
+    46
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 9.6,
+   "firstBase": 460,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r12"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1325,
+    680,
+    203,
+    192
+   ],
+   "family": "titulo",
+   "align": "center",
+   "ink": [
+    138,
+    52,
+    28
+   ],
+   "xh": 14.8,
+   "angulo": 50,
+   "limit": 280,
+   "firstBase": 782,
+   "residuoOk": "costa/mar do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r16"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    1064,
+    756,
+    256,
+    48
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 10.2,
+   "firstBase": 788,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r18"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    1142,
+    1206,
+    184,
+    38
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "pincelada": 8,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 8.6,
+   "firstBase": 1232,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r23"
+  },
+  {
+   "id": "r24",
+   "rect": [
+    1736,
+    1224,
+    178,
+    44
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 10.2,
+   "center": 1833,
+   "firstBase": 1254,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:r24"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    1698,
+    526,
+    204,
+    46
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 9.5,
+   "firstBase": 556,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    1408,
+    998,
+    210,
+    46
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "pincelada": 8,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 9.2,
+   "firstBase": 1028,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    1280,
+    1046,
+    192,
+    46
+   ],
+   "family": "texto",
+   "align": "center",
+   "claro": true,
+   "ink": [
+    242,
+    248,
+    238
+   ],
+   "xh": 9.5,
+   "firstBase": 1076,
+   "residuoOk": "pincelada verde da pílula do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    388,
+    424,
+    136,
+    214
+   ],
+   "family": "titulo",
+   "align": "center",
+   "ink": [
+    138,
+    52,
+    28
+   ],
+   "xh": 14.2,
+   "angulo": -56,
+   "dx": 14,
+   "dy": -14,
+   "limit": 260,
+   "firstBase": 536,
+   "residuoOk": "costa/mar do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0157:ab:rx104"
+  }
+ ]
+}

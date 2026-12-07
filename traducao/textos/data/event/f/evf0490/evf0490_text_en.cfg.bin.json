@@ -1,0 +1,195 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0490/evf0490_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6c9a955a41491c5dc29a3587dd9309dfbc72f46e96033f646ed2a4bd17eab604",
+  "bytes": 3072
+ },
+ "beta": {
+  "sha256": "05e4b9728d5b2ad08847ff0a354fdf4c23f3042d76631ba600dd67c68e83c17c",
+  "bytes": 3024
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ora, ora...",
+   "refs": [
+    "EVENT_TEXT_INFO:280270548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "O que devemos pensar disso?",
+   "refs": [
+    "EVENT_TEXT_INFO:280270548:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Parece que o \"salvador\" conseguiu obter a Mornstar, afinal...",
+   "refs": [
+    "EVENT_TEXT_INFO:280270548:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "E de algum modo conseguiu voltar ao presente!",
+   "refs": [
+    "EVENT_TEXT_INFO:162506645:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Eu julgava isso muito além de seus parcos poderes.",
+   "refs": [
+    "EVENT_TEXT_INFO:162506645:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "De fato.",
+   "refs": [
+    "EVENT_TEXT_INFO:1190015314:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "O poder da Ruptura Temporal só pode ser usado uma vez na vida de um mortal, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1190015314:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Parece que ele contou\\ncom mais alguma ajuda...",
+   "refs": [
+    "EVENT_TEXT_INFO:1609891859:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "E que seu benfeitor possui poderes formidáveis.",
+   "refs": [
+    "EVENT_TEXT_INFO:1960334288:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Poderes à altura dos nossos...",
+   "refs": [
+    "EVENT_TEXT_INFO:1841521297:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Esse suposto ajudante não é um mero amador das artes mágicas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073346448990:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Tais poderes lembram os daquele antigo rei sem o qual nossas varinhas não existiriam.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073346448990:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Sim, falo do meu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073346448990:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Mas essa seria uma hipótese aterradora!\\nSe alguém como ele viesse a—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073495662367:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Não temam!",
+   "refs": [
+    "EVENT_TEXT_INFO:591437409:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Se for preciso, eu mesma agirei...",
+   "refs": [
+    "EVENT_TEXT_INFO:591437409:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Vossa Radiância! Quer dizer que...?",
+   "refs": [
+    "EVENT_TEXT_INFO:979087136:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Sim! Ele não tem como me vencer.\\nE vou lhes dizer por quê...",
+   "refs": [
+    "EVENT_TEXT_INFO:293010659:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

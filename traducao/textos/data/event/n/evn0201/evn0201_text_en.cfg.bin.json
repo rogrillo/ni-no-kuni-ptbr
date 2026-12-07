@@ -1,0 +1,385 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0201/evn0201_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4246688337f05d879595ef2eee84dae7f67f1d2e0803a2069acf8f398e459c58",
+  "bytes": 3952
+ },
+ "beta": {
+  "sha256": "0be942ce8d3a50d9aa9b91d2d2ff05540d7bab8deb63278cae38d8e32f0beb15",
+  "bytes": 4000
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Graças a você,",
+   "refs": [
+    "EVENT_TEXT_INFO:419423648:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": " sinto o desejo",
+   "refs": [
+    "EVENT_TEXT_INFO:419423648:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "de viver outra vez despertar no meu coração.",
+   "refs": [
+    "EVENT_TEXT_INFO:419423648:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Você me deu esperança—",
+   "refs": [
+    "EVENT_TEXT_INFO:419423648:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "a força para superar a tristeza.",
+   "refs": [
+    "EVENT_TEXT_INFO:419423648:7/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "É hora de um novo começo, Vossa Majestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072935966111:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Ela tem razão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073622083164:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Dê uma chance ao mundo e...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073622083164:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "mantenha a cabeça erguida, tá?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073622083164:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073236801309:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "E deixe o passado no passado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073236801309:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Isso mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072309961178:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "É o que o velho dela ia querer, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072309961178:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "De fato.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072460222619:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Mas primeiro...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072076235608:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Preciso me redimir com as pessoas deste mundo",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072076235608:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "por tudo o que fiz.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072076235608:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Claro.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071692001817:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Mas vá com calma, um passo de cada vez.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071692001817:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Farei isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:2539222:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "E o meu primeiro passo",
+   "refs": [
+    "EVENT_TEXT_INFO:2539222:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "serão as flores!",
+   "refs": [
+    "EVENT_TEXT_INFO:2539222:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Flores?",
+   "refs": [
+    "EVENT_TEXT_INFO:423464855:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Sim! Vou encher este palácio, até a",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072998330559:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "torre mais alta, com a beleza delas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072998330559:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Quero ver",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142753833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "rostos sorridentes.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142753833:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Quero fazer",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142753833:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "todos felizes,",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142753833:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "como já foram um dia.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142753833:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Quero despertar o melhor deste mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:999670163:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Você consegue,",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072845562366:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "Vossa Majestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072845562366:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Tenho certeza de que consegue.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072845562366:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "E quando eu fizer isso,",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073301508669:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "quero que você esteja aqui.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073301508669:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Quero que veja o mundo que você salvou!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073687987068:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

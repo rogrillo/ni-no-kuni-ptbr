@@ -1,0 +1,56 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/guideMenu/guideMenu.0.40a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/guideMenu/text/bin/gm01_en.cfg.bin",
+ "original": {
+  "sha256": "b577d4e8c566c684f36edd71d1e4ccb9219d3e3f98de41fb90c46589f0fb0c8a",
+  "bytes": 1490112,
+  "membroSha256": "3556599b15b01283301a45db4202dca907ffc0e43c5680c1eac7559bb3f5be5b"
+ },
+ "beta": {
+  "sha256": "ba4f99b72de55da1ca0b69252ebae0b7f371b01d64637fb18bb0e852bb95766d",
+  "bytes": 1490128
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Envenenado",
+   "refs": [
+    "TEXT_INFO:1394179674:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Amaldiçoado",
+   "refs": [
+    "TEXT_INFO:1118803386:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Anulado",
+   "refs": [
+    "TEXT_INFO:1484414602:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "[stk_l] Mover",
+   "refs": [
+    "TEXT_INFO:670484797:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

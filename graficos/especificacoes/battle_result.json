@@ -1,0 +1,187 @@
+[
+ {
+  "package": "data/menu/gui/battleMenu/battleResultMenu_04.0.201a_en.mnupak",
+  "texture": "bt04_f04",
+  "domain": "batalha-hud",
+  "ops": [
+   {
+    "id": "bt04_f04.levelup",
+    "rect": [
+     0,
+     200,
+     582,
+     104
+    ],
+    "en": "LEVEL UP!",
+    "pt": "SUBIU DE NÍVEL!",
+    "langs": {
+     "es": "¡SUBE DE NIVEL!",
+     "fr": "NIVEAU SUPÉRIEUR !"
+    },
+    "noBaseline": true,
+    "context": "subida de nível no resultado da batalha",
+    "bounds": [
+     0,
+     200,
+     582,
+     104
+    ]
+   },
+   {
+    "id": "bt04_f04.levelup.s",
+    "rect": [
+     30,
+     396,
+     262,
+     50
+    ],
+    "en": "LEVEL UP!",
+    "pt": "SUBIU DE NÍVEL!",
+    "align": "left",
+    "noBaseline": true,
+    "context": "subida de nível (versão pequena)",
+    "style": "bt04_f04.levelup",
+    "uniformScale": 0.45,
+    "minScale": 0.85,
+    "bounds": [
+     30,
+     396,
+     262,
+     50
+    ]
+   },
+   {
+    "id": "bt04_f04.exp",
+    "rect": [
+     584,
+     200,
+     440,
+     79
+    ],
+    "en": "Experience:",
+    "pt": "Experiência:",
+    "align": "left",
+    "langs": {
+     "en0": "Experience:",
+     "es": "Experiencia:",
+     "fr": "Expérience :"
+    },
+    "noBaseline": true,
+    "context": "experiência ganha (3S.1A: retângulo cobre o sprite inteiro; o 3S cortava os dois-pontos e o \"é\" francês)",
+    "noBorderCheck": true
+   },
+   {
+    "id": "bt04_f04.money",
+    "rect": [
+     584,
+     279,
+     368,
+     76
+    ],
+    "srcRect": [
+     584,
+     279,
+     350,
+     76
+    ],
+    "en": "Money:",
+    "pt": "Guilders:",
+    "align": "left",
+    "langs": {
+     "en0": "Money:",
+     "es": "Guílderes:",
+     "fr": "Argent :"
+    },
+    "noBaseline": true,
+    "context": "dinheiro ganho (es usa o nome da moeda; Dinheiro sem D no estilo) (3S.1A: fonte de glifos sem o G da moeda ao lado)",
+    "noBorderCheck": true
+   },
+   {
+    "id": "bt04_f04.lv",
+    "rect": [
+     585,
+     354,
+     128,
+     78
+    ],
+    "en": "Lv.",
+    "pt": "Nv.",
+    "align": "left",
+    "langs": {
+     "en0": "Lv.",
+     "es": "Niv.",
+     "fr": "Niv."
+    },
+    "noBaseline": true,
+    "context": "nível"
+   },
+   {
+    "id": "bt04_f04.lv.s",
+    "rect": [
+     600,
+     464,
+     80,
+     48
+    ],
+    "en": "Lv.",
+    "pt": "Nv.",
+    "align": "left",
+    "langs": {
+     "en0": "Lv.",
+     "es": "Niv.",
+     "fr": "Niv."
+    },
+    "noBaseline": true,
+    "context": "nível (pequeno)"
+   },
+   {
+    "id": "bt04_f04.items",
+    "rect": [
+     698,
+     440,
+     248,
+     70
+    ],
+    "en": "Objetos:",
+    "pt": "Itens:",
+    "align": "left",
+    "langs": {
+     "en0": "Items:",
+     "es": "Objetos:",
+     "fr": "Objets :"
+    },
+    "noBaseline": true,
+    "context": "itens obtidos (backlog da 3P: Objetos: → Itens:)"
+   },
+   {
+    "id": "bt04_f04.sep1",
+    "kind": "pixcopy",
+    "rect": [
+     956,
+     45,
+     56,
+     55
+    ],
+    "source": "it",
+    "en": ",",
+    "pt": ".",
+    "noBorderCheck": true
+   },
+   {
+    "id": "bt04_f04.sep2",
+    "kind": "pixcopy",
+    "rect": [
+     956,
+     145,
+     56,
+     55
+    ],
+    "source": "it",
+    "en": ",",
+    "pt": ".",
+    "noBorderCheck": true
+   }
+  ],
+  "engine": 2
+ }
+]

@@ -1,0 +1,215 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0295/evk0295_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "eec067ea1174552a6d89e0d69e6f832f6b3ccf6fce0cde1a04ade4df4bbd7834",
+  "bytes": 2704
+ },
+ "beta": {
+  "sha256": "aa9e28adee67e964879b645e116ee251fdbf413c887fd7e6cac5841274f0df86",
+  "bytes": 2720
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Ah, estou ouvindo.",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O chamado do Clarion.",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Oliver... Quanto tempo eu esperei?",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Venha, Vileheart.",
+   "refs": [
+    "EVENT_TEXT_INFO:326814397:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Sim, Mestre!",
+   "refs": [
+    "EVENT_TEXT_INFO:174193660:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Confiei a verdade a você,",
+   "refs": [
+    "EVENT_TEXT_INFO:1159753019:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:1159753019:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Sim, Mestre. Está aqui, na Armadilha de Almas.",
+   "refs": [
+    "EVENT_TEXT_INFO:1547394170:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "O Clarion tocou. O miasma não existe mais.",
+   "refs": [
+    "EVENT_TEXT_INFO:1997934521:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Não é o momento perfeito para... esclarecer as coisas?",
+   "refs": [
+    "EVENT_TEXT_INFO:1997934521:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Sem dúvida, Mestre!",
+   "refs": [
+    "EVENT_TEXT_INFO:1846361848:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mostre a ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073333449271:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Mostre a ele como a verdade pode ser cruel!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073333449271:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Seu desejo é uma ordem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073450427254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Aquele que cura os de coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "O salvador deste mundo de tristeza.",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Você é mesmo o escolhido?",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Pois bem! Mostre-me!",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Mostre-me o verdadeiro poder",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "que habita o seu coração!",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

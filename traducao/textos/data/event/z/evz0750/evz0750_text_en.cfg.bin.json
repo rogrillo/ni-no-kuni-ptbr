@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz0750/evz0750_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "56d132ed56a79d8ce0c154a2f52ee1470992c8fc42d6a3b43bbedb6718bb3dbc",
+  "bytes": 480
+ },
+ "beta": {
+  "sha256": "b5f058adb437e035fcc19971ff5c2eb9becc112e5d565c240e25ddc5bb86edb2",
+  "bytes": 464
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ei, Ollie! Esse bicho aqui tem um escudão protegendo as costas, né? Melhor dar uma pancada nele pela frente, acho eu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

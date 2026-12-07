@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0200/evw0200_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b0eacf41d331ef69ba180be3954ae2583b8f89ec512c23c881f29b624f1c26a9",
+  "bytes": 416
+ },
+ "beta": {
+  "sha256": "668a6ff6954b68df5ef590d87cbb01f18e6263066963baf5cbb6398018cc41a1",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Non... mon ami robotique!\\nEu tinha tanta certeza... tanta certeza de que ele era invencível!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0296/evk0295_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "15e92cbaaf32a70326b7d03724ec48b9d342d44bf1f956d8c3e4b16014f66ac0",
+  "bytes": 2688
+ },
+ "beta": {
+  "sha256": "e9784154a3ccd0d0b5595cfbcda7170cfef37ec45742ba497e7d9e64d23c97b6",
+  "bytes": 2704
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Ah, estou ouvindo.",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 4,
+   "pt": "O chamado do Clarion.",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 5,
+   "pt": "Oliver... Quanto tempo eu esperei?",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 6,
+   "pt": "Venha, Vileheart.",
+   "refs": [
+    "EVENT_TEXT_INFO:326814397:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 7,
+   "pt": "Sim, Mestre!",
+   "refs": [
+    "EVENT_TEXT_INFO:174193660:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 8,
+   "pt": "Confiei a verdade a você,",
+   "refs": [
+    "EVENT_TEXT_INFO:1159753019:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 9,
+   "pt": "não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:1159753019:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 10,
+   "pt": "Sim, Mestre. Está aqui, na Armadilha de Almas.",
+   "refs": [
+    "EVENT_TEXT_INFO:1547394170:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 11,
+   "pt": "O Clarion tocou. O miasma não existe mais.",
+   "refs": [
+    "EVENT_TEXT_INFO:1997934521:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 12,
+   "pt": "Não é o momento perfeito para... esclarecer as coisas?",
+   "refs": [
+    "EVENT_TEXT_INFO:1997934521:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 13,
+   "pt": "Sem dúvida, Mestre!",
+   "refs": [
+    "EVENT_TEXT_INFO:1846361848:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 14,
+   "pt": "Mostre a ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073333449271:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 15,
+   "pt": "Mostre a ele como a verdade pode ser cruel!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073333449271:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 16,
+   "pt": "Seu desejo é uma ordem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073450427254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 17,
+   "pt": "Aquele que cura os de coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 18,
+   "pt": "O salvador deste mundo de tristeza.",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 19,
+   "pt": "Você é mesmo o escolhido?",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 20,
+   "pt": "Pois bem! Mostre-me!",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 21,
+   "pt": "Mostre-me o verdadeiro poder",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  },
+  {
+   "i": 22,
+   "pt": "que habita o seu coração!",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "reuso-automatico:fase-3k"
+  }
+ ]
+}

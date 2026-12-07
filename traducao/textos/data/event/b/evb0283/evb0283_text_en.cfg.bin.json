@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0283/evb0283_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a4a97768ba5d454889ca946a3b2bc6e24bd661a60ac99b504911a3d8d62d314f",
+  "bytes": 992
+ },
+ "beta": {
+  "sha256": "c26bc30f392a0d5fabf0297202027451d83e41ede6ac6e3aa5e82dcca772c173",
+  "bytes": 992
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha, Sr. Drippy!\\nO Medalhão está brilhando!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Beleza! Então tem alguém por aqui com um pedaço de coração sobrando, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "E a única pessoa por aqui é... ele! E olha só pra ele, rapaz! Mal consegue ficar parado, de tão empolgado! Na mosca!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Você acha que ele tem <color:#1>entusiasmo</color> de sobra?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Acho, sim, meu rapaz! Aposto minha lanterna nisso!\\nVamos pegar um pouco, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

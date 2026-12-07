@@ -1,0 +1,40 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-b_080_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9bb0b7262d789014f07a38dbb2dc93730081826be611ff27f43217112f4446f7",
+  "bytes": 1088
+ },
+ "beta": {
+  "sha256": "a94433705d0545dab2ea9b8118e0d65711ecbf300a0ee7177ed039378c9642bd",
+  "bytes": 1088
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá até o fundo do Poço Ding Dong para resgatar o Rei!",
+   "refs": [
+    "TEXT_INFO:18446744073589845203:0/2",
+    "TEXT_INFO:1641299305:0/2",
+    "TEXT_INFO:382930431:0/2",
+    "TEXT_INFO:18446744071708317788:0/2",
+    "TEXT_INFO:18446744073704351946:0/2",
+    "TEXT_INFO:1723464048:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Passe pelo Bosque Dourado e siga até Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:297716198:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

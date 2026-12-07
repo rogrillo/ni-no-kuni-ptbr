@@ -1,0 +1,46 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-b_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "58230657cd40e214e8a1c02c3bf57d0503e732d9e58fa2f11e57892281e80324",
+  "bytes": 928
+ },
+ "beta": {
+  "sha256": "8e211f49ad70524616371fb0e4e5e2ddc1d1d1784d05971a534c5490eb33be88",
+  "bytes": 928
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá para Ding Dong Dell!",
+   "refs": [
+    "TEXT_INFO:2135451195:0/2",
+    "TEXT_INFO:18446744073277618049:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Vá à Floresta Profunda e Escura e conheça o Velho da Floresta!",
+   "refs": [
+    "TEXT_INFO:18446744071851869975:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Siga o Drippy e encontre o Velho da Floresta!",
+   "refs": [
+    "TEXT_INFO:253924020:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

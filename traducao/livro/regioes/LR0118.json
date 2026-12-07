@@ -1,0 +1,543 @@
+{
+ "spread": "LR0118",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Dracones): Sapdragon e Draggle",
+ "atlasOwn": false,
+ "skeleton": "958a4fcb44209836",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    312,
+    128,
+    35,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Dracones (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    53,
+    455,
+    821,
+    38
+   ],
+   "motivo": "nomes das formas Flapdragon, Scrapdragon e Napdragon (preservados); aba esquerda em @x100"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    53,
+    511,
+    888,
+    128
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    186,
+    455,
+    132,
+    36
+   ],
+   "motivo": "nome da forma Flapdragon (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    459,
+    455,
+    145,
+    36
+   ],
+   "motivo": "nome da forma Scrapdragon (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    745,
+    455,
+    130,
+    36
+   ],
+   "motivo": "nome da forma Napdragon (preservado)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    136,
+    669,
+    187,
+    159
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    429,
+    670,
+    218,
+    158
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    696,
+    670,
+    200,
+    185
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    44,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Dracones (preservada)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    623,
+    950,
+    188,
+    51
+   ],
+   "motivo": "nome da espécie Sapdragon (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    492,
+    1028,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    502,
+    1142,
+    384,
+    160
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1714,
+    120,
+    118,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Dracones (preservado)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1128,
+    332,
+    10,
+    16
+   ],
+   "motivo": "detalhe da moldura (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1200,
+    453,
+    798,
+    38
+   ],
+   "motivo": "nomes das formas Dragette, Dragamuffin e Bedraggle (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    512,
+    881,
+    126
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1199,
+    455,
+    106,
+    35
+   ],
+   "motivo": "nome da forma Dragette (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1460,
+    455,
+    145,
+    35
+   ],
+   "motivo": "nome da forma Dragamuffin (preservado)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1752,
+    455,
+    117,
+    36
+   ],
+   "motivo": "nome da forma Bedraggle (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1138,
+    669,
+    169,
+    132
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1416,
+    670,
+    182,
+    160
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1709,
+    670,
+    201,
+    160
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1964,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Dracones (preservada)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1272,
+    950,
+    146,
+    51
+   ],
+   "motivo": "nome da espécie Draggle (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1122,
+    1028,
+    448,
+    75
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1150,
+    1142,
+    337,
+    158
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1124,
+    1180,
+    16,
+    15
+   ],
+   "motivo": "marcador do signo do Draggle (preservado)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0118:ab:rx100"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0118:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0118:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0118:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0118:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0118:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0118:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0118:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0118:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0118:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0118:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0118:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0118:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0118:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0118:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0118:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0118:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0118:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0118:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0118:ab:rx119"
+  }
+ ]
+}

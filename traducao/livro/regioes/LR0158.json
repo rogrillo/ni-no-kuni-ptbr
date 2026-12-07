@@ -1,0 +1,389 @@
+{
+ "spread": "LR0158",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Terras do Verão: Norte",
+ "atlasOwn": false,
+ "skeleton": "23eff1790e4d6fb4",
+ "preservadas": [
+  {
+   "id": "b5",
+   "rect": [
+    147,
+    432,
+    767,
+    182
+   ],
+   "motivo": "descrições de Rolling Hills e Deep Dark Wood juntas pela caixa automática (texto em @x101 e @x102)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    459,
+    849,
+    359,
+    44
+   ],
+   "motivo": "linhas de guia brancas no mapa (arte)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    500,
+    888,
+    317,
+    16
+   ],
+   "motivo": "linhas de guia brancas no mapa (arte)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    548,
+    1093,
+    310,
+    26
+   ],
+   "motivo": "linhas de guia brancas no mapa (arte)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    726,
+    1114,
+    66,
+    13
+   ],
+   "motivo": "linhas de guia brancas no mapa (arte)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1549,
+    1200,
+    391,
+    52
+   ],
+   "motivo": "descrição de Golden Grove parte 1 (texto em @x113)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1528,
+    1253,
+    412,
+    50
+   ],
+   "motivo": "descrição de Golden Grove parte 2 (texto em @x113)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1500,
+    1308,
+    60,
+    24
+   ],
+   "motivo": "ponta da linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    896,
+    1364,
+    602,
+    36
+   ],
+   "motivo": "linha de guia horizontal no mapa (arte)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1976,
+    719,
+    27,
+    25
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1976,
+    739,
+    20,
+    22
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1977,
+    764,
+    26,
+    30
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    1976,
+    789,
+    20,
+    31
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b21",
+   "rect": [
+    1976,
+    821,
+    32,
+    37
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b22",
+   "rect": [
+    1976,
+    853,
+    20,
+    16
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b23",
+   "rect": [
+    1603,
+    870,
+    405,
+    117
+   ],
+   "motivo": "nome preservado Ding Dong Dell, início da descrição e aba direita juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "b24",
+   "rect": [
+    1493,
+    991,
+    448,
+    128
+   ],
+   "motivo": "continuação da descrição de Ding Dong Dell (texto em @x112)"
+  },
+  {
+   "id": "b25",
+   "rect": [
+    1192,
+    1126,
+    641,
+    50
+   ],
+   "motivo": "ícone preservado e título Golden Grove (texto em @x111)"
+  },
+  {
+   "id": "b26",
+   "rect": [
+    1656,
+    1148,
+    178,
+    32
+   ],
+   "motivo": "título Golden Grove (texto em @x111)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    148,
+    122,
+    640,
+    62
+   ],
+   "family": "titulo",
+   "unit": "book:LR0158:b:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    148,
+    248,
+    750,
+    110
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0158:b:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    200,
+    378,
+    240,
+    42
+   ],
+   "family": "titulo",
+   "unit": "book:LR0158:b:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    592,
+    378,
+    340,
+    42
+   ],
+   "family": "titulo",
+   "unit": "book:LR0158:b:r4"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0158:b:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    44,
+    700,
+    48,
+    310
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0158:b:r11"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0158:b:r16"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    146,
+    430,
+    374,
+    186
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ponta de linha guia do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0158:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    542,
+    430,
+    376,
+    120
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ponta de linha guia do mapa (arte); sem tinta inglesa",
+   "unit": "book:LR0158:b:rx102"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    310
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0158:b:rx114"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1602,
+    934,
+    342,
+    188
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0158:b:rx112"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1652,
+    1140,
+    280,
+    44
+   ],
+   "family": "titulo",
+   "unit": "book:LR0158:b:rx111"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1602,
+    1196,
+    342,
+    114
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0158:b:rx113"
+  }
+ ]
+}

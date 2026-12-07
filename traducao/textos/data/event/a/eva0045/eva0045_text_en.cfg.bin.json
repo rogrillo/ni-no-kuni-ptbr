@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0045/eva0045_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5108fc081fa64e3cbdaf8f0afccc9ada4881e7d71349739a59cd54d91a6436ed",
+  "bytes": 1392
+ },
+ "beta": {
+  "sha256": "483e07ea5048627866f3fbc745b401c673bf7227613dd971ca4fe3423b3298cd",
+  "bytes": 1440
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Oliver...\\nEntão esse é o garoto que vai salvar o mundo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 1,
+   "pt": "Um brilho tão frágil e efêmero.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 2,
+   "pt": "Para o escolhido, ele não parece tão promissor, minha senhora.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 3,
+   "pt": "Mas não se deve subestimar o potencial que seres humanos como ele possuem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 5,
+   "pt": "Qual é a sua intenção, Vossa Majestade?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 6,
+   "pt": "Precisamos cortar o mal pela raiz.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 7,
+   "pt": "Entendido, minha senhora.\\nImediatamente.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 8,
+   "pt": "Você que pretende salvar um mundo moribundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 9,
+   "pt": "Seu fim chegou!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 5,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

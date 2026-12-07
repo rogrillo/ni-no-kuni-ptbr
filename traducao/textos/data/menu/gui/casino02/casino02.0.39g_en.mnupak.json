@@ -1,0 +1,687 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/casino02/casino02.0.39g_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/casino02/text/bin/cx02_en.cfg.bin",
+ "original": {
+  "sha256": "a86a04f0a2d7e6afb12fb4f3fb5e072c014273e975ec1665ce4a1bb77fa97010",
+  "bytes": 9346240,
+  "membroSha256": "ac537b924b93b591272276756458dece5a20408a62fb30009e24e516645f8bc7"
+ },
+ "beta": {
+  "sha256": "37ccd119acaa17b882632d495af4927329a7500ee7b83da11564cdfc334bb7ae",
+  "bytes": 9346192
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Fichas",
+   "refs": [
+    "TEXT_INFO:810661047:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Desculpe. Você não tem fichas suficientes...",
+   "refs": [
+    "TEXT_INFO:18446744073459942385:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Iniciar",
+   "refs": [
+    "TEXT_INFO:18446744071622611866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Regras",
+   "refs": [
+    "TEXT_INFO:18446744073518506764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Sair",
+   "refs": [
+    "TEXT_INFO:1838527158:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Jogar Blackjack.",
+   "refs": [
+    "TEXT_INFO:18446744072298245921:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Aprender as regras do Blackjack.",
+   "refs": [
+    "TEXT_INFO:18446744072298245921:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Parar de jogar Blackjack e voltar à aventura.",
+   "refs": [
+    "TEXT_INFO:18446744072298245921:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Vamos começar?",
+   "refs": [
+    "TEXT_INFO:18446744071910041975:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Está pronto?",
+   "refs": [
+    "TEXT_INFO:18446744071910041975:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Vamos lá!",
+   "refs": [
+    "TEXT_INFO:18446744071910041975:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Escolha quantas fichas quer apostar.",
+   "refs": [
+    "TEXT_INFO:936551355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Quanto você vai apostar?",
+   "refs": [
+    "TEXT_INFO:936551355:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Aposte quanto quiser.",
+   "refs": [
+    "TEXT_INFO:936551355:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Os profissionais só jogam as fichas na mesa. Não pense: aposte!",
+   "refs": [
+    "TEXT_INFO:936551355:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Vamos jogar Blackjack!",
+   "refs": [
+    "TEXT_INFO:1543118672:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Não vou deixar você me vencer!",
+   "refs": [
+    "TEXT_INFO:1543118672:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Rá! Acha que consegue me vencer?",
+   "refs": [
+    "TEXT_INFO:1543118672:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Esta é sua décima mão! Mas aposto que você ainda tem muito fôlego!",
+   "refs": [
+    "TEXT_INFO:1543118672:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Esta é sua trigésima mão! Você é mesmo viciado em Blackjack!",
+   "refs": [
+    "TEXT_INFO:1543118672:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Esta é sua quinquagésima mão! Já estou começando a cansar...",
+   "refs": [
+    "TEXT_INFO:1543118672:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Incrível! Cem mãos! Você é louco por apostas! Literalmente!",
+   "refs": [
+    "TEXT_INFO:1543118672:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Hmm... Essa é complicada...",
+   "refs": [
+    "TEXT_INFO:735738227:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Ui... decisões, decisões! Cuidado para não estourar!",
+   "refs": [
+    "TEXT_INFO:735738227:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Será que você tem uma boa mão? Você não tem cara de sortudo...",
+   "refs": [
+    "TEXT_INFO:735738227:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Hihi! Tudo bem? Você está meio... verde!",
+   "refs": [
+    "TEXT_INFO:735738227:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Talvez eu deva jogar com cautela no começo...",
+   "refs": [
+    "TEXT_INFO:735738227:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Não leve tão a sério! Só se divirta!",
+   "refs": [
+    "TEXT_INFO:735738227:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Quem não arrisca não petisca, sabia?",
+   "refs": [
+    "TEXT_INFO:735738227:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Hihi! Parece que você abusou da sorte!",
+   "refs": [
+    "TEXT_INFO:1526567666:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Que azar...",
+   "refs": [
+    "TEXT_INFO:1526567666:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Errou a conta, foi?",
+   "refs": [
+    "TEXT_INFO:1526567666:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Ah! Achei que essa era minha!",
+   "refs": [
+    "TEXT_INFO:18446744072897799088:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Parece que eu abusei da sorte...",
+   "refs": [
+    "TEXT_INFO:18446744072897799088:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Puxa... E eu estava tão perto...",
+   "refs": [
+    "TEXT_INFO:18446744072897799088:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Sim, sim, muito bem. A casa cobre, não se preocupe.",
+   "refs": [
+    "TEXT_INFO:903092368:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "O quê...? Blackjack!? Hunf!",
+   "refs": [
+    "TEXT_INFO:903092368:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Hunf. Como se eu ligasse...",
+   "refs": [
+    "TEXT_INFO:903092368:2/2",
+    "TEXT_INFO:18446744071872412591:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Rá! Toma essa!",
+   "refs": [
+    "TEXT_INFO:18446744072110746066:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Que tal? B-B-B-Blackjaaack!",
+   "refs": [
+    "TEXT_INFO:18446744072110746066:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Hihi! É minha noite de sorte!",
+   "refs": [
+    "TEXT_INFO:18446744072110746066:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Hihi! Pelo jeito a gente faz a própria sorte mesmo!",
+   "refs": [
+    "TEXT_INFO:18446744072110746066:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Ganhei! Ganhei! Ebaaa!",
+   "refs": [
+    "TEXT_INFO:119491309:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Você está bem? Essa foi terrível!",
+   "refs": [
+    "TEXT_INFO:119491309:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Hihi! Que pena!",
+   "refs": [
+    "TEXT_INFO:119491309:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Puxa. Duas seguidas pra mim? O que deu em você?",
+   "refs": [
+    "TEXT_INFO:119491309:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Você aprendeu as regras, né?",
+   "refs": [
+    "TEXT_INFO:119491309:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Pare de perder! Já estou com pena de você!",
+   "refs": [
+    "TEXT_INFO:119491309:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Na próxima eu ganho, você vai ver!",
+   "refs": [
+    "TEXT_INFO:18446744071872412591:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "N-Nossa... Nada mal...",
+   "refs": [
+    "TEXT_INFO:18446744071872412591:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Deixei você ganhar essa!",
+   "refs": [
+    "TEXT_INFO:18446744071872412591:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Uau, cinco vitórias seguidas! Você está com tudo!",
+   "refs": [
+    "TEXT_INFO:18446744071872412591:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Dez vitórias seguidas! Você devia virar profissional!",
+   "refs": [
+    "TEXT_INFO:18446744071872412591:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Que chato. Empate...",
+   "refs": [
+    "TEXT_INFO:18446744073262787099:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Deu igual. Isso não acontece muito...",
+   "refs": [
+    "TEXT_INFO:18446744073262787099:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Achei que isso podia acontecer...",
+   "refs": [
+    "TEXT_INFO:18446744073262787099:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Quer continuar jogando com o prêmio atual como nova aposta?\\n",
+   "refs": [
+    "TEXT_INFO:18446744073514693769:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Quer jogar outra mão?",
+   "refs": [
+    "TEXT_INFO:18446744073622232246:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Aguenta mais uma?",
+   "refs": [
+    "TEXT_INFO:18446744073622232246:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Não desista agora, seu medroso!",
+   "refs": [
+    "TEXT_INFO:18446744073622232246:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Saber a hora de parar também é uma arte, sabia...",
+   "refs": [
+    "TEXT_INFO:18446744073622232246:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Acho melhor você parar por hoje.",
+   "refs": [
+    "TEXT_INFO:18446744073622232246:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Espere aí! Suas fichas acabaram!",
+   "refs": [
+    "TEXT_INFO:18446744072593524440:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Crupiê",
+   "refs": [
+    "TEXT_INFO:18446744073473866340:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Você",
+   "refs": [
+    "TEXT_INFO:18446744071678757618:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Você não tem fichas suficientes.\\nPrecisa de pelo menos <NUM_CHIPS> fichas para jogar Blackjack.",
+   "refs": [
+    "TEXT_INFO:18446744073602531073:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Parar de jogar Blackjack?",
+   "refs": [
+    "TEXT_INFO:18446744071758086263:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

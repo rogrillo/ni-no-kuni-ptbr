@@ -1,0 +1,99 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-f_050_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1f346ac4a8d00cb39c994ff93a74708d8badb8b23a0bc4a13181a2ce1a520bde",
+  "bytes": 1696
+ },
+ "beta": {
+  "sha256": "94a7c321619877f258a6728606ed13642f68a1876ae659aff85b6a33ff773d98",
+  "bytes": 1744
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "O Príncipe está de coração partido! Encontre um pouco de fé para ele!",
+   "refs": [
+    "TEXT_INFO:898460110:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Saia da cidade e procure os dois jovens príncipes!",
+   "refs": [
+    "TEXT_INFO:18446744072308930676:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Leve os dois jovens príncipes de volta para Hamelin!",
+   "refs": [
+    "TEXT_INFO:18446744073097382114:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Procure na Trilha das Lápides uma magia de viagem no tempo!",
+   "refs": [
+    "TEXT_INFO:1172806977:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Siga pela Trilha das Lápides com os príncipes!",
+   "refs": [
+    "TEXT_INFO:853585367:0/2",
+    "TEXT_INFO:18446744072298822765:0/2",
+    "TEXT_INFO:18446744073121221883:0/2",
+    "TEXT_INFO:1280430442:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Investigue o altar no fim da Trilha das Lápides!",
+   "refs": [
+    "TEXT_INFO:995549692:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Volte a Hamelin e prepare-se para lançar Ruptura Temporal!",
+   "refs": [
+    "TEXT_INFO:1536256025:0/2",
+    "TEXT_INFO:748050575:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Peça um pouco de fé ao jovem Marcassin!",
+   "refs": [
+    "TEXT_INFO:18446744072461682997:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

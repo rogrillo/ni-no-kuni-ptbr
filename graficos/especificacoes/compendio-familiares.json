@@ -1,0 +1,326 @@
+[
+ {
+  "package": "data/menu/gui/mainMenu/mm01m04.0.39f_en.mnupak",
+  "texture": "mm01_f01",
+  "domain": "menu-principal/compêndio",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f01.equip",
+    "rect": [
+     2,
+     2,
+     224,
+     48
+    ],
+    "en": "Equipment",
+    "pt": "Equipamento",
+    "langs": {
+     "en": "Equipment",
+     "fr": "Équipement",
+     "es": "Equipo"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f01.genus",
+    "rect": [
+     354,
+     7,
+     100,
+     37
+    ],
+    "en": "Genus",
+    "pt": "Gênero",
+    "langs": {
+     "en": "Genus",
+     "fr": "Genre",
+     "es": "Clase"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "mm01_f01.defeated",
+    "rect": [
+     249,
+     138,
+     132,
+     37
+    ],
+    "en": "Number Defeated:",
+    "pt": "Derrotados:",
+    "langs": {
+     "en": "Number Defeated:",
+     "es": "Has derrotado a:"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "align": "left"
+   },
+   {
+    "id": "mm01_f01.equip2",
+    "rect": [
+     181,
+     298,
+     207,
+     46
+    ],
+    "en": "Equipment",
+    "pt": "Equipamento",
+    "langs": {
+     "en": "Equipment",
+     "fr": "Équipement",
+     "es": "Equipo"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "mm01_f01.commands",
+    "rect": [
+     0,
+     299,
+     134,
+     40
+    ],
+    "en": "Commands",
+    "pt": "Comandos",
+    "langs": {
+     "en": "Commands",
+     "fr": "Commandes",
+     "es": "Órdenes"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/mainMenu/mm01m06.0.39f_en.mnupak",
+  "texture": "mm01_f01",
+  "domain": "menu-principal/compêndio",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f01.equip",
+    "rect": [
+     2,
+     2,
+     224,
+     48
+    ],
+    "en": "Equipment",
+    "pt": "Equipamento",
+    "langs": {
+     "en": "Equipment",
+     "fr": "Équipement",
+     "es": "Equipo"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "noBorderCheck": true
+   },
+   {
+    "id": "mm01_f01.genus",
+    "rect": [
+     354,
+     7,
+     100,
+     37
+    ],
+    "en": "Genus",
+    "pt": "Gênero",
+    "langs": {
+     "en": "Genus",
+     "fr": "Genre",
+     "es": "Clase"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "mm01_f01.defeated",
+    "rect": [
+     249,
+     138,
+     132,
+     37
+    ],
+    "en": "Number Defeated:",
+    "pt": "Derrotados:",
+    "langs": {
+     "en": "Number Defeated:",
+     "es": "Has derrotado a:"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "align": "left"
+   },
+   {
+    "id": "mm01_f01.equip2",
+    "rect": [
+     181,
+     298,
+     207,
+     46
+    ],
+    "en": "Equipment",
+    "pt": "Equipamento",
+    "langs": {
+     "en": "Equipment",
+     "fr": "Équipement",
+     "es": "Equipo"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   },
+   {
+    "id": "mm01_f01.commands",
+    "rect": [
+     0,
+     299,
+     134,
+     40
+    ],
+    "en": "Commands",
+    "pt": "Comandos",
+    "langs": {
+     "en": "Commands",
+     "fr": "Commandes",
+     "es": "Órdenes"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/mainMenu/mm01m02.0.201a_en.mnupak",
+  "texture": "mm01_f04",
+  "domain": "menu-principal/compêndio",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f04.defeated",
+    "rect": [
+     191,
+     191,
+     315,
+     47
+    ],
+    "en": "Number Defeated:",
+    "pt": "Derrotados:",
+    "langs": {
+     "en": "Number Defeated:",
+     "es": "Has derrotado a:"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "align": "left"
+   },
+   {
+    "id": "mm01_f04.cleared",
+    "rect": [
+     0,
+     217,
+     129,
+     39
+    ],
+    "en": "Cleared!",
+    "pt": "Explorado!",
+    "langs": {
+     "en": "Cleared!",
+     "es": "Explorado",
+     "fr": "Exploré !"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "align": "left",
+    "dy": -5
+   }
+  ],
+  "engine": 2
+ },
+ {
+  "package": "data/menu/gui/mainMenu/mm01m08.0.43c_en.mnupak",
+  "texture": "mm01_f04",
+  "domain": "menu-principal/compêndio",
+  "styles": {},
+  "ops": [
+   {
+    "id": "mm01_f04.defeated",
+    "rect": [
+     191,
+     191,
+     315,
+     47
+    ],
+    "en": "Number Defeated:",
+    "pt": "Derrotados:",
+    "langs": {
+     "en": "Number Defeated:",
+     "es": "Has derrotado a:"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "align": "left"
+   },
+   {
+    "id": "mm01_f04.cleared",
+    "rect": [
+     0,
+     217,
+     129,
+     39
+    ],
+    "en": "Cleared!",
+    "pt": "Explorado!",
+    "langs": {
+     "en": "Cleared!",
+     "es": "Explorado",
+     "fr": "Exploré !"
+    },
+    "runs": true,
+    "heal": true,
+    "fit": "tracking",
+    "sameSize": true,
+    "opaque": true,
+    "align": "left",
+    "dy": -5
+   }
+  ],
+  "engine": 2
+ }
+]

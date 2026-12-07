@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-g_050_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e26c426122dfba3399fff994b5b00bb77e23130e4369cfa90ef2034f203949cd",
+  "bytes": 624
+ },
+ "beta": {
+  "sha256": "c15ac004ce11aca0340d8294a78a3a501dfcbb41b55e161f8e6d855dac6fd205",
+  "bytes": 624
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Volte até a loja da Leila!",
+   "refs": [
+    "TEXT_INFO:18446744071771173414:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

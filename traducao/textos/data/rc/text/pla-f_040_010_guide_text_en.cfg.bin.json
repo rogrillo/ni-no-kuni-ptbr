@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-f_040_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "64c1a5f26e9f218ba90193b6c17cb0e7c9975083e4d7fc66f399417a74ba44da",
+  "bytes": 752
+ },
+ "beta": {
+  "sha256": "1b8c1be70eacdb6c48c2fa924d52a3e92338e6dacb99a459da2eb391934b0680",
+  "bytes": 768
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Você foi visto! Hora de fugir!",
+   "refs": [
+    "TEXT_INFO:18446744073308713035:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "O Príncipe está de coração partido! Encontre um pouco de fé para ele!",
+   "refs": [
+    "TEXT_INFO:1897062897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

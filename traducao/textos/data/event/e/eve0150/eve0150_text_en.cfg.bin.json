@@ -1,0 +1,206 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0150/eve0150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9bc996edeeea0130bd67c6b70c2e82f7b8c206adc8d961f8442210ad3e185728",
+  "bytes": 2512
+ },
+ "beta": {
+  "sha256": "07a2903d79cbef054e33feae93953a3bf1ed2dd0e460e12f7633f9946ac320d4",
+  "bytes": 2528
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072999731618:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Vamos lá, pequeninos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072144433460:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "É hora do escorregão mais maneiro das suas vidinhas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1002397838:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Desce, desce, que beleza! Beleza, desce! Desce! Beleza!\\nUiiiiii!",
+   "refs": [
+    "EVENT_TEXT_INFO:1436770649:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "E aí? Não fiquem parados!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072267093824:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Vamos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072267093824:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072419730945:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Mas o quê—!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072877576772:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "O que é essa coisa?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072877576772:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Droga!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073029165829:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Aquela lula safada pegou os nossos pequenos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073029165829:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mas que diabos!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073648697542:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Droga! Droga!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073261040007:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Droga! Droga! Droga!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071917450504:0/2",
+    "EVENT_TEXT_INFO:203941042:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Os pequeninos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1658608968:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Não pode ser!",
+   "refs": [
+    "EVENT_TEXT_INFO:2076666889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "A gente já salvou eles uma vez!",
+   "refs": [
+    "EVENT_TEXT_INFO:2076666889:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Desculpa, Ollie, mas o futuro da raça das fadas está em jogo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072296578423:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Temos escolha?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072415382582:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

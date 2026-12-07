@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0030/evw0030_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7fe993f8de163ae6abb314a61439cc2c3ef78aa093a94f2efcfd4800bc221e52",
+  "bytes": 416
+ },
+ "beta": {
+  "sha256": "8d2f49a9bab594dbb4738debc637917254dc34ffea4bf153564f2562e125a69d",
+  "bytes": 416
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Há! Isso é o que dá pegar leve!\\nEu disse que a gente aguentava!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "spread": "LR0012",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "pages": [
+  22,
+  23
+ ],
+ "secao": "Magias",
+ "regions": [
+  {
+   "id": "runa3",
+   "rect": [
+    724,
+    124,
+    112,
+    104
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": [
+     "Runa",
+     "n.º 3"
+    ]
+   },
+   "unit": "book:LR0012:b:runa3"
+  },
+  {
+   "id": "nome3",
+   "rect": [
+    332,
+    192,
+    280,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "catalogo": "magic_text#88",
+   "donors": {
+    "es": [
+     "Caricia curativa"
+    ],
+    "it": [
+     "Toccasana"
+    ]
+   },
+   "unit": "book:LR0012:b:nome3"
+  },
+  {
+   "id": "abaE1",
+   "rect": [
+    44,
+    604,
+    56,
+    76
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "unit": "book:LR0012:b:abaE1"
+  },
+  {
+   "id": "abaE2",
+   "rect": [
+    44,
+    700,
+    56,
+    262
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "unit": "book:LR0012:b:abaE2"
+  },
+  {
+   "id": "leg3",
+   "rect": [
+    156,
+    1004,
+    696,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0012:b:leg3"
+  },
+  {
+   "id": "txt3",
+   "rect": [
+    118,
+    1080,
+    500,
+    190
+   ],
+   "family": "texto",
+   "shape": [
+    [
+     3,
+     232
+    ]
+   ],
+   "maxBase": 1300,
+   "unit": "book:LR0012:b:txt3"
+  },
+  {
+   "id": "runa4",
+   "rect": [
+    1736,
+    124,
+    156,
+    104
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": [
+     "Runa",
+     "n.º 4"
+    ]
+   },
+   "unit": "book:LR0012:b:runa4"
+  },
+  {
+   "id": "nome4",
+   "rect": [
+    1404,
+    192,
+    248,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "catalogo": "magic_text#89",
+   "donors": {
+    "es": [
+     "Remedio"
+    ],
+    "it": [
+     "Succhiaveleno"
+    ]
+   },
+   "unit": "book:LR0012:b:nome4"
+  },
+  {
+   "id": "abaD1",
+   "rect": [
+    1964,
+    600,
+    40,
+    80
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "unit": "book:LR0012:b:abaD1"
+  },
+  {
+   "id": "abaD2",
+   "rect": [
+    1964,
+    700,
+    40,
+    272
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "unit": "book:LR0012:b:abaD2"
+  },
+  {
+   "id": "leg4",
+   "rect": [
+    1260,
+    1004,
+    596,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0012:b:leg4"
+  },
+  {
+   "id": "txt4",
+   "rect": [
+    1172,
+    1080,
+    480,
+    250
+   ],
+   "family": "texto",
+   "shape": [
+    [
+     3,
+     1284
+    ]
+   ],
+   "maxBase": 1330,
+   "unit": "book:LR0012:b:txt4"
+  }
+ ]
+}

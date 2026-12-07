@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1550/evz1550_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6ae543a4107aa39aac26cd62acc0122e10b6808db9642899393b0fc2f3c74360",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "ae77e295101c9c08924ef259c05e0293acaee215959e987eed1ac3f79c3ca659",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Uma dica útil pra você, Ollie: tipos malvados que usam muito ataque de escuridão são fracos contra ataques de luz...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Então ainda bem que o Imperador te deu aquele feitiço, né!? Você sabe de qual estou falando, não sabe? Aquele de luz, isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

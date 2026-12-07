@@ -1,0 +1,445 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0390/evc0390_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "fce838fc33df8fb7ccc1eec8b5ae0f24c2eb25815ff389f9e3d86edc645c83d9",
+  "bytes": 5776
+ },
+ "beta": {
+  "sha256": "a11a641392a3972aa454491127f03fc8868d64333d7481940c5b06726bb63fb5",
+  "bytes": 5760
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Hã! Vocês passaram no Teste de Força!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073679127205:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Conseguimos!\\nOliver, conseguimos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1730581279:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Conseguimos mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:270640009:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Esse foi o último Desafio.\\nVocês passaram em todos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071801484842:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Ah, trouxe um presente de formatura pra vocês.\\nTomem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073596438204:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Feitiços novos? Muito obrigado, Mestre Solomon!",
+   "refs": [
+    "EVENT_TEXT_INFO:1615550214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Beleza! E parecem bem úteis, ainda por cima!",
+   "refs": [
+    "EVENT_TEXT_INFO:390883216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Claro que são, seu burro! Eu não ia dar porcaria, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071695464961:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Enfim, chegou a hora do evento principal! A minha\\nespecialidade: familiares! Vou ensinar a vocês os\\nsegredos de domar criaturas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073457126039:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Domar criaturas?\\nOoh, parece interessante!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Hã! Você é meio chata, mas pelo menos tem entusiasmo! Tá, primeiro vamos falar de <color:#1>serenata</color>.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "O que é serenata?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "É o que vou explicar agora, não é, sua burra! Pra começar, não dá pra fazer sem um instrumento especial.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Um instrumento? Então quer dizer...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Isso! Deixa comigo, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "É melhor entregar antes de continuarmos.\\nUmbopa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "......Mestre.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Aqui, pega isto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072397433040:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Se chama \"harpa encantadora\".",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072397433040:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Upa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072663096415:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Mestre...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072642246248:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Uau, é linda!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072246892945:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Não é só linda, também é útil.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Você pode tocá-la para domar criaturas e transformá-las\\nem familiares.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Deve ser mais fácil mostrar do que explicar.\\nAfinal, você é bem lerda.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Preparei três criaturas pra você domar.\\nEscolha a que mais gostar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Sim, Vossa Excelência!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Você pode domar criaturas durante a batalha.\\nTente com estas aqui.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Não façam essa cara de medo! São meus bichinhos, não vão atacar! Hmph... Medrosos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072378662485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Mas... como eu domo elas?",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Bem, de vez em quando, ao ser derrotada, uma criatura fica tão impressionada que se apaixona por você.",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Quando isso acontece, aparecem <color:#1>corações</color> nojentos em cima da cabeça dela, assim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Hi hi! Ahh, que fofo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073670432459:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Eca... Enfim, quando vir os corações, é hora de tocar uma <color:#1>serenata</color>.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Se não fizer besteira, a criatura fica mansa e se junta a você como um dos seus familiares.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Parece bem simples.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Não importa quem derrota a criatura, ela pode ficar toda melosa e apaixonadinha do mesmo jeito. Mas só você pode domá-la, Esther.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Então, se quisermos que uma criatura se junte a nós,\\na Esther tem que tocar a música?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071576543886:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Acabei de dizer isso, não foi? Para de fazer pergunta boba e tenta logo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Sim, Vossa Excelência!\\n...Mas qual vamos escolher?",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Por que raios a gente tem que escolher? Ele não pode dar todas, aquele velho pão-duro?",
+   "refs": [
+    "EVENT_TEXT_INFO:745123202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Qual é o problema? Difícil escolher?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071753845866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Bem, quando acabarem de choramingar, me digam qual vocês querem que eu dê totalmente de graça.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073649356028:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

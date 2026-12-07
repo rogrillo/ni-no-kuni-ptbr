@@ -1,0 +1,285 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0040/evn0040_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0b7fccb2c1ab44afed73df53e1dd6d72c1c3948e5e94f4eb56f1e03f1b924223",
+  "bytes": 3840
+ },
+ "beta": {
+  "sha256": "875811ab012c78c03c034cd41efb1178bef52b52861638127d3a919f49a351a6",
+  "bytes": 3840
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Minha solidão se estendia à frente\\nsem fim em vista.",
+   "refs": [
+    "EVENT_TEXT_INFO:2140301364:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Minha única companhia eram as lembranças—\\nfragmentos de um passado cada vez mais distante.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071857506584:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Tentei me agarrar aos momentos felizes,\\nna esperança de afastar a solidão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073283516814:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Não sei quantos anos isso durou.",
+   "refs": [
+    "EVENT_TEXT_INFO:2030021677:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "E então, um dia...",
+   "refs": [
+    "EVENT_TEXT_INFO:267951291:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Será que é verdade?",
+   "refs": [
+    "EVENT_TEXT_INFO:1720277365:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Você... sou eu?",
+   "refs": [
+    "EVENT_TEXT_INFO:384019962:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Mas por quê?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071829126208:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Quem você acha que é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1421818871:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "O que... o que você quer comigo?",
+   "refs": [
+    "EVENT_TEXT_INFO:617992056:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Entendi!",
+   "refs": [
+    "EVENT_TEXT_INFO:469675312:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Você veio me acusar.",
+   "refs": [
+    "EVENT_TEXT_INFO:1804884415:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Para me culpar pela perda de todas aquelas vidas.",
+   "refs": [
+    "EVENT_TEXT_INFO:1804884415:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Bom, então...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073484961797:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Vou bani-la da minha vista!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071656061075:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "(risos)",
+   "refs": [
+    "EVENT_TEXT_INFO:48602225:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Isso mesmo... Bana-a!",
+   "refs": [
+    "EVENT_TEXT_INFO:701026226:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Derrame o seu maná e acabe com todos eles!",
+   "refs": [
+    "EVENT_TEXT_INFO:1503804221:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Sim... Isso será meu presente.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072647043719:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "O presente da Bruxa Branca!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072496110097:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Nós a aguardávamos, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:819199731:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Conselheiros, meu belo maná pode acabar com o mundo\\nnum instante.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072489787964:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Basta escolhermos quando será esse instante.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072755418803:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Podemos moldar o destino do mundo como quisermos\\ne começar de novo sempre que nos aprouver!",
+   "refs": [
+    "EVENT_TEXT_INFO:1579697929:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Esse é o poder do maná!",
+   "refs": [
+    "EVENT_TEXT_INFO:690976671:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Hahaha! Sim, Vossa Radiância!",
+   "refs": [
+    "EVENT_TEXT_INFO:808732382:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Declaro aberta a sessão do Conselho...",
+   "refs": [
+    "EVENT_TEXT_INFO:2119172611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

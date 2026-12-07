@@ -1,0 +1,448 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d60b/pla-d60b_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "97108a8a786e354be16f974d6f10301006364bdc874e5acb44752a6a7556e07a",
+  "bytes": 6576
+ },
+ "beta": {
+  "sha256": "f70d0582cf3c6e4aab660a2c42a1b0b9018679466b7d053f71a128625effa116",
+  "bytes": 6656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Menino, escuta! Floresta muito perigosa!\\nFoge! Corre!",
+   "refs": [
+    "TEXT_INFO:18446744072770448008:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Hã? O que está acontecendo?",
+   "refs": [
+    "TEXT_INFO:1359952690:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Monstros! Todo lugar, destruindo!\\nMonstros destroem floresta!",
+   "refs": [
+    "TEXT_INFO:638061476:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Q-Que horror!",
+   "refs": [
+    "TEXT_INFO:18446744072508710407:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "E que monstros são esses?",
+   "refs": [
+    "TEXT_INFO:18446744072894525073:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "<color:#1>Rhinobore</color>! Grande! Nós ver <color:#1>cinco</color>!",
+   "refs": [
+    "TEXT_INFO:1449328427:0/2",
+    "TEXT_INFO:18446744072576867438:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Perigoso! Muito perigoso!\\nFuja! Corra!",
+   "refs": [
+    "TEXT_INFO:1449328427:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Mas e vocês?\\nVocês não moram aqui?",
+   "refs": [
+    "TEXT_INFO:560320445:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Nós fica na floresta!\\nProteger nossa floresta!",
+   "refs": [
+    "TEXT_INFO:18446744072398492204:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Vamos, Ollie! Essa gente precisa de ajuda.\\nVamos dar uma lição naqueles bichos!",
+   "refs": [
+    "TEXT_INFO:18446744072751014586:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Vamos ajudar a proteger a floresta de vocês!",
+   "refs": [
+    "TEXT_INFO:18446744071711941433:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Não! Muito perigoso!\\nVocê, menino, muito fraco!",
+   "refs": [
+    "TEXT_INFO:300397187:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Aí é que você se engana! O Ollie aqui pode não parecer grande coisa, mas tem uns feitiços bem saborosos!",
+   "refs": [
+    "TEXT_INFO:1725989397:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Feitiços? O que é feitiço?\\nBom... de comer?",
+   "refs": [
+    "TEXT_INFO:18446744073583990710:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ah, não, um feitiço é uma coisa que um mago—\\nHã... acho que isso pode esperar. Vamos, Sr. Drippy!",
+   "refs": [
+    "TEXT_INFO:18446744071822321440:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Foge! Corre!\\nVai enquanto seguro!",
+   "refs": [
+    "TEXT_INFO:18446744073708604517:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Monstros, todo lugar!\\nPerigoso! Muito perigoso!",
+   "refs": [
+    "TEXT_INFO:1383267650:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "E que monstros serão esses?\\nÉ um monte, é?",
+   "refs": [
+    "TEXT_INFO:18446744072828464376:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Eu fica. Você vai.\\nFoge! Corre!",
+   "refs": [
+    "TEXT_INFO:18446744072576867438:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Nem pensar, rapaz! A gente ajuda a dar um jeito nesses bichos nojentos. Pronto, Ollie?",
+   "refs": [
+    "TEXT_INFO:572000717:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Vai com cuidado!\\n<color:#1>Cinco rhinobore</color>... Não fácil.",
+   "refs": [
+    "TEXT_INFO:18446744071974437783:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "<color:#1><quest_exb008:qs0004></color> foi embora!\\n<color:#1><quest_exb009:qs0004></color> ainda aqui!",
+   "refs": [
+    "TEXT_INFO:1745241083:0/2",
+    "TEXT_INFO:18446744072506906414:0/2",
+    "TEXT_INFO:175445335:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Aqueles rhinobores não vão mais incomodar vocês!",
+   "refs": [
+    "TEXT_INFO:2033613202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "I-Isso verdade?\\nVocê... forte!",
+   "refs": [
+    "TEXT_INFO:18446744073176819752:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Bom, o jovem Ollie fez a parte dele, é verdade. Mas, se não fosse o Grão-Senhor das Fadas, a floresta de vocês ainda estaria uma bagunça!",
+   "refs": [
+    "TEXT_INFO:18446744071951620286:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Obrigado!\\nIsto... presente! Para você!",
+   "refs": [
+    "TEXT_INFO:157060381:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Você forte!\\nObrigado!",
+   "refs": [
+    "TEXT_INFO:18446744071936125228:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "A floresta... nossa casa...\\nAs árvores... nossas amigas...",
+   "refs": [
+    "TEXT_INFO:1848392204:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Esta nossa floresta... Bem-vindo.",
+   "refs": [
+    "TEXT_INFO:1873765095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Floresta muito, muito perigosa!\\nFoge! Vai para casa!",
+   "refs": [
+    "TEXT_INFO:18446744073306579291:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Monstros, tudo embora!\\nFloresta... segura agora!",
+   "refs": [
+    "TEXT_INFO:18446744073203448796:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Você... salvador?",
+   "refs": [
+    "TEXT_INFO:18446744073203448796:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Sua roupa... engraçada!\\nVocê de... cidade grande?",
+   "refs": [
+    "TEXT_INFO:18446744073022932354:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Todo mundo... pânico...\\nTudo... bem?",
+   "refs": [
+    "TEXT_INFO:645267099:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Floresta... bem?\\nTudo seguro agora?",
+   "refs": [
+    "TEXT_INFO:2054174643:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Monstros novos... estranhos...\\nMuito, muito perigosos...\\nMonstros velhos... não.",
+   "refs": [
+    "TEXT_INFO:1254374715:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Perto da floresta... muito monstro...\\nVocê foge... vai para casa...",
+   "refs": [
+    "TEXT_INFO:256830232:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Floresta... segura agora...\\nObrigado.",
+   "refs": [
+    "TEXT_INFO:250142268:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Tem que ser muito importante pra ganhar uma estátua dessas, Ollie!",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Olha, Ollie, uns moradores da floresta!\\nGente muito interessante!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Que florestinha mais bonita.\\nMe lembra as árvores verdes da minha terra, rapaz...",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Aquilo ali não é um baú verde?",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Ahh, essa estátua me lembra dos meus tempos de caça. Eu e meus parceiros, andando na ponta dos pés pela floresta...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

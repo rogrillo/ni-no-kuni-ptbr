@@ -1,0 +1,387 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/casino04/casino04.0.42d_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/casino04/text/bin/cx04_en.cfg.bin",
+ "original": {
+  "sha256": "27b6008ae563e0e8175e16597c9efea774a223bd1ffe3bfe5974d9c9d5686441",
+  "bytes": 4420064,
+  "membroSha256": "94fd979ffb39cb34f04c52b28e5de8fc9a3908407d0280056bf51a7dd03b387d"
+ },
+ "beta": {
+  "sha256": "a1cc7e53bbe775b393923cd5bb81f5f4b1f46c17aa10c75f798e1a93129953d9",
+  "bytes": 4420112
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Desculpe. Você não tem fichas suficientes.",
+   "refs": [
+    "TEXT_INFO:18446744073300033348:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Jogar Double Cross.",
+   "refs": [
+    "TEXT_INFO:18446744072216338278:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Aprender as regras do Double Cross.",
+   "refs": [
+    "TEXT_INFO:18446744072216338278:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Parar de jogar Double Cross e voltar à aventura.",
+   "refs": [
+    "TEXT_INFO:18446744072216338278:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Iniciar",
+   "refs": [
+    "TEXT_INFO:18446744072122074984:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Regras",
+   "refs": [
+    "TEXT_INFO:18446744073011607550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Sair",
+   "refs": [
+    "TEXT_INFO:1332700740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Fichas",
+   "refs": [
+    "TEXT_INFO:18446744072294730429:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Heh. Que coragem. Não aparecem muitas crianças por aqui.",
+   "refs": [
+    "TEXT_INFO:878212778:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Prontos para testar a amizade de vocês?",
+   "refs": [
+    "TEXT_INFO:878212778:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Vocês vão passar no teste definitivo de dupla?",
+   "refs": [
+    "TEXT_INFO:878212778:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Façam suas apostas!",
+   "refs": [
+    "TEXT_INFO:1154013745:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Que fase querem tentar?",
+   "refs": [
+    "TEXT_INFO:638623934:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Concluam uma fase, e outra se abre. São cinco ao todo.",
+   "refs": [
+    "TEXT_INFO:638623934:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Quanto mais difícil a fase, melhor a recompensa, é claro.",
+   "refs": [
+    "TEXT_INFO:638623934:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Boa sorte. Vão precisar! Heh heh heh.",
+   "refs": [
+    "TEXT_INFO:1595126871:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Hora de provar que sabem trabalhar juntos. Se não souberem... a queda é longa.",
+   "refs": [
+    "TEXT_INFO:1595126871:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Bem-vindos de volta. Impressionante. O laço entre vocês é forte.",
+   "refs": [
+    "TEXT_INFO:1832998840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Parabéns. É uma sensação ótima, não é?",
+   "refs": [
+    "TEXT_INFO:1832998840:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Bem-vindos de volta. Mais sorte da próxima vez...",
+   "refs": [
+    "TEXT_INFO:531313261:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ai, ai. Vocês caíram. Esforcem-se mais da próxima vez.",
+   "refs": [
+    "TEXT_INFO:531313261:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Têm coragem de tentar de novo?",
+   "refs": [
+    "TEXT_INFO:310269685:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Acham que aguentam mais uma tentativa?",
+   "refs": [
+    "TEXT_INFO:310269685:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Agora há uma fase nova para vocês jogarem.",
+   "refs": [
+    "TEXT_INFO:1611675723:0/2",
+    "TEXT_INFO:665862811:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Desculpe. Suas fichas acabaram.",
+   "refs": [
+    "TEXT_INFO:18446744072102561172:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Fase 1",
+   "refs": [
+    "TEXT_INFO:1996040641:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Fase 2",
+   "refs": [
+    "TEXT_INFO:1996040641:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Fase 3",
+   "refs": [
+    "TEXT_INFO:1996040641:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Fase 4",
+   "refs": [
+    "TEXT_INFO:1996040641:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Fase 5",
+   "refs": [
+    "TEXT_INFO:1996040641:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Rumo à Ruína",
+   "refs": [
+    "TEXT_INFO:18446744072229291692:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Caminho Pouco Trilhado",
+   "refs": [
+    "TEXT_INFO:18446744072229291692:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "A Via do Aflito",
+   "refs": [
+    "TEXT_INFO:18446744072229291692:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Rodovia do Inferno",
+   "refs": [
+    "TEXT_INFO:18446744072229291692:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Escada para o Céu",
+   "refs": [
+    "TEXT_INFO:18446744072229291692:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Você não tem fichas suficientes.\\nPrecisa de pelo menos <NUM_CHIPS> fichas para jogar Double Cross.",
+   "refs": [
+    "TEXT_INFO:1501241564:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Parar de jogar Double Cross?",
+   "refs": [
+    "TEXT_INFO:18446744073042553235:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

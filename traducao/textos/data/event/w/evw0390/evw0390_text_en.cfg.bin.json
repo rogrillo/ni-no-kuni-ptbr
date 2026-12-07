@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0390/evw0390_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "65a7cf668d5ac91a8df0ac68b1de3bf852cee17c45ae4076207ab2e1cb8d3f3f",
+  "bytes": 1072
+ },
+ "beta": {
+  "sha256": "4784f3ea2137780b7addfc8c9f04c59d025d2c96dfd35737d1d1baf89893bb8c",
+  "bytes": 1040
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Não falei pra pegar leve com a gente!? Se você for metade tão bom no jogo quanto na luta, peço que fique longe do meu c-c-cassino!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Como assim vamos ter que desfazer a dupla se perdermos!? Quer me trocar por alguém bem durão, é? Smiley 'n' Burly, hein!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Pois isso não vai acontecer, rapaz! Vamos vencer essa luta, quer você goste ou não. Desculpa, Drippy, mas negócios são negócios!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

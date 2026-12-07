@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0400/evw0400_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4e10c599e371eb62ac23d5ec8858535f12ea6b9c904c32375ede6fa3b5aaaddd",
+  "bytes": 512
+ },
+ "beta": {
+  "sha256": "0a8689724ba68228b0f3bb0eb4dbb10ab72a06e39caca86556599e1414338729",
+  "bytes": 512
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Deve estar meio abatido depois da derrota... Se precisar de algo para t-t-tirar isso da c-c-cabeça, por que não visita o nosso c-c-cassino? Adoramos perdedores!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

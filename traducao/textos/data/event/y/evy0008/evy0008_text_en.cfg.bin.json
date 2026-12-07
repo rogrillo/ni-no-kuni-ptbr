@@ -1,0 +1,197 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/y/evy0008/evy0008_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2a89e27b257e3871cc2879d4df7d63d97bd1843368a2bcaa13a8b7fe1a1a130c",
+  "bytes": 2816
+ },
+ "beta": {
+  "sha256": "1fad039ba5bc816984d8eb5889a49de39c0edd22cafff8c6e776d2329191b4c3",
+  "bytes": 2864
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Prove o sabor lendário do tikka mahala!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072448031633:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Uau! Que cheiro bom!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072331037392:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "É mesmo! Uau!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071679039763:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Desculpa, garoto, não consigo me segurar!\\nVou atacar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072097097810:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "É! Eu também!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072914894485:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Lá vai!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072914894485:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Caramba!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072798949332:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Essa carne apimentada com legumes é um casamento feito no paraíso do curry!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072798949332:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "O Raj Mahal é um oásis apimentado num deserto de decepções!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073215941655:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Nunca tinha comido, mas esse é o melhor curry que já provei!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073635048790:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ahh, vejo que estão surpresos e encantados!",
+   "refs": [
+    "EVENT_TEXT_INFO:2081894809:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "As especiarias especiais do Xeique nunca falham!",
+   "refs": [
+    "EVENT_TEXT_INFO:2081894809:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "A delicada harmonia entre o tempero e a carne macia se entrelaçando com os sutis aromas de...",
+   "refs": [
+    "EVENT_TEXT_INFO:2081894809:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Mas ninguém está ouvindo uma palavra do que eu digo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071683355428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ah, deixa pra lá...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071683355428:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Comam, amigos, e sejam felizes!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071683355428:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "O caldeirão de curry do Raj nunca seca!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071683355428:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Oba!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072067580517:0/2",
+    "EVENT_TEXT_INFO:18446744072927319202:0/2",
+    "EVENT_TEXT_INFO:18446744072778098147:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

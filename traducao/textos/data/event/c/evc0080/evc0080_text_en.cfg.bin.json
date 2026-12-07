@@ -1,0 +1,377 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0080/evc0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f18fc2edd66f18d00023501782e66d1b4a39b245f3fcbc5cccfef222069bbad1",
+  "bytes": 5184
+ },
+ "beta": {
+  "sha256": "43662306fc97c86fc6b622d9ebc00566d86a6d4cb8928cf4e8f92b3e476b3460",
+  "bytes": 5264
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Quem é você?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071774432547:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Meu nome é Oliver. Não se preocupe, não sou maluco.\\nSou um garoto daqui mesmo, de Motorville.",
+   "refs": [
+    "EVENT_TEXT_INFO:187724268:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Igual a você.",
+   "refs": [
+    "EVENT_TEXT_INFO:187724268:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Eu sei.",
+   "refs": [
+    "EVENT_TEXT_INFO:304824493:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Já te vi.",
+   "refs": [
+    "EVENT_TEXT_INFO:304824493:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Viu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072672219603:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Estou doente.\\nNão posso sair deste quarto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073091981458:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Se eu saio... dói.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073091981458:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Então só o que posso fazer é olhar o mundo pela janela.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073091981458:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "É por isso que chamam ela de Starey Mary!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073443078993:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Não se preocupa, rapaz. Ninguém me ouve aqui.\\nPosso falar alto o quanto quiser!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072204276951:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072625087894:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "É por isso que me chamam de Starey Mary.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072625087894:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071905031765:0/2",
+    "EVENT_TEXT_INFO:18446744073348978302:0/2",
+    "EVENT_TEXT_INFO:18446744071812600698:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Caramba! Ela consegue me ouvir?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071787120404:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "É assim que me chamam por aqui.\\nMas você já sabia, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:183639003:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "E-Eu, é...",
+   "refs": [
+    "EVENT_TEXT_INFO:334047898:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Aposto que você me acha... esquisita, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072642965386:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Não! N-Não acho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073062981323:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Tudo bem. Eu não ligo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073480654088:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "É melhor você ir, antes que meu pai chegue.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073480654088:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Ei, vem cá um minutinho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072166173326:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Isso é muito esquisito...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072587238351:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Olhei com toda a atenção que eu sei, mas ela não parece nada doente. Na verdade, está mais saudável que um cavalo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072587238351:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Quer dizer... você consegue perceber?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071934806028:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Eu sou o Grão-Senhor das Fadas, né?\\nClaro que consigo perceber!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071816657229:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Então, o que ela tem?",
+   "refs": [
+    "EVENT_TEXT_INFO:146056578:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Bom, a doença que ela tinha pode até ter passado,\\nmas ainda tem alguma coisa prendendo a coitadinha.",
+   "refs": [
+    "EVENT_TEXT_INFO:296719555:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "O que foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073050289404:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Ah, hum... nada.\\nEu vou voltar pra te ver, tá bom, Myrtle?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073501484863:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Se você não pode sair do quarto, eu venho até você. Assim a gente pode ser amigos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072195637433:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "O que você acha?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072195637433:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Não pode...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071964058171:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Meu pai não vai deixar.",
+   "refs": [
+    "EVENT_TEXT_INFO:158781365:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "É melhor você ir embora.",
+   "refs": [
+    "EVENT_TEXT_INFO:158781365:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Mas, Myrtle...",
+   "refs": [
+    "EVENT_TEXT_INFO:275644148:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

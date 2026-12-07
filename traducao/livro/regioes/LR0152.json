@@ -1,0 +1,236 @@
+{
+ "spread": "LR0152",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Décimo Conto: A Máquina Voadora (fim)",
+ "atlasOwn": false,
+ "skeleton": "dff8fbe8995769c7",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    53,
+    190,
+    841,
+    277
+   ],
+   "motivo": "topo esquerdo e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    53,
+    477,
+    26,
+    12
+   ],
+   "motivo": "trecho da aba esquerda (coberto por @x100)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    454,
+    524,
+    113,
+    15
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    52,
+    602,
+    842,
+    760
+   ],
+   "motivo": "subtítulo, corpo esquerdo e aba juntos (texto em @x106, @x107 e @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    1169,
+    189,
+    772,
+    198
+   ],
+   "motivo": "topo direito (texto em @x112)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    1170,
+    395,
+    160,
+    19
+   ],
+   "motivo": "linha \"the morning sun.\" (texto em @x112)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1170,
+    424,
+    833,
+    106
+   ],
+   "motivo": "meio direito e aba juntos (texto em @x112 e @x110)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    1170,
+    581,
+    833,
+    65
+   ],
+   "motivo": "parágrafo final direito e aba juntos (texto em @x113 e @x110)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r9",
+   "rect": [
+    1964,
+    700,
+    40,
+    540
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0152:b:r9"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0152:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    540
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0152:b:rx104"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0152:b:rx110"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    186,
+    782,
+    286
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0152:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    280,
+    598,
+    456,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "atlas": true,
+   "unit": "book:LR0152:b:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    118,
+    660,
+    782,
+    708
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0152:b:rx107"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    186,
+    782,
+    350
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0152:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1164,
+    578,
+    782,
+    70
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0152:b:rx113"
+  }
+ ]
+}

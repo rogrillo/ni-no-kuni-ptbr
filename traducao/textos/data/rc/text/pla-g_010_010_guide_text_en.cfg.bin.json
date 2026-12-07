@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-g_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "19e570e6e706adb874059abf937f8e1420da413047b5a02148cc295205eb99ba",
+  "bytes": 784
+ },
+ "beta": {
+  "sha256": "b4bed27851a45d59ff09b3f09b4ba2dc4a4e249d652088906e6ccc5154c3524f",
+  "bytes": 784
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Procure o esconderijo de Kublai, o Rei dos Piratas do Céu!",
+   "refs": [
+    "TEXT_INFO:1288689840:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Você achou a Montanha da Caveira, o esconderijo do Kublai! Cuidado...",
+   "refs": [
+    "TEXT_INFO:18446744073001142538:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -76,6 +76,18 @@ A revisão continua durante a campanha. Você pode encontrar frases que precisam
 
 Encontrou algo? Conte onde aconteceu e, se puder, envie uma captura. Para uma fala, ajuda saber quem estava conversando. Para o Compêndio, indique a página. [Enviar correção ou relatar falha](https://github.com/rogrillo/ni-no-kuni-ptbr/issues/new/choose)
 
+## Desenvolvimento
+
+O código das ferramentas e dos instaladores, as traduções em formato editável, o glossário e as especificações gráficas estão neste repositório. Com a sua cópia original do jogo, um comando reconstrói a tradução e os instaladores:
+
+```powershell
+git clone https://github.com/rogrillo/ni-no-kuni-ptbr.git
+cd ni-no-kuni-ptbr
+.\nnk.ps1
+```
+
+Nenhum arquivo do jogo é distribuído aqui. O Compêndio do Mago ainda é reconstruído a partir da diferença publicada na beta. Consulte o [guia de desenvolvimento](docs/DESENVOLVIMENTO.md) para a arquitetura, as dependências, a correção de textos e gráficos e os testes. Para contribuir, veja [CONTRIBUTING.md](CONTRIBUTING.md). A licença ainda está em definição.
+
 ## Créditos
 
 **Sujeira Technologies** · Projeto independente de fãs. Usamos ferramentas próprias de extração e composição, tradução assistida por IA, revisão e testes dentro do jogo.

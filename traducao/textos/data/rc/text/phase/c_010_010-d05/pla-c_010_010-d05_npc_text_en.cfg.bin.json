@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/c_010_010-d05/pla-c_010_010-d05_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "60f9dc5d8210a490cf2d984f20d57d302df1a347b21330e06ee609a80c45c926",
+  "bytes": 752
+ },
+ "beta": {
+  "sha256": "a37677c65bf8b169b51519501a4c73956e095b1802d447168633ad4ea1d4bf8d",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Raios, rapaz! Essa pedra tá em brasa!",
+   "refs": [
+    "TEXT_INFO:18446744073576882770:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Usa aquele seu feitiço gelado pra esfriar ela, Ollie!",
+   "refs": [
+    "TEXT_INFO:18446744073351073212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

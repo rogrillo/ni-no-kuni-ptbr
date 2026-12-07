@@ -1,0 +1,54 @@
+{
+ "formato": "nnk-copias-blocos-v1",
+ "nota": "Palavras inteiras da arte oficial em espanhol, copiadas por blocos BC7 antes das especificações.",
+ "ops": [
+  {
+   "package": "data/menu/gui/battleMenu/battleResultMenu_04.0.201a_en.mnupak",
+   "texture": "bt04_f04",
+   "rect": [
+    32,
+    304,
+    468,
+    88
+   ],
+   "source": "es",
+   "pt": "RESULTADO"
+  },
+  {
+   "package": "data/menu/gui/battleMenu/battleResultMenu_04.0.201a_en.mnupak",
+   "texture": "bt04_f04",
+   "rect": [
+    700,
+    440,
+    204,
+    68
+   ],
+   "source": "es",
+   "pt": "Objetos:"
+  },
+  {
+   "package": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak",
+   "texture": "bt04_f01",
+   "rect": [
+    0,
+    72,
+    160,
+    44
+   ],
+   "source": "es",
+   "pt": "OBJETIVO"
+  },
+  {
+   "package": "data/menu/gui/battleMenu/battleMenu_04.0.201a_en.mnupak",
+   "texture": "bt04_f01",
+   "rect": [
+    0,
+    216,
+    144,
+    40
+   ],
+   "source": "es",
+   "pt": "CANCELAR"
+  }
+ ]
+}

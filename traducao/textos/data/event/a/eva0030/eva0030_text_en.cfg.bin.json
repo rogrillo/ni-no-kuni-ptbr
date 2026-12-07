@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0030/eva0030_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "17e9d983945cd5808d682192c983462f8f4068a006e6f1365223ec5572ad007e",
+  "bytes": 960
+ },
+ "beta": {
+  "sha256": "8e66c5af15c5be274c2f4d4e4baf7d263868ff50e69c1d790922812aec3d5e40",
+  "bytes": 976
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Então, esse é o garoto que vai salvar o mundo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072627165328:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 3,
+   "pt": "Receio que não.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071902939987:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "Qual é o nome da criança?",
+   "refs": [
+    "EVENT_TEXT_INFO:331962268:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

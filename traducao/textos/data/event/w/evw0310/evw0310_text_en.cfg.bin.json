@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0310/evw0310_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7b75fa60203f09aafa157de218c6d45a7dd41ec5deb3f2438b9d234345f9583c",
+  "bytes": 448
+ },
+ "beta": {
+  "sha256": "c8f455fd11c1a914420020b213139779746362471f881516630464db6d155045",
+  "bytes": 464
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Qual é o problema? Nossas máscaras distraíram você ou\\nalgo assim? Bem, agora você sabe por que nunca\\nas tiramos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

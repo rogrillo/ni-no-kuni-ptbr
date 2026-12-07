@@ -1,0 +1,295 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0130/evm0130_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "eded3276ec4fa12349a6c2b163dead3c6d1e8cd6e8fa4edb79fc09e79de8c254",
+  "bytes": 4608
+ },
+ "beta": {
+  "sha256": "c443a7c907ff0b80e59f3c2bea327aa790be1525811cbbe646cf8e5ee292b4a3",
+  "bytes": 4688
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Acorda!\\nPapai! Por que você está dormindo?",
+   "refs": [
+    "EVENT_TEXT_INFO:149474352:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O Rei Mago... Seu pai...\\nPartiu em completa paz.",
+   "refs": [
+    "EVENT_TEXT_INFO:301202801:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas ele está ali. Por que você está chorando?",
+   "refs": [
+    "EVENT_TEXT_INFO:987672242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Não... não estou... chorando...",
+   "refs": [
+    "EVENT_TEXT_INFO:600154099:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Vossa Alteza, é hora de assumir o lugar de seu pai.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072172176188:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hmmm...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072590111357:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Quer dizer que vou ser a Rainha Pea?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072590111357:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Sim. É isso que se espera, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:1833329411:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Sério?",
+   "refs": [
+    "EVENT_TEXT_INFO:1952272962:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Será que eu vou ser uma boa rainha...",
+   "refs": [
+    "EVENT_TEXT_INFO:1952272962:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "E assim... os preparativos para a sucessão estão concluídos.",
+   "refs": [
+    "EVENT_TEXT_INFO:1601175937:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Todos os assuntos de estado foram confiados ao\\nConselho dos Doze.",
+   "refs": [
+    "EVENT_TEXT_INFO:1181429952:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Isso mesmo! Não precisa preocupar essa linda cabecinha com nada!",
+   "refs": [
+    "EVENT_TEXT_INFO:153789959:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Olhem só para ela...\\nA Princesa Pea não faz a menor ideia do que está acontecendo!",
+   "refs": [
+    "EVENT_TEXT_INFO:271685446:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ela não é mais uma simples princesa!",
+   "refs": [
+    "EVENT_TEXT_INFO:991741061:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ah, tem toda a razão!\\nAceite minhas mais humildes desculpas...",
+   "refs": [
+    "EVENT_TEXT_INFO:570947012:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "...Rainha Pea!",
+   "refs": [
+    "EVENT_TEXT_INFO:1382875467:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Você está simplesmente radiante, Princesa Pea!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072193304843:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Mas é melhor começarmos a chamá-la pelo seu verdadeiro nome...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072577407050:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Rainha Cassiopeia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072577407050:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Mas o Papai me chamava de Pea...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073074851817:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Agora você é uma mocinha. E depois da cerimônia de hoje,\\nserá conhecida pelo seu nome de gente grande!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072689290920:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Mas, eu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073308822891:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Todos os seus súditos estão brindando à sua saúde,\\nRainha Cassiopeia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073458314282:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Têm certeza de que você seguirá os passos do Rei Mago e levará nosso reino a um futuro glorioso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072606972653:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Mas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072222460844:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Eu sou a Pea...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072222460844:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "...não quero ser rainha.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072222460844:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-m_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0bbadf311621ec9b9e09766e257a56543cce3d5b78859b00310fe6cd5d164cf1",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "294a432fa2bc59c35150387b62a2708a330761503bf4c94bf7c9ec48a62034ea",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Leve a Pea com você para o outro mundo!",
+   "refs": [
+    "TEXT_INFO:1268519149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

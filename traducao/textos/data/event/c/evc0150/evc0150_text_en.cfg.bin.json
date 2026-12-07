@@ -1,0 +1,345 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0150/evc0150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "02e56d2831c03a34a0ff8d4d77ea743c2ad94d4df3a081fca8c2fe07dc5c8f1d",
+  "bytes": 4160
+ },
+ "beta": {
+  "sha256": "c0a26adf88ea4e5381f0d96562dedbf7dafa1b8be91f06e57fbafbcedaefc3bd",
+  "bytes": 4224
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Hã? O que foi, Esther?",
+   "refs": [
+    "EVENT_TEXT_INFO:1350094658:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Por que você começou esta jornada, afinal?",
+   "refs": [
+    "EVENT_TEXT_INFO:523852165:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "A maioria das pessoas nem sonharia em enfrentar\\nalguém como o Shadar.",
+   "refs": [
+    "EVENT_TEXT_INFO:523852165:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Bem, é... É a minha mãe...\\nEu preciso salvá-la.",
+   "refs": [
+    "EVENT_TEXT_INFO:102918340:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Sua mãe?",
+   "refs": [
+    "EVENT_TEXT_INFO:755972871:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Ah, é.",
+   "refs": [
+    "EVENT_TEXT_INFO:873728582:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Ela... ela morreu—salvando a minha vida...",
+   "refs": [
+    "EVENT_TEXT_INFO:873728582:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Mas o Sr. Drippy diz que tem um jeito de\\najudá-la aqui neste mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:873728582:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Então você veio aqui pra salvar sua mãe?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072426886793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "É... acho que sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072276617160:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Uau.",
+   "refs": [
+    "EVENT_TEXT_INFO:2056779446:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1670170615:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Fazer tudo isso por alguém que você ama.",
+   "refs": [
+    "EVENT_TEXT_INFO:1218548788:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Só acho que é incrível.\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:1218548788:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Queria ter um motivo tão bom\\nquanto o seu para fazer esta jornada.",
+   "refs": [
+    "EVENT_TEXT_INFO:1218548788:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "(suspira)",
+   "refs": [
+    "EVENT_TEXT_INFO:1371186549:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Ah, desculpa.",
+   "refs": [
+    "EVENT_TEXT_INFO:519779250:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Não quis dizer que queria que—",
+   "refs": [
+    "EVENT_TEXT_INFO:519779250:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "...Tudo bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:132121331:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Mas...",
+   "refs": [
+    "EVENT_TEXT_INFO:751653168:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Shadar é incrivelmente poderoso.",
+   "refs": [
+    "EVENT_TEXT_INFO:751653168:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Ele parte o coração de quem o desafia.",
+   "refs": [
+    "EVENT_TEXT_INFO:751653168:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "...Por isso ninguém ousa resistir.",
+   "refs": [
+    "EVENT_TEXT_INFO:751653168:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "E dizem que ninguém consegue derrotá-lo...",
+   "refs": [
+    "EVENT_TEXT_INFO:751653168:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Eu sei...\\nMas... eu preciso—",
+   "refs": [
+    "EVENT_TEXT_INFO:903241841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Você tem que tentar, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072289078783:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Eu... É.",
+   "refs": [
+    "EVENT_TEXT_INFO:2026981615:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "É tão estranho...",
+   "refs": [
+    "EVENT_TEXT_INFO:1640659374:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Você não parece nem um pouco poderoso,\\nmas, não sei como, tenho certeza de que consegue vencê-lo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1640659374:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Por que será...",
+   "refs": [
+    "EVENT_TEXT_INFO:1640659374:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "O-Obrigado...",
+   "refs": [
+    "EVENT_TEXT_INFO:1256663661:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Enfim, chega disso. Já está tarde.",
+   "refs": [
+    "EVENT_TEXT_INFO:1409030956:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Certo.",
+   "refs": [
+    "EVENT_TEXT_INFO:482184683:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

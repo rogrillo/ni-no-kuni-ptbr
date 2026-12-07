@@ -1,0 +1,125 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0100/evf0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5110cf6759b1be593e0dae0df1a98c880ece70bb283cc51cfcc679e43f5e27c3",
+  "bytes": 1840
+ },
+ "beta": {
+  "sha256": "6b59797a613a99c1dda98327dd54642b5b6763ec8831c0e2cdb6289afb97da50",
+  "bytes": 1872
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Você entende mesmo do assunto, Swaine!\\nJá trabalhou aqui ou algo assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Heh heh. Não, nada disso.\\nPor que você está tão interessado no meu passado, de qualquer forma?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Não estou nem um pouco interessada no seu passado!\\nSó estou puxando conversa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Caramba... Essa doeu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Agora escutem, chegamos longe, mas, se os guardas nos pegarem agora, vamos ter um problemão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Não se subestime, garoto! Pelo que acabei de ver, você convence qualquer um a deixar a gente passar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Acho que minha lábia não vai nos levar mais longe. Daqui em diante, eles atacam primeiro e perguntam depois.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "O quê!? Então a gente simplesmente desiste, é!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Não! Não podemos desistir! Chegamos até aqui. Temos que continuar! Só vamos tomar cuidado pra não sermos pegos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Tudo bem, Oliver, mas escuta: se um guarda te vir, corra o mais rápido que puder!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Hmm. Não é lá um grande plano, mas pra mim serve!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

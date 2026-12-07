@@ -1,0 +1,275 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0240/eve0240_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "85ab9e5eac05a4eee19c3a2f8f09b9b2a5c5f5426e1cf9fd36e0e10006e343ef",
+  "bytes": 4672
+ },
+ "beta": {
+  "sha256": "ad5dec2dd0c9143aaaecfc81d991ad4f41d25baa5fd81f089d3f201cd04f1903",
+  "bytes": 4768
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "O Olho da Tempestade...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072933204462:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Até hoje, o uso dessa magia tão antiga era privilégio exclusivo dos supervisores deste mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072933204462:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Será que... foi demais para você, talvez?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072933204462:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Nós lhe concedemos esse privilégio para que enfim desse cabo do profetizado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073618633261:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Peço desculpas, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073232417644:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Mas o garoto...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073232417644:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Ele tem um... poder único.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073232417644:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Talvez. Ou talvez você simplesmente não tenha o poder de impedi-lo. Talvez—",
+   "refs": [
+    "EVENT_TEXT_INFO:1679269795:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Perdoe-me, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072342776818:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Majestade, o garoto está claramente protegido pela\\nmais potente das magias.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072494488243:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Será que é...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072645552677:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "A sábia? Alicia?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072044333424:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Foi o que me perguntei, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071656831025:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Aquela que foi tola o bastante para se opor a Vossa Radiância?\\nAcha que ela ainda nos atormenta, mesmo no presente?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072818552566:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "O poder que o protege leva a crer que sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072971313079:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Mas ele precisará de mais que a ajuda da sábia para salvar o mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072971313079:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Ele não terá êxito sem a arma dos antigos,\\na varinha forjada pelo Rei Mago...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072182329121:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "De fato. Mas não temos por que temer seu poder.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073202646325:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ele não vai encontrá-la.\\nEu me encarreguei de que isso seja... impossível.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073202646325:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Afinal, fazer uma varinha sumir é o mais simples dos truques de salão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073202646325:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Quer dizer que nos livrou da Mornstar?",
+   "refs": [
+    "EVENT_TEXT_INFO:1716593146:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Sim. O símbolo mais duradouro do reinado do Rei Mago agora vaga fora do tempo e do espaço.",
+   "refs": [
+    "EVENT_TEXT_INFO:2135560379:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Feita à imagem das varinhas do nosso próprio Conselho e concedida à humanidade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072355496389:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Mas agora, apenas um empecilho...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072355496389:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Tem certeza de que o garoto não poderá possuí-la?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072355496389:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Nem agora... nem por toda a eternidade...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072473407620:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

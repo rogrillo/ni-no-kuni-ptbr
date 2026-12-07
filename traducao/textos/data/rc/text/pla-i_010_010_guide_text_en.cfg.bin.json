@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-i_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2e66ed519fb2afd567f4d6012b9d36de62704d56c0549475c091cc6abd7199fe",
+  "bytes": 864
+ },
+ "beta": {
+  "sha256": "8fa4340b960b3974a291e5abbfd101a403520685fbb5d2269690be7ace4119ac",
+  "bytes": 880
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Use o mapa para encontrar as três pedras mágicas!",
+   "refs": [
+    "TEXT_INFO:18446744072128086213:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Use o mapa para encontrar as outras duas pedras mágicas!",
+   "refs": [
+    "TEXT_INFO:951423359:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Use o mapa para encontrar a última pedra mágica!",
+   "refs": [
+    "TEXT_INFO:1337106921:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

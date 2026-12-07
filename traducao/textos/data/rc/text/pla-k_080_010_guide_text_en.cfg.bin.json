@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_080_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f9d14fc29dfc5e82bf65317db7e96cee34039fb5f9b1d827684e513348a6ef8f",
+  "bytes": 752
+ },
+ "beta": {
+  "sha256": "650c89d672bf572c7222537f27ae31d24f5f8d2589555f544970eb167fe9692f",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá falar com o Phil em Motorville!",
+   "refs": [
+    "TEXT_INFO:18446744071808449468:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Seja um verdadeiro amigo e devolva ao Phil a ambição perdida!",
+   "refs": [
+    "TEXT_INFO:396765702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0060/evw0060_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0dd582a1cc71e95681978c954f3d50714f3a1a99a9352dd7170355bdd5d4c9d7",
+  "bytes": 464
+ },
+ "beta": {
+  "sha256": "eb5fc7e297859b2c87005e3b58d81f663386d4c10729c18dbea201ca1283370b",
+  "bytes": 464
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Impressionante... Que tal trabalharem pra mim como guarda-costas? Eu dobro—não, triplico o salário de vocês!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

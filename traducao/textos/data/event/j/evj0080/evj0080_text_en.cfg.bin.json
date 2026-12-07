@@ -1,0 +1,85 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/j/evj0080/evj0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "cf28cf450f1f365c1bffef0928536e6afa26e30f7e61c66ce13895e386502c22",
+  "bytes": 1424
+ },
+ "beta": {
+  "sha256": "728a6fbeb1a596470635c3a6d3573a91f0b46edcc9a7f49ab52ecc35dd8f3c3a",
+  "bytes": 1424
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha só!\\nÉ incrivelmente lindo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "S-S-Sem falar que é incrivelmente g-gelado. Brrr!\\nE eu achando que lá fora estava f-f-f-fresquinho...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Está um f-f-frio de r-r-rachar, né? Vamos a-a-acabar logo com isso e d-d-dar o fora daqui,\\nque tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Gah, por que vocês dois têm que ficar resmungando o tempo todo feito dois velhos rabugentos?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "P-P-Porque nós SOMOS dois velhos r-r-rabugentos perto de você! Brrrrrr!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Não importa o frio. Tem uma <color:#1>pedra mágica</color> aqui, e temos que encontrá-la. Temos que seguir em frente, aconteça o que acontecer. Cuidado onde pisam, pessoal...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "P-P-P-Pah! Pra você é fácil falar, g-g-garoto!\\nEu daria a narina direita pra voltar a ser pequeno...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

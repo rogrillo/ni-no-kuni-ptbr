@@ -1,0 +1,260 @@
+{
+ "spread": "LR0038",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 2 — Alquimia: O que é Alquimia? / Caldeirões e Gênios / Usando o Caldeirão",
+ "limpar": [
+  {
+   "rect": [
+    136,
+    65,
+    101,
+    44
+   ],
+   "motivo": "\"Al\" do cabeçalho é igual nas edições europeias (Alquimia/Alchimie) e ficava no papel como arte comum"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "47a492e421a12de1",
+ "preservadas": [
+  {
+   "id": "a5",
+   "rect": [
+    44,
+    700,
+    56,
+    460
+   ],
+   "motivo": "aba lateral (texto em @x1 e @x2; o marcador • fica o original)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    241,
+    1276,
+    249,
+    70
+   ],
+   "motivo": "legenda \"The Magic Words\" + \"Open Says-A-Me\" (rótulo em @x4; as palavras mágicas ficam como no jogo, tinta original)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1608,
+    1385,
+    36,
+    13
+   ],
+   "motivo": "marca da ilustração (sem texto)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    136,
+    65,
+    101,
+    44
+   ],
+   "family": "titulo",
+   "xh": 10,
+   "peso": 1.35,
+   "residuoOk": "fio do cabeçalho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0038:ab:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    413,
+    152,
+    283,
+    61
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0038:ab:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    155,
+    258,
+    311,
+    505
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 1.8,
+   "unit": "book:LR0038:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    40,
+    568,
+    64,
+    112
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0038:ab:r4"
+  },
+  {
+   "id": "rx1",
+   "rect": [
+    44,
+    960,
+    56,
+    240
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0038:ab:rx1"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    44,
+    700,
+    56,
+    244
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0038:ab:rx2"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    367,
+    817,
+    331,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0038:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    155,
+    923,
+    431,
+    333
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0038:ab:r7"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    285,
+    1274,
+    165,
+    30
+   ],
+   "family": "texto",
+   "align": "center",
+   "unit": "book:LR0038:ab:rx4"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    1377,
+    152,
+    316,
+    61
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0038:ab:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1163,
+    258,
+    746,
+    359
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0038:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1960,
+    568,
+    48,
+    112
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0038:ab:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1960,
+    700,
+    48,
+    300
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0038:ab:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1164,
+    1238,
+    160,
+    40
+   ],
+   "family": "texto",
+   "unit": "book:LR0038:ab:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    1326,
+    1238,
+    264,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 3,
+   "unit": "book:LR0038:ab:r14"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1614,
+    1238,
+    333,
+    144
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2,
+   "unit": "book:LR0038:ab:r15"
+  }
+ ]
+}

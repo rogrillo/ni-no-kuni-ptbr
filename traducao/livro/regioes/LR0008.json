@@ -1,0 +1,212 @@
+{
+ "spread": "LR0008",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 1 — Magia: Lições para Aspirantes a Mago 2 (O Medalhão; Virtudes)",
+ "atlasOwn": false,
+ "skeleton": "11ed4b067a5ce93f",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    442,
+    296,
+    174,
+    13
+   ],
+   "motivo": "ornamento da faixa (sem texto)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    1339,
+    310,
+    350,
+    36
+   ],
+   "motivo": "fechos ornamentais do título (texto em @x1)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1170,
+    1146,
+    669,
+    107
+   ],
+   "motivo": "legendas em três colunas (texto em @x2, @x3 e @x4)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    363,
+    130,
+    393,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "residuoOk": "ornamento numerado do cabeçalho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0008:ab:r1"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    461,
+    305,
+    189,
+    59
+   ],
+   "family": "titulo",
+   "align": "center",
+   "residuoOk": "bordas do pergaminho tocam a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0008:ab:r3"
+  },
+  {
+   "id": "r4-5-6",
+   "rect": [
+    217,
+    430,
+    682,
+    400
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     11,
+     13
+    ]
+   ],
+   "artDesc": 0.5,
+   "unit": "book:LR0008:ab:r4-5-6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    47,
+    598,
+    44,
+    88
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0008:ab:r7"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    40,
+    696,
+    64,
+    412
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0008:ab:r8"
+  },
+  {
+   "id": "rx1",
+   "rect": [
+    1448,
+    312,
+    124,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 13,
+   "residuoOk": "fechos ornamentais (preservados) dentro da caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0008:ab:rx1"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1163,
+    385,
+    681,
+    428
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0008:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1960,
+    596,
+    48,
+    84
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0008:ab:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1960,
+    696,
+    48,
+    416
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0008:ab:r12"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    1167,
+    1141,
+    219,
+    96
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1173,
+   "right": 1380,
+   "unit": "book:LR0008:ab:rx2"
+  },
+  {
+   "id": "rx3",
+   "rect": [
+    1397,
+    1141,
+    218,
+    96
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1403,
+   "right": 1609,
+   "unit": "book:LR0008:ab:rx3"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    1626,
+    1141,
+    217,
+    118
+   ],
+   "family": "texto",
+   "align": "justify",
+   "left": 1632,
+   "right": 1837,
+   "unit": "book:LR0008:ab:rx4"
+  }
+ ]
+}

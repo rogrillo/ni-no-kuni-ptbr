@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0049/eva0049_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1c886f34f32a3aa1fd707e63235ee4970ff82991da9a559aca61de7a67036376",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "458785fb81c6098695344eb81fc596abc2c5208573712a1aae89c9dccf1c1e66",
+  "bytes": 688
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ela deve estar dormindo agora...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 2,
+   "pt": "Que beleza!\\nEla está dormindo feito uma pedra!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 3,
+   "pt": "Essa é a minha chance!\\nTenho que ir à garagem do Phil!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

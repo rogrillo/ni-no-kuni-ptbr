@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_050_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "261b6236ae70b788c59d10a9e3318b0bfa2d8e0f320464b3f21983f5c2b3cb85",
+  "bytes": 928
+ },
+ "beta": {
+  "sha256": "933352f7c2423133124da162ad06e78204022b6b827163ed55dba8f477b30a58",
+  "bytes": 928
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Peça um pouco de bondade à Betty Cartwright!",
+   "refs": [
+    "TEXT_INFO:101373765:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Devolva ao Rusty a bondade perdida!",
+   "refs": [
+    "TEXT_INFO:18446744072082392831:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Vá conversar com a Myrtle!",
+   "refs": [
+    "TEXT_INFO:18446744073307207273:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Devolva à Esther a coragem perdida!",
+   "refs": [
+    "TEXT_INFO:1986012106:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

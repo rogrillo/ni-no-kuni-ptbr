@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_060_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3579b15761872c2d3160ea6a790319683676f08d2e682a7b4ba5002a1cf74ca0",
+  "bytes": 864
+ },
+ "beta": {
+  "sha256": "7e83af99e854c5c01536a3f68cf18d510c7d258b3e21d2fbc2ccd1595659f988",
+  "bytes": 880
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Veja se algum comerciante conhece alguém com moderação de sobra!",
+   "refs": [
+    "TEXT_INFO:549565585:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Peça um pouco de moderação ao Abull.",
+   "refs": [
+    "TEXT_INFO:18446744072531535147:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Devolva à Cowlipha a moderação perdida!",
+   "refs": [
+    "TEXT_INFO:18446744072884311485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

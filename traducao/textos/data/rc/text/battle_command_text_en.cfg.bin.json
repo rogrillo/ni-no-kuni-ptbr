@@ -1,0 +1,1047 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/battle_command_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5f7d1c8df88552b81af6473035fd8b5bed53f6657e80aec14190cd8b85f61f73",
+  "bytes": 19504
+ },
+ "beta": {
+  "sha256": "27992086c3d9ffcc4d4e13826e4eb5e6c4fe4c74040bbc72ada5e043d79081c8",
+  "bytes": 19152
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Atacar Alvo do Líder",
+   "refs": [
+    "TEXT_INFO:721814985:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Atacar Outro Alvo",
+   "refs": [
+    "TEXT_INFO:18446744072401933427:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Atacar Alvo Mais Fraco",
+   "refs": [
+    "TEXT_INFO:18446744072720245989:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "<color:4FF79B>Ataque Total!</color>",
+   "refs": [
+    "TEXT_INFO:18446744073460085801:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "<color:FCA2F0>Defesa Total!</color>",
+   "refs": [
+    "TEXT_INFO:1747461523:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Calma, Ollie! Deixa o seu velho amigo Drippy\\nexplicar o básico da batalha!",
+   "refs": [
+    "TEXT_INFO:18446744072623916859:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Primeiro, olha aquele <color:#4>medidor verde</color> ali.\\nEle mostra os seus <color:#4>Pontos de Vida (HP)</color>.",
+   "refs": [
+    "TEXT_INFO:641980033:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Quanto mais HP, mais saudável você está,\\nmas, se acabar, você apaga.",
+   "refs": [
+    "TEXT_INFO:1363469847:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "E vê o <color:#5>medidor azul</color> logo abaixo?\\nSão os seus <color:#5>Pontos de Magia (MP)</color>, né?",
+   "refs": [
+    "TEXT_INFO:18446744072889594804:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Não se preocupe com magia por enquanto, rapaz.\\nVamos falar dos bichos primeiro, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072504165154:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Você vê um monte de informação sobre eles\\naqui em cima, à direita. Útil, né?",
+   "refs": [
+    "TEXT_INFO:556667544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "O <color:#1>medidor vermelho</color> mostra o HP deles.\\nLeva isso a zero e você venceu!",
+   "refs": [
+    "TEXT_INFO:1445536270:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "E esses <color:#1>balões de fala</color> aqui embaixo\\nsão os comandos que você pode usar na batalha.",
+   "refs": [
+    "TEXT_INFO:18446744072746319775:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Bom, já dá pra começar.\\nTenta dar uma paulada nesse safado com o seu graveto!",
+   "refs": [
+    "TEXT_INFO:18446744072393658121:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "É só usar [combat][key_lr] pra escolher \"<color:#1>Ataque</color>\", confirmar\\ncom [combat][btn_ok], e pronto!",
+   "refs": [
+    "TEXT_INFO:18446744072926693100:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Beleza! Mãos à obra e pau nele!",
+   "refs": [
+    "TEXT_INFO:18446744072204957306:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Beleza! Ou melhor, <color:#1>Nice!</color>",
+   "refs": [
+    "TEXT_INFO:18446744072333764821:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "É o que aparece quando você acha um ponto\\nfraco ou bloqueia um ataque forte, sacou?",
+   "refs": [
+    "TEXT_INFO:888568175:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Opa! E olha só! Ele deixou cair algo!\\nMelhor pegar, né?",
+   "refs": [
+    "TEXT_INFO:1139886585:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Isso é um <color:#1>glim</color>, Ollie!\\nOs inimigos deixam cair no calor da batalha.",
+   "refs": [
+    "TEXT_INFO:356732848:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "<color:#4>Glims verdes</color> como esse que você acabou\\nde pegar <color:#4>restauram um pouco do seu HP</color>.",
+   "refs": [
+    "TEXT_INFO:18446744071768251914:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "E os <color:#5>azuis devolvem MP</color>.\\nMesma cor do medidor, viu? Beleza!",
+   "refs": [
+    "TEXT_INFO:18446744073630723740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ah, e você também pode recuperar HP e\\nMP com magias e itens, né?",
+   "refs": [
+    "TEXT_INFO:1697233727:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Claro, por enquanto vai ter que acreditar em mim,\\njá que você ainda não tem nenhum...",
+   "refs": [
+    "TEXT_INFO:305040297:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Beleza! Chega de falar,\\nagora é hora de você praticar o que eu ensinei!",
+   "refs": [
+    "TEXT_INFO:18446744071749229075:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Vai lá, rapaz! Mostra pra eles!",
+   "refs": [
+    "TEXT_INFO:18446744073644599941:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Certo, Ollie! É hora de aprender\\na lutar com os seus familiares.",
+   "refs": [
+    "TEXT_INFO:18446744072787442506:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Primeiro, você tem que escolher quem vai\\nlutar: você ou o seu amiguinho!",
+   "refs": [
+    "TEXT_INFO:1342237424:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Deu um trabalhão fazer ele, então\\né melhor dar uma chance, né? Seleciona ele, vai?",
+   "refs": [
+    "TEXT_INFO:654826086:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Beleza! Agora vamos mandar ele pra briga,\\nque tal?",
+   "refs": [
+    "TEXT_INFO:18446744071706015497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Ah, é. Vê aquele círculo no canto superior esquerdo?\\nÉ o <color:#1>medidor de resistência</color> do seu familiar.",
+   "refs": [
+    "TEXT_INFO:295511731:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Ele <color:#1>mostra por quanto tempo\\nele ainda pode lutar</color>, sacou?",
+   "refs": [
+    "TEXT_INFO:1721374245:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Quanto mais tempo ele fica lutando,\\nmais o medidor de resistência diminui.",
+   "refs": [
+    "TEXT_INFO:18446744073592013702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Quando esvazia, o coitadinho fica\\n<color:#1>tão cansado que não consegue mais lutar</color>. Trágico, né?",
+   "refs": [
+    "TEXT_INFO:18446744071830090512:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Então, antes disso, você precisa chamar\\nele de volta pra descansar um pouco.",
+   "refs": [
+    "TEXT_INFO:384885418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Ah, e tem outra coisa sobre\\nfamiliares que você precisa saber...",
+   "refs": [
+    "TEXT_INFO:1643631164:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Vê essa marquinha aqui?\\nÉ o <color:#1>signo</color> dele.",
+   "refs": [
+    "TEXT_INFO:18446744073462665133:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "É tipo um signo do zodíaco, só que\\nsão só quatro: Sol, Lua, Estrela e Planeta.",
+   "refs": [
+    "TEXT_INFO:18446744071667973947:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "E, como no zodíaco, <color:#1>alguns combinam\\nmelhor</color>. Dá pra usar isso a seu favor na batalha.",
+   "refs": [
+    "TEXT_INFO:18446744073282287326:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Agora, os <color:#1>truques</color>. São habilidades bem\\npoderosas, meio como as suas magias.",
+   "refs": [
+    "TEXT_INFO:18446744071856670280:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "E, <color:#1>assim como as magias, custam MP</color>.\\nO custo aparece escrito ao lado deles.",
+   "refs": [
+    "TEXT_INFO:143005682:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Mas o que você tem que lembrar é que\\n<color:#1>você e seus familiares compartilham MP e HP</color>.",
+   "refs": [
+    "TEXT_INFO:2139170660:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 44,
+   "pt": "Então, se um familiar usa um truque ou leva um\\ngolpe forte, é o seu MP ou HP que sofre.",
+   "refs": [
+    "TEXT_INFO:2144693422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Caramba, que aula comprida, né?\\nCerto, vamos terminar com uma dica de ouro, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744073204511431:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "A resistência do seu familiar só cai,\\nentão <color:#1>troque com ele de vez em quando</color>.",
+   "refs": [
+    "TEXT_INFO:18446744071946011217:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Dá pra fazer isso quando quiser,\\npressionando [combat][btn_l1], né?",
+   "refs": [
+    "TEXT_INFO:267113451:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Agora vou parar de falar antes que\\na gente durma.",
+   "refs": [
+    "TEXT_INFO:2028790653:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Agora é a sua vez de mostrar serviço!\\nVai lá, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744073312403180:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Droga! Isso parece sério, Ollie!\\nÉ melhor se defender!",
+   "refs": [
+    "TEXT_INFO:807932012:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Você já viu o comando \"<color:#1>Defender</color>\", né?\\nUsa ele, ou vai ter uma baita dor de cabeça, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072252113366:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "En garde, caramba!",
+   "refs": [
+    "TEXT_INFO:18446744073141645632:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "<color:#1>Nice</color>, Ollie! Que beleza!",
+   "refs": [
+    "TEXT_INFO:1078125795:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Defender golpes fortes assim\\ntambém rende um bônus <color:#1>nice</color>.",
+   "refs": [
+    "TEXT_INFO:927323253:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Então, quando ele começar a acumular um\\nnúmero assustador, levante a guarda!",
+   "refs": [
+    "TEXT_INFO:18446744072338834895:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Beleza! É um <color:#1>glim dourado</color>, rapaz! Essa\\nbelezinha <color:#1>restaura todo o seu HP</color>!",
+   "refs": [
+    "TEXT_INFO:580763522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "E tem mais: também deixa você fazer um <color:#1>Movimento Milagroso</color> que não gasta MP! Beleza!",
+   "refs": [
+    "TEXT_INFO:18446744072561684024:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Mas eles não ficam aí pra sempre,\\nanda logo e pega, Ollie!",
+   "refs": [
+    "TEXT_INFO:18446744072846827182:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Finalmente: o dobro de familiares, o dobro de diversão!\\nE o dobro de possibilidades!",
+   "refs": [
+    "TEXT_INFO:18446744072000493799:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Pra trocar de familiar, é só\\npressionar [combat][btn_l1] e escolher um com [combat_menu][key_lr].",
+   "refs": [
+    "TEXT_INFO:52988253:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "É simples até pra você, né?\\nBeleza, vamos lá, então?",
+   "refs": [
+    "TEXT_INFO:1949284811:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Agora você e a Esther podem lutar juntos, rapaz!\\nDupla dinâmica! Beleza!",
+   "refs": [
+    "TEXT_INFO:246010174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Agora que são dois, escolha <color:#1>quem\\nlidera</color> no início da luta com [combat_menu][btn_l1] ou [combat_menu][btn_r1].",
+   "refs": [
+    "TEXT_INFO:18446744071958462596:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Por que não tenta, hein?\\nVai, escolhe a Esther!",
+   "refs": [
+    "TEXT_INFO:18446744073183670290:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Agora quem manda é a Esther, viu?\\nEla é o que se chama de <color:#1>líder</color>.",
+   "refs": [
+    "TEXT_INFO:18446744072673740977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "E o líder dá ordens pra todo mundo.\\nVê o comando \"<color:#1>Táticas</color>\" ali embaixo?",
+   "refs": [
+    "TEXT_INFO:1531681035:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Escolhe ele, e você diz aos seus camaradas\\no que quer que eles façam. Moleza!",
+   "refs": [
+    "TEXT_INFO:743221661:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "E pra <color:#1>trocar de líder no meio da batalha</color>, é só pressionar\\n[combat][btn_l1] e dar um toquezinho no [combat_menu][key_ud]!",
+   "refs": [
+    "TEXT_INFO:18446744072403565630:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Agora vai lá e aproveita essa\\ndupla do barulho!",
+   "refs": [
+    "TEXT_INFO:18446744072722779304:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Certo, escuta! Tem três criaturas aqui.\\nVocê tem que escolher uma pra ser seu novo familiar.",
+   "refs": [
+    "TEXT_INFO:2063511508:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Você sabe como domar uma criatura, né?\\nPrimeiro tem que <color:#1>vencê-la em batalha</color>.",
+   "refs": [
+    "TEXT_INFO:18446744073239264878:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Essas são minhas amigas, então falei pra elas\\nnão revidarem quando você bater nelas.",
+   "refs": [
+    "TEXT_INFO:18446744071913393912:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "E aí? Vamos, bate na criatura que\\nvocê quer como novo melhor amigo!",
+   "refs": [
+    "TEXT_INFO:177494875:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Certo, filha do Rashaad,\\nestá pronta?",
+   "refs": [
+    "TEXT_INFO:18446744072247761546:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Só você consegue usar essa harpa.\\nÉ melhor experimentar, não acha?",
+   "refs": [
+    "TEXT_INFO:836209456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Há! Olha só!\\nEla se levantou de novo!",
+   "refs": [
+    "TEXT_INFO:982960622:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "As criaturas às vezes fazem isso\\nquando você as vence nas batalhas.",
+   "refs": [
+    "TEXT_INFO:18446744072159729748:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Tá vendo aqueles <color:#1>corações rosa</color> nojentos em cima dela?\\nQuer dizer que você pode domá-la!",
+   "refs": [
+    "TEXT_INFO:18446744072981358786:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Se a Esther estiver perto de uma criatura\\ncom corações na cabeça, pode usar o [cnd_love].",
+   "refs": [
+    "TEXT_INFO:1258044769:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Aí ela escolhe se toca uma <color:#1>serenata</color>\\npra domá-la ou se deixa ela voltar pra natureza.",
+   "refs": [
+    "TEXT_INFO:1039863287:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Mas, se não escolher logo,\\nela foge de qualquer jeito.",
+   "refs": [
+    "TEXT_INFO:18446744072181931085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Falei pra essas não fugirem porque\\nvocês são iniciantes e provavelmente uns desastres.",
+   "refs": [
+    "TEXT_INFO:18446744072970661083:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Com Tudo!",
+   "refs": [
+    "NOUN_INFO:18446744072087395493:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Atacar!",
+   "refs": [
+    "NOUN_INFO:18446744072676229087:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 94,
+   "pt": "Defender!",
+   "refs": [
+    "NOUN_INFO:631638914:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 95,
+   "pt": "Concentrar!",
+   "refs": [
+    "NOUN_INFO:18446744071795135914:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Esquivar!",
+   "refs": [
+    "NOUN_INFO:486513596:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Ataque",
+   "refs": [
+    "NOUN_INFO:18446744071629401246:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Magias",
+   "refs": [
+    "NOUN_INFO:18446744072311783910:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 99,
+   "pt": "Canções",
+   "refs": [
+    "NOUN_INFO:18446744072083881344:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 100,
+   "pt": "Tiros Especiais",
+   "refs": [
+    "NOUN_INFO:133192602:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "Provisões",
+   "refs": [
+    "NOUN_INFO:18446744072433235519:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 102,
+   "pt": "Fugir",
+   "refs": [
+    "NOUN_INFO:339129837:0/5",
+    "NOUN_INFO:1799582803:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 103,
+   "pt": "Táticas",
+   "refs": [
+    "NOUN_INFO:492812552:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 104,
+   "pt": "Serenata",
+   "refs": [
+    "NOUN_INFO:1381752933:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Parar Serenata",
+   "refs": [
+    "NOUN_INFO:629435500:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Defender",
+   "refs": [
+    "NOUN_INFO:33600501:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 115,
+   "pt": "Não Faça Nada",
+   "refs": [
+    "NOUN_INFO:312462583:0/5",
+    "NOUN_INFO:795829456:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Faça o Que Quiser",
+   "refs": [
+    "NOUN_INFO:18446744072384934259:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 118,
+   "pt": "Dê Tudo de Si",
+   "refs": [
+    "NOUN_INFO:671260873:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Dar Apoio",
+   "refs": [
+    "NOUN_INFO:1594200159:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 120,
+   "pt": "Cuide da Saúde",
+   "refs": [
+    "NOUN_INFO:18446744072658945532:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 121,
+   "pt": "Não Usar Habilidades",
+   "refs": [
+    "NOUN_INFO:18446744072474735978:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 122,
+   "pt": "Mantenha a Guarda",
+   "refs": [
+    "NOUN_INFO:1483232326:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

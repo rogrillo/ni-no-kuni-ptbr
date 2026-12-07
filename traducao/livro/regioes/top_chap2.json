@@ -1,0 +1,43 @@
+{
+ "spread": "top_chap2",
+ "plane": "b",
+ "planes": [
+  "b",
+  "a"
+ ],
+ "secao": "Auxiliar: Índice do Capítulo 2 (Alquimia)",
+ "window": [
+  2900,
+  1500,
+  3800,
+  500
+ ],
+ "atlasOwn": false,
+ "regions": [
+  {
+   "id": "scroll",
+   "rect": [
+    4395,
+    1666,
+    760,
+    124
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 22,
+   "unit": "book:top_chap2:ab:scroll",
+   "atlas": true
+  },
+  {
+   "id": "sub",
+   "rect": [
+    3234,
+    1884,
+    420,
+    76
+   ],
+   "family": "titulo",
+   "unit": "book:top_chap2:ab:sub"
+  }
+ ]
+}

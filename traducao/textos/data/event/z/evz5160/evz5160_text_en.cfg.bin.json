@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz5160/evz5160_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5387174f3cd58bfc80456f1d36b62b9da21f5ea0dbf514c9b34d1267299b3284",
+  "bytes": 448
+ },
+ "beta": {
+  "sha256": "338146402cb88d5eb37cdc8a2a65b404fb9b0adf09273be2c2fbc7ebab2a1eeb",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah, droga... Tem coisa ruim vindo aí, Ollie! Faça o que fizer, não deixe acontecer!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

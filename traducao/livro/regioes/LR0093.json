@@ -1,0 +1,553 @@
+{
+ "spread": "LR0093",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Aves): Crowhawk e Whambat",
+ "atlasOwn": false,
+ "skeleton": "8bd547c1c50dfb79",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    254,
+    128,
+    39,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Aves (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    621,
+    213,
+    185,
+    41
+   ],
+   "motivo": "nome da espécie Crowhawk (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    492,
+    279,
+    449,
+    277
+   ],
+   "motivo": "(texto em @x100, @x121, @x122)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    653,
+    562,
+    72,
+    17
+   ],
+   "motivo": "(texto em @x122)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x121)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    44,
+    700,
+    40,
+    68
+   ],
+   "motivo": "aba lateral do gênero Aves (preservada)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    200,
+    942,
+    101,
+    29
+   ],
+   "motivo": "nome da forma Mohawk (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    480,
+    942,
+    100,
+    29
+   ],
+   "motivo": "nome da forma Prohawk (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    748,
+    942,
+    121,
+    29
+   ],
+   "motivo": "nome da forma Snowhawk (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "(texto em @x101, @x102, @x103)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    136,
+    1154,
+    178,
+    182
+   ],
+   "motivo": "(texto em @x104)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    430,
+    1154,
+    192,
+    182
+   ],
+   "motivo": "(texto em @x105)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    696,
+    1154,
+    195,
+    185
+   ],
+   "motivo": "(texto em @x106)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1769,
+    120,
+    63,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Aves (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1258,
+    213,
+    177,
+    41
+   ],
+   "motivo": "nome da espécie Whambat (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    279,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1150,
+    395,
+    293,
+    107
+   ],
+   "motivo": "(texto em @x108, @x109)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1283,
+    508,
+    72,
+    17
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1122,
+    529,
+    319,
+    50
+   ],
+   "motivo": "(texto em @x108, @x109)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1122,
+    528,
+    86,
+    26
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1964,
+    700,
+    40,
+    68
+   ],
+   "motivo": "aba lateral do gênero Aves (preservada)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1141,
+    942,
+    219,
+    35
+   ],
+   "motivo": "nome da forma Wishing Whambat (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1444,
+    942,
+    173,
+    36
+   ],
+   "motivo": "nome da forma Whampire Bat (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1690,
+    942,
+    238,
+    30
+   ],
+   "motivo": "nome da forma Captain Whamtastic (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x111, @x112, @x113)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1151,
+    1155,
+    729,
+    24
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1150,
+    1188,
+    788,
+    148
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1150,
+    1154,
+    186,
+    186
+   ],
+   "motivo": "(texto em @x114)"
+  },
+  {
+   "id": "a31",
+   "rect": [
+    1416,
+    1154,
+    185,
+    182
+   ],
+   "motivo": "(texto em @x115)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0093:ab:r5"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0093:ab:r21"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    492,
+    271,
+    452,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0093:ab:rx100"
+  },
+  {
+   "id": "rx121",
+   "rect": [
+    519,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0093:ab:rx121"
+  },
+  {
+   "id": "rx122",
+   "rect": [
+    651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0093:ab:rx122"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0093:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0093:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0093:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0093:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0093:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0093:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    1122,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0093:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    1149,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0093:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0093:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0093:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0093:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0093:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0093:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0093:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0093:ab:rx116"
+  }
+ ]
+}

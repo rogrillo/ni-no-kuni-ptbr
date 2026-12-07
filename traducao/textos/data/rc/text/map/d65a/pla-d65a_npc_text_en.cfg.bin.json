@@ -1,0 +1,206 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d65a/pla-d65a_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1deb59d971dd95c85ba964de349c0aa384e2c05d25db170935ab17f2bca621cf",
+  "bytes": 3600
+ },
+ "beta": {
+  "sha256": "cc53e9837ab101fd4959ea031b7451be85e97f4004e89d3b64449f00a1bd9c5a",
+  "bytes": 3584
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Você, cara nova.\\nQuer brincar comigo?",
+   "refs": [
+    "TEXT_INFO:18446744071870142761:0/2",
+    "TEXT_INFO:1812539988:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Ei, Sr. Drippy! Lembra que aquele artista, o Con, estava procurando uma modelo? Essa menina seria perfeita, não acha?",
+   "refs": [
+    "TEXT_INFO:190154899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tem razão, Ollie!\\nÉ bem o que o artista pediu!",
+   "refs": [
+    "TEXT_INFO:2085795845:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "\"Uma menina, selvagem como as colinas e as florestas.\"\\nÉ ela, sem tirar nem pôr, rapaz!",
+   "refs": [
+    "TEXT_INFO:2085795845:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "O quê? Você procura eu?",
+   "refs": [
+    "TEXT_INFO:18446744073209785766:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Bom, mais ou menos! Um amigo nosso, artista, pediu pra gente encontrar uma modelo, sabe...",
+   "refs": [
+    "TEXT_INFO:18446744071917608240:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E aí a gente trombou com você, né! Você é bem o que ele procura!",
+   "refs": [
+    "TEXT_INFO:205016202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "O velho Con vai ficar todo contente com a gente!",
+   "refs": [
+    "TEXT_INFO:205016202:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Sério? Eu, modelo?\\nCara fica vermelha...",
+   "refs": [
+    "TEXT_INFO:2067758108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Então... você vem com a gente até Al Mamoon pra conhecer\\nnosso amigo?",
+   "refs": [
+    "TEXT_INFO:18446744073365643661:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Sim! Eu vai!\\nEu, modelo!",
+   "refs": [
+    "TEXT_INFO:18446744072040698139:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Você... visita aqui?\\nVocê... quer coisa?",
+   "refs": [
+    "TEXT_INFO:1431890503:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Ou... quer brincar?",
+   "refs": [
+    "TEXT_INFO:1431890503:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Você... quer coisa?\\nQuer... brincar comigo?",
+   "refs": [
+    "TEXT_INFO:1206732201:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "É bem o tipo de lugar onde você espera encontrar moradores da floresta, né? Uma floresta!",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Caramba! Olha essa estátua, Ollie!\\nBelo trabalho! Quem será que fez...?",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Nunca pensei que humanos conseguissem chegar num lugar destes, rapaz...",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Algumas dessas árvores são bem esquisitas, né? Olha aquela! Parece um saca-rolhas!",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Ahh... ver um lago assim me leva de volta à primeira vez que pulei da ponte em Teeheeti... Bons tempos, Ollie... Bons tempos...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

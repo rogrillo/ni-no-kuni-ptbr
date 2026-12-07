@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0018/evd0018_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d6c276aca1fd07cccffdca8e4b894ff5bfc8a7aff03902f1b68d7bee0b94b1dd",
+  "bytes": 1792
+ },
+ "beta": {
+  "sha256": "ff637c6b28a46a2eae871470c2923bae850c90c67678a1afc06a788cb44db96d",
+  "bytes": 1808
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha só pra mim, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072188132850:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Estou um arraso nessa roupinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072188132850:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Hã? Oh! Que maravilha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072943553892:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "O que acharam?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071805185585:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Desculpem a demora!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Podemos ser garotos, mas não somos totalmente ignorantes quanto às complexidades do vestuário feminino. Né, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hã, acho que sim... Enfim, agora somos todos cidadãos da Enseada dos Náufragos! Vamos dar uma olhada por aí!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Muito obrigado, Sr. Governador!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072988299622:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Os trajes de banho agora são seus.\\nUsem-nos sempre que nos visitarem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072002668449:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Agora, enfim, posso lhes dizer...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Bem-vindos à Enseada dos Náufragos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Obrigado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "E agora, finalmente, a gente pode procurar um bendito barco! Que novela, garoto...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

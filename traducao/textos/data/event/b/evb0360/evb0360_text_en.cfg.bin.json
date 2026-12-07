@@ -1,0 +1,75 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0360/evb0360_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "27368067470c25eb911b926dfdf577231f4317ce981c3e731860095ecd0537a4",
+  "bytes": 1024
+ },
+ "beta": {
+  "sha256": "4aefe3dacfaab8bfa47034a6a49f4420ac20df14905b58870d38902e0f039604",
+  "bytes": 1008
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Beleza! Está aberto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Agora a gente pode ir procurar o Rei!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Podemos, sim!\\nVamos entrar, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ah, aliás, esse feitiço também abre baús trancados.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Se achar algum baú azul por aí, é só lançar <color:#8>Destrancar</color> e saquear à vontade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Baús azuis abrem com <color:#8>Destrancar</color>... Entendi!\\nObrigado, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0100/evc0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e3a4cb4e4f08fd88d5c2843d97c0c28a915b12d3111fc58618cf24127893001e",
+  "bytes": 7888
+ },
+ "beta": {
+  "sha256": "635e79645eb3af7a5649c535de11c684209336dc5d4f5557acb73130fc77b9d2",
+  "bytes": 7920
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "(suspiro)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072969794497:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Oliver. O que foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073588269058:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Bem...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073204027715:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Hã...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073204027715:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Se meu pai te vir, ele vai...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072344291204:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Myrtle... Vem comigo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072493528773:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072042947846:0/2",
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Agora você pode sair!\\nVocê não está mais doente!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071657657415:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "N-Não consigo, Oliver.\\nSó de pensar em sair já me dá arrepio...",
+   "refs": [
+    "EVENT_TEXT_INFO:36341896:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072823597239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Vá brincar lá fora, Myrtle.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072940575222:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Mas...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073592572469:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Pai?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073592572469:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Querida...\\nMe perdoe.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073174530932:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Não sei o que aconteceu comigo. Não estive ao seu lado quando você ficou doente... Quando precisou de mim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073174530932:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "E eu vivia brigando com a sua mãe. Acho que talvez o que mantinha você trancada aqui dentro...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073174530932:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Talvez tenha sido eu.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073174530932:7/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Pai...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072356736435:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "No fundo, você tinha medo\\nde que, se saísse, mesmo por pouco tempo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072472665330:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "...sua mãe e eu perdêssemos a\\núnica coisa que ainda nos mantinha juntos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072472665330:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Que nós... nós deixássemos de ser uma família.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072472665330:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Estou certo, não estou?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072472665330:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Foi por isso que você... que você estava...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072472665330:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Alguma coisa bem dentro de você não deixava você sair de casa.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072472665330:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Pai, eu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072055672625:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Está tudo bem, querida. Sua mãe e eu...\\nVai ficar tudo bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071636582000:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Pai!",
+   "refs": [
+    "EVENT_TEXT_INFO:65594047:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Por favor, Myrtle...",
+   "refs": [
+    "EVENT_TEXT_INFO:452187134:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Por favor, me perdoe.",
+   "refs": [
+    "EVENT_TEXT_INFO:452187134:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Ah, eu perdoo! Papai, eu perdoo!",
+   "refs": [
+    "EVENT_TEXT_INFO:2086417501:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "São lágrimas, Bunting?",
+   "refs": [
+    "EVENT_TEXT_INFO:1699153180:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Hã!? Não, não são!",
+   "refs": [
+    "EVENT_TEXT_INFO:1315591903:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "E eu achando que você era sincero...",
+   "refs": [
+    "EVENT_TEXT_INFO:1467049886:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Vou tentar. Vou sair lá fora.",
+   "refs": [
+    "EVENT_TEXT_INFO:705074139:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Você vem comigo?",
+   "refs": [
+    "EVENT_TEXT_INFO:705074139:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Consegui! Oliver, consegui!",
+   "refs": [
+    "EVENT_TEXT_INFO:2107530858:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 43,
+   "pt": "Estou lá fora! Estou lá fora!",
+   "refs": [
+    "EVENT_TEXT_INFO:2107530858:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Hi hi! Ha ha ha!",
+   "refs": [
+    "EVENT_TEXT_INFO:1686466347:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Ahh, que coisa linda.",
+   "refs": [
+    "EVENT_TEXT_INFO:1336425704:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Oliver...\\nMuito obrigada!",
+   "refs": [
+    "EVENT_TEXT_INFO:15313455:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Estou tão feliz por você, Myrtle!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 50,
+   "pt": "Eu não teria conseguido sem você, Oliver! A partir de agora vou sair todos os dias! Vou voltar pra escola, conhecer gente nova, comprar roupas novas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "É tão estranho... Eu tinha tanto medo de sair, mas agora que estou aqui, sinto que posso ir a qualquer lugar! Que posso fazer qualquer coisa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Escuta só, rapaz! Parece outra pessoa falando! Agora ela tem coração de sobra!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Tem mesmo! Eu também sinto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Sr. Drippy... Tem alguém que precisaria muito de um pouco do coração da Myrtle.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Bem pensado, Ollie! Sei exatamente de quem você está falando. E acho que a Myrtle aqui tem justo o que a gente precisa.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Aconteceu alguma coisa, Oliver?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Myrtle... Eu, hã... eu conheço uma menina igualzinha a você. E ela está passando por uma coisa terrível...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Você é tão corajosa. Queria saber se me deixa dar um pouco da sua coragem pra essa menina... pra ajudar ela. E a família dela...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Claro.\\nMas como a gente faz isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Com magia.\\nE eu conheço o feitiço certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Magia?\\nVocê é um... garoto interessante, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 62,
+   "pt": "Mas tudo bem, pode fazer.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Certo. Feche os olhos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

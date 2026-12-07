@@ -1,0 +1,435 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d53/pla-d53_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8d0f0cef2d5bee3d3222604191a9b4f9aa04e5055a11fa5f0c49a74a700541d6",
+  "bytes": 7840
+ },
+ "beta": {
+  "sha256": "c142bd827db80eb52b5fbef7e8817b8fa3447a8a7313073042289286caa713ee",
+  "bytes": 7776
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Hã? Essa menina, será que ela...?",
+   "refs": [
+    "TEXT_INFO:1864407211:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Com certeza parece, Ollie. Se eu tivesse que chutar, diria que está no plano espiritual.",
+   "refs": [
+    "TEXT_INFO:405252157:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Sinto que ela quer me dizer alguma coisa...\\nO que eu faço, Sr. Drippy?",
+   "refs": [
+    "TEXT_INFO:18446744071667137950:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hã? Tá brincando, né? Faz o que você sempre faz, Ollie! Lança um <color:#1>feitiço</color> e salva o dia,\\nné!?",
+   "refs": [
+    "TEXT_INFO:18446744073462353160:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Você... consegue me ver!?",
+   "refs": [
+    "TEXT_INFO:1749900466:0/2",
+    "TEXT_INFO:1818058459:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Ah, sim! Consigo mesmo! Mas o que uma jovem fant— quero dizer, menina como você está fazendo por aqui?",
+   "refs": [
+    "TEXT_INFO:524971044:0/2",
+    "TEXT_INFO:18446744073530511201:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Bem... estou preocupada com o meu <color:#1>jabberguppy</color>...",
+   "refs": [
+    "TEXT_INFO:18446744071829811637:0/2",
+    "TEXT_INFO:18446744071601078263:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "A gente sempre esteve junto, sabe.\\nDesde que eu era pequena...",
+   "refs": [
+    "TEXT_INFO:18446744071829811637:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Mas um dia fomos pegos por uma nevasca enorme enquanto brincávamos, e, bem... isto aconteceu comigo.",
+   "refs": [
+    "TEXT_INFO:18446744071829811637:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "O problema é que o meu jabberguppy não saiu do meu lado desde então. Acho que ele está com medo...",
+   "refs": [
+    "TEXT_INFO:18446744071829811637:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Estou muito preocupada com ele.\\nEle não pode ficar comigo para sempre...",
+   "refs": [
+    "TEXT_INFO:18446744071829811637:4/2",
+    "TEXT_INFO:18446744071601078263:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Mas... você não quer ficar com ele?",
+   "refs": [
+    "TEXT_INFO:18446744073591210275:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Não é questão do que eu quero. Eu... eu morri! É questão do que é melhor para ele. Ele precisa aprender a sobreviver sozinho e seguir a vida.",
+   "refs": [
+    "TEXT_INFO:18446744071968245958:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ei, talvez você possa ajudar! Você se importaria de deixá-lo mais forte para mim? É preciso!",
+   "refs": [
+    "TEXT_INFO:18446744071968245958:1/2",
+    "TEXT_INFO:18446744071601078263:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Caramba, que maturidade! Me dá até uma lágrima no olho...\\nAcho que tô ficando mole...",
+   "refs": [
+    "TEXT_INFO:1490445458:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Bom, o mínimo que a gente pode fazer é dar uma mãozinha, né?\\nVamos transformar seu amigo no jabberguppy mais independente daqui até Hamelin, pode escrever!",
+   "refs": [
+    "TEXT_INFO:1490445458:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Sério!? Ah, obrigada!",
+   "refs": [
+    "TEXT_INFO:18446744072667215144:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Então... que tal trazê-lo aqui quando ele tiver\\n<color:#1>subido mais dez níveis</color>?",
+   "refs": [
+    "TEXT_INFO:18446744072667215144:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Tá bom, até lá!",
+   "refs": [
+    "TEXT_INFO:18446744072482194878:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Vamos, Ollie! Vamos mostrar a vida pra esse guppy medroso!",
+   "refs": [
+    "TEXT_INFO:683446301:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Ah... Desculpe. Foi falta de educação pedir...",
+   "refs": [
+    "TEXT_INFO:18446744072222724224:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ah... Parece que você não pode levá-lo agora. Acho que está com familiares demais...",
+   "refs": [
+    "TEXT_INFO:1962008649:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Talvez consiga alguém para cuidar de um ou dois por um tempo?",
+   "refs": [
+    "TEXT_INFO:1962008649:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Desde que eu morri, ele se recusa a sair do meu lado.\\nAcho que ele está com medo...",
+   "refs": [
+    "TEXT_INFO:18446744071601078263:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Pode voltar aqui quando o meu jabberguppy\\n<color:#1>tiver subido mais dez níveis</color>?",
+   "refs": [
+    "TEXT_INFO:18446744073059434864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "E então, o que acha?\\nEle está bem durão agora, né?",
+   "refs": [
+    "TEXT_INFO:1192876555:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Meu querido jabberguppy! Não acredito!\\nEsses músculos... Acho que você não vai ter problema nenhum para sobreviver sem mim!",
+   "refs": [
+    "TEXT_INFO:18446744073140210609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Hã... Posso pedir mais um favor?",
+   "refs": [
+    "TEXT_INFO:18446744073140210609:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Claro! O que é?",
+   "refs": [
+    "TEXT_INFO:18446744072251489063:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Você se importaria de deixar o meu jabberguppy acompanhar você na sua jornada?",
+   "refs": [
+    "TEXT_INFO:930295428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Ele parece gostar muito de você, e eu ficaria mais feliz sabendo que ele não está sozinho...",
+   "refs": [
+    "TEXT_INFO:930295428:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Claro! A gente leva ele!",
+   "refs": [
+    "TEXT_INFO:1081351698:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Obrigada! Aqui tem uma coisinha pelo trabalho.\\nPor favor, seja bonzinho com o meu jabberguppy!",
+   "refs": [
+    "TEXT_INFO:18446744073063452584:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Ah... E acho melhor lhe dar isto também.",
+   "refs": [
+    "TEXT_INFO:18446744072341847870:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Acho que o meu jabberguppy não pode mais se metamorfosear, mas talvez isto ajude outro dos seus familiares a ficar mais forte.",
+   "refs": [
+    "TEXT_INFO:18446744072341847870:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Muito obrigada por tudo.\\nFico triste de vê-lo partir, mas... é o melhor.\\nSeja bonzinho com ele!",
+   "refs": [
+    "TEXT_INFO:1063320496:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Ahh, como é bom sair do vento, rapaz. Bem melhor, né? Peraí... Não. Na verdade, continua um gelo!",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2",
+    "TEXT_INFO:759267192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Parece a toca de algum bicho, né? E a gente não tem condição de lutar, rapaz, tremendo desse jeito! D-D-Droga!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2",
+    "TEXT_INFO:1514557422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Olha o tamanho daquele pingente de gelo, rapaz! É enorme! E, se não me engano, tá prestes a cair e achatar alguém! Cuidado, Ollie!",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2",
+    "TEXT_INFO:18446744072819921535:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Hã? Podia jurar que vi um lampejo verde lá em cima...",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2",
+    "TEXT_INFO:18446744072602149609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Neve é fria pra caramba, isso a gente sabe, mas, puxa, como é bonita... Ahh, queria que os rapazes da Terra das Fadas vissem isso, rapaz...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2",
+    "TEXT_INFO:18446744073126144780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

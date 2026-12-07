@@ -1,0 +1,46 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "47f2f7b26382a6c7594ff4a09035d01acf8ed2aad52534ce2ae436d7ff23ce71",
+  "bytes": 928
+ },
+ "beta": {
+  "sha256": "1cc79c7f06c1a8cbd40f2eb04c1a8f02c87f279e4856e889c711e1c7966499cf",
+  "bytes": 928
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Encontre um navio na Enseada dos Náufragos!",
+   "refs": [
+    "TEXT_INFO:1039009666:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Peça uma carta de passagem à Cowlipha de Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:18446744072181208632:0/2",
+    "TEXT_INFO:18446744072969283246:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Descanse na Cama de Gato em Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:1300558605:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

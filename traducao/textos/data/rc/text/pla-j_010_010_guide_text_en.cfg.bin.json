@@ -1,0 +1,86 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-j_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0ac80cb0891a12822466a694aaac3ace0f945c71c1617f6cd6349520e4f6ab03",
+  "bytes": 1408
+ },
+ "beta": {
+  "sha256": "53fb8738c20fea45fcaeb27d7dade2b07e7057314e8d9444c3c35d15ff8f79aa",
+  "bytes": 1392
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Pergunte em Yule sobre as pedras mágicas!",
+   "refs": [
+    "TEXT_INFO:18446744072380066492:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Passe a noite na Cama de Gato em Yule!",
+   "refs": [
+    "TEXT_INFO:701037318:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Visite o ancião da aldeia de Yule!",
+   "refs": [
+    "TEXT_INFO:1590676368:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Vá até a Gruta Cintilante, onde dizem que está escondida uma pedra mágica!",
+   "refs": [
+    "TEXT_INFO:18446744072647040563:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Procure a pedra mágica na Gruta Cintilante!",
+   "refs": [
+    "TEXT_INFO:18446744072496115365:0/2",
+    "TEXT_INFO:782581535:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Use o mapa para encontrar as outras duas pedras mágicas!",
+   "refs": [
+    "TEXT_INFO:1503793033:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Use o mapa para encontrar a última pedra mágica!",
+   "refs": [
+    "TEXT_INFO:18446744072788709912:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

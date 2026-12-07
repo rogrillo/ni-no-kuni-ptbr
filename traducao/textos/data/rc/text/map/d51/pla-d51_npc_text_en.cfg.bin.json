@@ -1,0 +1,1073 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d51/pla-d51_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d8028cdebee1bcc038d58bbd6f814a2f001c33e8c4ba04bd631d87789edc534c",
+  "bytes": 17104
+ },
+ "beta": {
+  "sha256": "a647866d5e39125466167f61524d31e86761793f69b1d8cbfd571193ea90f037",
+  "bytes": 16912
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Oooh! OOOH! Um visitante!",
+   "refs": [
+    "TEXT_INFO:18446744071977947861:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Um visitante? Ora, ora, ora...",
+   "refs": [
+    "TEXT_INFO:29393775:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Um visitante! UM VISITANTE!",
+   "refs": [
+    "TEXT_INFO:1992799225:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Oooh! OOOH!\\nPor acaso trouxe alguma gostosura pra gente?",
+   "refs": [
+    "TEXT_INFO:18446744073317590618:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Gostosuras? Ora, ora, ora...",
+   "refs": [
+    "TEXT_INFO:18446744072092915404:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Gostosuras! GOSTOSURAS!",
+   "refs": [
+    "TEXT_INFO:112019318:0/2",
+    "TEXT_INFO:18446744072386967166:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Gostosuras...? Hã...\\nO que vocês gostariam?",
+   "refs": [
+    "TEXT_INFO:1906997216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Quero um bolo de cravo!",
+   "refs": [
+    "TEXT_INFO:18446744073190861425:0/2",
+    "TEXT_INFO:793372324:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Eu também quero um bolo de cravo!",
+   "refs": [
+    "TEXT_INFO:18446744071932369639:0/2",
+    "TEXT_INFO:18446744072472278814:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Bolo de cenoura! BOLO DE CENOURA!",
+   "refs": [
+    "TEXT_INFO:18446744073555792642:0/2",
+    "TEXT_INFO:18446744072657274760:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Raios, rapaz, que exigentes!",
+   "refs": [
+    "TEXT_INFO:18446744071592666004:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Tá bom, <color:#1>dois bolos de cravo</color> e <color:#1>um bolo de cenoura</color>, saindo!",
+   "refs": [
+    "TEXT_INFO:417051182:0/2",
+    "TEXT_INFO:1596133931:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Olá de novo! Trouxe dois bolos de cravo e um bolo de cenoura, como vocês pediram!",
+   "refs": [
+    "TEXT_INFO:18446744072656782065:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Oooh! OOOH! Nossas gostosuras!",
+   "refs": [
+    "TEXT_INFO:1481200459:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Nossas gostosuras? Ora, ora, ora...",
+   "refs": [
+    "TEXT_INFO:793666525:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Hmm, acho que devemos um obrigado a ele...",
+   "refs": [
+    "TEXT_INFO:18446744072739473128:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Também acho que devemos um obrigado a ele.",
+   "refs": [
+    "TEXT_INFO:1596233554:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Obrigado! OBRIGADO!",
+   "refs": [
+    "TEXT_INFO:673425348:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Meu bolo de cravo estava delicioso!",
+   "refs": [
+    "TEXT_INFO:18446744072641520074:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "O meu bolo de cravo também estava delicioso!",
+   "refs": [
+    "TEXT_INFO:1499361392:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Delicioso! DELICIOSO!",
+   "refs": [
+    "TEXT_INFO:777601254:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Tenho certeza de que estamos todos muito gratos.",
+   "refs": [
+    "TEXT_INFO:1639890597:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Eu também tenho certeza de que estamos todos muito gratos.",
+   "refs": [
+    "TEXT_INFO:18446744073587388191:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Muito gratos! MUITO GRATOS!",
+   "refs": [
+    "TEXT_INFO:18446744071825317769:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Toko vai te dar um presente!\\nTOKO TOKO!",
+   "refs": [
+    "TEXT_INFO:18446744071825317769:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Acho que vamos ser amigos para sempre.",
+   "refs": [
+    "TEXT_INFO:19220113:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Acho que também vamos ser amigos para sempre.",
+   "refs": [
+    "TEXT_INFO:18446744071967610667:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "AMIGOS! PARA SEMPRE!",
+   "refs": [
+    "TEXT_INFO:18446744073427167165:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "SAUDAÇÃO—olá, CRIANÇA HUMANA.\\nPERGUNTA—CRIANÇA HUMANA possui <color:#1>ENGRENAGENS</color>?",
+   "refs": [
+    "TEXT_INFO:18446744073334062743:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Puxa, não sei...\\nPra que você precisa deles?",
+   "refs": [
+    "TEXT_INFO:1888956205:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "RESPOSTA—UN1T deseja consumi-los. DECLARAÇÃO—UN1T necessita de mais FERRO na DIETA de UN1T.",
+   "refs": [
+    "TEXT_INFO:126885819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "ADENDO—caso contrário, UN1T enferruja!",
+   "refs": [
+    "TEXT_INFO:126885819:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "DECLARAÇÃO—<color:#1>TRÊS ENGRENAGENS</color> serão suficientes.\\nSOLICITAÇÃO—traga as ENGRENAGENS a UN1T.\\nADENDO—por favor.",
+   "refs": [
+    "TEXT_INFO:126885819:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Hã... Tá bom. Espera aí...",
+   "refs": [
+    "TEXT_INFO:18446744071997524504:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "SOLICITAÇÃO—traga <color:#1>TRÊS ENGRENAGENS</color> a UN1T.\\nADENDO—por favor.",
+   "refs": [
+    "TEXT_INFO:18446744073103936040:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "T-Tá bom. Espera aí...",
+   "refs": [
+    "TEXT_INFO:1122917266:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Trouxe as engrenagens que você queria!",
+   "refs": [
+    "TEXT_INFO:18446744073706049355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "SAUDAÇÃO—olá, CRIANÇA HUMANA.\\nDECLARAÇÃO—CRIANÇA HUMANA é GENTE BOA.",
+   "refs": [
+    "TEXT_INFO:1724112625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "SOLICITAÇÃO—aceite isto.\\nADENDO—por favor.",
+   "refs": [
+    "TEXT_INFO:1724112625:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "SAUDAÇÃO—olá, CRIANÇA HUMANA.\\nDECLARAÇÃO—CRIANÇA HUMANA é GENTE BOA.\\nPERGUNTA—UN1T e CRIANÇA HUMANA são... AMIGOS?",
+   "refs": [
+    "TEXT_INFO:18446744073505120065:0/2",
+    "TEXT_INFO:1068485419:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "DECLARAÇÃO—CRIANÇA HUMANA é GENTE BOA.",
+   "refs": [
+    "TEXT_INFO:18446744073618453986:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "DECLARAÇÃO—UN1T instruiu TOKO a dar um PRESENTE à CRIANÇA HUMANA.",
+   "refs": [
+    "TEXT_INFO:18446744073618453986:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "(glub glub)\\nAh, não! Esse barulho... Quer dizer que minha água está acabando!",
+   "refs": [
+    "TEXT_INFO:672178519:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Raios, rapaz, é isso mesmo!\\nE o que acontece quando você secar?",
+   "refs": [
+    "TEXT_INFO:18446744072385851629:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "(cof) Não sei...\\nPrefiro nem pensar nisso...",
+   "refs": [
+    "TEXT_INFO:18446744072738488443:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Puxa... Tem alguma coisa que a gente possa fazer?",
+   "refs": [
+    "TEXT_INFO:1484412376:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "(glub glub) Tem! Por favor, encontrem um <color:#1>potty</color> pra mim.\\nEles são cheios de água. Tenho certeza de que um deles poderia... (cof) ...ajudar.",
+   "refs": [
+    "TEXT_INFO:796747086:0/2",
+    "TEXT_INFO:1547813227:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Você quer um... potty? Ahh! É um tipo de criatura, né? Eu achei que você estava pedindo um— Hã, deixa pra lá. A gente acha um e já volta!",
+   "refs": [
+    "TEXT_INFO:18446744072475653364:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Trouxemos este, hã, potty pra te ajudar!",
+   "refs": [
+    "TEXT_INFO:673713939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "(glub) Um potty!?\\nM-Maravilha! Obrigado!",
+   "refs": [
+    "TEXT_INFO:18446744072386338473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Ahh... (chuá) Agora sim. Estou cheio de água de novo.\\nObrigado.",
+   "refs": [
+    "TEXT_INFO:18446744072738991679:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Por favor, aceite isto. É o mínimo que posso fazer para agradecer!",
+   "refs": [
+    "TEXT_INFO:18446744072738991679:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "(chuá) Nesta ilha somos todos amigos, sabe.\\nDe verdade.",
+   "refs": [
+    "TEXT_INFO:1244349609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Todo mundo nesta ilha é seu fã.\\nAliás, Toko tem um presente esperando por você!",
+   "refs": [
+    "TEXT_INFO:1642209078:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Nesta ilha somos todos amigos, sabe.\\nDe verdade.",
+   "refs": [
+    "TEXT_INFO:18446744073311964019:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "E agora você também é nosso amigo!\\n(chuá)",
+   "refs": [
+    "TEXT_INFO:18446744073311964019:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "(suspiro) Aaah... É deprimente ser o único cogumelo desta ilha. Eu me sinto tão sozinho, sabe...?",
+   "refs": [
+    "TEXT_INFO:18446744072400062294:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Que é isso, rapaz! Pode não ter outros cogumelos, mas tem um monte de criaturas por aqui,\\nné?",
+   "refs": [
+    "TEXT_INFO:687576812:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "É... eu sei. Eles são legais e tal... É só que... eles não sabem como é ser um cogumelo...",
+   "refs": [
+    "TEXT_INFO:1610393210:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Bom, não tem muito o que fazer, a não ser emprestar o seu cha—",
+   "refs": [
+    "TEXT_INFO:18446744072662561753:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Já sei, Sr. Drippy! Vamos achar outro <color:#1>bichinho cogumelo</color> e trazer pra cá! Eles podem virar melhores amigos!",
+   "refs": [
+    "TEXT_INFO:18446744072478458703:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Eu só queria conhecer outro cogumelo, sabe...?",
+   "refs": [
+    "TEXT_INFO:266050287:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Não se preocupe, a gente traz outro <color:#1>bichinho cogumelo</color> pra esta ilha, e vocês vão ser melhores amigos!",
+   "refs": [
+    "TEXT_INFO:18446744071944981333:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Olha! Trouxemos um amigo pra você, como eu prometi!",
+   "refs": [
+    "TEXT_INFO:18446744071754910138:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "S-Sério?\\nAh, que ótimo!",
+   "refs": [
+    "TEXT_INFO:309843968:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Obrigado, de verdade. É ótimo conversar com outro cogumelo. Alguém que sabe mesmo como é,\\nsabe...?",
+   "refs": [
+    "TEXT_INFO:1701898390:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Por favor, aceite isto. É o meu jeito de agradecer.",
+   "refs": [
+    "TEXT_INFO:1701898390:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Você pode não ser um cogumelo, mas pra mim é como se fosse. E digo isso de coração.",
+   "refs": [
+    "TEXT_INFO:1532374736:0/2",
+    "TEXT_INFO:1260113370:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Você fez muito pelas criaturas desta ilha. Aliás, acho que Toko tem um presente especial pra você...",
+   "refs": [
+    "TEXT_INFO:386344459:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Miau! Olha! Um humano!\\nNão vejo um humano há séééculos!\\nMiautalvez ele tenha um par de—",
+   "refs": [
+    "TEXT_INFO:1887180950:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Calma, pode ser?",
+   "refs": [
+    "TEXT_INFO:18446744073331362092:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "...Bem, vocês parecem viajantes.\\nSe for o caso, temos uma miauproposta...",
+   "refs": [
+    "TEXT_INFO:18446744073331362092:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Hã... Que tipo de proposta?",
+   "refs": [
+    "TEXT_INFO:18446744072072886714:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Queremos espadas!\\nUma pra cada seria miauravilhoso!",
+   "refs": [
+    "TEXT_INFO:1502233:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Espadas, é? De que tipo?",
+   "refs": [
+    "TEXT_INFO:1997659279:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Miauqualquer tipo serve... Miaupessoalmente, porém, tenho preferência por <color:#1>espadas gastas</color>. Miautalvez possam nos fornecer duas?",
+   "refs": [
+    "TEXT_INFO:18446744073409170741:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Ah... então vocês querem duas iguais?",
+   "refs": [
+    "TEXT_INFO:18446744071983578531:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Miauexatamente!\\nQueremos treinar juntos, sabe!",
+   "refs": [
+    "TEXT_INFO:161521714:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Bom... Tá bem, então!\\nJá vou buscar!",
+   "refs": [
+    "TEXT_INFO:2124910756:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "<color:#1>Duas espadas gastas</color>!\\nÉ o que queremos!",
+   "refs": [
+    "TEXT_INFO:18446744071704498604:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "<color:#1>Duas espadas gastas</color>, por miaufavor...",
+   "refs": [
+    "TEXT_INFO:1325359737:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Aqui estão! Trouxe as espadas que vocês queriam!",
+   "refs": [
+    "TEXT_INFO:1553730018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Miau! Muito obrigado! São miauravilhosas!\\nSão miauexatamente iguais em cada detalhe!",
+   "refs": [
+    "TEXT_INFO:18446744072729483352:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Sério, acalme-se...",
+   "refs": [
+    "TEXT_INFO:18446744072410523854:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Obrigado, viajantes. Miauagradecemos o esforço.\\nSe fizerem a gentileza de aceitar este presente...",
+   "refs": [
+    "TEXT_INFO:18446744072410523854:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Obrigado pelas espadas!",
+   "refs": [
+    "TEXT_INFO:18446744073217635640:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 89,
+   "pt": "Fiquem tranquilos: tomaremos as miauprecauções necessárias ao treinar com as espadas que nos forneceram...",
+   "refs": [
+    "TEXT_INFO:18446744072470476453:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Pelo que sei, não fomos os únicos nesta ilha a nos miaubeneficiar da sua ajuda.",
+   "refs": [
+    "TEXT_INFO:18446744071771049183:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "Estamos todos em dívida com você. Deveria ter miauorgulho\\nde si mesmo.",
+   "refs": [
+    "TEXT_INFO:18446744071771049183:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Toko tem um miaupresente especial pra você!\\nÉ de todos da ilha!\\n",
+   "refs": [
+    "TEXT_INFO:360553829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Na verdade, ainda não treinamos com as espadas que você nos deu.",
+   "refs": [
+    "TEXT_INFO:18446744072048168322:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Podem ser bem gastas, mas parecem tão miauimaculadas!",
+   "refs": [
+    "TEXT_INFO:18446744072048168322:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Fiquem tranquilos: trataremos as espadas que nos forneceram com a maior miaureverência.",
+   "refs": [
+    "TEXT_INFO:18446744073162644300:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Toko! Toko-toko! Toko!\\n(Bem-vindos à ilha! Por favor, fiquem à vontade! Aqui somos todos amigos!)",
+   "refs": [
+    "TEXT_INFO:571093904:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Toko-toko-to-toko-ko. Toko-to-ko!\\n(Meus amigos me contaram que você tem se esforçado muito para ajudá-los. Que bom mago você é!)",
+   "refs": [
+    "TEXT_INFO:1627913603:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "To-toko-ko-ko-to-toko-toko. TOKO!\\n(Queremos lhe dar uma coisinha, como forma de agradecer. É uma etiqueta de nome!)",
+   "refs": [
+    "TEXT_INFO:1627913603:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "Toko-to-toko-toko-ko-ko-to-to. Toko-toko-to!\\n(Se levar essa etiqueta a um <color:#1>Retiro dos Familiares</color>, poderá <color:#1>mudar o nome dos seus familiares</color>!)",
+   "refs": [
+    "TEXT_INFO:18446744073576295481:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "Toko-toko-toko-toko-to-to-toko-ko.\\n(Não pudemos deixar de notar como eles parecem felizes e como você se dá bem com eles.)",
+   "refs": [
+    "TEXT_INFO:18446744073576295481:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "Toko-toko-ko-to-toko!\\n(Se der a eles um novo e belo nome, aposto que vão ficar ainda mais próximos!)",
+   "refs": [
+    "TEXT_INFO:18446744073576295481:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Toko! Toko-ko-to. Toko. Toko-tokooo!\\n(Que bom ver você, amigo! Ei, vamos passear um dia. Eu e você. Isso me deixaria muito feliz!)",
+   "refs": [
+    "TEXT_INFO:142891796:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Cuidado, rapaz! Bichos! Ah, mas peraí... Eles estão de boa com a gente. Parecem mansos. Mas não são familiares. Que incomum...",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Isto aqui é bem misterioso, né, Ollie? Qual será a história deste lugar...",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Olha só, rapaz! A água é tão limpa que dá pra ver o fundo! Você vê algum tesouro? Meus olhos já não são os mesmos...",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Sabe, acho que dá até pra beber essa água. Provavelmente não faz mal nenhum. Que pureza!",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Será que, se a Esther tocar uma música pra essa turma, eles viram seus familiares? Ia ser bem fácil, né, Ollie?",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

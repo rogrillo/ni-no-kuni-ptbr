@@ -1,0 +1,506 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/l/evl0220/evl0220_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "06c3ba0ee6c1c592261dde709c54074b7e9d5251a93a3cb98897415db441c6cc",
+  "bytes": 5872
+ },
+ "beta": {
+  "sha256": "8374a9665cd3ac9357b41178cc6bb387b72192320469b0d7719a82290fe79ece",
+  "bytes": 5888
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "E essa foi a história do Djinn das Trevas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072706599863:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "No começo, Shadar queria proteger o mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:339278537:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "E no fim, o sonho dele se realizou.",
+   "refs": [
+    "EVENT_TEXT_INFO:220449672:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Acabou, Lucien.",
+   "refs": [
+    "EVENT_TEXT_INFO:638490699:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Não é, mãe?",
+   "refs": [
+    "EVENT_TEXT_INFO:1058384138:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Vossa Miaujestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:1884569549:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "As comemorações estão prestes a começar!",
+   "refs": [
+    "EVENT_TEXT_INFO:1884569549:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Miiiau... Sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:1766788748:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Mas não se pode economizar quando se trata de higiene! Francamente!",
+   "refs": [
+    "EVENT_TEXT_INFO:1766788748:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Levará só um miaumento!",
+   "refs": [
+    "EVENT_TEXT_INFO:1766788748:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Mas não há tempo, Miaujestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:1113742671:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Um miaumento, dissemos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1534684174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Precisamos limpar nossas orelhas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1534684174:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Miaudê ele!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1534684174:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Onde foi parar nosso limpador de orelhas real?",
+   "refs": [
+    "EVENT_TEXT_INFO:1534684174:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Limpador de orelhas!?",
+   "refs": [
+    "EVENT_TEXT_INFO:839428544:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Mas Vossa Miaujestade!!!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073120346305:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Rei Hickory! Apresse-se!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072736096640:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Calma, seu tampinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:526695924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Ainda estou todo roxo da luta com você-sabe-quem.",
+   "refs": [
+    "EVENT_TEXT_INFO:526695924:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Não se preocupe!\\nCom certeza o Rei Tom vai declarar uma trégua hoje.",
+   "refs": [
+    "EVENT_TEXT_INFO:109022389:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Iaaaaaargh!",
+   "refs": [
+    "EVENT_TEXT_INFO:760405878:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Venham pegar, seus ratos sarnentos!",
+   "refs": [
+    "EVENT_TEXT_INFO:760405878:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Correeee!",
+   "refs": [
+    "EVENT_TEXT_INFO:877260343:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Esse pirralho não sabe que eu sou da realeza!?",
+   "refs": [
+    "EVENT_TEXT_INFO:2064152816:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Hermana! Hermana! Olha!",
+   "refs": [
+    "EVENT_TEXT_INFO:1645431217:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Olha a casa grande!",
+   "refs": [
+    "EVENT_TEXT_INFO:1645431217:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "É um castelo, hermanito!",
+   "refs": [
+    "EVENT_TEXT_INFO:1228806770:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "E olha! O que é aquilo!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1344613171:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Olha como a água jorra dali!",
+   "refs": [
+    "EVENT_TEXT_INFO:1344613171:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "E-Espera por mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073034086396:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Bem, EU já fiz os meus preparativos para o espetáculo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072881571517:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Aposto que você passou o tempo todo sentado, Roman!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072881571517:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Que cara de pau a sua!",
+   "refs": [
+    "EVENT_TEXT_INFO:514250691:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Não se preocupe, estou com tudo sob controle.",
+   "refs": [
+    "EVENT_TEXT_INFO:514250691:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Mas você passou a manhã toda sentado e acha que já montou TODOS os seus fogos?",
+   "refs": [
+    "EVENT_TEXT_INFO:129885826:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Isso mesmo!\\nAgora, vamos mostrar a esta cidade do que somos capazes, Catherine!",
+   "refs": [
+    "EVENT_TEXT_INFO:747681089:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Hora de começar a festa com um estouro!",
+   "refs": [
+    "EVENT_TEXT_INFO:747681089:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "(Risadas)",
+   "refs": [
+    "EVENT_TEXT_INFO:1559904718:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "Beleza! É uma festa de verdade!\\nIgualzinho a lá em casa!",
+   "refs": [
+    "EVENT_TEXT_INFO:898335744:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Era isso que o Shadar queria, não é?\\nVer o mundo em paz.",
+   "refs": [
+    "EVENT_TEXT_INFO:2060063431:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Bem, é o que o Oliver nos diz...",
+   "refs": [
+    "EVENT_TEXT_INFO:1674650502:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Aposto que ele está lá em cima assistindo agora!\\nEle e a sua mãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:1224503365:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "É!",
+   "refs": [
+    "EVENT_TEXT_INFO:1374109956:0/2",
+    "EVENT_TEXT_INFO:450458339:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Eu sei que estão.",
+   "refs": [
+    "EVENT_TEXT_INFO:652243346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Será que a Cowlipha e o Marcassin\\njá chegaram?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073013255627:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Bem, são pessoas ocupadas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072894049418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Ainda tem bastante tempo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072894049418:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "O que quer dizer que temos tempo pra nos divertir!\\nNão é, Ollie!?",
+   "refs": [
+    "EVENT_TEXT_INFO:63062946:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

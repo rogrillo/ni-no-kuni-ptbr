@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0015/evc0015_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9a227b139f47f5e1e08b9e9478de99a75154117966e070397cc828d0c0877858",
+  "bytes": 944
+ },
+ "beta": {
+  "sha256": "120f07822c9c2a8e7e803e961799ee3f59bc700847af7336ec182fa96f1c50d6",
+  "bytes": 960
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Esses cogumelos gigantes estão bloqueando o caminho, Sr. Drippy. O que a gente faz?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Como assim? Pula neles, ora,\\né claro!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Hã!? Mas não vão quebrar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Que nada, garoto! Precisa de muito mais que um rapazinho como você caindo em cima pra acabar com esses fungos formidáveis! Vai dar tudo certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Assim espero...\\nAcho que a gente não tem muita escolha, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

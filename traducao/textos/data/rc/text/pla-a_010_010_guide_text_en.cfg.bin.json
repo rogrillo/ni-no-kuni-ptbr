@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-a_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2148944da782eb6e45a6314ffff4a28480940935d57eadffafc7814f73d81b89",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "9bfe440b3fcd6e2d2eeac3d051d2e27de09379bf568930a92d4410aa4fc424a3",
+  "bytes": 736
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá falar com o Phil!",
+   "refs": [
+    "TEXT_INFO:1848970306:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "A mamãe está esperando as compras. Hora de ir pra casa!",
+   "refs": [
+    "TEXT_INFO:18446744073562512888:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

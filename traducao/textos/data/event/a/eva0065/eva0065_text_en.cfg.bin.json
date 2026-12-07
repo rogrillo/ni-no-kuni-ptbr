@@ -1,0 +1,115 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0065/eva0065_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "128ef441c01ad7200bc10db282b2fa9207d3eee2f4b32a3fac5f6ddfefa05e92",
+  "bytes": 1888
+ },
+ "beta": {
+  "sha256": "a63f245da78b115d1a7d45bd6db16081192b6651d508f24f6ad8d6ecdd3f9af2",
+  "bytes": 1920
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Tá bom! Não tem ninguém por perto—vamos levá-la pra fora agora mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "Então, ah... Phil... Quem vai dirigir primeiro?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 5,
+   "pt": "Hã?\\nHum... Deixa eu pensar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 6,
+   "pt": "Olha só, garoto: se você correr até a rua e conferir se não tem ninguém por perto, deixo você dirigir primeiro!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072988299622:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 7,
+   "pt": "Sério? Puxa, que legal!\\nT-Tá bom, espera aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 10,
+   "pt": "Sabe, aquela garota que estava espionando a gente. Juro que essa menina é meio maluca.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072367315223:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 11,
+   "pt": "Tá vendo? Lá está ela de novo!\\nAposto que essa dedo-duro vai correndo contar pros pais dela!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 12,
+   "pt": "Ela não faria isso...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 13,
+   "pt": "Que foi? Tá a fim dela, é?\\nVai dar uma olhada lá fora, anda!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 14,
+   "pt": "Com certeza, Phil!\\nVolto logo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

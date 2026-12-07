@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0037/evc0037_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "67ca88d221532d3ec50ebc193aca8e6751f8919b84e37653f60352a1db542c41",
+  "bytes": 1104
+ },
+ "beta": {
+  "sha256": "7fe0ee77562dacbb50b1cd9527068fa5137cb7b68c2eb77118ed4a5dc61df29a",
+  "bytes": 1104
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Então esta é a verdadeira Fonte da Vida...\\nÉ tão... bonita!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "É mesmo! E, agora que o guardião e a Fonte voltaram ao normal, as fadas não vão demorar! Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Que legal! Tomara que a gente encontre algumas fadas da próxima vez que vier aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Eu também, Ollie, eu também.\\nCerto! Para Al Mamoon!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Sim, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

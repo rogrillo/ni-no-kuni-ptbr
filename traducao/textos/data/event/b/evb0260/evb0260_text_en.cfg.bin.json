@@ -1,0 +1,365 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0260/evb0260_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c475bd47787b6ca8fff1f7448fd8ac06f60c4f5c46d65927b783f7c8f730a537",
+  "bytes": 4032
+ },
+ "beta": {
+  "sha256": "07be40788cfffb7375111d282c938afff351c7b87be7e1eb28d74d78ce8a2193",
+  "bytes": 4096
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "(Mmmiaaaaah...)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073169212559:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "É um prazer conhecer o senhor, Vossa Miaujestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073523316556:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Então foi você quem nos devolveu\\nnosso tesouro, mmm?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073407395341:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Isso mesmo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1785031362:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "S-Sim, Vossa Miaujestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:1937660803:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "E então?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072157563645:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Deseja um miauprêmio, mmm?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072157563645:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Vai, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071852058751:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Pede pra ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071852058751:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Vamos, não seja tímido...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071701780798:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Bom, Vossa Miaujestade...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072754450425:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Desembucha! Agora!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073139748536:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Precisamos da sua varinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073527373179:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Mmm? Nossa varinha, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1806106869:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Hã!? O que você disse!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1806106869:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Caramba!",
+   "refs": [
+    "EVENT_TEXT_INFO:1924936116:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Iii!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072119399588:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Esse cheiro... será possível?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072503887333:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Ah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071881774630:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Isso mesmo, Vossa Miaujestade. Ele não é do nosso mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071731242855:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Foi o poder dele que me libertou da minha prisão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071731242855:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "O quê!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072725262752:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Quer dizer que ele quebrou o feitiço daquele?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072725262752:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Este garotinho?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072725262752:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "...Sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073110798561:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Entende o que está dizendo, fada?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073565016866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Depois que o desafiar, não há volta.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073565016866:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Por que você tinha que tocar nesse assunto!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073415533155:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Eu sei, eu sei, eu sei, mas—",
+   "refs": [
+    "EVENT_TEXT_INFO:1776402092:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "Mas o quê, exatamiaute?",
+   "refs": [
+    "EVENT_TEXT_INFO:1895469037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Bom, sabe, ele talvez consiga—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072115347091:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Isso não nos diz respeito.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071877442577:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Não terão a varinha.\\nAgora, retirem-se.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071877442577:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Isso quer dizer que nada de varinha, Sr. Drippy?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071760710992:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Parece que sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072712788887:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

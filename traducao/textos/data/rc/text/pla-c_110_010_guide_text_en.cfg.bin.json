@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_110_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a3605c97a19dc0ec206b52fa26fab5516ff0870a0e43a4162cda4552664a873d",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "dc718e62469a51984ac0f7a16ab3aec195a972e5589337b47f2c3a1efb13462c",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Aprenda tudo sobre a metamorfose com o Sábio Supremo!",
+   "refs": [
+    "TEXT_INFO:1539071141:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

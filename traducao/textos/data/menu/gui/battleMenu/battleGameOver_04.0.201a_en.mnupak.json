@@ -1,0 +1,136 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/battleMenu/battleGameOver_04.0.201a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/battleMenu/text/bin/bt04go01_en.cfg.bin",
+ "original": {
+  "sha256": "622329c3f2a66594bc4672078a1f16f3f276faa022e8cd4e29d27dac6f439de6",
+  "bytes": 3989424,
+  "membroSha256": "286c526bc5a8f471d01a43eeed68f3ce60cbd7e10fd19107cce83a7222faf8bb"
+ },
+ "beta": {
+  "sha256": "69c2b20c09ec7b2dc118e3f687a9e4d71d9722cf77d92bdc86426bb0e9a01a5a",
+  "bytes": 3989440
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Continuar",
+   "refs": [
+    "TEXT_INFO:1136322004:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Voltar à Tela Inicial",
+   "refs": [
+    "TEXT_INFO:18446744073083794542:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Voltar à tela inicial?\\n[ico_war]<color:#1>O progresso não salvo será perdido.</color>",
+   "refs": [
+    "TEXT_INFO:18446744072328873208:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Sim",
+   "refs": [
+    "TEXT_INFO:869273947:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Não",
+   "refs": [
+    "TEXT_INFO:1154949581:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Você perderá 10%\\n(<color:#1><MONEY> guilders</color>) do seu dinheiro. Tem certeza?",
+   "refs": [
+    "TEXT_INFO:18446744073136926839:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Você perderá 10%\\n(<color:#1>1 guilder</color>) do seu dinheiro. Tem certeza?",
+   "refs": [
+    "TEXT_INFO:18446744072708432590:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Você perderá todo o seu dinheiro\\n(<color:#1><MONEY> guilders</color>). Tem certeza?",
+   "refs": [
+    "TEXT_INFO:18446744072280948961:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Você perderá todo o seu dinheiro (<color:#1>1 guilder</color>).\\nTem certeza?",
+   "refs": [
+    "TEXT_INFO:18446744072729544953:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Você perderá 5%\\n(<color:#1><MONEY> guilders</color>) do seu dinheiro. Tem certeza?",
+   "refs": [
+    "TEXT_INFO:1298230758:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Você perderá 5%\\n(<color:#1>1 guilder</color>) do seu dinheiro. Tem certeza?",
+   "refs": [
+    "TEXT_INFO:18446744072888018419:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Voltar à tela inicial?",
+   "refs": [
+    "TEXT_INFO:18446744072389364184:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

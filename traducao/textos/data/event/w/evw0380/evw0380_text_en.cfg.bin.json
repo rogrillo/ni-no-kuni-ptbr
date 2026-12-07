@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0380/evw0380_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4f8d2aa562783cc1e28637743c8a357042093516fda5fd9f4678242cc00f5d85",
+  "bytes": 480
+ },
+ "beta": {
+  "sha256": "6e1de89ba076be532e691deb6f79faf64467130c5cb866f61f56bfa0036d8ac0",
+  "bytes": 496
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Muahahaha! Seremos seus primeiros oponentes de Rank-k-k-k S!\\nPeguem leve com a gente, viu?\\nNão precisam lutar como se a sua morte dependesse disso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

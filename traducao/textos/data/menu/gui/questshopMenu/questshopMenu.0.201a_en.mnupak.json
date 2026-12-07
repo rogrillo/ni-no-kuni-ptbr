@@ -1,0 +1,520 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/questshopMenu/questshopMenu.0.201a_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/questshopMenu/text/bin/qsh01_en.cfg.bin",
+ "original": {
+  "sha256": "9a2c8be68b886895e847a28cf07eb75395fad7cbbe79cd477f06b6c847e13faa",
+  "bytes": 2763392,
+  "membroSha256": "c1eab1edb8a443b7a7bda39fcbf6ddf61cf622d5ea8fc759e2bc5fedc9e245d5"
+ },
+ "beta": {
+  "sha256": "82cf3261ba86d76675e975e65e530689aaef22a2bc15cf11b911b0f695bbde6b",
+  "bytes": 2763376
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Dinheiro",
+   "refs": [
+    "TEXT_INFO:2043361421:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Aceitar",
+   "refs": [
+    "TEXT_INFO:18446744073054028984:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Receber",
+   "refs": [
+    "TEXT_INFO:1105515778:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ver (<color:#11>Concluídas</color>)",
+   "refs": [
+    "TEXT_INFO:920905108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ver Cartão de Mérito",
+   "refs": [
+    "TEXT_INFO:18446744072242032695:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Ver (<color:#11>Ativas</color>)",
+   "refs": [
+    "TEXT_INFO:18446744073164308641:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Ver (<color:#11>Todas</color>)",
+   "refs": [
+    "TEXT_INFO:1183387931:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Tarefas",
+   "refs": [
+    "TEXT_INFO:1802542876:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Caçadas",
+   "refs": [
+    "TEXT_INFO:18446744073482653350:0/2",
+    "TEXT_INFO:18446744071809204425:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Sim",
+   "refs": [
+    "TEXT_INFO:18446744073546051113:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Não",
+   "refs": [
+    "TEXT_INFO:1867022227:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Voltar",
+   "refs": [
+    "TEXT_INFO:407850757:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Veja as caçadas disponíveis.",
+   "refs": [
+    "TEXT_INFO:273325668:0/2",
+    "TEXT_INFO:1612737259:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Receba recompensas de caçadas concluídas.",
+   "refs": [
+    "TEXT_INFO:18446744071717507038:0/2",
+    "TEXT_INFO:551595925:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Troque cartões de mérito por prêmios de mérito.",
+   "refs": [
+    "TEXT_INFO:18446744073680518984:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Veja as tarefas do Quadro de Tarefas.",
+   "refs": [
+    "TEXT_INFO:388455037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Veja seu cartão de mérito atual e seus prêmios.",
+   "refs": [
+    "TEXT_INFO:18446744071799966663:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Escolha uma caçada para aceitar.",
+   "refs": [
+    "TEXT_INFO:18446744073594813265:0/2",
+    "TEXT_INFO:18446744073543323172:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Escolha uma recompensa para receber.",
+   "refs": [
+    "TEXT_INFO:1771448000:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Escolha um prêmio de mérito para receber.",
+   "refs": [
+    "TEXT_INFO:512824918:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Recompensas",
+   "refs": [
+    "TEXT_INFO:397562227:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Receber Prêmios",
+   "refs": [
+    "TEXT_INFO:1622499813:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Você não tem recompensas para receber.",
+   "refs": [
+    "TEXT_INFO:89809574:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Não há caçadas disponíveis.",
+   "refs": [
+    "TEXT_INFO:18446744072037282588:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Visto em:",
+   "refs": [
+    "TEXT_INFO:943442501:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Prêmio",
+   "refs": [
+    "TEXT_INFO:18446744072119032831:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Carimbos:",
+   "refs": [
+    "TEXT_INFO:18446744073008425833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Meta",
+   "refs": [
+    "TEXT_INFO:1213284042:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Aceitar a caçada <QUEST_NAME>?",
+   "refs": [
+    "TEXT_INFO:18446744072295429807:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Você aceitou a caçada <QUEST_NAME>.\\n[ico_m07]Os detalhes estão no seu diário.",
+   "refs": [
+    "TEXT_INFO:851404565:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Você ganhou a seguinte recompensa:\\n<QUEST_REWARD>",
+   "refs": [
+    "TEXT_INFO:1087441971:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "[ico_att]Você recebeu <REWARD_STAMPS> carimbos de mérito!",
+   "refs": [
+    "TEXT_INFO:1141580442:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "[ico_att]Você recebeu um carimbo de mérito!",
+   "refs": [
+    "TEXT_INFO:18446744072281458274:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "[ico_att]Você recebeu <REWARD_STAMPS> carimbos de mérito!\\n...E mais <BONUS_STAMPS> de bônus!",
+   "refs": [
+    "TEXT_INFO:18446744073122509600:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "[ico_att]Você recebeu um carimbo de mérito!\\n...E mais um de bônus!",
+   "refs": [
+    "TEXT_INFO:2024762906:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "[ico_att]Você recebeu um carimbo de mérito!\\n...E mais <BONUS_STAMPS> de bônus!",
+   "refs": [
+    "TEXT_INFO:18446744073200353184:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "[ico_att]Você recebeu <REWARD_STAMPS> carimbos de mérito!\\n...E mais um de bônus!",
+   "refs": [
+    "TEXT_INFO:1401044441:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Prêmios de Mérito",
+   "refs": [
+    "TEXT_INFO:1599163907:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Cartões:",
+   "refs": [
+    "TEXT_INFO:18446744072742248377:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Trocar Cartões",
+   "refs": [
+    "TEXT_INFO:792443532:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Cartões de Mérito Coletados:",
+   "refs": [
+    "TEXT_INFO:1480362522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Cartão de Mérito Atual",
+   "refs": [
+    "TEXT_INFO:18446744072656116640:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "<color:808080>Trocar Cartões</color>",
+   "refs": [
+    "TEXT_INFO:827150292:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Trocar <LICENSE_TRADE_NUM> cartões de mérito pelo prêmio <LICENSE_NAME>?",
+   "refs": [
+    "TEXT_INFO:18446744072859021678:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Trocar um cartão de mérito pelo prêmio <LICENSE_NAME>?",
+   "refs": [
+    "TEXT_INFO:18446744072735107315:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Você trocou <LICENSE_TRADE_NUM> cartões de mérito pelo prêmio <LICENSE_NAME>!",
+   "refs": [
+    "TEXT_INFO:1413783764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Você trocou um cartão de mérito pelo prêmio <LICENSE_NAME>!",
+   "refs": [
+    "TEXT_INFO:18446744072764626602:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "O herói interior de Oliver despertou!",
+   "refs": [
+    "TEXT_INFO:591630402:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "O HP de Oliver aumentou em 100!",
+   "refs": [
+    "TEXT_INFO:18446744072588035553:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "O MP de Oliver aumentou em 100!",
+   "refs": [
+    "TEXT_INFO:18446744072805692791:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

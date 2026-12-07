@@ -1,0 +1,135 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0100/evm0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "faaed87254142ce292b1a4e6d81749cc0a0af912fdf5ef74729699f87cd265d5",
+  "bytes": 2176
+ },
+ "beta": {
+  "sha256": "6c5b2445244d57d7bbd72e5e575f5eb5739796df37ae74597a850705df70e8b6",
+  "bytes": 2192
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "O cristal está bem ali!",
+   "refs": [
+    "EVENT_TEXT_INFO:2126741320:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tá bom! Lá vai!",
+   "refs": [
+    "EVENT_TEXT_INFO:1441672331:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mmmyuh...\\nO que andávamos fazendo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Vossa Miaujestade!\\nO senhor voltou! Que alívio!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Receio que o senhor tenha virado um pouquinho monstro por um instante. Tá bom, um monstro completo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Mmmyuh!?\\nNão nos lembramos de nada...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Agora está tudo bem, Sr. Gato!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "\"Sr. Gato\"!? Olha o respeito!\\nEste aqui é o rei de um reino!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Tais trivialidades não nos preocupam no momento, fada. Preocupa-nos mais nossa total perda de memória...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Não se preocupe! O senhor está bem agora, Vossa Miaujestade!\\nA Pea salvou o senhor e todo o povo da cidade!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "É mesmo? Então devemos sacudir a poeira e pôr nosso reino em ordem.",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Beleza! Deixamos tudo nas suas competentes... hã... patas, Vossa Miaujestade. Ollie, de volta para a Wyvern!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

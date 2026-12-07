@@ -1,0 +1,176 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0380/evk0380_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0c2433d7d6c3a082b458e832ce0bec05c15c658fd991b6f3277ade42623052b3",
+  "bytes": 2464
+ },
+ "beta": {
+  "sha256": "9dd6f85a54cbd39f6add44b48f47fec5648df5e62b110a6b66ab1186a280b617",
+  "bytes": 2496
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "(respiração ofegante)",
+   "refs": [
+    "EVENT_TEXT_INFO:787932823:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "É só isso que você tem?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073529497869:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Não vamos conseguir...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073380276300:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Não sozinhos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073380276300:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Chegou a hora de acabar com essa farsa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072760785807:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073146059470:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Vamos acabar com isso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073146059470:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1509021185:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Hehehehe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072486391552:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Desculpa! Me atrasei!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072506028435:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Achei que você nunca ia chegar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073409205781:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Você vai pagar por isso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072723121622:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "(arqueja)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071686378459:0/2",
+    "EVENT_TEXT_INFO:18446744071983474307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Vamos unir nossas forças.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073108681879:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Vamos mostrar a ele o poder dos nossos corações!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073108681879:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Hum.",
+   "refs": [
+    "EVENT_TEXT_INFO:509706849:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

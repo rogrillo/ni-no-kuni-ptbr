@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0025/eva0025_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "86e9160dfb8927a4a51e15a391b62fbd81c3fba02fd48a315d55ab96de45608d",
+  "bytes": 512
+ },
+ "beta": {
+  "sha256": "b11d798bb389083f6cca1f505e043c90c913ba4ae1cd28fef43fb45a85177a10",
+  "bytes": 512
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ei, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073649356028:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 1,
+   "pt": "Aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:1700801862:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 2,
+   "pt": "(Ah, é o Phil!)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

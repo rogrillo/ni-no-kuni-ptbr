@@ -1,0 +1,280 @@
+{
+ "spread": "LR0138",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Quarto Conto: O Homem-Urso e as Lágrimas da Princesa (meio)",
+ "atlasOwn": false,
+ "skeleton": "bbb876357b887180",
+ "preservadas": [
+  {
+   "id": "b2",
+   "rect": [
+    53,
+    298,
+    407,
+    156
+   ],
+   "motivo": "corpo esquerdo superior e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    456,
+    836,
+    210
+   ],
+   "motivo": "corpo esquerdo e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    52,
+    665,
+    839,
+    146
+   ],
+   "motivo": "corpo esquerdo e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    60,
+    806,
+    24,
+    13
+   ],
+   "motivo": "trecho da aba esquerda (coberto por @x104)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    53,
+    816,
+    838,
+    344
+   ],
+   "motivo": "corpo esquerdo e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    53,
+    1156,
+    26,
+    16
+   ],
+   "motivo": "trecho da aba esquerda (coberto por @x104)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    53,
+    1169,
+    837,
+    161
+   ],
+   "motivo": "fim do corpo esquerdo e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1501,
+    444,
+    115,
+    15
+   ],
+   "motivo": "filete ornamental direito (arte)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1501,
+    442,
+    495,
+    19
+   ],
+   "motivo": "trecho da aba direita e filete (coberto por @x110)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1170,
+    520,
+    833,
+    171
+   ],
+   "motivo": "subtítulo direito, corpo e aba juntos (texto em @x111, @x112 e @x114)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1169,
+    693,
+    834,
+    97
+   ],
+   "motivo": "corpo direito e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1169,
+    802,
+    834,
+    483
+   ],
+   "motivo": "corpo direito e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    144,
+    194,
+    316,
+    84
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0138:b:r1"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    1164,
+    186,
+    782,
+    206
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0138:b:r9"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0138:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    670
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0138:b:rx104"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0138:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    670
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0138:b:rx114"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    294,
+    782,
+    1042
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     1,
+     9
+    ]
+   ],
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0138:b:rx105"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1360,
+    516,
+    388,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0138:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    580,
+    782,
+    710
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0138:b:rx112"
+  }
+ ]
+}

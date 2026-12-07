@@ -1,0 +1,75 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0400/evf0400_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7d551b8168d8f6460e1ec1ef0ebf9914004071e2f3e279c20e54fd3b730ae1b1",
+  "bytes": 1008
+ },
+ "beta": {
+  "sha256": "4bb80e882f80a84d9c4c3a5ef8dd78d188219984990a4a4af562c84e79a6c5fa",
+  "bytes": 992
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "<color:#8>Ruptura Temporal</color>, é...? Então os boatos de que vocês vêm do futuro são verdadeiros...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Mas nunca vi magos mascarados aqui em Hamelin. E você, Marcassin?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Não, nunca...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Bem, vamos voltar para Hamelin por enquanto, Oliver.\\nPrecisamos levar os príncipes de volta para o pai.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "...É.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "...Você está bem, Gascon?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

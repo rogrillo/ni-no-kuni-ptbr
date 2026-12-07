@@ -1,0 +1,256 @@
+{
+ "spread": "LR0037",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 1 — Magia: Lições para Aspirantes a Mago 4 (Soluções Andorinha; Cartões de Mérito) / Capítulo 2 — Alquimia (abertura)",
+ "manter": [
+  {
+   "rect": [
+    794,
+    1238,
+    46,
+    56
+   ],
+   "motivo": "ponta do cartão ilustrado dentro da caixa do texto (sem tinta inglesa); o papel recuperado a deixava branca"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "6d7493764b132633",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    504,
+    172,
+    13,
+    12
+   ],
+   "motivo": "numeral \"4\" do título (arte)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    360,
+    488,
+    254,
+    13
+   ],
+   "motivo": "borda da faixa do título (sem texto)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    224,
+    990,
+    599,
+    80
+   ],
+   "motivo": "caixa do cartão: título e texto juntos pelas caixas automáticas (em @x1 e @x2)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    224,
+    1070,
+    567,
+    164
+   ],
+   "motivo": "caixa do cartão: título e texto juntos pelas caixas automáticas (em @x1 e @x2)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    225,
+    1238,
+    615,
+    49
+   ],
+   "motivo": "caixa do cartão: título e texto juntos pelas caixas automáticas (em @x1 e @x2)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    314,
+    130,
+    392,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0037:ab:r1"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    384,
+    493,
+    234,
+    61
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17,
+   "limit": 310,
+   "unit": "book:LR0037:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    47,
+    598,
+    44,
+    88
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0037:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    195,
+    600,
+    635,
+    318
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 1.3,
+   "shape": [
+    [
+     1,
+     343
+    ],
+    [
+     1,
+     355
+    ],
+    [
+     1,
+     358
+    ],
+    [
+     1,
+     358
+    ],
+    [
+     1,
+     352
+    ],
+    [
+     1,
+     341
+    ],
+    [
+     1,
+     318
+    ],
+    [
+     1,
+     258
+    ]
+   ],
+   "unit": "book:LR0037:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    40,
+    700,
+    64,
+    412
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0037:ab:r7"
+  },
+  {
+   "id": "rx1",
+   "rect": [
+    386,
+    984,
+    240,
+    42
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0037:ab:rx1"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    222,
+    1032,
+    610,
+    262
+   ],
+   "family": "texto",
+   "align": "justify",
+   "artDesc": 0.5,
+   "residuoOk": "cartão ilustrado (preservado por manter) toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0037:ab:rx2"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1427,
+    526,
+    254,
+    69
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "donors": {
+    "es": [
+     "Capítulo dos"
+    ],
+    "fr": [
+     "Chapitre second"
+    ]
+   },
+   "unit": "book:LR0037:ab:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1407,
+    687,
+    303,
+    104
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 330,
+   "atlas": true,
+   "donors": {
+    "es": [
+     "Alquimia"
+    ]
+   },
+   "unit": "book:LR0037:ab:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1410,
+    1024,
+    289,
+    71
+   ],
+   "family": "texto",
+   "align": "center",
+   "limit": 330,
+   "atlas": true,
+   "unit": "book:LR0037:ab:r13"
+  }
+ ]
+}

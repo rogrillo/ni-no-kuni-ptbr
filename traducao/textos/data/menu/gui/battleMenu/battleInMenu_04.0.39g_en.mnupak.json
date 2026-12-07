@@ -1,0 +1,36 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/battleMenu/battleInMenu_04.0.39g_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/battleMenu/text/bin/bt04in01_en.cfg.bin",
+ "original": {
+  "sha256": "9c424aa3a3129a9d0f6578cabeed2b6c03a04b155ea280dae53d01e621cd01ae",
+  "bytes": 49952,
+  "membroSha256": "6ba756a5e61e3eef1369988e3337d7f7cd2def90d93b96c581350dfea54ba2e6"
+ },
+ "beta": {
+  "sha256": "5118e6b38acd6be87dad73d34364044daa176cbcd321aca55952fbc112a5f6fa",
+  "bytes": 49952
+ },
+ "entradas": [
+  {
+   "i": 4,
+   "pt": "Você tem a vantagem!",
+   "refs": [
+    "TEXT_INFO:18446744071724642143:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "O inimigo tem a vantagem!",
+   "refs": [
+    "TEXT_INFO:18446744071841750558:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

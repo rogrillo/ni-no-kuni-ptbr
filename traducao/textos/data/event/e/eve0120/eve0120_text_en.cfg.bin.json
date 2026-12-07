@@ -1,0 +1,135 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0120/eve0120_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "81f9ea9434ebd61e1324e1c22c5964559a934316562128fe1391494fe6c2fc32",
+  "bytes": 3136
+ },
+ "beta": {
+  "sha256": "ef3f12adabcd3da4aa6beeb7705bd2e53362910ddf2d205d30169eb8ef349e8c",
+  "bytes": 3152
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Todo mundo está bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:74693355:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Acho que sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:910547049:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Todos aqui, inteiros?",
+   "refs": [
+    "EVENT_TEXT_INFO:2030325422:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Inteiros num monte só, isso sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:1612677103:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Tá bom! Não precisa fazer escândalo!\\nÉ o único jeito de entrar aqui, né.",
+   "refs": [
+    "EVENT_TEXT_INFO:1261579308:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Ahh, que saudade! Olhem em volta, meus amigos,\\nesta aqui é a barriga da Mamãe, onde tudo começou!",
+   "refs": [
+    "EVENT_TEXT_INFO:1261579308:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ahh, olha as salinhas de aula!\\nQue fofas! É isso que elas são, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Isso mesmo, rapaz! É aqui que a gente é criado, né? Não dá pra fazer isso sem uma ou duas salas pra ensinar os costumes do mundo das fadas, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Uau! Mal posso esperar pra ver como são por dentro!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Esther! Temos um trabalho a fazer, lembra?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "...Você tem razão. Desculpa, Oliver.\\nTá bom, vamos procurar esses pequeninos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Ai! Ahh...\\nMe lembra por que estou fazendo isso mesmo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

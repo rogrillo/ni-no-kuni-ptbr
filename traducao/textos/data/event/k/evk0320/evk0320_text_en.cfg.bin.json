@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0320/evk0320_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "078bb9192eb3f6b8f56c6a4bd8cdd179b38a16185bf972c0d110884c6abef64d",
+  "bytes": 544
+ },
+ "beta": {
+  "sha256": "1fe6cacf9a1a5700212c9dff9c9e8c1761b4bb46b77a329934fbfcd3f32347df",
+  "bytes": 544
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "O-Onde estou?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Sr. Drippy!\\nEsther! ...Swaine!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Que lugar é este?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

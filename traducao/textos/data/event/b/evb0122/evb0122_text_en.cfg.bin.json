@@ -1,0 +1,95 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0122/evb0122_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "27827db396fcf8a0dbf2449bd706e22f6d693c24ec44344a33bbf1451a53bc4f",
+  "bytes": 1648
+ },
+ "beta": {
+  "sha256": "f0c2d1f69cea8d6bd16914017b82bc1a906d518fa20a4798a7764d317159334d",
+  "bytes": 1600
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Caramba, essa foi por pouco, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "O Guardião... Ele foi para a parte mais funda da floresta... Será que voltou ao normal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Sei tanto quanto você, garoto. Mas aquele olhar esquisito sumiu, pelo menos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Acho que ele vai tirar um tempo pra botar a cabeça no lugar, e depois volta a guardar a floresta como sempre!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mas o que deixou ele daquele jeito?\\nVocê não acha que foi...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Claro que foi! Tinha a assinatura do Shadar! É melhor a gente ficar de olho se visitar outras florestas. Até porque tem guardião em todo canto...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Enfim, fizemos o que viemos fazer. É melhor voltar e ver o velho Cara de Tronco, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Claro! Vamos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

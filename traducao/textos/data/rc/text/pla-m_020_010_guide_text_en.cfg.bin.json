@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-m_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6c76072a3c81ae51f9ad82a9f4e472602c0e15ecfd98da39f16c98303bd5cee9",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "1ce59e2413b8eb8cc198e588cd208f59384d2be75b88e5c9edcce1ecefb55f78",
+  "bytes": 736
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "A Pea é a chave!? Volte para Motorville!",
+   "refs": [
+    "TEXT_INFO:18446744071931873640:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Procure a Pea em Motorville!",
+   "refs": [
+    "TEXT_INFO:251893970:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

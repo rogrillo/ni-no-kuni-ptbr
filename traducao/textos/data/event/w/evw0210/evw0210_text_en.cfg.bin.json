@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0210/evw0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "459c7e942394edc28566993a9672cd426b333c11d720b8634a01af5085840027",
+  "bytes": 480
+ },
+ "beta": {
+  "sha256": "23000d7a95c71b7e190560f287140436fdd6f75bc7b7502292b081fa19bb0d7a",
+  "bytes": 464
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Magnifique! A victoire era certa desde o começo, como eu pensava! Oui, mes créations robotiques são véritables obras d'art!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

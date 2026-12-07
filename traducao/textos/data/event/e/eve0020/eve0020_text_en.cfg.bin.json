@@ -1,0 +1,256 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0020/eve0020_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c73ffb70c96435610d5c7a42157a43a5db1180f5808892fececd99f2904d3374",
+  "bytes": 3200
+ },
+ "beta": {
+  "sha256": "adaf9ec633c31cd9bb493e687e98839354b051f89b01c707036605ebade81b36",
+  "bytes": 3216
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Hã? Voltei para...",
+   "refs": [
+    "EVENT_TEXT_INFO:285150844:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "É... ela...",
+   "refs": [
+    "EVENT_TEXT_INFO:583625982:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Por aqui! Vem por aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:1003642303:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Vamos, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:1003642303:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Hã... Tá bom...",
+   "refs": [
+    "EVENT_TEXT_INFO:1955842936:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Nossa! Uooou! Ufa!",
+   "refs": [
+    "EVENT_TEXT_INFO:1837693497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Olhe para os dois lados!",
+   "refs": [
+    "EVENT_TEXT_INFO:832739692:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Hã? Oh, desculpa...",
+   "refs": [
+    "EVENT_TEXT_INFO:1606326459:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Eu estava... em outro lugar...",
+   "refs": [
+    "EVENT_TEXT_INFO:1606326459:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Agora está tudo bem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073040987252:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072656631093:0/2",
+    "EVENT_TEXT_INFO:1050495802:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "O que está tudo bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072656631093:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "O olhão malvado—já foi embora!",
+   "refs": [
+    "EVENT_TEXT_INFO:363862265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "O olhão malvado...?",
+   "refs": [
+    "EVENT_TEXT_INFO:212543928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Claro! O Olho da Tempestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:212543928:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "O que eu estou fazendo aqui!?",
+   "refs": [
+    "EVENT_TEXT_INFO:212543928:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Mas... Shadar?",
+   "refs": [
+    "EVENT_TEXT_INFO:2074876206:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "...Meus amigos?",
+   "refs": [
+    "EVENT_TEXT_INFO:2074876206:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Seus amigos?",
+   "refs": [
+    "EVENT_TEXT_INFO:663124603:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Já estão lá, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:663124603:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Como assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:1050495802:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Por aqui, Oliver!\\nDeixa a Pea te mostrar o caminho!",
+   "refs": [
+    "EVENT_TEXT_INFO:1910300157:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Mas— Ei, espera um segundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1757932732:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Anda logo, lerdo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1139457919:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

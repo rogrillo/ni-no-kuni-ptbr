@@ -1,0 +1,186 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0180/evm0180_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "710baf29de1a0ee969df89c35fed8a10bd5a9cf2c97db50d906dcc640873546d",
+  "bytes": 2112
+ },
+ "beta": {
+  "sha256": "382a20e238dc20b9ef93df1287f571cfc517f53bd90fc4e88fbc2e95ed3af081",
+  "bytes": 2112
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Olha! Ali está!",
+   "refs": [
+    "EVENT_TEXT_INFO:170651287:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:2051086872:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Aaaah! Aaaah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073227750306:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Então estamos aqui de novo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073066769287:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072344886033:0/2",
+    "EVENT_TEXT_INFO:18446744072983079757:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Hm? Ah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072344886033:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Para de choramingar, rapaz...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072647662278:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Quer dizer, podia ser pior—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072647662278:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Droga!!!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073367292165:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Aquele tanque...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073483237444:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "É a arma mais moderna do arsenal de Hamelin!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073483237444:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Não posso dizer.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071610846411:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "(arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:467737969:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Quer dizer que agora as máquinas estão virando monstros?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072598269571:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ah!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072816434709:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Uou!",
+   "refs": [
+    "EVENT_TEXT_INFO:1405964207:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "É só uma máquina! Vamos mostrar quem manda!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072180211650:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

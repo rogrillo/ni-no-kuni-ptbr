@@ -1,0 +1,494 @@
+{
+ "spread": "LR0108",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Flora): Napcap; Feras Lendárias: Moltaan",
+ "atlasOwn": false,
+ "skeleton": "d516df30c34ca552",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    230,
+    120,
+    70,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Flora (preservado)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    276,
+    213,
+    138,
+    41
+   ],
+   "motivo": "nome da espécie Napcap (preservado)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    328,
+    251,
+    76,
+    13
+   ],
+   "motivo": "parte inferior do nome Napcap (preservado)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    122,
+    279,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    136,
+    395,
+    306,
+    185
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    122,
+    528,
+    86,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Flora (preservada)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    192,
+    940,
+    117,
+    36
+   ],
+   "motivo": "nome da forma Duncecap (preservado)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    754,
+    940,
+    110,
+    36
+   ],
+   "motivo": "nome da forma Nightcap (preservado)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    481,
+    940,
+    96,
+    36
+   ],
+   "motivo": "nome da forma Madcap (preservado)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    122,
+    1126,
+    76,
+    17
+   ],
+   "motivo": "(texto em @x104)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    126,
+    1155,
+    787,
+    181
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    429,
+    1154,
+    190,
+    186
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    696,
+    1154,
+    218,
+    158
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1964,
+    700,
+    40,
+    152
+   ],
+   "motivo": "aba lateral do Moltaan (preservada)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1318,
+    815,
+    416,
+    49
+   ],
+   "motivo": "título Moltaan com ornamentos (preservado)"
+  },
+  {
+   "id": "b21",
+   "rect": [
+    1185,
+    1136,
+    308,
+    134
+   ],
+   "motivo": "(texto em @x112 e @x113)"
+  },
+  {
+   "id": "b22",
+   "rect": [
+    1544,
+    1137,
+    315,
+    94
+   ],
+   "motivo": "(texto em @x114 e @x115)"
+  },
+  {
+   "id": "b23",
+   "rect": [
+    1638,
+    1243,
+    70,
+    17
+   ],
+   "motivo": "(texto em @x115)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    230,
+    120,
+    70,
+    31
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    276,
+    213,
+    138,
+    41
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    328,
+    251,
+    76,
+    13
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    192,
+    940,
+    117,
+    36
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    754,
+    940,
+    110,
+    36
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    481,
+    940,
+    96,
+    36
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r6",
+   "rect": [
+    40,
+    412,
+    64,
+    268
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0108:ab:r6"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0108:b:r17"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1179,
+    998,
+    689,
+    94
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0108:b:r20"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0108:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0108:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0108:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0108:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0108:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0108:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0108:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0108:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0108:ab:rx109"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1213,
+    1134,
+    132,
+    140
+   ],
+   "family": "texto",
+   "unit": "book:LR0108:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1347,
+    1134,
+    196,
+    140
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0108:b:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1562,
+    1134,
+    96,
+    64
+   ],
+   "family": "texto",
+   "left": 1570,
+   "unit": "book:LR0108:b:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1640,
+    1134,
+    224,
+    140
+   ],
+   "family": "texto",
+   "xh": 9,
+   "left": 1660,
+   "unit": "book:LR0108:b:rx115"
+  }
+ ]
+}

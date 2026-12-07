@@ -1,0 +1,245 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d54/pla-d54_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ea3260130a01bdbfcfa74c96020181f60d7771c54fda17b1179bed8372d55313",
+  "bytes": 4496
+ },
+ "beta": {
+  "sha256": "b6769d5535cd161a60ce7823999378c4b055ba595011498f01c8ed6bb8465854",
+  "bytes": 4400
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Muahahaha! Por que esses olhos arregalados, meu jovem? Não tem m-m-medo de esq-q-queletos, tem?",
+   "refs": [
+    "TEXT_INFO:1252157988:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Pois não precisa, não lhe quero mal. Sou só um humilde eremita, feliz em passar a minha morte sozinho aqui nesta c-c-c-caverna.",
+   "refs": [
+    "TEXT_INFO:1252157988:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "É escuro, é ap-p-pertado e está cheio de grogue.\\nPor que eu iria querer sair!? Muahahahaha!",
+   "refs": [
+    "TEXT_INFO:1252157988:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Raios, rapaz! Temos visita!\\nQue novidade!",
+   "refs": [
+    "TEXT_INFO:745207398:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Muahahaha! Mais um!\\nMinha c-c-c-caverna é o lugar da moda, pelo visto!",
+   "refs": [
+    "TEXT_INFO:18446744072457791452:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Que dupla mais vanguardista é essa!?\\nUma fada e um esqueleto!? Nunca vi coisa igual, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744072675956554:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Que c-c-c-combinação, hein? Eu devia ser a escada da piada, mas não c-c-c-consigo parar de sorrir! Muaaaahahaha!",
+   "refs": [
+    "TEXT_INFO:1543504617:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Hã... O que vocês dois estão fazendo aqui, exatamente?",
+   "refs": [
+    "TEXT_INFO:721891967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Como assim? Esta é a minha casa, meu jovem!",
+   "refs": [
+    "TEXT_INFO:18446744072401871813:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "É escuro, é ap-p-pertado e está cheio de grogue. Isto é que é morte boa, vou te contar! Muahahahaha!",
+   "refs": [
+    "TEXT_INFO:18446744072401871813:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "E eu resolvi me mudar pra cá depois que uns monstros horríveis acamparam na minha antiga floresta, né?",
+   "refs": [
+    "TEXT_INFO:18446744072720307027:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Espera aí...\\nVocê é daquela turma do Bosque Dourado, não é?",
+   "refs": [
+    "TEXT_INFO:1438011074:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Sou, por acaso, mas o que isso tem a ver?",
+   "refs": [
+    "TEXT_INFO:582057556:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "O Bosque Dourado está em paz de novo!\\nJá é seguro voltar!",
+   "refs": [
+    "TEXT_INFO:1115092913:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "O quê!? Sério? Pra ser sincero, tenho me divertido tanto aqui com meu novo amigo que até esqueci de voltar.",
+   "refs": [
+    "TEXT_INFO:896648999:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "...Mas, agora que você falou, sinto falta do velho lugar.",
+   "refs": [
+    "TEXT_INFO:896648999:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ei, valeu por avisar, rapazes.\\nVou voltar pra floresta rapidinho, né!?",
+   "refs": [
+    "TEXT_INFO:896648999:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Muahahaha! Então voltarei à minha solitária inexistência... Mas fiquem à vontade para vir me v-v-visitar quando q-q-quiserem!",
+   "refs": [
+    "TEXT_INFO:18446744072308168349:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Caramba! Que fedor aqui dentro!\\nTio Dai, é você, rapaz?",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Você não acha que o teto vai desabar na gente, acha? Desculpa, rapaz, não me dou muito bem em lugar fechado...",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Ei, tem uma picareta ou alguma coisa pra eu cavar? Acho que tô vendo um diamante aqui embaixo, rapaz!",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "(tosse, engasga) Para de pisar forte com esses pezões, rapaz! Tá levantando uma nuvem de poeira danada!",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "O fedor... vem daquele esqueleto, né? Não sabia que eles suavam! Será que a gente devia falar alguma coisa? Nah, que vergonha.",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

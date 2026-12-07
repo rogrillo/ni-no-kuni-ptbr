@@ -1,0 +1,123 @@
+{
+ "spread": "LR0048",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 2 — Alquimia: Fórmulas próprias (página para anotações) / Capítulo 3 — Equipamento (abertura)",
+ "atlasOwn": false,
+ "skeleton": "3f9f6ed3e05212e2",
+ "preservadas": [],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    372,
+    104,
+    272,
+    40
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "atlas": true,
+   "donors": {
+    "fr": [
+     "Formules originales"
+    ],
+    "it": [
+     "Ricette originali"
+    ]
+   },
+   "unit": "book:LR0048:ab:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    40,
+    568,
+    64,
+    112
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0048:ab:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    40,
+    696,
+    64,
+    256
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0048:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    1412,
+    526,
+    283,
+    69
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "donors": {
+    "es": [
+     "Capítulo tres"
+    ],
+    "fr": [
+     "Chapitre troisième"
+    ]
+   },
+   "unit": "book:LR0048:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    1375,
+    687,
+    364,
+    108
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 35,
+   "limit": 440,
+   "atlas": true,
+   "donors": {
+    "es": [
+     "Equipo"
+    ],
+    "fr": [
+     "Équipement"
+    ],
+    "it": [
+     "Equipaggiamento"
+    ]
+   },
+   "unit": "book:LR0048:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    1400,
+    997,
+    309,
+    121
+   ],
+   "family": "texto",
+   "align": "center",
+   "limit": 330,
+   "atlas": true,
+   "unit": "book:LR0048:ab:r6"
+  }
+ ]
+}

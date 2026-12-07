@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0450/evw0450_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c35d3c36ebe27aa1dd2a4759607edc6959a23049ab7db6d74547f86a8f89c1d6",
+  "bytes": 768
+ },
+ "beta": {
+  "sha256": "e5ac6783f73b3d52b2c9abcefca3206d890262c388c47f9448d56b7be9e5f3a1",
+  "bytes": 784
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Rá! Nada mal! Talvez você não seja tão ruim quanto eu pensava!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Eu nem estava me esforçando, claro, mas você até que se saiu bem. Pode até ter o que é preciso para ser um sábio. Mas não um supremo, obviamente...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Acho que você provavelmente merece uma recompensa...\\nTome, mas só porque eu sou muito legal.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

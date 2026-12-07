@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/n_010_010-d15/pla-n_010_010-d15_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "75ee046ce8f2f883779dd62148fef08eadbdb6bdec7de0b2c35d9d8f776db717",
+  "bytes": 1536
+ },
+ "beta": {
+  "sha256": "4223d805003974cbbf34d47203839ab3e1ff5036fe738fec19e392b568ce09f6",
+  "bytes": 1520
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Lembre-se, Oliver: pode subir nas minhas costas e sair daqui quando quiser! É só falar!",
+   "refs": [
+    "TEXT_INFO:18446744073045938871:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Então esta é a casa da Bruxa Branca, hein? Meio chique, né? Mas é um bom lugar pro confronto final... Épico mesmo!",
+   "refs": [
+    "TEXT_INFO:7660098:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "É... acho que sim. Só queria que a gente não precisasse lutar. Mas não podemos deixar a Cassiopeia destruir o mundo de novo. E talvez ainda dê pra salvar ela!",
+   "refs": [
+    "TEXT_INFO:18446744071989736440:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Lembra: se vai pro confronto final, tem que se preparar direitinho, viu?",
+   "refs": [
+    "TEXT_INFO:1025231561:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

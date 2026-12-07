@@ -1,0 +1,87 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-b_040_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "888c64fa1e7b49cdd1f95ad55377c8fa2872536d78ac464ce9e1294172111e57",
+  "bytes": 1424
+ },
+ "beta": {
+  "sha256": "0fa5ccd70dc29491500a36f65ded53252156b24c0409ccd0c27286d447b408af",
+  "bytes": 1424
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá até o palácio para encontrar o Rei!",
+   "refs": [
+    "TEXT_INFO:1650971944:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Encontre o amado arenque vermelho do Rei!",
+   "refs": [
+    "TEXT_INFO:18446744073632908434:0/2",
+    "TEXT_INFO:18446744071770321924:0/2",
+    "TEXT_INFO:302850471:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Entregue o arenque vermelho ao guarda do portão!",
+   "refs": [
+    "TEXT_INFO:1695158577:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Use o Medalhão para achar alguém com entusiasmo sobrando!",
+   "refs": [
+    "TEXT_INFO:18446744073642655883:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Fale com o garoto da vassoura!",
+   "refs": [
+    "TEXT_INFO:18446744071746908189:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Devolva ao Rei Tom o entusiasmo perdido!",
+   "refs": [
+    "TEXT_INFO:465268108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Vá à Loja do Corvendedor buscar armas e armaduras!",
+   "refs": [
+    "TEXT_INFO:1824283930:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

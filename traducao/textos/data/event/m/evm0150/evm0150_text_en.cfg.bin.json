@@ -1,0 +1,175 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0150/evm0150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4d8b2f53f179fd20cfd6c709b9ed4c970aa66104f3827706baef281ad03c4302",
+  "bytes": 2560
+ },
+ "beta": {
+  "sha256": "33610c246e01b2823fa85585d497dae6c7bee9be6974befe868a69f48afaf4e0",
+  "bytes": 2576
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Rápido, Pea! Quebra o cristal!",
+   "refs": [
+    "EVENT_TEXT_INFO:317896161:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Tá bom!",
+   "refs": [
+    "EVENT_TEXT_INFO:199853216:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Deixa com a Pea!",
+   "refs": [
+    "EVENT_TEXT_INFO:199853216:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hmmm... Nossa! Parece que acordamos de um sonho muito longo... ou talvez de um bem curto...\\nQue confusão...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Um sonho com uma espécie de terrível monstruosidade bovina... Não achamos a menor graça!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "É sim, você faz muuu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ora, que coisinha mais doce e querida!\\nE de onde você surgiu, exatamente?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Rainha Lowlah!\\nA senhora está ferida?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ah, minha nossa! Minha nossa, nossa, nossa! Que rosto requintado!\\nQue olhos cintilantes!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "O Grande Sábio de Hamelin, em pessoa, nada menos!\\nRapaz, seu retrato não lhe faz justiça!\\nVocê é uma visão! Uma visão absoluta!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ah, é, ela tinha aquele retrato dele, né?\\nQue coisa sinistra...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mugestade!\\nEspero que não esteja ferida!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Estamos esbanjando saúde, muitíssimo obrigada, Abull. Seria melhor se preocupar com o estado de nossa amada cidade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Vá! Traga-nos notícias de nosso povo! Imediatamente!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "S-Sim, Mugestade!\\nSeu desejo será atendido com toda a urgência...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Precisamos voltar ao Iron Wyvern, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

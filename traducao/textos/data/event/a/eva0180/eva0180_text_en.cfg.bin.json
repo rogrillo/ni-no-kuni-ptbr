@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0180/eva0180_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "105ed0db408d5351f9bd40964c7d2fc8c02660402f62ad4da337a5f6c0a56eb8",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "885003b314d4d65d400f4d0b692aee068cefa342204bfb9c0e3a93bb2cceb63d",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Você acha mesmo que devemos fazer isso aqui?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072476151029:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Sem problemas, garoto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073595935282:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Gente comum não consegue ver magia, sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073595935282:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Vai lá, Ollie—lança o Portal!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073595935282:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hã...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073174870899:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

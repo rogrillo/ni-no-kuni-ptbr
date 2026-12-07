@@ -1,0 +1,316 @@
+{
+ "spread": "LR0028",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Magias — Runas n.º 35 e 36",
+ "atlasOwn": false,
+ "skeleton": "13288cf5f19c91b3",
+ "preservadas": [
+  {
+   "id": "b8",
+   "rect": [
+    1574,
+    184,
+    35,
+    12
+   ],
+   "motivo": "ornamento da cartela (sem texto)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1201,
+    252,
+    711,
+    104
+   ],
+   "motivo": "arte da runa e moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1200,
+    365,
+    712,
+    25
+   ],
+   "motivo": "arte da runa e moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1196,
+    387,
+    581,
+    35
+   ],
+   "motivo": "arte da runa e moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1200,
+    417,
+    572,
+    22
+   ],
+   "motivo": "arte da runa e moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1200,
+    517,
+    589,
+    46
+   ],
+   "motivo": "arte da runa e moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1764,
+    525,
+    25,
+    50
+   ],
+   "motivo": "arte da runa e moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1796,
+    580,
+    12,
+    14
+   ],
+   "motivo": "arte da runa e moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1193,
+    916,
+    719,
+    32
+   ],
+   "motivo": "moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1200,
+    645,
+    11,
+    12
+   ],
+   "motivo": "moldura (detecção falsa, sem texto)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    652,
+    504,
+    100
+   ],
+   "motivo": "página bloqueada (estado antes de aprender a runa): só escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1315,
+    652,
+    505,
+    104
+   ],
+   "motivo": "página bloqueada (estado antes de aprender a runa): só escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    724,
+    127,
+    114,
+    101
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0028:b:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    373,
+    192,
+    193,
+    64
+   ],
+   "family": "titulo",
+   "align": "center",
+   "refs": [
+    "magic_text#119"
+   ],
+   "limit": 330,
+   "unit": "book:LR0028:b:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    47,
+    598,
+    44,
+    88
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0028:b:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    40,
+    696,
+    64,
+    304
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "align": "right",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0028:b:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    114,
+    1010,
+    775,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 800,
+   "unit": "book:LR0028:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    117,
+    1093,
+    561,
+    192
+   ],
+   "family": "texto",
+   "shape": [
+    [
+     3,
+     0
+    ]
+   ],
+   "rightEn": [
+    [
+     1,
+     6
+    ]
+   ],
+   "unit": "book:LR0028:b:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    1784,
+    132,
+    118,
+    100
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0028:b:r7"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    1470,
+    192,
+    117,
+    55
+   ],
+   "family": "titulo",
+   "align": "center",
+   "refs": [
+    "magic_text#120"
+   ],
+   "limit": 330,
+   "unit": "book:LR0028:b:r9"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1960,
+    596,
+    48,
+    84
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0028:b:r17"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1960,
+    696,
+    48,
+    304
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0028:b:r20"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1318,
+    1010,
+    490,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 800,
+   "unit": "book:LR0028:b:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1171,
+    1093,
+    423,
+    275
+   ],
+   "family": "texto",
+   "shape": [
+    [
+     3,
+     0
+    ]
+   ],
+   "unit": "book:LR0028:b:r22"
+  }
+ ]
+}

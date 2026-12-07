@@ -1,0 +1,564 @@
+{
+ "spread": "LR0090",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Aquatica): Splisher e Hooray",
+ "limpar": [
+  {
+   "rect": [
+    1711,
+    1239,
+    16,
+    17
+   ],
+   "motivo": "resto de letra verde no papel recuperado (itens do Springray)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "58820cff5cbfd5f4",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    230,
+    121,
+    112,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Aquatica (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    270,
+    213,
+    147,
+    41
+   ],
+   "motivo": "nome da espécie Splisher (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    122,
+    279,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    136,
+    393,
+    416,
+    189
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    122,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    44,
+    700,
+    56,
+    120
+   ],
+   "motivo": "aba lateral do gênero Aquatica (preservada)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    201,
+    941,
+    101,
+    36
+   ],
+   "motivo": "nome da forma Splasher (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    483,
+    941,
+    97,
+    36
+   ],
+   "motivo": "nome da forma Snapper (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    763,
+    942,
+    93,
+    35
+   ],
+   "motivo": "nome da forma Snipper (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    402,
+    1126,
+    72,
+    17
+   ],
+   "motivo": "(texto em @x105)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    122,
+    1154,
+    764,
+    183
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    433,
+    1344,
+    138,
+    16
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    696,
+    1154,
+    191,
+    182
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1721,
+    120,
+    112,
+    39
+   ],
+   "motivo": "cabeçalho do gênero Aquatica (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1646,
+    214,
+    41,
+    14
+   ],
+   "motivo": "parte superior do nome Hooray (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1645,
+    224,
+    137,
+    30
+   ],
+   "motivo": "nome da espécie Hooray (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1492,
+    279,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1492,
+    394,
+    430,
+    160
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1654,
+    562,
+    43,
+    17
+   ],
+   "motivo": "(texto em @x113)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1964,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Aquatica (preservada)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1181,
+    941,
+    146,
+    36
+   ],
+   "motivo": "nome da forma Hip-Hooray (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1480,
+    941,
+    104,
+    36
+   ],
+   "motivo": "nome da forma Grimray (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1753,
+    942,
+    115,
+    35
+   ],
+   "motivo": "nome da forma Springray (preservado)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1122,
+    996,
+    819,
+    122
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1122,
+    1154,
+    525,
+    210
+   ],
+   "motivo": "(texto em @x117, @x118)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1696,
+    1154,
+    207,
+    182
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    412,
+    60,
+    268
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0090:ab:r5"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0090:ab:r22"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0090:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0090:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    null,
+    null,
+    8.7
+   ],
+   "unit": "book:LR0090:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0090:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0090:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0090:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0090:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0090:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0090:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0090:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0090:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    null,
+    null,
+    8.7
+   ],
+   "unit": "book:LR0090:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0090:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0090:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0090:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0090:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0090:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0090:ab:rx119"
+  }
+ ]
+}

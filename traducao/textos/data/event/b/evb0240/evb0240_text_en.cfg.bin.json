@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0240/evb0240_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "03fde1415b0e330c0dd6f16d68ba7ee347cd9b64cd5bfefeee253ac830a42234",
+  "bytes": 688
+ },
+ "beta": {
+  "sha256": "2f10454fd5beee90f2db59e302eb3664012934d64b2a59a00f2c3d66b621d1c4",
+  "bytes": 704
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Então este é o peixe favorito do Rei, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Beleza! Se isso não é um <color:#1>arenque vermelho</color>, eu não sei o que é!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072945096063:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Agora a gente consegue uma audiência com o Rei! Vamos voltar e falar com aquele guarda do palácio, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

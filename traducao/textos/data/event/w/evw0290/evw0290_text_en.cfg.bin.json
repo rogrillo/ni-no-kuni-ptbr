@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0290/evw0290_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "99aab36dd2117fc3c79e7cbfbf358a245d7cfe7baff42e3088b93e0d53800282",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "b182c89bf0ce990f3b5d7db93b5a71d822a96654f47f507430a03dbfd93f254e",
+  "bytes": 512
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Nós somos os Três Porquinhos! E antes que pergunte: não, não somos OS três porquinhos. Aqueles eram porcos de verdade.\\nNós só usamos armaduras de porco. Todo dia.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

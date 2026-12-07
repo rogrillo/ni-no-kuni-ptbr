@@ -1,0 +1,95 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0480/evc0480_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c4c72550e9dafea13dbf14c5019ee6cf2a64afb22bc34e3750db9a08b2fd4cd6",
+  "bytes": 1632
+ },
+ "beta": {
+  "sha256": "8e0eddf66d1d422ce3a3a0f6f0c87a778b7a9eec51d7e1e937031d4305a92dd2",
+  "bytes": 1648
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Uau! Esse foi dos grandes!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Droga, droga, droga, droga! Se não impedirmos esse velhote de explodir logo, podemos dar adeus aos nossos traseiros!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Então vamos impedir!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Falar é fácil, Ollie! Se o meu sétimo sentido estiver certo, temos...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Droga! <color:#1>Três minutos</color>! <color:#1>Três danados de minutos</color>!\\nCaramba, só <color:#1>três</color>!? <color:#1>Três</color>, rapaz!? <color:#1>Trêêêêêêês</color>!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Então temos três minutos, pelo visto...\\nEspera aí! Isso não é tempo nenhum!\\nVocê tem certeza absoluta?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Por acaso eu tenho cara de quem está brincando!? <color:#1>Três minutos</color>, eu disse, e <color:#1>três minutos</color> são! <color:#1>Três minutinhos</color> para impedir essa coisa de explodir!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Não se preocupe, Sr. Drippy!\\nNós vamos conseguir, e-eu sei que vamos!\\nVamos, temos que correr!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

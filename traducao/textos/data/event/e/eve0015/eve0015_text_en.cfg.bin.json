@@ -1,0 +1,165 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0015/eve0015_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9a10ae20a71c882e341dd853cbc29a213f440f3d2defe812c0c78b2caea81235",
+  "bytes": 2048
+ },
+ "beta": {
+  "sha256": "aa88039edf3026606c4ebb2e2364029aafb7e2e0b5e8f7223e98d30c056878d4",
+  "bytes": 2080
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Então esse é o limite do seu poder...",
+   "refs": [
+    "EVENT_TEXT_INFO:945195473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Onde ela está? Onde está a Alicia?",
+   "refs": [
+    "EVENT_TEXT_INFO:1998003990:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "\"Alicia\"?\\nFaz muito tempo que não ouço esse nome...",
+   "refs": [
+    "EVENT_TEXT_INFO:1846292055:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Você pode até estar destinado a evitar a ruína deste mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1159822740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mas antes terá de salvar a si mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1159822740:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Que olhão danado é aquele!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072681513307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Está olhando pra cá!",
+   "refs": [
+    "EVENT_TEXT_INFO:289236043:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "É o Olho da Tempestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:136729866:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Olho da Tempestade?",
+   "refs": [
+    "EVENT_TEXT_INFO:587925193:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Invocado por feitiçaria!",
+   "refs": [
+    "EVENT_TEXT_INFO:1968283983:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Maldição! Não vamos escapar destas águas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1968283983:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Isso só pode ser... obra do Shadar!",
+   "refs": [
+    "EVENT_TEXT_INFO:1197982669:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ah, jura? Você acha, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1585246860:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Segurem firme!\\nSe o olho olhar para cá, estamos perdidos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073070243395:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Aquela coisa já está olhando!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072652578562:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

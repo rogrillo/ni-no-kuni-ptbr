@@ -1,0 +1,481 @@
+{
+ "spread": "LR0165",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Autumnia • Hamelin",
+ "atlasOwn": false,
+ "skeleton": "2e15c7e873167af1",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    421,
+    146,
+    156,
+    41
+   ],
+   "motivo": "faixa do título Hamelin (nome preservado)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    486,
+    186,
+    30,
+    14
+   ],
+   "motivo": "ornamento sob a faixa do título (arte)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    388,
+    996,
+    506,
+    49
+   ],
+   "motivo": "faixa escura Essential Information (texto em @x101)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    820,
+    1056,
+    14,
+    12
+   ],
+   "motivo": "ponto residual sob a faixa (arte)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    200,
+    1064,
+    703,
+    266
+   ],
+   "motivo": "retrato do Imperador e linhas da ficha juntos (texto em @x102..@x107)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    201,
+    1355,
+    672,
+    35
+   ],
+   "motivo": "legenda do retrato (texto em @x108)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    392,
+    1000,
+    242,
+    49
+   ],
+   "motivo": "faixa escura Essential Information (texto em @x101)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    136,
+    1094,
+    125,
+    27
+   ],
+   "motivo": "linha City (texto em @x102)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    136,
+    1143,
+    443,
+    25
+   ],
+   "motivo": "linha Climate (texto em @x103)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    136,
+    1190,
+    245,
+    22
+   ],
+   "motivo": "linha Local Delicacies (texto em @x104)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    136,
+    1237,
+    418,
+    142
+   ],
+   "motivo": "linhas Character, Festivals e Local Sports juntas (texto em @x105, @x106 e @x107)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    1184,
+    678,
+    738,
+    82
+   ],
+   "motivo": "título Local Delicacies, Black Truffles e texto juntos (texto em @x111, @x112 e @x113)"
+  },
+  {
+   "id": "b22",
+   "rect": [
+    1213,
+    892,
+    677,
+    110
+   ],
+   "motivo": "subtítulo e corpo de A Procissão Real juntos (texto em @x114 e @x115)"
+  },
+  {
+   "id": "b23",
+   "rect": [
+    1213,
+    1017,
+    471,
+    318
+   ],
+   "motivo": "subtítulo e corpo de O Porco juntos (texto em @x116 e @x117)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r3",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0165:b:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    220,
+    654,
+    580,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 15.5,
+   "unit": "book:LR0165:b:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    44,
+    700,
+    48,
+    340
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0165:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    196,
+    724,
+    704,
+    168
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ilustração do pergaminho adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0165:b:r6"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1194,
+    144,
+    320,
+    68
+   ],
+   "family": "titulo",
+   "xh": 12.5,
+   "unit": "book:LR0165:b:r16"
+  },
+  {
+   "id": "r17-18",
+   "rect": [
+    1164,
+    226,
+    396,
+    246
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0165:b:r17-18"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0165:b:r19"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1964,
+    700,
+    40,
+    340
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0165:b:r21"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    396,
+    996,
+    238,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "claro": true,
+   "arco": 14,
+   "ink": [
+    178,
+    60,
+    42
+   ],
+   "xh": 10.2,
+   "firstBase": 1029,
+   "restoCor": 25,
+   "residuoOk": "borda da faixa escura (arte); sem tinta inglesa",
+   "unit": "book:LR0165:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    136,
+    1093,
+    450,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0165:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    136,
+    1141,
+    450,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0165:b:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    136,
+    1188,
+    450,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0165:b:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    136,
+    1235,
+    440,
+    54
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "unit": "book:LR0165:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    136,
+    1298,
+    440,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "residuoOk": "marcador/retrato adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0165:b:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    136,
+    1346,
+    440,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.2,
+   "residuoOk": "marcador/retrato adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0165:b:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    656,
+    1354,
+    240,
+    32
+   ],
+   "family": "texto",
+   "align": "center",
+   "xh": 9.5,
+   "residuoOk": "borda inferior do retrato (arte); sem tinta inglesa",
+   "unit": "book:LR0165:b:rx108"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1194,
+    672,
+    164,
+    66
+   ],
+   "family": "titulo",
+   "xh": 12,
+   "unit": "book:LR0165:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1384,
+    676,
+    136,
+    30
+   ],
+   "family": "texto",
+   "xh": 9.5,
+   "residuoOk": "marcador losango adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0165:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1524,
+    674,
+    404,
+    90
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0165:b:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1210,
+    888,
+    520,
+    32
+   ],
+   "family": "titulo",
+   "xh": 10,
+   "unit": "book:LR0165:b:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1210,
+    926,
+    684,
+    82
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0165:b:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1210,
+    1066,
+    460,
+    32
+   ],
+   "family": "titulo",
+   "xh": 10,
+   "unit": "book:LR0165:b:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1210,
+    1104,
+    480,
+    236
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ilustração do prato de trufas adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0165:b:rx117"
+  }
+ ]
+}

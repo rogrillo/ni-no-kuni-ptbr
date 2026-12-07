@@ -1,0 +1,115 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0085/evc0085_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "11c6c60e35732eced505b4a0a60313ce4a9e40ae56c24fd0f64a0cc985d41a7d",
+  "bytes": 1664
+ },
+ "beta": {
+  "sha256": "3fa82101b0a02a7b4c859ce18092facf1dd9e6fda8c29b5d809c3050b5d6967c",
+  "bytes": 1680
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "É bem como você disse, Sr. Drippy. Parece até que a Myrtle e a Esther são a mesma pessoa.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Não é mesmo? Podiam ser gêmeas, rapaz!\\nEu soube que eram almas gêmeas assim que bati o olho nela!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Mas ela não está de coração partido. Tem outra coisa impedindo que ela melhore.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Deve ser... os pais dela...\\nA família dela está...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Se dá pra acreditar naquela velha fofoqueira, é.\\nParece que os pais dela não andam se dando muito bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas será que briga de família é o tipo de coisa em que a gente quer se meter, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Talvez não, mas... a gente precisa ajudar a Myrtle.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Família é importante.\\nÉ tudo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Bom, já que você colocou assim... Vamos lá, vamos ajudar a coitadinha! Próxima parada: <color:#1>loja do Rusty</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Vamos, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

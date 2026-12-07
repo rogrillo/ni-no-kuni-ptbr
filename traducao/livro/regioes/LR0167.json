@@ -1,0 +1,429 @@
+{
+ "spread": "LR0167",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Outras Ilhas • Yule e Terra das Fadas",
+ "atlasOwn": false,
+ "skeleton": "c0185474c2e54e79",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    466,
+    141,
+    83,
+    41
+   ],
+   "motivo": "faixa do título Yule (nome preservado)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    492,
+    186,
+    28,
+    14
+   ],
+   "motivo": "ornamento sob a faixa do título (arte)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    393,
+    856,
+    212,
+    56
+   ],
+   "motivo": "faixa escura Essential Information esquerda (texto em @x101)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    392,
+    908,
+    236,
+    12
+   ],
+   "motivo": "borda inferior da faixa escura esquerda (arte)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    122,
+    940,
+    740,
+    59
+   ],
+   "motivo": "ficha de Yule junta pela caixa automática (texto em @x102 e @x103)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    425,
+    1085,
+    469,
+    153
+   ],
+   "motivo": "título e texto de A Gruta Cintilante juntos (texto em @x104 e @x105)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1266,
+    698,
+    737,
+    79
+   ],
+   "motivo": "introdução da Terra das Fadas e aba direita juntos (texto em @x111 e @x114)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1977,
+    784,
+    26,
+    72
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1480,
+    852,
+    178,
+    20
+   ],
+   "motivo": "borda superior da faixa escura direita (arte)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1432,
+    856,
+    226,
+    52
+   ],
+   "motivo": "faixa escura Essential Information direita (texto em @x112)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1432,
+    904,
+    240,
+    16
+   ],
+   "motivo": "borda inferior da faixa escura direita (arte)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r3",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0167:b:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    190,
+    620,
+    640,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 15.5,
+   "unit": "book:LR0167:b:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    196,
+    694,
+    704,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ilustração do pergaminho adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    44,
+    700,
+    48,
+    210
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0167:b:r6"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    140,
+    1358,
+    200,
+    30
+   ],
+   "family": "texto",
+   "align": "center",
+   "xh": 9.5,
+   "unit": "book:LR0167:b:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1364,
+    136,
+    386,
+    58
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 16.5,
+   "firstBase": 174,
+   "residuoOk": "ornamento da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0167:b:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    1260,
+    620,
+    590,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 15.5,
+   "unit": "book:LR0167:b:r14"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1192,
+    938,
+    376,
+    66
+   ],
+   "family": "texto",
+   "xh": 8.4,
+   "residuoOk": "marcador espiral adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:r20"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1596,
+    938,
+    340,
+    66
+   ],
+   "family": "texto",
+   "xh": 8.4,
+   "residuoOk": "marcador espiral adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1596,
+    1080,
+    260,
+    40
+   ],
+   "family": "titulo",
+   "xh": 12.5,
+   "residuoOk": "marcador espiral adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:r22"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    1560,
+    1132,
+    388,
+    196
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0167:b:r23"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    396,
+    852,
+    238,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "claro": true,
+   "arco": 14,
+   "ink": [
+    178,
+    60,
+    42
+   ],
+   "xh": 10.2,
+   "firstBase": 885,
+   "restoCor": 25,
+   "residuoOk": "borda da faixa escura (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    144,
+    938,
+    334,
+    66
+   ],
+   "family": "texto",
+   "xh": 8.4,
+   "unit": "book:LR0167:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    486,
+    938,
+    412,
+    66
+   ],
+   "family": "texto",
+   "xh": 8.4,
+   "residuoOk": "marcador espiral adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    446,
+    1080,
+    320,
+    34
+   ],
+   "family": "titulo",
+   "xh": 12.5,
+   "residuoOk": "marcador espiral adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    422,
+    1126,
+    478,
+    118
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0167:b:rx105"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    210
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0167:b:rx114"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1262,
+    694,
+    682,
+    86
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0167:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1432,
+    852,
+    238,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "claro": true,
+   "arco": 14,
+   "ink": [
+    178,
+    60,
+    42
+   ],
+   "xh": 10.2,
+   "firstBase": 885,
+   "restoCor": 25,
+   "residuoOk": "borda da faixa escura (arte); sem tinta inglesa",
+   "unit": "book:LR0167:b:rx112"
+  }
+ ]
+}

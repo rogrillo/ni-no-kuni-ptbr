@@ -1,0 +1,85 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0080/evm0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "95b01a5e5ff4dcef512438d86190b780c353c5766c9efc5365456e35070af371",
+  "bytes": 1504
+ },
+ "beta": {
+  "sha256": "c02a2b9443d0a2ab030711d8b3e4bde2827893540310ce9023da44916182a95a",
+  "bytes": 1488
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "É ainda pior do que eu imaginava. A cidade foi completamente dominada por essas... coisas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "É terrível...\\nQuem faria isso com essas pobres pessoas?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "E a gente achando que um coração partido aqui e um ou dois Pesadelos ali eram o fim do mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas temos a Pea do nosso lado. Podemos trazê-los de volta!\\nPodemos trazer todos de volta!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Podemos, sim! Com Sanckify!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "De fato. O feitiço destruiu o cristal negro. E, pelo que veio depois, parece que ele era a fonte do maná.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "É, rapaz. Acho que deve ter outro por aqui em algum lugar, né. Vamos ver o que a gente acha, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

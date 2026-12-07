@@ -1,0 +1,563 @@
+{
+ "spread": "LR0100",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Minima): Small Fry e Dinkey",
+ "atlasOwn": false,
+ "skeleton": "82e6bd1c8380273d",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    283,
+    121,
+    11,
+    12
+   ],
+   "motivo": "ponto do i do cabeçalho Minima (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    266,
+    128,
+    66,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    53,
+    453,
+    888,
+    185
+   ],
+   "motivo": "nomes das formas Deep Fry, Firefry e Flash Fry (preservados); descrições em @x104–@x106; aba esquerda em @x100"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    196,
+    453,
+    115,
+    36
+   ],
+   "motivo": "nome da forma Deep Fry (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    491,
+    452,
+    82,
+    37
+   ],
+   "motivo": "nome da forma Firefry (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    753,
+    452,
+    116,
+    36
+   ],
+   "motivo": "nome da forma Flash Fry (preservado)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    136,
+    669,
+    176,
+    183
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    401,
+    669,
+    232,
+    183
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    696,
+    669,
+    207,
+    159
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Minima (preservada)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    624,
+    950,
+    185,
+    52
+   ],
+   "motivo": "nome da espécie Small Fry (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    492,
+    1028,
+    449,
+    75
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    500,
+    1142,
+    346,
+    186
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1730,
+    120,
+    103,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1202,
+    452,
+    796,
+    35
+   ],
+   "motivo": "nomes das formas Turnkey, Master Key e Don Key (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    512,
+    874,
+    51
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    560,
+    881,
+    76
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1977,
+    640,
+    19,
+    14
+   ],
+   "motivo": "(texto em @x110)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1201,
+    452,
+    102,
+    37
+   ],
+   "motivo": "nome da forma Turnkey (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1462,
+    452,
+    140,
+    36
+   ],
+   "motivo": "nome da forma Master Key (preservado)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1756,
+    453,
+    109,
+    36
+   ],
+   "motivo": "nome da forma Don Key (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1140,
+    669,
+    203,
+    182
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1412,
+    669,
+    215,
+    159
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1696,
+    669,
+    198,
+    182
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Minima (preservada)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1279,
+    950,
+    132,
+    52
+   ],
+   "motivo": "nome da espécie Dinkey (preservado)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1122,
+    1028,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1150,
+    1142,
+    313,
+    185
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1122,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0100:ab:rx100"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0100:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0100:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0100:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0100:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0100:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0100:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0100:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0100:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0100:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0100:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0100:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    1137,
+    134,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0100:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0100:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0100:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0100:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0100:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0100:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0100:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0100:ab:rx119"
+  }
+ ]
+}

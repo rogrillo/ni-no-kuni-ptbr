@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_100_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "042e8a0742f8881eab8fe5791e09b76acf4a76331b82efc1838de45e1b6e83e0",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "e3d122f0f77e71cd9c0d7ab866450483b05a6e9f49b367525fdfd8f23feaae9d",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Diga ao Sábio Supremo de qual criatura você quer ficar amigo!",
+   "refs": [
+    "TEXT_INFO:18446744071665517856:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

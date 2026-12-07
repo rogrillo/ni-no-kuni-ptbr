@@ -1,0 +1,213 @@
+{
+ "spread": "LR0077",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: A Jaula de Criaturas; Metamorfose; Glims",
+ "atlasOwn": false,
+ "skeleton": "b1183b4c394f1ab6",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    132,
+    98,
+    244,
+    15
+   ],
+   "motivo": "fio do cabeçalho corrido (arte)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1766,
+    844,
+    14,
+    12
+   ],
+   "motivo": "ponta de seta da legenda (arte)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    138,
+    70,
+    240,
+    28
+   ],
+   "family": "texto",
+   "xh": 9.5,
+   "unit": "book:LR0077:ab:r1"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    376,
+    153,
+    296,
+    60
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0077:ab:r3"
+  },
+  {
+   "id": "r4-5",
+   "rect": [
+    155,
+    258,
+    742,
+    172
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0077:ab:r4-5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0077:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    40,
+    696,
+    60,
+    252
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0077:ab:r7"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    155,
+    1141,
+    744,
+    162
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0077:ab:r8"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    1416,
+    153,
+    234,
+    60
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0077:ab:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1163,
+    258,
+    745,
+    306
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0077:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0077:ab:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1960,
+    696,
+    60,
+    288
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0077:ab:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1662,
+    794,
+    208,
+    64
+   ],
+   "family": "texto",
+   "align": "center",
+   "residuoOk": "ponta da asa da ilustração (y 792–793) encostada na caixa; arte, sem tinta inglesa",
+   "unit": "book:LR0077:ab:r13"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1189,
+    840,
+    141,
+    45
+   ],
+   "family": "texto",
+   "align": "center",
+   "unit": "book:LR0077:ab:r15"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1481,
+    1075,
+    104,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0077:ab:r16"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1163,
+    1177,
+    745,
+    146
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0077:ab:r17"
+  }
+ ]
+}

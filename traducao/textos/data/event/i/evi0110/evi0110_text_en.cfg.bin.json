@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/i/evi0110/evi0110_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9192b2d0b02b724fc113c35079db17c227cffcffc2af553e3f4e0879059a7745",
+  "bytes": 448
+ },
+ "beta": {
+  "sha256": "81796e5401095c7e82f88f782408bf10441d3c66ed19b1557b6255fdfa03f860",
+  "bytes": 448
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Seus cães sarnentos...",
+   "refs": [
+    "EVENT_TEXT_INFO:1464668892:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

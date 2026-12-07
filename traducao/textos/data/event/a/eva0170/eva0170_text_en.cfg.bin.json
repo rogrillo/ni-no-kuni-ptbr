@@ -1,0 +1,635 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0170/eva0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8369899bf99cc8d3360556d4fbc11d1ee308b7a30e7358adc5ebf88370f39089",
+  "bytes": 8416
+ },
+ "beta": {
+  "sha256": "d8328ad4009fec28bc693c2c0a4d7d944bdd8b65372195bf8c44b335d987ebb5",
+  "bytes": 8528
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Você é... você é a garotinha que conheci antes, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073708607705:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Uhum. A gente já se encontrou.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073288722840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Então... como você sabe quem eu sou?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072867019355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Eu sinto muito, muito mesmo, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072985824026:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1397020629:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Sua mãe... sinto muito...\\nnão consegui salvá-la.",
+   "refs": [
+    "EVENT_TEXT_INFO:1247798932:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Hã? Eu não—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072004515818:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Por que você pediria desculpas por isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072004515818:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Eu queria salvá-la... de verdade...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071616857771:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Hã? Ei, espera!\\nAonde você... vai?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071616857771:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Ei! Para onde você sumiu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072391648297:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073679401710:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Por que você está falando sozinho?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071716520568:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073292792751:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Ela sumiu de novo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073292792751:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Hã? Quem?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072837501036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Aquela garota estranha...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072990138669:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Essa é a segunda vez que ela tentou falar comigo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072990138669:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "O que foi? Uma garota? Onde?",
+   "refs": [
+    "EVENT_TEXT_INFO:1384562146:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Estranho mesmo, você tem razão—\\nnão vejo ela em lugar nenhum!",
+   "refs": [
+    "EVENT_TEXT_INFO:1268616355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Claro que não!\\nEla sumiu no ar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071966394803:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Bem, de qualquer forma...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071579023602:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Tem algo que eu quero te perguntar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071579023602:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Tem?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072269851441:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "É, claro, vai lá.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072269851441:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Você se incomoda, sabe... de ter um ajudante?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072421169776:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Hã? Um ajudante? Quem você quer dizer?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073650130103:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Caramba, que frieza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073650130103:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "\"Quem você quer dizer?\" ele diz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073263807990:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Por que não me apunhala no coração de uma vez!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071870958944:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Quero dizer, a mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072875093557:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Eu queria saber se estava tudo certo eu ir com você nas suas aventuras, ou se você queria me trocar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072875093557:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "...por um modelo mais novo e mais bonito!",
+   "refs": [
+    "EVENT_TEXT_INFO:541937433:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "Mas parece que já tenho a minha resposta, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1464500111:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "Bem, fique sabendo: se você não tiver fé nas pessoas, nunca vai ver o verdadeiro valor delas, e tem mais—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072789879340:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "Olha só isso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073027460980:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "...Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1354761147:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "Estava no chão... bem onde aquela garota estava...",
+   "refs": [
+    "EVENT_TEXT_INFO:1239102202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "Joga aqui, então.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071995908996:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 43,
+   "pt": "Valeu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071574704837:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 44,
+   "pt": "Ora, quem diria!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072299053318:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "É uma varinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072299053318:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 46,
+   "pt": "Você está falando sério? Uma varinha de verdade?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072417095751:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "Vem cá dar uma olhada, garoto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073671222912:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "Pode parecer um graveto qualquer,\\nmas está todo coberto de escrita mágica, viu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073671222912:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "Tem, é? Uau!\\nÉ assim que as pessoas escrevem no seu mundo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073251067841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 50,
+   "pt": "As runas estão todas desbotadas, então pode ter perdido um pouco de poder...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072895939586:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 51,
+   "pt": "Mas, para os nossos propósitos atuais, é uma beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072510403732:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 52,
+   "pt": "Que legal!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073015031107:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "Que sorte!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073015031107:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 54,
+   "pt": "Mais sorte do que você imagina, Ollie.\\nNossa... nunca pensei que a gente fosse mesmo achar uma...",
+   "refs": [
+    "EVENT_TEXT_INFO:1359112588:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 55,
+   "pt": "Você acha... talvez aquela garota tenha trazido isso aqui para mim?",
+   "refs": [
+    "EVENT_TEXT_INFO:1209620685:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "Perfeito! Agora precisamos de um lugar para lançar nossa magia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072496981698:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 57,
+   "pt": "Para lançar <color:#8>Portal</color>, você vai precisar de um lugar bem grandão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073591599109:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Precisa de espaço pra dar aquela força, sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073204334916:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 59,
+   "pt": "A gente precisa mesmo de tanta... força?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072817103495:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 60,
+   "pt": "Gah, que tipo de pergunta é essa? A magia é especial, né? É sagrada, certo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072968561606:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 61,
+   "pt": "Você tem que lançar magias no melhor ambiente possível.",
+   "refs": [
+    "EVENT_TEXT_INFO:1414364937:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 62,
+   "pt": "Você é mesmo novato nisso, né? Isso aqui é coisa de iniciante!",
+   "refs": [
+    "EVENT_TEXT_INFO:1297501768:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 63,
+   "pt": "Oh. Uh... desculpa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072054284086:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 64,
+   "pt": "Agora, me leva pra algum lugar bem espaçoso.\\nTem que ter um por perto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071634267767:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 65,
+   "pt": "Hã... a praça da cidade, acho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072356953524:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

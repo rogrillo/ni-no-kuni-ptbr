@@ -1,0 +1,185 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0190/evd0190_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "37c9b811cce5a7e79a43d78ebc81a97da74330611bc62e3424c1d75c4bf72959",
+  "bytes": 2704
+ },
+ "beta": {
+  "sha256": "113c27d8be24434d9897d66894737fa4da549319f025c6e6f608d1e38831087f",
+  "bytes": 2752
+ },
+ "entradas": [
+  {
+   "i": 1,
+   "pt": "Você... está com dificuldades?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072623916067:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Hum. E ele falava tão bem de si mesmo...",
+   "refs": [
+    "EVENT_TEXT_INFO:1944890123:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tolo! Ele realmente achava que o guardião do vulcão poderia derrotar o Puro de Coração?",
+   "refs": [
+    "EVENT_TEXT_INFO:1794611786:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Receio que nosso Executor esteja um tanto... sem dentes.",
+   "refs": [
+    "EVENT_TEXT_INFO:1104857481:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hum. Talvez ele tenha esquecido as ordens?",
+   "refs": [
+    "EVENT_TEXT_INFO:1489107144:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Bom, Shadar?",
+   "refs": [
+    "EVENT_TEXT_INFO:394292751:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "E agora?",
+   "refs": [
+    "EVENT_TEXT_INFO:394292751:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Desta vez, não deixarei nada ao acaso.\\nDesta vez, ele sofrerá por minha própria mão.",
+   "refs": [
+    "EVENT_TEXT_INFO:245063502:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Então, finalmente chegamos a isso!",
+   "refs": [
+    "EVENT_TEXT_INFO:632687757:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "E já não era sem tempo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1017986508:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Vossas Graças, silêncio, por favor.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072555405571:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Muito bem, Shadar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072135512130:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Concederei a você um novo poder.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072135512130:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "O poder de convocar a tempestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072990826708:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Vossa Radiância me honra.",
+   "refs": [
+    "EVENT_TEXT_INFO:1915666748:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Desta vez, ele será destruído.",
+   "refs": [
+    "EVENT_TEXT_INFO:38024627:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Não me decepcione, Executor.",
+   "refs": [
+    "EVENT_TEXT_INFO:1798697085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

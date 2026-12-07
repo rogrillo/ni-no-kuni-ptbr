@@ -1,0 +1,1056 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-map_region_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d00aeb9da62228696b076c0eea084a96c5f3d5122d27b3313cfe126923bc69b6",
+  "bytes": 31472
+ },
+ "beta": {
+  "sha256": "c55697b2953f632d742d18b7bfe520f470dbfa66b52c71750fc5a66c1b6c6652",
+  "bytes": 31648
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Colinas Ondulantes",
+   "refs": [
+    "NOUN_INFO:18446744071588479749:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Colinas Ondulantes - Oeste",
+   "refs": [
+    "NOUN_INFO:412766911:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Colinas Ondulantes - Leste",
+   "refs": [
+    "NOUN_INFO:1872585257:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Bosque Dourado - Norte",
+   "refs": [
+    "NOUN_INFO:18446744073474275210:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Bosque Dourado - Sul",
+   "refs": [
+    "NOUN_INFO:18446744071679428380:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Areias Reluzentes - Oeste",
+   "refs": [
+    "NOUN_INFO:536319654:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Areias Reluzentes - Leste",
+   "refs": [
+    "NOUN_INFO:1760601648:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Montanhas Fumegantes",
+   "refs": [
+    "NOUN_INFO:18446744073580559265:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Brejos - Oeste",
+   "refs": [
+    "NOUN_INFO:18446744071818480439:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Brejos - Leste",
+   "refs": [
+    "NOUN_INFO:18446744073433711314:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Costa dos Naufrágios",
+   "refs": [
+    "NOUN_INFO:18446744071973646916:0/5",
+    "NOUN_INFO:1757343498:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Montanha da Caveira - Sul",
+   "refs": [
+    "NOUN_INFO:25256958:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Montanha da Caveira - Norte",
+   "refs": [
+    "NOUN_INFO:1988514664:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ermos",
+   "refs": [
+    "NOUN_INFO:18446744073321760459:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ilha dos Cisnes",
+   "refs": [
+    "NOUN_INFO:18446744072097232477:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ilha do Patinho Feio",
+   "refs": [
+    "NOUN_INFO:116172775:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Mesas do Gigante",
+   "refs": [
+    "NOUN_INFO:1911265137:0/5",
+    "NOUN_INFO:30354116:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Ilha Sexta-Feira",
+   "refs": [
+    "NOUN_INFO:18446744073194998496:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Ilha de Robinson",
+   "refs": [
+    "NOUN_INFO:18446744071936653942:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Degraus do Gênio",
+   "refs": [
+    "NOUN_INFO:18446744072713556241:0/5",
+    "NOUN_INFO:1627956001:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Maravilhas do Inverno - Sul",
+   "refs": [
+    "NOUN_INFO:731564942:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Maravilhas do Inverno - Norte",
+   "refs": [
+    "NOUN_INFO:18446744072410602036:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ilhas dos Guizos",
+   "refs": [
+    "NOUN_INFO:18446744072729438882:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Parquinho do Jack Frost",
+   "refs": [
+    "NOUN_INFO:1542471425:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Ilha Scrooge",
+   "refs": [
+    "NOUN_INFO:18446744072467930669:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Planície do Ferro-Gusa - Sul",
+   "refs": [
+    "NOUN_INFO:18446744072473146167:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Planície do Ferro-Gusa - Norte",
+   "refs": [
+    "NOUN_INFO:793027213:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Desfiladeiro Fantasma",
+   "refs": [
+    "NOUN_INFO:1480823323:0/5",
+    "NOUN_INFO:18446744073247118663:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Penhasco do Bode - Sul",
+   "refs": [
+    "NOUN_INFO:18446744072739030968:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Penhasco do Bode - Norte",
+   "refs": [
+    "NOUN_INFO:18446744072386262830:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Caminho da Ruína",
+   "refs": [
+    "NOUN_INFO:673801876:0/5",
+    "NOUN_INFO:218919026:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Mina de Ninguém",
+   "refs": [
+    "NOUN_INFO:1596872194:0/5",
+    "NOUN_INFO:2047557860:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Coroa Partida",
+   "refs": [
+    "NOUN_INFO:18446744072896990099:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "O Fuso",
+   "refs": [
+    "NOUN_INFO:18446744072511453957:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Ilha Solitária",
+   "refs": [
+    "NOUN_INFO:18446744071964247528:0/5",
+    "NOUN_INFO:18446744072652884635:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Baía do Trapalhão",
+   "refs": [
+    "NOUN_INFO:18446744071651027462:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Ilha Ruiva",
+   "refs": [
+    "NOUN_INFO:18446744073479543440:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Penhasco da Tartaruga",
+   "refs": [
+    "NOUN_INFO:1815007027:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Concha do Eremita",
+   "refs": [
+    "NOUN_INFO:455737253:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Ilhas Invernais - Norte",
+   "refs": [
+    "NOUN_INFO:18446744073522973510:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Ilhas Invernais - Sul",
+   "refs": [
+    "NOUN_INFO:1843944188:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Terras do Verão - Noroeste",
+   "refs": [
+    "NOUN_INFO:451897962:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Terras do Verão - Sudoeste",
+   "refs": [
+    "NOUN_INFO:18446744071638351817:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Autumnia - Oeste",
+   "refs": [
+    "NOUN_INFO:18446744073500675935:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Terras do Verão - Sudeste",
+   "refs": [
+    "NOUN_INFO:1787141861:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Autumnia - Norte",
+   "refs": [
+    "NOUN_INFO:495103603:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Autumnia - Sul",
+   "refs": [
+    "NOUN_INFO:18446744071784215522:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Terras do Verão - Norte",
+   "refs": [
+    "NOUN_INFO:18446744073612723060:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Terras do Verão - Leste",
+   "refs": [
+    "NOUN_INFO:18446744072014858897:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Ilhas da Primavera",
+   "refs": [
+    "NOUN_INFO:18446744073407183367:0/5",
+    "NOUN_INFO:2042162686:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Terras do Verão - Sul",
+   "refs": [
+    "NOUN_INFO:1962109885:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Ilhas da Primavera - Sudoeste",
+   "refs": [
+    "NOUN_INFO:18446744072058097288:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Mar Aberto",
+   "refs": [
+    "NOUN_INFO:1939779492:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Enseada dos Náufragos",
+   "refs": [
+    "NOUN_INFO:1460172553:0/5",
+    "NOUN_INFO:18446744072584053387:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Terra das Fadas",
+   "refs": [
+    "NOUN_INFO:18446744073571100160:0/5",
+    "NOUN_INFO:18446744072872083625:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Floresta Profunda e Escura",
+   "refs": [
+    "NOUN_INFO:1907698254:0/5",
+    "NOUN_INFO:1236223182:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Cachoeiras Sussurrantes",
+   "refs": [
+    "NOUN_INFO:18446744073319250932:0/5",
+    "NOUN_INFO:18446744072094436194:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Poço Ding Dong",
+   "refs": [
+    "NOUN_INFO:18446744073380434679:0/5",
+    "NOUN_INFO:1969963853:0/5",
+    "NOUN_INFO:40661979:0/5",
+    "NOUN_INFO:18446744073035043181:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Velho Fumegante",
+   "refs": [
+    "NOUN_INFO:1423865234:0/5",
+    "NOUN_INFO:18446744072868013096:0/5",
+    "NOUN_INFO:18446744072112366075:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Cofre das Lágrimas",
+   "refs": [
+    "NOUN_INFO:18446744073690135833:0/5",
+    "NOUN_INFO:1742662819:0/5",
+    "NOUN_INFO:1321369815:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Trilha das Lápides",
+   "refs": [
+    "NOUN_INFO:18446744072211443023:0/5",
+    "NOUN_INFO:1069415669:0/5",
+    "NOUN_INFO:1220201571:0/5",
+    "NOUN_INFO:379392566:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Gruta Cintilante",
+   "refs": [
+    "NOUN_INFO:1583393808:0/5",
+    "NOUN_INFO:18446744072760196522:0/5",
+    "NOUN_INFO:18446744072374635836:0/5",
+    "NOUN_INFO:18446744072425928533:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Pântanos do Miasma",
+   "refs": [
+    "NOUN_INFO:18446744073287814005:0/5",
+    "NOUN_INFO:2144705231:0/5",
+    "NOUN_INFO:1985649619:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Bosque Dourado",
+   "refs": [
+    "NOUN_INFO:1289028606:0/5",
+    "NOUN_INFO:18446744073002570308:0/5",
+    "NOUN_INFO:1354003855:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Templo dos Desafios",
+   "refs": [
+    "NOUN_INFO:18446744072921168711:0/5",
+    "NOUN_INFO:18446744072884379692:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Torre de Marfim",
+   "refs": [
+    "NOUN_INFO:1774083106:0/5",
+    "NOUN_INFO:18446744073453112728:0/5",
+    "NOUN_INFO:18446744071691058446:0/5",
+    "NOUN_INFO:433367213:0/5",
+    "NOUN_INFO:1859360827:0/5",
+    "NOUN_INFO:18446744073572895105:0/5",
+    "NOUN_INFO:18446744072532512954:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Montanha da Caveira",
+   "refs": [
+    "NOUN_INFO:18446744072698172585:0/5",
+    "NOUN_INFO:18446744073469935280:0/5",
+    "NOUN_INFO:1473884566:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Cassino da Cripta",
+   "refs": [
+    "NOUN_INFO:432068288:0/5",
+    "NOUN_INFO:712046726:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Caverna do Alquimista",
+   "refs": [
+    "NOUN_INFO:18446744072883078053:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Eremitério",
+   "refs": [
+    "NOUN_INFO:18446744073505942037:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Caverna do Caranguejo",
+   "refs": [
+    "NOUN_INFO:18446744072442695877:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Vale do Granizo",
+   "refs": [
+    "NOUN_INFO:18446744071714994549:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Mina Abandonada",
+   "refs": [
+    "NOUN_INFO:993895781:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Clareira da Floresta",
+   "refs": [
+    "NOUN_INFO:18446744072133222448:0/5",
+    "NOUN_INFO:18446744073267796704:0/5",
+    "NOUN_INFO:1967741115:0/5",
+    "NOUN_INFO:18446744073437151547:0/5",
+    "NOUN_INFO:18446744072239709163:0/5",
+    "NOUN_INFO:18446744073692110830:0/5",
+    "NOUN_INFO:614421150:0/5",
+    "NOUN_INFO:1665083470:0/5",
+    "NOUN_INFO:966418982:0/5",
+    "NOUN_INFO:2117736694:0/5",
+    "NOUN_INFO:18446744073487692163:0/5",
+    "NOUN_INFO:18446744072457997139:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "O Vazio",
+   "refs": [
+    "NOUN_INFO:18446744072230402053:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "Colinas Ondulantes",
+   "refs": [
+    "NOUN_INFO:1876110099:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Areias Reluzentes",
+   "refs": [
+    "NOUN_INFO:18446744073556097705:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Sopé Fumegante",
+   "refs": [
+    "NOUN_INFO:18446744071593347647:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Costa dos Náufragos",
+   "refs": [
+    "NOUN_INFO:532275100:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Ilhas dos Cisnes",
+   "refs": [
+    "NOUN_INFO:18446744071674301990:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Ilhas Crusoé",
+   "refs": [
+    "NOUN_INFO:370119607:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Ilhas Invernais",
+   "refs": [
+    "NOUN_INFO:18446744072734040984:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Planície do Ferro-Gusa",
+   "refs": [
+    "NOUN_INFO:2103870717:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "Penhasco do Bode",
+   "refs": [
+    "NOUN_INFO:18446744071887709649:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "Ilhas Outonais",
+   "refs": [
+    "NOUN_INFO:18446744073223147870:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "Mar - Norte das Ilhas Invernais",
+   "refs": [
+    "NOUN_INFO:18446744073474937770:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "Mar - Sul das Ilhas Invernais",
+   "refs": [
+    "NOUN_INFO:1796030992:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Mar - Noroeste das Terras do Verão",
+   "refs": [
+    "NOUN_INFO:470446726:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Mar - Sudoeste das Terras do Verão",
+   "refs": [
+    "NOUN_INFO:18446744071602890533:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Mar - Oeste de Autumnia",
+   "refs": [
+    "NOUN_INFO:18446744073531938739:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Mar - Sudeste das Terras do Verão",
+   "refs": [
+    "NOUN_INFO:1818265097:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Mar - Norte de Autumnia",
+   "refs": [
+    "NOUN_INFO:459781791:0/5",
+    "NOUN_INFO:18446744073381537522:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Mar - Sul de Autumnia",
+   "refs": [
+    "NOUN_INFO:18446744071760816910:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "Mar - Norte das Terras do Verão",
+   "refs": [
+    "NOUN_INFO:18446744073657097112:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "Mar - Leste das Terras do Verão",
+   "refs": [
+    "NOUN_INFO:18446744072033407613:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "Mar - Reino da Primavera",
+   "refs": [
+    "NOUN_INFO:18446744073359270635:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Mar - Sul das Terras do Verão",
+   "refs": [
+    "NOUN_INFO:1914073937:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "Mar - Teeheeti",
+   "refs": [
+    "NOUN_INFO:85017543:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "Mar - Sudoeste do Reino da Primavera",
+   "refs": [
+    "NOUN_INFO:18446744072022775396:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

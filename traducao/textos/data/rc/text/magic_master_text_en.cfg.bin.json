@@ -1,0 +1,672 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/magic_master_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "984148da675b208c4642e3758790a432d169c09e10b2ad2cf7581eb67f0d72d8",
+  "bytes": 10496
+ },
+ "beta": {
+  "sha256": "27f91f0535f5762d874ca504dd2d425531d6067db8cc37e198b7205b72e2abfa",
+  "bytes": 10528
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Criar Familiar</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072684809050:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Portal</color>!",
+   "refs": [
+    "TEXT_INFO:1541602016:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Toque Curativo</color>!",
+   "refs": [
+    "TEXT_INFO:753257078:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Extrair Veneno</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072409407445:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Mão Curativa</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072728506179:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Colher Coração</color>!",
+   "refs": [
+    "TEXT_INFO:1552891641:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Doar Coração</color>!",
+   "refs": [
+    "TEXT_INFO:730336879:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Destrancar</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072555533310:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Viajar</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072840291176:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Levitar</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072316496525:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Outro Eu</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073104562715:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Sumir</color>!",
+   "refs": [
+    "TEXT_INFO:1123666849:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Mapear Baús</color>!",
+   "refs": [
+    "TEXT_INFO:905902903:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Véu</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072293609108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Lâmpada Mágica</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073115885058:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Língua da Natureza</color>!",
+   "refs": [
+    "TEXT_INFO:1167331256:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Acelerar Crescimento</color>!",
+   "refs": [
+    "TEXT_INFO:848510766:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Imitar</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072135385791:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Evacuar</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072990954025:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Buscar Fortuna</color>!",
+   "refs": [
+    "TEXT_INFO:18446744071693859150:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Rejuvenescer</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073455651288:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Fundir</color>!",
+   "refs": [
+    "TEXT_INFO:1775540322:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Ruptura Temporal</color>!",
+   "refs": [
+    "TEXT_INFO:517187828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Proteção</color>!",
+   "refs": [
+    "TEXT_INFO:18446744071574076759:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Nix</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073570094529:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Ingrediente Secreto</color>!",
+   "refs": [
+    "TEXT_INFO:1857641595:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Pão da Vida</color>!",
+   "refs": [
+    "TEXT_INFO:431910125:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Ponte</color>!",
+   "refs": [
+    "TEXT_INFO:18446744071713157500:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Mediunidade</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073676407274:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Fio de Marionete</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072078084111:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Visão do Passado</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073336715417:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Mente Aberta</color>!",
+   "refs": [
+    "TEXT_INFO:1892657443:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Fardo</color>!",
+   "refs": [
+    "TEXT_INFO:130587061:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Bobo da Sorte</color>!",
+   "refs": [
+    "TEXT_INFO:18446744071992773654:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Mudar Forma</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073418783872:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Encolher</color>!",
+   "refs": [
+    "TEXT_INFO:2007133498:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Virar Gato</color>!",
+   "refs": [
+    "TEXT_INFO:10837420:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Virar Peixe</color>!",
+   "refs": [
+    "TEXT_INFO:18446744071832223805:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Aguaceiro</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073292050603:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Tempestade</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072929435336:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Bola de Fogo</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072208477790:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Pulso</color>!",
+   "refs": [
+    "TEXT_INFO:1066287076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Congelamento</color>!",
+   "refs": [
+    "TEXT_INFO:1216941938:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Flecha de Luz</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073020480209:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Desencadear</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072131095111:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Evenstar</color>!",
+   "refs": [
+    "TEXT_INFO:954465277:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Astra</color>!",
+   "refs": [
+    "TEXT_INFO:1340394347:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Terremoto</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073161922298:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Maçã Envenenada</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072239244908:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Vassoura Viva</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072780214153:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Recebeu a página da magia <color:#8>Cinzas da Ressurreição</color>!",
+   "refs": [
+    "TEXT_INFO:18446744072629280543:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Você recebeu uma página sobre a magia <color:#8>Mornstar</color>!",
+   "refs": [
+    "TEXT_INFO:647302821:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Você obteve novas fórmulas!",
+   "refs": [
+    "TEXT_INFO:18446744071619040372:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Você obteve uma nova fórmula!",
+   "refs": [
+    "TEXT_INFO:18446744072962624359:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 57,
+   "pt": "Você obteve uma página sobre o mandragorer!",
+   "refs": [
+    "TEXT_INFO:2035527223:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Você obteve uma página sobre o Guardião da Floresta!",
+   "refs": [
+    "TEXT_INFO:399828383:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Você obteve uma página sobre Gladiataur!",
+   "refs": [
+    "TEXT_INFO:18446744071811478565:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Você obteve uma página sobre Bashura!",
+   "refs": [
+    "TEXT_INFO:18446744073606431923:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Você obteve uma página sobre Moltaan!",
+   "refs": [
+    "TEXT_INFO:1740509456:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Você obteve uma página sobre a Royal Jelly!",
+   "refs": [
+    "TEXT_INFO:280568198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Você obteve uma página sobre Cerboreas!",
+   "refs": [
+    "TEXT_INFO:18446744071724625980:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Você obteve um novo conto maravilhoso!",
+   "refs": [
+    "TEXT_INFO:18446744073210275264:0/2",
+    "TEXT_INFO:2067068026:0/2",
+    "TEXT_INFO:204719340:0/2",
+    "TEXT_INFO:18446744071869780303:0/2",
+    "TEXT_INFO:18446744073261834713:0/2",
+    "TEXT_INFO:2086219875:0/2",
+    "TEXT_INFO:190710005:0/2",
+    "TEXT_INFO:18446744072029805924:0/2",
+    "TEXT_INFO:18446744073389092338:0/2",
+    "TEXT_INFO:18446744071765599255:0/2",
+    "TEXT_INFO:18446744073628193921:0/2",
+    "TEXT_INFO:1647297851:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Você obteve uma nova página de \"Regiões do Mundo\"!",
+   "refs": [
+    "TEXT_INFO:2130307876:0/2",
+    "TEXT_INFO:18446744073305897630:0/2",
+    "TEXT_INFO:18446744071846726152:0/2",
+    "TEXT_INFO:244522923:0/2",
+    "TEXT_INFO:2039754557:0/2",
+    "TEXT_INFO:18446744073183002247:0/2",
+    "TEXT_INFO:18446744071958056465:0/2",
+    "TEXT_INFO:119886720:0/2",
+    "TEXT_INFO:1881301782:0/2",
+    "TEXT_INFO:283503347:0/2",
+    "TEXT_INFO:1742920293:0/2",
+    "TEXT_INFO:18446744073691433951:0/2",
+    "TEXT_INFO:18446744071728577353:0/2",
+    "TEXT_INFO:394800874:0/2",
+    "TEXT_INFO:1619992188:0/2",
+    "TEXT_INFO:18446744073600913350:0/2",
+    "TEXT_INFO:18446744071805435728:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

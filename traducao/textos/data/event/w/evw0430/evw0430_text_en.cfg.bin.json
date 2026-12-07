@@ -1,0 +1,75 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0430/evw0430_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0c19910958e4deb60e338e6ce787a284b92803d035a125158641e00ca752276a",
+  "bytes": 1264
+ },
+ "beta": {
+  "sha256": "76b451d988b496c33e0c6f55aa7f5536ebc139ec980b69b82326a550fcbd2d5c",
+  "bytes": 1296
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "O Sábio das Eras, derrotado em combate!?\\n...Quando foi que você ficou tão forte, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Eu diria que você está bem perto de virar um sábio também. Continue assim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Está indo bem, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ha ha ha! Não faça essa cara de surpresa! Você devia saber que eu seria o desafio final do Solosseum! Mas, também, você é meio lerdo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Para ser sincero, não achei que você chegaria tão longe...\\nVocê obviamente ficou mais forte desde a última vez que te vi.\\nO que posso dizer? Sou um professor incrível.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ainda assim, duvido que você me dê muito trabalho. Aliás, prevejo outra vitória fácil do Sábio Supremo! Que tédio!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

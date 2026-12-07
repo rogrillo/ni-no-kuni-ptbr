@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3af3201e150686fe9657e54a660acf4959b781bec44e3da78d5dac2d47319088",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "093de67ed37d02aed73dd7a5c95cc3f07a25e4013ed943bc5fb521fdd0f30608",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá ao Palácio Porcino e mostre as pedras mágicas ao Marcassin!",
+   "refs": [
+    "TEXT_INFO:154825044:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

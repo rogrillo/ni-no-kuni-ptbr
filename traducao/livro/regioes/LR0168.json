@@ -1,0 +1,439 @@
+{
+ "spread": "LR0168",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Lições para Aspirantes a Mago 16 (Clareiras Ocultas da Floresta) / Xanadu",
+ "manter": [
+  {
+   "rect": [
+    494,
+    166,
+    34,
+    24
+   ],
+   "motivo": "numeral \"16\" do título (arte)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "d60e9543738bbcb6",
+ "preservadas": [
+  {
+   "id": "b3",
+   "rect": [
+    516,
+    326,
+    102,
+    18
+   ],
+   "motivo": "borda inferior da faixa curva do título (arte)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    224,
+    388,
+    567,
+    179
+   ],
+   "motivo": "subtítulo e texto de Os Lares Secretos juntos (texto em @x101 e @x102)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1580,
+    144,
+    33,
+    24
+   ],
+   "motivo": "nome preservado Xanadu (faixa do título)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1604,
+    367,
+    338,
+    79
+   ],
+   "motivo": "início da introdução de Xanadu (texto em @x111)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1604,
+    447,
+    399,
+    108
+   ],
+   "motivo": "fim da introdução de Xanadu e aba direita juntos (texto em @x111 e @x110)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1977,
+    550,
+    26,
+    36
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1977,
+    581,
+    19,
+    21
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1977,
+    607,
+    26,
+    45
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1977,
+    655,
+    26,
+    18
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1594,
+    680,
+    114,
+    12
+   ],
+   "motivo": "borda superior da faixa escura direita (arte)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1532,
+    692,
+    216,
+    44
+   ],
+   "motivo": "faixa escura Essential Information direita (texto em @x112)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1532,
+    732,
+    236,
+    12
+   ],
+   "motivo": "borda inferior da faixa escura direita (arte)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    316,
+    130,
+    388,
+    40
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0168:b:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    304,
+    272,
+    380,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 15,
+   "firstBase": 308,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0168:b:r2"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0168:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    280,
+    662,
+    460,
+    36
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "residuoOk": "borda decorativa (arte); sem tinta inglesa",
+   "unit": "book:LR0168:b:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    220,
+    708,
+    576,
+    154
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0168:b:r7"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    44,
+    746,
+    52,
+    368
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda inferior do selo 16 (arte); sem tinta inglesa",
+   "unit": "book:LR0168:b:r8"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1284,
+    304,
+    548,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 15.5,
+   "unit": "book:LR0168:b:r10"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1964,
+    700,
+    40,
+    210
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0168:b:r20"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1390,
+    766,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0168:b:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1390,
+    814,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0168:b:r22"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    1390,
+    860,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0168:b:r23"
+  },
+  {
+   "id": "r24",
+   "rect": [
+    1390,
+    908,
+    460,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0168:b:r24"
+  },
+  {
+   "id": "r25",
+   "rect": [
+    1610,
+    1008,
+    280,
+    38
+   ],
+   "family": "titulo",
+   "xh": 12.5,
+   "unit": "book:LR0168:b:r25"
+  },
+  {
+   "id": "r26",
+   "rect": [
+    1584,
+    1060,
+    362,
+    110
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0168:b:r26"
+  },
+  {
+   "id": "r27",
+   "rect": [
+    1352,
+    1208,
+    224,
+    28
+   ],
+   "family": "texto",
+   "align": "center",
+   "xh": 9,
+   "atlas": true,
+   "unit": "book:LR0168:b:r27"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    220,
+    384,
+    576,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "unit": "book:LR0168:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    220,
+    428,
+    576,
+    146
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0168:b:rx102"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0168:b:rx110"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1600,
+    364,
+    346,
+    196
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0168:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1526,
+    684,
+    238,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "claro": true,
+   "arco": 14,
+   "ink": [
+    178,
+    60,
+    42
+   ],
+   "xh": 10.2,
+   "firstBase": 717,
+   "restoCor": 25,
+   "residuoOk": "borda da faixa escura (arte); sem tinta inglesa",
+   "unit": "book:LR0168:b:rx112"
+  }
+ ]
+}

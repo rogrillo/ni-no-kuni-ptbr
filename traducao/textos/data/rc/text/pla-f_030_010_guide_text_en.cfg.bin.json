@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-f_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "806526646a9979c8393f8125063e36892c64ec23e5520afde5ed30814f26048e",
+  "bytes": 848
+ },
+ "beta": {
+  "sha256": "a6d330b5e381cde8d16de861301873b8a3ad8d60cd327fa4a06fa77f1703ce98",
+  "bytes": 832
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Infiltre-se no palácio disfarçado de soldado raso!",
+   "refs": [
+    "TEXT_INFO:18446744071921251859:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Passe pelo palácio sem ser visto!",
+   "refs": [
+    "TEXT_INFO:207742889:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Desça pelo bueiro!",
+   "refs": [
+    "TEXT_INFO:2070337343:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

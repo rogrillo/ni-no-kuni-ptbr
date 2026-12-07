@@ -1,0 +1,43 @@
+{
+ "spread": "top_chap5",
+ "plane": "b",
+ "planes": [
+  "b",
+  "a"
+ ],
+ "secao": "Auxiliar: Índice do Capítulo 5 (Criaturas e Familiares)",
+ "window": [
+  2900,
+  1500,
+  3800,
+  500
+ ],
+ "atlasOwn": false,
+ "regions": [
+  {
+   "id": "scroll",
+   "rect": [
+    4340,
+    1632,
+    870,
+    118
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 22,
+   "unit": "book:top_chap5:ab:scroll",
+   "atlas": true
+  },
+  {
+   "id": "sub",
+   "rect": [
+    3403,
+    1888,
+    1040,
+    90
+   ],
+   "family": "titulo",
+   "unit": "book:top_chap5:ab:sub"
+  }
+ ]
+}

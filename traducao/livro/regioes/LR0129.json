@@ -1,0 +1,424 @@
+{
+ "spread": "LR0129",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Nobilia): introdução ao gênero; Feras Lendárias 14 (A Árvore Resplandecente); Mandragorer",
+ "atlasOwn": false,
+ "skeleton": "d5dfeb3708c5cd61",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    488,
+    274,
+    60,
+    55
+   ],
+   "motivo": "cabeçalho do gênero Nobilia (preservado)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    370,
+    394,
+    566,
+    77
+   ],
+   "motivo": "lema e início da descrição dos Nobilia juntos pela caixa automática (texto em @x107 e @x108)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    370,
+    471,
+    567,
+    158
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    268,
+    1006,
+    590,
+    320
+   ],
+   "motivo": "subtítulo e lenda juntos pela caixa automática (texto em @x109 e @x110)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1737,
+    125,
+    96,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Nobilia (preservado)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1596,
+    213,
+    234,
+    50
+   ],
+   "motivo": "nome da espécie Mandragorer (preservado)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1492,
+    279,
+    449,
+    246
+   ],
+   "motivo": "(texto em @x111, @x112, @x113)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Nobilia (preservada)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1174,
+    940,
+    155,
+    35
+   ],
+   "motivo": "nome da forma Pandoragorer (preservado)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1455,
+    940,
+    153,
+    35
+   ],
+   "motivo": "nome da forma Mendragorer (preservado)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1736,
+    940,
+    148,
+    35
+   ],
+   "motivo": "nome da forma Tundragorer (preservado)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "(texto em @x101, @x102, @x103)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1150,
+    1156,
+    782,
+    130
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1431,
+    1294,
+    70,
+    16
+   ],
+   "motivo": "(texto em @x105)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    1150,
+    1155,
+    200,
+    131
+   ],
+   "motivo": "(texto em @x104)"
+  },
+  {
+   "id": "b21",
+   "rect": [
+    1416,
+    1155,
+    232,
+    156
+   ],
+   "motivo": "(texto em @x105)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    488,
+    274,
+    60,
+    55
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r4",
+   "rect": [
+    40,
+    412,
+    60,
+    268
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0129:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    696,
+    64,
+    352
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0129:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    460,
+    790,
+    240,
+    38
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 466,
+   "unit": "book:LR0129:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    270,
+    919,
+    384,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0129:ab:r7"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0129:b:r12"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    370,
+    390,
+    566,
+    38
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0129:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    370,
+    440,
+    566,
+    196
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0129:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    268,
+    1001,
+    384,
+    60
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0129:ab:rx109"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    268,
+    1068,
+    590,
+    264
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0129:ab:rx110"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    271,
+    452,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0129:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0129:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0129:b:rx113"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0129:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0129:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0129:b:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0129:b:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0129:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0129:b:rx106"
+  }
+ ]
+}

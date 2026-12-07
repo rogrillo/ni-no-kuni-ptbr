@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_090_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e525e82227c242a74ece4a1e3f9d6d56a171dd267479b38087b1bc6ba4335dd5",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "c82bbeeddc0fb14338a4d3d313742e331b3c58f5303e0fa8841ccc848973d689",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Prove seu valor no desafio final: o Teste de Força!",
+   "refs": [
+    "TEXT_INFO:18446744072043392702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,553 @@
+{
+ "spread": "LR0042",
+ "plane": "b",
+ "planes": [
+  "b",
+  "a"
+ ],
+ "pages": [
+  82,
+  83
+ ],
+ "secao": "Fórmulas alquímicas",
+ "regions": [
+  {
+   "id": "alch",
+   "rect": [
+    120,
+    124,
+    236,
+    40
+   ],
+   "family": "titulo",
+   "residuoOk": "8 px da borda superior do fio horizontal abaixo do título (arte); sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0042:ab:alch"
+  },
+  {
+   "id": "abaE1",
+   "rect": [
+    44,
+    575,
+    52,
+    100
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "residuoOk": "2 px do ornamento alaranjado da aba (arte); sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0042:ab:abaE1"
+  },
+  {
+   "id": "abaE2",
+   "rect": [
+    44,
+    700,
+    40,
+    250
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "unit": "book:LR0042:ab:abaE2"
+  },
+  {
+   "id": "abaD1",
+   "rect": [
+    1964,
+    575,
+    44,
+    100
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "unit": "book:LR0042:ab:abaD1"
+  },
+  {
+   "id": "abaD2",
+   "rect": [
+    1968,
+    700,
+    40,
+    250
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "xh": 14,
+   "unit": "book:LR0042:ab:abaD2"
+  },
+  {
+   "id": "h1",
+   "rect": [
+    124,
+    380,
+    280,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:b:h1"
+  },
+  {
+   "id": "m1t",
+   "rect": [
+    120,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:b:m1t"
+  },
+  {
+   "id": "m1",
+   "rect": [
+    158,
+    466,
+    250,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:b:m1"
+  },
+  {
+   "id": "h2",
+   "rect": [
+    540,
+    380,
+    228,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:b:h2"
+  },
+  {
+   "id": "m2t",
+   "rect": [
+    536,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:b:m2t"
+  },
+  {
+   "id": "m2",
+   "rect": [
+    576,
+    472,
+    318,
+    82
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:b:m2"
+  },
+  {
+   "id": "h3",
+   "rect": [
+    124,
+    795,
+    280,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h3"
+  },
+  {
+   "id": "m3t",
+   "rect": [
+    120,
+    858,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m3t"
+  },
+  {
+   "id": "m3a",
+   "rect": [
+    158,
+    880,
+    250,
+    63
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m3a"
+  },
+  {
+   "id": "m3b",
+   "rect": [
+    174,
+    930,
+    250,
+    38
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m3b"
+  },
+  {
+   "id": "h4",
+   "rect": [
+    540,
+    795,
+    228,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h4"
+  },
+  {
+   "id": "m4t",
+   "rect": [
+    536,
+    858,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m4t"
+  },
+  {
+   "id": "m4",
+   "rect": [
+    576,
+    886,
+    298,
+    82
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m4"
+  },
+  {
+   "id": "cat1",
+   "rect": [
+    150,
+    1068,
+    300,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0042:ab:cat1"
+  },
+  {
+   "id": "h5",
+   "rect": [
+    124,
+    1208,
+    280,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h5"
+  },
+  {
+   "id": "m5t",
+   "rect": [
+    120,
+    1280,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m5t"
+  },
+  {
+   "id": "m5",
+   "rect": [
+    158,
+    1302,
+    250,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m5"
+  },
+  {
+   "id": "h6",
+   "rect": [
+    540,
+    1208,
+    228,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:b:h6"
+  },
+  {
+   "id": "m6t",
+   "rect": [
+    536,
+    1280,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:b:m6t"
+  },
+  {
+   "id": "m6",
+   "rect": [
+    574,
+    1302,
+    300,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:b:m6"
+  },
+  {
+   "id": "cat2",
+   "rect": [
+    1181,
+    234,
+    300,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0042:ab:cat2"
+  },
+  {
+   "id": "cat3",
+   "rect": [
+    1601,
+    234,
+    300,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0042:ab:cat3"
+  },
+  {
+   "id": "h7",
+   "rect": [
+    1172,
+    380,
+    260,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h7"
+  },
+  {
+   "id": "m7t",
+   "rect": [
+    1168,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m7t"
+  },
+  {
+   "id": "m7",
+   "rect": [
+    1206,
+    466,
+    250,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m7"
+  },
+  {
+   "id": "h8",
+   "rect": [
+    1588,
+    380,
+    270,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h8"
+  },
+  {
+   "id": "m8t",
+   "rect": [
+    1588,
+    444,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m8t"
+  },
+  {
+   "id": "m8",
+   "rect": [
+    1623,
+    466,
+    270,
+    63
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m8"
+  },
+  {
+   "id": "h9",
+   "rect": [
+    1588,
+    588,
+    270,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h9"
+  },
+  {
+   "id": "m9t",
+   "rect": [
+    1588,
+    652,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m9t"
+  },
+  {
+   "id": "m9",
+   "rect": [
+    1623,
+    674,
+    270,
+    63
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m9"
+  },
+  {
+   "id": "h10",
+   "rect": [
+    1172,
+    795,
+    260,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h10"
+  },
+  {
+   "id": "m10t",
+   "rect": [
+    1168,
+    858,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m10t"
+  },
+  {
+   "id": "m10",
+   "rect": [
+    1206,
+    880,
+    250,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m10"
+  },
+  {
+   "id": "h11",
+   "rect": [
+    1588,
+    795,
+    285,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h11"
+  },
+  {
+   "id": "m11t",
+   "rect": [
+    1588,
+    858,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m11t"
+  },
+  {
+   "id": "m11",
+   "rect": [
+    1623,
+    880,
+    270,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m11"
+  },
+  {
+   "id": "h12",
+   "rect": [
+    1172,
+    1208,
+    260,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:b:h12"
+  },
+  {
+   "id": "m12t",
+   "rect": [
+    1168,
+    1280,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:b:m12t"
+  },
+  {
+   "id": "m12",
+   "rect": [
+    1206,
+    1302,
+    250,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:b:m12"
+  },
+  {
+   "id": "h13",
+   "rect": [
+    1588,
+    1208,
+    285,
+    56
+   ],
+   "family": "titulo",
+   "unit": "book:LR0042:ab:h13"
+  },
+  {
+   "id": "m13t",
+   "rect": [
+    1588,
+    1280,
+    120,
+    26
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m13t"
+  },
+  {
+   "id": "m13",
+   "rect": [
+    1623,
+    1302,
+    270,
+    88
+   ],
+   "family": "texto",
+   "unit": "book:LR0042:ab:m13"
+  }
+ ]
+}

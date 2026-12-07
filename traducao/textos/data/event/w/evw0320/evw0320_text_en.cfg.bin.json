@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0320/evw0320_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b3eb5f0a51e4e57bd2d2efbccf3ce55d559abb245ba037e29f5bb0d7d35d3de2",
+  "bytes": 720
+ },
+ "beta": {
+  "sha256": "b9a51a2976ae5732e94f40ff2f827790209c2ac7cc25b201572bff92f9633885",
+  "bytes": 704
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Hmm... parece que ainda não estamos prontos para alçar voo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Onde estamos...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Somos soldados de Bellicosia, garoto. Você... pretende nos desafiar? Pois bem, se quer briga, briga terá. Mas já aviso: não teremos piedade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

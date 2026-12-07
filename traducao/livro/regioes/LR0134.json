@@ -1,0 +1,259 @@
+{
+ "spread": "LR0134",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Segundo Conto: Os Esquilos e o Espinheiro (meio)",
+ "atlasOwn": false,
+ "skeleton": "2bc2548a4854bbe1",
+ "preservadas": [
+  {
+   "id": "b2",
+   "rect": [
+    454,
+    404,
+    114,
+    15
+   ],
+   "motivo": "filete ornamental (arte)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    477,
+    840,
+    102
+   ],
+   "motivo": "subtítulo e primeira linha juntos pela caixa automática (texto em @x101 e @x102)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    53,
+    581,
+    842,
+    737
+   ],
+   "motivo": "corpo esquerdo e aba juntos (texto em @x102 e @x104)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    1169,
+    193,
+    771,
+    94
+   ],
+   "motivo": "subtítulo direito e primeira linha juntos (texto em @x111 e @x112)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1169,
+    290,
+    834,
+    209
+   ],
+   "motivo": "continuação do corpo direito e aba juntos (texto em @x112 e @x110)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    1170,
+    505,
+    833,
+    98
+   ],
+   "motivo": "continuação do corpo direito e aba juntos (texto em @x112)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1977,
+    600,
+    26,
+    13
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1169,
+    609,
+    834,
+    721
+   ],
+   "motivo": "metade inferior direita ao redor da arte e aba juntos (texto em @x113 e @x114)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1964,
+    700,
+    40,
+    552
+   ],
+   "motivo": "aba inferior direita (texto em @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    118,
+    186,
+    782,
+    162
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0134:b:r1"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    44,
+    380,
+    52,
+    300
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0134:b:r5"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    552
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0134:b:rx104"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0134:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    552
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0134:b:rx114"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    140,
+    470,
+    736,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0134:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    118,
+    540,
+    782,
+    786
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0134:b:rx102"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1360,
+    188,
+    388,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0134:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    254,
+    782,
+    352
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0134:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1164,
+    610,
+    782,
+    724
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     6,
+     21
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0134:b:rx113"
+  }
+ ]
+}

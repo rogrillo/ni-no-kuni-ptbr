@@ -1,0 +1,119 @@
+{
+ "spread": "LR0171",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Página final — Profecia e despedida (página 340)",
+ "atlasOwn": false,
+ "skeleton": "bd813b7e919bad89",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    466,
+    290,
+    80,
+    28
+   ],
+   "motivo": "título linha 1 (texto em @x101)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    458,
+    332,
+    94,
+    21
+   ],
+   "motivo": "título linha 2 (texto em @x101)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    248,
+    360,
+    511,
+    202
+   ],
+   "motivo": "título linha 3 e dedicatória juntos pela caixa automática (texto em @x101 e @x102)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r4",
+   "rect": [
+    270,
+    602,
+    470,
+    424
+   ],
+   "family": "texto",
+   "align": "center",
+   "ink": [
+    160,
+    52,
+    36
+   ],
+   "xh": 10.5,
+   "firstBase": 625,
+   "pitch": 36,
+   "unit": "book:LR0171:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    270,
+    1068,
+    470,
+    34
+   ],
+   "family": "texto",
+   "align": "center",
+   "ink": [
+    160,
+    52,
+    36
+   ],
+   "xh": 10.5,
+   "firstBase": 1092,
+   "unit": "book:LR0171:ab:r5"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    406,
+    284,
+    200,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "ink": [
+    160,
+    52,
+    36
+   ],
+   "xh": 12.5,
+   "firstBase": 310,
+   "pitch": 36,
+   "unit": "book:LR0171:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    240,
+    420,
+    528,
+    150
+   ],
+   "family": "texto",
+   "align": "center",
+   "xh": 10.5,
+   "firstBase": 444,
+   "pitch": 36,
+   "unit": "book:LR0171:ab:rx102"
+  }
+ ]
+}

@@ -1,0 +1,1172 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/titleMenu02/titleMenu02.0.42d_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/titleMenu02/text/bin/t02_en.cfg.bin",
+ "original": {
+  "sha256": "33115827ab7108cc4e1d27c8ddf8f9a2311708d22c0559ebba919f489425154e",
+  "bytes": 8734800,
+  "membroSha256": "28fee4782a5ef0500602ff9d8855b3f8ee6027278d9707dc2f71dcebd4566e7f"
+ },
+ "beta": {
+  "sha256": "9906c82e0e8aad06f088a36eae80ea606209a383f9032695896552f237bcd1f6",
+  "bytes": 8734848
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "[ico_att]Escolha o nível de dificuldade.",
+   "refs": [
+    "TEXT_INFO:18446744072822886718:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Fácil",
+   "refs": [
+    "TEXT_INFO:623896560:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Batalhas mais fáceis. Recomendado para quem prefere se concentrar na história.",
+   "refs": [
+    "TEXT_INFO:18446744073459708244:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Configuração padrão. Prepare-se para algumas batalhas desafiadoras.",
+   "refs": [
+    "TEXT_INFO:373409664:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "A dificuldade pode ser alterada a qualquer momento\\nem \"Opções\", no Menu Principal.",
+   "refs": [
+    "TEXT_INFO:18446744071941131826:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Começar o jogo na\\ndificuldade \"Fácil\"?",
+   "refs": [
+    "TEXT_INFO:256453266:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Começar o jogo na\\ndificuldade \"Normal\"?",
+   "refs": [
+    "TEXT_INFO:1400576474:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Sim",
+   "refs": [
+    "TEXT_INFO:828755931:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Não",
+   "refs": [
+    "TEXT_INFO:18446744073409091925:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Selecionar",
+   "refs": [
+    "TEXT_INFO:962086638:0/2",
+    "TEXT_INFO:18446744072521734009:0/2",
+    "TEXT_INFO:18446744072720101080:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Confirmar",
+   "refs": [
+    "TEXT_INFO:77234882:0/2",
+    "TEXT_INFO:1349038984:0/2",
+    "TEXT_INFO:1785851700:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Voltar à tela de título",
+   "refs": [
+    "TEXT_INFO:18446744072348883214:0/2",
+    "TEXT_INFO:781109401:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Deseja sair do jogo?",
+   "refs": [
+    "TEXT_INFO:888405296:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Opções gráficas",
+   "refs": [
+    "TEXT_INFO:18446744073464354169:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Ajuste as configurações gráficas para obter a melhor experiência visual.",
+   "refs": [
+    "TEXT_INFO:785197485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Resolução da tela",
+   "refs": [
+    "TEXT_INFO:2034277803:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Sim",
+   "refs": [
+    "TEXT_INFO:1430144086:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Não",
+   "refs": [
+    "TEXT_INFO:18446744073413166304:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Voltar sem salvar as configurações?",
+   "refs": [
+    "TEXT_INFO:1502132944:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Modo de exibição",
+   "refs": [
+    "TEXT_INFO:18446744073030329405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Janela",
+   "refs": [
+    "TEXT_INFO:18446744072849234334:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Sem bordas",
+   "refs": [
+    "TEXT_INFO:657970326:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Tela cheia",
+   "refs": [
+    "TEXT_INFO:135337556:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Resolução da tela",
+   "refs": [
+    "TEXT_INFO:18446744073633383013:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Taxa de quadros",
+   "refs": [
+    "TEXT_INFO:569696898:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Ilimitada",
+   "refs": [
+    "TEXT_INFO:846294415:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Modo AA",
+   "refs": [
+    "TEXT_INFO:18446744073106997095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Filtragem anisotrópica",
+   "refs": [
+    "TEXT_INFO:18446744072461732499:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Qualidade das sombras",
+   "refs": [
+    "TEXT_INFO:18446744071688749505:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Padrão",
+   "refs": [
+    "TEXT_INFO:1082342341:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Alta",
+   "refs": [
+    "TEXT_INFO:957669211:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Deseja salvar as alterações?",
+   "refs": [
+    "TEXT_INFO:18446744072590899535:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Controles do gamepad",
+   "refs": [
+    "TEXT_INFO:707009294:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Gamepad não encontrado",
+   "refs": [
+    "TEXT_INFO:18446744071754203202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Opções de controles",
+   "refs": [
+    "TEXT_INFO:18446744072829124816:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Ajustar teclas",
+   "refs": [
+    "TEXT_INFO:18446744071769881142:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Teclas do PC",
+   "refs": [
+    "TEXT_INFO:229498944:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Botões do gamepad",
+   "refs": [
+    "TEXT_INFO:18446744071970774947:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Ação configurável",
+   "refs": [
+    "TEXT_INFO:38174743:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Restaurar padrão",
+   "refs": [
+    "TEXT_INFO:18446744073300291181:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Deseja restaurar as configurações padrão?",
+   "refs": [
+    "TEXT_INFO:846863119:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Configuração",
+   "refs": [
+    "TEXT_INFO:355318133:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Geral",
+   "refs": [
+    "TEXT_INFO:936152802:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Combate",
+   "refs": [
+    "TEXT_INFO:18446744073343809243:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Menu de combate",
+   "refs": [
+    "TEXT_INFO:792963445:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Interação",
+   "refs": [
+    "TEXT_INFO:1390501736:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Andar",
+   "refs": [
+    "TEXT_INFO:183017676:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Frente",
+   "refs": [
+    "TEXT_INFO:18446744072216272697:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Trás",
+   "refs": [
+    "TEXT_INFO:18446744071894042861:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Esquerda",
+   "refs": [
+    "TEXT_INFO:18446744072853979853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Direita",
+   "refs": [
+    "TEXT_INFO:1553381569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Pausa",
+   "refs": [
+    "TEXT_INFO:1460670734:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Menu de magias",
+   "refs": [
+    "TEXT_INFO:129872221:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Inventário",
+   "refs": [
+    "TEXT_INFO:2064154191:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Abrir mapa",
+   "refs": [
+    "TEXT_INFO:1201821397:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Pular",
+   "refs": [
+    "TEXT_INFO:1837526671:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Alternar minimapa",
+   "refs": [
+    "TEXT_INFO:18446744071974507598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Chamar Tengri",
+   "refs": [
+    "TEXT_INFO:580268666:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Centrar câmera",
+   "refs": [
+    "TEXT_INFO:1710873354:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Alternar primeira pessoa",
+   "refs": [
+    "TEXT_INFO:18446744072716310730:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Cima",
+   "refs": [
+    "TEXT_INFO:1597272542:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Baixo",
+   "refs": [
+    "TEXT_INFO:1593929235:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Próximo comando",
+   "refs": [
+    "TEXT_INFO:18446744072463554306:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Comando anterior",
+   "refs": [
+    "TEXT_INFO:293411485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Defesa Total",
+   "refs": [
+    "TEXT_INFO:1039868210:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Ataque Total",
+   "refs": [
+    "TEXT_INFO:18446744073574174669:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Alternar HP do inimigo",
+   "refs": [
+    "TEXT_INFO:1806937661:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Selecionar aliado",
+   "refs": [
+    "TEXT_INFO:1597975193:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Selecionar inimigo",
+   "refs": [
+    "TEXT_INFO:940589942:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Invocar familiar",
+   "refs": [
+    "TEXT_INFO:1767319563:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Cancelar",
+   "refs": [
+    "TEXT_INFO:18446744073113500024:0/2",
+    "TEXT_INFO:18446744073053274474:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Próximo líder",
+   "refs": [
+    "TEXT_INFO:1780763225:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Líder anterior",
+   "refs": [
+    "TEXT_INFO:2104342591:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Alternar barra de HP",
+   "refs": [
+    "TEXT_INFO:18446744073033100018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Alternar atributos",
+   "refs": [
+    "TEXT_INFO:1614074649:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Próximo familiar",
+   "refs": [
+    "TEXT_INFO:18446744073702236024:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Familiar anterior",
+   "refs": [
+    "TEXT_INFO:18446744072090818336:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Atribuir",
+   "refs": [
+    "TEXT_INFO:1682230197:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Pistola (câmera): afastar zoom",
+   "refs": [
+    "TEXT_INFO:1178079858:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "[ico_att]Escolha o idioma<space:42>\\ndas vozes.",
+   "refs": [
+    "TEXT_INFO:18446744071933600984:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Inglês",
+   "refs": [
+    "TEXT_INFO:18446744072628040231:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Japonês",
+   "refs": [
+    "TEXT_INFO:2097943032:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Idioma do áudio",
+   "refs": [
+    "TEXT_INFO:1126916485:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Para mudar o idioma dos textos do jogo,\\nuse as configurações de idioma da Steam.",
+   "refs": [
+    "TEXT_INFO:632766552:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Para mudar o idioma dos textos do jogo,\\nuse as configurações de idioma do sistema PlayStation®4.",
+   "refs": [
+    "TEXT_INFO:2090528657:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Salvar estas configurações e\\nvoltar à tela de título?",
+   "refs": [
+    "TEXT_INFO:646687620:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Descartar as alterações e\\nvoltar à tela de título?",
+   "refs": [
+    "TEXT_INFO:18446744073293919899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "Salvar",
+   "refs": [
+    "TEXT_INFO:18446744072715601109:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "Carregar",
+   "refs": [
+    "TEXT_INFO:18446744072445057558:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "Excluir",
+   "refs": [
+    "TEXT_INFO:18446744072449603743:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Arquivos de salvamento",
+   "refs": [
+    "TEXT_INFO:18446744072271843443:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Carregue seu progresso salvo.",
+   "refs": [
+    "TEXT_INFO:18446744072119920841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Jogador",
+   "refs": [
+    "TEXT_INFO:18446744073602700268:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Nível de Oliver",
+   "refs": [
+    "TEXT_INFO:669623005:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Local",
+   "refs": [
+    "TEXT_INFO:751862610:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "Tempo de jogo",
+   "refs": [
+    "TEXT_INFO:18446744071806417897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "Novo arquivo",
+   "refs": [
+    "TEXT_INFO:716021283:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "Objetivo",
+   "refs": [
+    "TEXT_INFO:1502719014:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Excluir este salvamento?",
+   "refs": [
+    "TEXT_INFO:1970830703:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "Sobrescrever o salvamento existente?",
+   "refs": [
+    "TEXT_INFO:381126988:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "Jogo salvo.",
+   "refs": [
+    "TEXT_INFO:366528465:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 115,
+   "pt": "OK",
+   "refs": [
+    "TEXT_INFO:1553196998:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "Sobrescrever",
+   "refs": [
+    "TEXT_INFO:18446744073340310787:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Limite de salvamentos atingido.",
+   "refs": [
+    "TEXT_INFO:2031366997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 118,
+   "pt": "★ Jogo concluído",
+   "refs": [
+    "TEXT_INFO:18446744072348509217:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Arquivo corrompido.",
+   "refs": [
+    "TEXT_INFO:515164357:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 120,
+   "pt": "Resolução/FPS:",
+   "refs": [
+    "TEXT_INFO:18446744073418362704:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 121,
+   "pt": "[ico_att]Escolha a configuração gráfica.",
+   "refs": [
+    "TEXT_INFO:594641516:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 124,
+   "pt": "Ajustes 4K",
+   "refs": [
+    "TEXT_INFO:927452765:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 125,
+   "pt": "Aceitar",
+   "refs": [
+    "TEXT_INFO:1721428352:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 126,
+   "pt": "Não aceitar",
+   "refs": [
+    "TEXT_INFO:1478729532:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 127,
+   "pt": "Idioma",
+   "refs": [
+    "TEXT_INFO:314972501:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 129,
+   "pt": "Rolar",
+   "refs": [
+    "TEXT_INFO:950876727:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 131,
+   "pt": "Contrato de Licença de Usuário Final",
+   "refs": [
+    "TEXT_INFO:18446744071712483405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 132,
+   "pt": "Política de Privacidade",
+   "refs": [
+    "TEXT_INFO:18446744073504801638:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

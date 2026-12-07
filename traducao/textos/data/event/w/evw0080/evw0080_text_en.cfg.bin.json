@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0080/evw0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "41314ee6f1ff7c369be90a7aa2cbac700588fc9dc605b8603a365ef9dd177616",
+  "bytes": 416
+ },
+ "beta": {
+  "sha256": "8371aeaf3dcf7e4d2f22bf06da12e262f236146da4cc99c0ffbe71f8b860ab2e",
+  "bytes": 416
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Permitam-nos mostrar do que os grimalkin são capazes! Miaupreparem-se!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

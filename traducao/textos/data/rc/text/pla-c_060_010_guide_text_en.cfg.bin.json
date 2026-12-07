@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_060_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "41f6cb72c9c1d3d0a986f084ffc2e409ee2e92928000f0eefc0e89a08574e6cf",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "c2158545ae6dede888e228cc93c6645eee06c99df9106d6388c7f812a1fad797",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá para o Templo dos Desafios e prove seu valor de mago!",
+   "refs": [
+    "TEXT_INFO:18446744072564554635:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

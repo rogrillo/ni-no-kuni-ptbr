@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz4300/evz4300_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f20c29cdb62efbfd548b1aac9a8bc1632d60a2e9f47b058b690b1af2392312b4",
+  "bytes": 672
+ },
+ "beta": {
+  "sha256": "35197c93141946394d5622082b61c5a2a141e44de5eeb038f7abe2f7ec2c5479",
+  "bytes": 688
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Essa coisa pode ser diferente daquele tanque que enfrentamos antes, mas tem os mesmos pontos fracos de qualquer máquina! Dá um gostinho de magia de tempestade nela!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

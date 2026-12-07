@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0370/evw0370_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "384f5acb40e43341054942911ef06f5dcb6c41733536de7f5e44f20626f48a70",
+  "bytes": 416
+ },
+ "beta": {
+  "sha256": "704e209717116e0d9803757d12ca47bc63f08eba0d96fd3730b14568734e702e",
+  "bytes": 416
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Hmm. Talvez você ainda não esteja pronto para os desafios que virão...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/k_010_010-d12/pla-k_010_010-d12_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a98870f79d104661a71491c4e93d1aa5d5419382188e101633a91f8f8297ab77",
+  "bytes": 1488
+ },
+ "beta": {
+  "sha256": "95e57e40bae348447bc6c7606484ef7c295070cec9e9949c76486e132ce04ccd",
+  "bytes": 1456
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Mais alguém ouviu um ronco? Parece que tem alguma coisa entrando em funcionamento.",
+   "refs": [
+    "TEXT_INFO:18446744073407568062:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Será que isso fez aparecer mais uma escada?",
+   "refs": [
+    "TEXT_INFO:1997097220:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Alguma coisa me diz que tem uma escada nova por aqui. Melhor a gente dar uma olhada, né?",
+   "refs": [
+    "TEXT_INFO:948626:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Onde será que a escada apareceu desta vez? Vamos dar uma boa xeretada, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744072072391729:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

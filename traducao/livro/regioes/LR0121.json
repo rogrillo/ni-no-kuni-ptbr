@@ -1,0 +1,523 @@
+{
+ "spread": "LR0121",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Arcana): Shonky-Honker e Hullaballoon",
+ "atlasOwn": false,
+ "skeleton": "71fa0f8d2254655d",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    312,
+    129,
+    10,
+    15
+   ],
+   "motivo": "cabeçalho do gênero Arcana (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    205,
+    213,
+    281,
+    41
+   ],
+   "motivo": "nome da espécie Shonky-Honker (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    122,
+    280,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    132,
+    395,
+    357,
+    182
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    122,
+    528,
+    86,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Arcana (preservada)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    160,
+    942,
+    181,
+    36
+   ],
+   "motivo": "nome da forma Sharper-Parper (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    430,
+    942,
+    198,
+    36
+   ],
+   "motivo": "nome da forma Trumpy-Pumper (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    723,
+    942,
+    173,
+    36
+   ],
+   "motivo": "nome da forma Honky-Tonker (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    122,
+    996,
+    818,
+    122
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    136,
+    1155,
+    210,
+    185
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    429,
+    1155,
+    187,
+    160
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    696,
+    1155,
+    152,
+    206
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1739,
+    120,
+    94,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Arcana (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1597,
+    213,
+    233,
+    41
+   ],
+   "motivo": "nome da espécie Hullaballoon (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1493,
+    280,
+    448,
+    72
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1520,
+    395,
+    281,
+    188
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Arcana (preservada)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1185,
+    942,
+    133,
+    29
+   ],
+   "motivo": "nome da forma Balloonatic (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1413,
+    942,
+    237,
+    29
+   ],
+   "motivo": "nome da forma Hot-Air Balloonatic (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1704,
+    942,
+    211,
+    29
+   ],
+   "motivo": "nome da forma Water Balloonatic (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1150,
+    1154,
+    223,
+    182
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1416,
+    1154,
+    198,
+    160
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1709,
+    1154,
+    194,
+    158
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    412,
+    60,
+    268
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0121:ab:r5"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0121:ab:r19"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0121:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0121:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0121:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0121:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0121:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0121:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0121:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0121:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    266
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0121:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0121:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0121:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0121:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0121:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0121:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0121:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0121:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0121:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0121:ab:rx119"
+  }
+ ]
+}

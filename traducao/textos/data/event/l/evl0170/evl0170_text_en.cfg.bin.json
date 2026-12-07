@@ -1,0 +1,475 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/l/evl0170/evl0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f99a687602b0731eb3a7864f2921ee20bdc553107117fd4f509fb1522b6869fb",
+  "bytes": 6880
+ },
+ "beta": {
+  "sha256": "6064b822813797138a1335c2889020bb042c575dfdbe5b473bcc9f0b49529129",
+  "bytes": 6976
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ainda nisso?\\nNão exagere, viu, Lucien?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072440628954:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Não vou parar até dominar o Aguaceiro!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072089539865:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ainda tenho muito o que aprender, sabe.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072089539865:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Tenho que fazer a minha parte, proteger minha terra...\\nDefender o povo de Bellicosia...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072089539865:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "A ordem foi dada!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071669785688:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Vamos invadir Rubicon, na fronteira de Halcyon.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071669785688:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Marcharemos amanhã!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073541865687:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "A cidade abriga uma sábia que deve ser eliminada.\\nNão poupem ninguém—nem mulheres, nem crianças.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073541865687:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Uma invasão?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072789570207:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Mulheres e crianças...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072789570207:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Por quê? Por que temos que ir tão longe? Isso é errado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072789570207:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Não foi para isso que estudei magia!\\nIsso está tudo errado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072789570207:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "(chorando)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072907457502:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Você precisa sair daqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073627521053:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Deuses, por favor, deixem que eu salve alguém!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073627521053:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Estou com medo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073206718812:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Aqui! Pegue isto!",
+   "refs": [
+    "EVENT_TEXT_INFO:1704951187:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Vai proteger você, prometo.\\nAgora, precisa fugir daqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:1704951187:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "V-Vou tentar... Obrigada...",
+   "refs": [
+    "EVENT_TEXT_INFO:2089045202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Contemple a cena diante de você.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072308956588:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Imagino que saiba o que ela significa?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072308956588:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Mas por quê...? Por que fazer isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072461724909:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Minha aldeia... As casas de todos... Por quê?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072461724909:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Este é o seu castigo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072077115182:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Você não fez nenhuma tentativa de enfrentar o inimigo,\\ndesobedecendo a ordens diretas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072077115182:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Pior: deixou a filha da sábia escapar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072077115182:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Nem preciso dizer que ela seria um peão muito útil nesta guerra.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072077115182:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "A filha... da sábia?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071690636911:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Quer dizer...? Quer dizer que aquela menina era...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071690636911:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Ah, não se preocupe—logo vamos pegá-la.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072785254568:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Maldito seja!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072936974825:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "O que eu fiz...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Foi errado?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Foi minha culpa...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Foi minha culpa eles terem morrido?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Idiota! Não conseguiu salvar nem uma única vida.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Você sabe muito bem que aquela menina já está morta.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:9/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Pra que tudo isso, afinal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:10/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Por que eu sequer tentei!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:12/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Não há nada de bom neste mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:14/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "...apenas desespero.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073623452202:16/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "Abrace o seu desespero.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073235925867:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Pois, quando o desespero devora o coração,\\ndá à luz o poder do ódio.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073235925867:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "É o desespero que há de subjugar este mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073235925867:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Você é o Executor, encarregado de trazer\\ndestruição a este mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073235925867:6/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 46,
+   "pt": "Eu o nomeio... Djinn das Trevas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073235925867:9/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

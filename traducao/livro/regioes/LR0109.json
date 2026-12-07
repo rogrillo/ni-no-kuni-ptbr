@@ -1,0 +1,428 @@
+{
+ "spread": "LR0109",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Vermes): introdução ao gênero; Feras Lendárias 8 (A Grande Serpente do Deserto); Worker Bumbler",
+ "atlasOwn": false,
+ "skeleton": "653c7d2c31038173",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    368,
+    275,
+    180,
+    54
+   ],
+   "motivo": "cabeçalho do gênero Vermes (preservado)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    269,
+    1005,
+    591,
+    206
+   ],
+   "motivo": "subtítulo e lenda juntos pela caixa automática (texto em @x111 e @x112)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    1736,
+    120,
+    96,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Vermes (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    1162,
+    453,
+    836,
+    32
+   ],
+   "motivo": "nomes das formas Drone Bumbler, Soldier Bumbler e Queen Bumbler (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    1122,
+    512,
+    874,
+    52
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    1122,
+    560,
+    881,
+    78
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1162,
+    456,
+    182,
+    29
+   ],
+   "motivo": "nome da forma Drone Bumbler (preservado)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1436,
+    456,
+    191,
+    29
+   ],
+   "motivo": "nome da forma Soldier Bumbler (preservado)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1716,
+    456,
+    186,
+    38
+   ],
+   "motivo": "nome da forma Queen Bumbler (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1134,
+    669,
+    202,
+    186
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1404,
+    669,
+    245,
+    207
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1692,
+    669,
+    215,
+    159
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Vermes (preservada)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1194,
+    950,
+    302,
+    41
+   ],
+   "motivo": "nome da espécie Worker Bumbler (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1122,
+    1028,
+    448,
+    72
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1150,
+    1142,
+    324,
+    159
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1124,
+    1180,
+    16,
+    15
+   ],
+   "motivo": "marcador do signo do Worker Bumbler (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1122,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r2",
+   "rect": [
+    370,
+    390,
+    566,
+    38
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0109:ab:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    364,
+    439,
+    579,
+    176
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0109:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    40,
+    408,
+    64,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0109:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    696,
+    64,
+    332
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0109:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    460,
+    790,
+    240,
+    38
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 466,
+   "unit": "book:LR0109:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    300,
+    919,
+    534,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0109:ab:r7"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0109:ab:rx110"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    266,
+    1001,
+    596,
+    36
+   ],
+   "family": "titulo",
+   "unit": "book:LR0109:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    266,
+    1050,
+    596,
+    170
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     4,
+     6
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0109:ab:rx112"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    1122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0109:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    1149,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0109:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    1281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0109:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0109:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0109:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0109:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0109:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    1429,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0109:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0109:ab:rx109"
+  }
+ ]
+}

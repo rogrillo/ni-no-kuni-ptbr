@@ -1,0 +1,956 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0095/eve0095_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2b01b39215caf29fcdff2f97e531ce364e1d12fbc61e8c1fa4211603be5ac077",
+  "bytes": 11712
+ },
+ "beta": {
+  "sha256": "dd0810a74aa4beb8069e3c74931c16a41f2f4974996c1c0acb4cab48485cc5a6",
+  "bytes": 11712
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "<color:#7>Obrigado, obrigado! E aí, pessoal?\\nNós somos Smiley 'n' Surly!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:725743742:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "<color:#6>E aí?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:725743742:1/2",
+    "EVENT_TEXT_INFO:18446744071680757599:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "<color:#7>Caramba, casa cheia hoje à noite!\\nQue beleza!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:725743742:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "<color:#6>Não é mesmo!\\nParece até um sonho!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1548142824:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "<color:#7>Não é mesmo!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1548142824:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "<color:#6>Não é mesmo!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072724912466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "<color:#6>Ei, falando em sonhos, eu sempre tive\\num sonhozinho também, sabe.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072724912466:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "<color:#7>Ah, legal. Bela deixa, rapaz.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072405690820:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "<color:#6>A questão é a seguinte, ó...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:741096551:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "<color:#6>Eu sempre quis ter\\numa lojinha de armas.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:741096551:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "<color:#7>Uma loja de armas, hein?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1529548017:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "<color:#7>Bom, não sei por que você foi falar disso\\nno meio do show, mas...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1529548017:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "<color:#7>Até que parece uma boa ideia.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1529548017:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "<color:#6>Não é mesmo?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072671616331:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "<color:#6>Ó, quer ensaiar um pouquinho comigo?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072671616331:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "<color:#7>Hã? Ensaiar?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072453713373:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "<color:#6>É, rapaz. Eu sou o dono da loja, tá...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:630878284:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "<color:#6>E você é, hum... um tratador de zoológico, certo...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:630878284:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "<color:#6>E, é... todos os seus bichos fugiram...\\nE a sua esposa te largou!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:630878284:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "<color:#7>Ah, tá! Facilita pra mim, né!?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1386037466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "<color:#7>Eu não sou ator profissional, seu pateta!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:7121853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "<color:#7>Vamos, rapaz, agora é sério:\\no que você quer que eu seja?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:7121853:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "<color:#6>É... um domador de leões?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:2003540779:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "<color:#7>Eita! E isso é mais fácil por quê, criatura!?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071988181511:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "<color:#7>Não posso ser só eu mesmo, caramba?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071988181511:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "<color:#6>Ih, isso ninguém quer ver, rapaz!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:117534628:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "<color:#7>Ah! Já saquei o seu jogo!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1879465778:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "<color:#7>Você quer me dar uma coisa\\ndifícil pra você ficar melhor na fita, né?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1879465778:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "<color:#6>Que nada, rapaz, só achei que você ia gostar de um papel bem suculento pra cravar os dentes, né?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073324662408:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "<color:#7>...Um papel suculento, hein?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072065924638:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "<color:#7>Bom, posso não ser profissional, mas\\na minha Viúva Twanky é lendária...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072065924638:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "<color:#7>Certo. Então eu sou o cliente da sua loja de armas, né?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072065924638:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "<color:#7>E você é o proprietário do referido estabelecimento.\\nTá, me dá um segundinho...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072065924638:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "<color:#6>Anda logo, rapaz.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:246883215:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "<color:#7>Eeee...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:2041582361:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "<color:#7>Toc-toc! E aí! Plim-plim!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:427268860:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "<color:#6>Cai fora! Plim-plim!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:427268860:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "<color:#7>Que foi isso, rapaz!?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1852877418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "<color:#7>Você bateu a bendita porta na minha cara!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1852877418:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "<color:#6>A gente ainda não abriu, né?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073566550992:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "<color:#7>Ainda não abriu!? Então anda logo com isso, vai!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071570377542:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "<color:#6>Tá bom, agora abriu.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:505044709:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "<color:#7>Ah, abriu? Certo...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1763536499:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "<color:#7>Toc-toc! Plim-plim!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1763536499:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "<color:#7>E aí?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073442443209:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "<color:#7>Eu, é... só queria dar uma olhada nas armas que você tem aqui, né.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:397152974:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "<color:#6>Desculpa, rapaz, isso é duas portas pra frente.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1621828184:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "<color:#7>Qu— Não é, não, caramba!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1446382651:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "<color:#6>É a minha loja!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:556874925:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 52,
+   "pt": "<color:#7>É! A sua loja de ARMAS!!!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072505290007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "<color:#6>Você não pode vir me dizer o que eu vendo na minha própria loja!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072891620737:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "<color:#7>Mas foi você mesmo que disse que queria\\numa bendita loja de armas!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1364969506:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "<color:#6>E É uma bendita loja de armas!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:643627188:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "<color:#7>Deus me dê paciência, rapaz!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072624646414:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "<color:#6>Tá bom, tá bom. Desculpa, rapaz.\\nAgora eu faço direito, prometo.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072775440792:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "<color:#6>É uma loja de armas.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1491960841:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 60,
+   "pt": "<color:#7>Ótimo.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:803910815:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 61,
+   "pt": "<color:#6>Que vende armas.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1328364922:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "<color:#7>Exato.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:942280172:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "<color:#6>Beleza!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072118033494:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "<color:#7>Toc-toc! Plim-plim! E aí!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073007295680:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "<color:#7>Que armas você tem aqui, hein?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073007295680:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "<color:#6>Que armas você procura, exatamente?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1212217699:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "<color:#7>Ah, sei lá, né? É...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1061669365:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "<color:#7>Que tal, sabe, um daqueles trambolhos enormes de cortar?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1061669365:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "<color:#7>Isso! Um bem gigante, é isso que eu quero!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1061669365:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "<color:#6>Hã-hã. Receio não poder ajudá-lo.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072204752975:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "<color:#7>Hã? Não pode me ajudar?\\nVocê não é o bendito dono da loja?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072925849817:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "<color:#6>Sinto muito, senhor...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1106687304:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 73,
+   "pt": "<color:#7>Hã?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:921798110:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "<color:#6>...Mas isso já é pedir de-machado!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1677749945:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "<color:#7>Caramba, rapaz! Que piada horrível!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:319249967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "<color:#6>Mas essa turma riu, né?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071730761621:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "<color:#7>Como se isso fosse difícil!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073659825923:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 78,
+   "pt": "<color:#6>Desculpa, rapaz.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1668131488:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "<color:#6>Não percebi que você estava levando tão a sério, sabe.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1668131488:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "<color:#7>Claro que estou levando a sério!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:342530614:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "<color:#7>E você também deveria!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:342530614:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 82,
+   "pt": "<color:#6>Hã? Por quê?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071786711948:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "<color:#7>Porque essa bendita ideia foi sua, pra começo de conversa!!!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073615506202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "<color:#6>Tá bom, desculpa. Desculpa, rapaz.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1792796299:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "<color:#7>Você está me deixando doido, viu.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:501011997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "<color:#7>Você e esses seus brincos ridículos...</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:2098946040:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "<color:#6>Certo, loja de armas, né?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:169635694:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "<color:#7>É, uma bendita loja de armas!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071882227412:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "<color:#7>Agora entrou nessa sua cabeça dura?</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073240972866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "<color:#6>Entrou, vamos lá.</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:2054593505:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "<color:#6>Flecha, flecha, flecha!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:225553271:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 92,
+   "pt": "<color:#7>Para com isso, rapaz! É sério!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071905540813:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "<color:#6>Fleeeeeecha!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073231387227:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 94,
+   "pt": "<color:#7>Bah! Você ia ser um péssimo lojista!\\nUm cliente e já treme que nem corda de arco!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:1942017994:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Obrigado, e boa noite!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071788852129:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 96,
+   "pt": "É o Show de Smiley 'n' Surly!",
+   "refs": [
+    "EVENT_TEXT_INFO:1110457776:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "<color:#7>Certo... Toc-toc! Plim-plim!</color>",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072304352412:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

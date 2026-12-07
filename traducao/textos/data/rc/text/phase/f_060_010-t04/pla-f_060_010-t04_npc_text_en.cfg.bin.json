@@ -1,0 +1,2689 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/f_060_010-t04/pla-f_060_010-t04_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "431997ee59114b7a33bff1d413d6a49335e97cab0f56b3713bdd970905ed7c4c",
+  "bytes": 53088
+ },
+ "beta": {
+  "sha256": "e9bb58625061d56dc07a151e80574980f4fbc1bde1a3fda0edb9da90781c7b24",
+  "bytes": 52512
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Saiam daqui! Vão!\\nFora, eu ordeno!",
+   "refs": [
+    "TEXT_INFO:1360168619:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "O coitado ainda tá de coração partido, com certeza.\\nÉ uma sombra do que já foi.",
+   "refs": [
+    "TEXT_INFO:18446744072771852049:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Ele precisa de uma dose de <color:#1>fé</color>, e rapidinho!",
+   "refs": [
+    "TEXT_INFO:18446744072771852049:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Vamos, rapaz... É o que o pai dele ia querer!",
+   "refs": [
+    "TEXT_INFO:18446744072771852049:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Cale essa tagarelice enlouquecedora, fada! Meu pai morreu há quinze anos! Não ouse dizer que conhece a vontade dele!",
+   "refs": [
+    "TEXT_INFO:18446744072620926855:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Então toda aquela confusão foi há quinze anos, é? E o coitado tá sozinho desde então... Que tragédia.",
+   "refs": [
+    "TEXT_INFO:561541668:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hã... Vossa Alteza? Trouxemos uma coisa. Um presente. É de quinze anos atrás. A gente conseguiu de... bom...\\nA gente conseguiu de você.",
+   "refs": [
+    "TEXT_INFO:1451180722:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "E-Enfim, se não se importar, a gente queria que você ficasse com ele... de volta...",
+   "refs": [
+    "TEXT_INFO:1451180722:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "...O que disse?\\nO que significa isto?",
+   "refs": [
+    "TEXT_INFO:18446744072895206152:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "...O que é isto!?\\nEste... Este brilho...",
+   "refs": [
+    "TEXT_INFO:1533166200:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Diz que me conheceu há quinze anos?\\nDo que diabos está falando?",
+   "refs": [
+    "TEXT_INFO:1135028549:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Vai, Ollie! Hora de acertar esse rapaz com um pouco de <color:#1>fé</color>! Cortesia do seu eu mais jovem e mais simpático!",
+   "refs": [
+    "TEXT_INFO:18446744073083451647:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Adivinha só, Vossa Principidade: a gente pegou todas aquelas pedras!",
+   "refs": [
+    "TEXT_INFO:1260957939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Vocês têm as pedras mágicas da Mornstar?\\nEntão recuperaram o mapa com o Kublai?",
+   "refs": [
+    "TEXT_INFO:18446744072940020041:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Isso mesmo, Vossa Alteza!\\nBom, na verdade, ele meio que deu pra gente...",
+   "refs": [
+    "TEXT_INFO:18446744072185369055:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "O Kublai ajudou vocês!? O pirata do céu!?",
+   "refs": [
+    "TEXT_INFO:994198652:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ele não é ruim, quando você conhece. Pegou a gente debaixo da asa dele, sabe. Até deu um dragão pra gente voar por aí! Beleza, né!?",
+   "refs": [
+    "TEXT_INFO:1279620330:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Ele deu um dragão a vocês!? Será verdade?",
+   "refs": [
+    "TEXT_INFO:18446744072993121616:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "É verdade, Vossa Alteza. O Tengri ajudou a gente a achar as três pedras mágicas. Não teríamos conseguido sem ele.",
+   "refs": [
+    "TEXT_INFO:18446744072137414086:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "O problema agora é como encaixar as pedras de volta na Mornstar, e não vou mentir: não temos\\na mais vaga ideia.",
+   "refs": [
+    "TEXT_INFO:854853719:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "A gente meio que esperava que você pudesse ajudar,\\nVossa Alteza...",
+   "refs": [
+    "TEXT_INFO:1173567681:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Por favor, deem-me a varinha e as pedras.\\nDesejo examiná-las.",
+   "refs": [
+    "TEXT_INFO:624210212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "O pirata do céu, <color:#1>Kublai</color>, roubou o mapa com os locais das pedras mágicas marcados.",
+   "refs": [
+    "TEXT_INFO:1671737355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Acho que encontrá-lo talvez seja o único caminho. Nem preciso dizer que farei tudo ao meu alcance para ajudar.",
+   "refs": [
+    "TEXT_INFO:1671737355:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Em meu estado de coração partido, impus milhares de regras e regulamentos severos a meus sofridos cidadãos.",
+   "refs": [
+    "TEXT_INFO:346259613:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Agora preciso reparar isso, revisando ou revogando cada um deles, tarefa que me manterá bem ocupado, receio.",
+   "refs": [
+    "TEXT_INFO:346259613:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Uma das pessoas que me ensinaram os caminhos da magia foi a Grande Sábia Khulan, Rainha de Xanadu.",
+   "refs": [
+    "TEXT_INFO:18446744071791366439:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Depois que meu irmão partiu, viajei a Xanadu e ao Templo dos Desafios para fazer meu treinamento mágico.",
+   "refs": [
+    "TEXT_INFO:18446744071791366439:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Mornstar... Está completa.\\nEnfim.",
+   "refs": [
+    "TEXT_INFO:18446744073620283825:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "E a Rainha Khulan ainda vive. As coisas estão em movimento. Sinto a mão do destino agindo...",
+   "refs": [
+    "TEXT_INFO:18446744073620283825:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Com o Clarion, tenho certeza de que conseguirão dissipar o miasma de uma vez por todas.",
+   "refs": [
+    "TEXT_INFO:1690924050:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "E então a cortina subirá para sua batalha final contra o Shadar.",
+   "refs": [
+    "TEXT_INFO:1690924050:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Shadar... Aquele monstro tirou a vida do meu pai e partiu meu coração.",
+   "refs": [
+    "TEXT_INFO:332285060:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Eu adoraria lutar ao lado de vocês, mas os assuntos daqui não permitem. Em vez disso, rezarei por sua vitória!",
+   "refs": [
+    "TEXT_INFO:332285060:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Pálida... silenciosa... brilhante... É! Acho que você vai precisar de um feitiço se quiser conversar com essa aí, Ollie!",
+   "refs": [
+    "TEXT_INFO:18446744073048897739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Hã? Parece que essa moça não consegue falar.",
+   "refs": [
+    "TEXT_INFO:18446744072661240202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Nada, ela não é muda. Só tá meio morta! Parece que é um fantasma.",
+   "refs": [
+    "TEXT_INFO:18446744072476637468:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Um f-fantasma?",
+   "refs": [
+    "TEXT_INFO:686271679:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Foi o que eu disse, né? Sabe, acho que lembro de ter visto outro lá em Ding Dong Dell.",
+   "refs": [
+    "TEXT_INFO:1608555561:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Se a gente visitasse aquele outro fantasma, talvez descobrisse o que tá fazendo de errado. Bom, ou isso ou mímica, né... e ninguém gosta de mímico.",
+   "refs": [
+    "TEXT_INFO:1608555561:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Rainha Khulan... A Rainha dos Céus...\\nEla ainda vive... Não abandonei essa esperança.",
+   "refs": [
+    "TEXT_INFO:18446744072310425911:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Digam! Vocês a encontraram? Encontraram a Rainha Khulan?",
+   "refs": [
+    "TEXT_INFO:18446744072976242163:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Segura a onda! A gente conta tudo assim que organizar as ideias.",
+   "refs": [
+    "TEXT_INFO:1296286793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Sinto muito. Por favor, perdoem minha impaciência.",
+   "refs": [
+    "TEXT_INFO:977597663:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "...Então é como eu pensava! A Rainha Khulan vive!",
+   "refs": [
+    "TEXT_INFO:18446744072168169852:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "E, pelo seu relato, o Alph também sobreviveu... Oh, vocês o descreveram com tanta perfeição! Este dia está mesmo repleto das mais felizes notícias!",
+   "refs": [
+    "TEXT_INFO:18446744072168169852:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Alph? Aquele guarda que a gente conheceu?",
+   "refs": [
+    "TEXT_INFO:18446744072957153770:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Sim. É ele. Por muitos anos, protegemos nossa rainha, ombro a ombro... Alph e sua Abyssinia...",
+   "refs": [
+    "TEXT_INFO:1244528720:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Quando o Djinn das Trevas atacou, lutamos para salvá-la...",
+   "refs": [
+    "TEXT_INFO:18446744072637590987:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "E, quando o fim chegou, implorei a ele que protegesse a Rainha Khulan até o último suspiro...",
+   "refs": [
+    "TEXT_INFO:18446744072637590987:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Embora o coração dela tenha sido cruelmente partido, o Alph continuou zelando por ela.",
+   "refs": [
+    "TEXT_INFO:18446744072637590987:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Tudo muito bonito, mas você foi lá e morreu, raios, não foi? Isso não deve ter feito muito bem pro relacionamento...",
+   "refs": [
+    "TEXT_INFO:1026109638:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Não... e nada pode mudar isso. Mas me consola saber que o Alph e nossa rainha ainda vivem...",
+   "refs": [
+    "TEXT_INFO:18446744072326884695:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "De todo modo, fez-me bem falar com vocês. E quem sabe? Talvez eu ainda veja o Alph de novo.",
+   "refs": [
+    "TEXT_INFO:18446744072326884695:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Espera aí! Só magos e tal conseguem ver fantasmas, ou seja, seu amado não ia conseguir te ver nem se você esbarrasse nele...",
+   "refs": [
+    "TEXT_INFO:18446744073081527745:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Sr. Drippy!",
+   "refs": [
+    "TEXT_INFO:18446744072540820516:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 60,
+   "pt": "Ha! Está tudo bem. Seu amigo fada tem razão. Mas, mesmo que ele não pudesse me ver e não pudéssemos falar, eu poderia zelar por ele.",
+   "refs": [
+    "TEXT_INFO:18446744072859264178:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Agora, desejo recompensá-los por todas as boas notícias que me trouxeram. Por favor, aceitem isto.",
+   "refs": [
+    "TEXT_INFO:18446744072859264178:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Muito obrigado! Mas... hã... o que é?",
+   "refs": [
+    "TEXT_INFO:1415116040:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "É uma elegante pluma usada pela guarda real de Xanadu. O Alph e eu tínhamos grande apreço pelas nossas.",
+   "refs": [
+    "TEXT_INFO:593479070:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Puxa... Espero mesmo que você consiga reencontrar ele, e a Rainha Khulan.",
+   "refs": [
+    "TEXT_INFO:18446744072589365309:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Obrigada. Eu também espero.",
+   "refs": [
+    "TEXT_INFO:18446744072807538859:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Obrigada a todos vocês.",
+   "refs": [
+    "TEXT_INFO:18446744073121430968:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Um dia, visitarei Perdida. Um dia, quando o mal opressor que paira sobre nossa terra for dissipado.",
+   "refs": [
+    "TEXT_INFO:18446744073121430968:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Chifre de ulk em pó! Trufas negras frescas!\\nNão há nada que o velho Abel não consiga arranjar!",
+   "refs": [
+    "TEXT_INFO:18446744072832465206:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Oh! Que bom ver todos vocês de novo.\\nE inteiros, se estes velhos olhos não me enganam.",
+   "refs": [
+    "TEXT_INFO:18446744072832465206:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Ah, faz bastante tempo que não tenho esse prazer.",
+   "refs": [
+    "TEXT_INFO:18446744071589302151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Olha só este lugar! Aposto que você tá faturando alto, né?",
+   "refs": [
+    "TEXT_INFO:412540477:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Ha ha! Bem, faço o que posso.\\nAgora, ouvi um boato interessante...",
+   "refs": [
+    "TEXT_INFO:1871834795:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Parece que um bando se vestiu com armaduras de recruta de vários tamanhos e entrou escondido no palácio. Eram quatro, contando o pequeno, pelo que me disseram.",
+   "refs": [
+    "TEXT_INFO:1871834795:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Hã... Isso é... hã... Hum... Sério?",
+   "refs": [
+    "TEXT_INFO:18446744073473981192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Ha ha ha! As notícias correm, não é?",
+   "refs": [
+    "TEXT_INFO:18446744071678610334:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "E tem mais. Ouvi dizer que esses invasores ajudaram o Príncipe. Parece que ele andava fora de si fazia um tempo.",
+   "refs": [
+    "TEXT_INFO:18446744071678610334:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Raios! Tem alguma coisa que ele não saiba?",
+   "refs": [
+    "TEXT_INFO:536549924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Bem, quando vocês vieram farejar atrás de armaduras, já tive uma boa ideia do que estavam tramando.",
+   "refs": [
+    "TEXT_INFO:1761356466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Não nasci ontem, sabe!",
+   "refs": [
+    "TEXT_INFO:1761356466:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Olha, rapaz... Desculpa se a gente causou algum problema, mas acabou tudo bem, né?",
+   "refs": [
+    "TEXT_INFO:18446744073579738915:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Acabou mesmo. E, na verdade, sou grato a vocês.",
+   "refs": [
+    "TEXT_INFO:18446744071818184629:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Por quê, senhor?",
+   "refs": [
+    "TEXT_INFO:18446744073432960592:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Tenho dois filhos, sabe, um menino e uma menina, e minha filha, a Grace... Bem, ela nunca teve boa saúde.",
+   "refs": [
+    "TEXT_INFO:18446744071973420742:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "O irmão dela, o Hogarth, é da guarda do palácio. Desde que o Príncipe ficou estranho da cabeça, ele não tinha licença para nos visitar.",
+   "refs": [
+    "TEXT_INFO:18446744071973420742:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Mas, com o Príncipe Marcassin de volta ao normal, meu filho certamente poderá nos ver.",
+   "refs": [
+    "TEXT_INFO:18446744071973420742:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Precisavam ver o sorriso da minha filha quando soube da notícia. Ficou nas nuvens.",
+   "refs": [
+    "TEXT_INFO:18446744071973420742:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Não há remédio como o tempo com quem a gente ama. A família é tão importante.",
+   "refs": [
+    "TEXT_INFO:18446744071973420742:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "...É mesmo.",
+   "refs": [
+    "TEXT_INFO:26079100:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 90,
+   "pt": "Então, no fim, vocês me fizeram um favor. Bem, não gosto de ficar em dívida com ninguém, então vou recompensá-los, e desta vez com algo melhor que uma armadura velha e enferrujada.",
+   "refs": [
+    "TEXT_INFO:1988812778:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "Pela sua roupa, vejo que é um mago. E acontece que tenho uma coisa que todo mago quer...",
+   "refs": [
+    "TEXT_INFO:1988812778:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Legal! Páginas do Compêndio do Mago!",
+   "refs": [
+    "TEXT_INFO:18446744073657678786:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Aparece de tudo no Mercado Negro. Só espero que sejam úteis.",
+   "refs": [
+    "TEXT_INFO:1709255288:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Tenho certeza de que vão ser, senhor! Obrigado!",
+   "refs": [
+    "TEXT_INFO:317070062:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Quando minha filha soube que o irmão ia voltar pra casa, ficou bem mais animada. Não há remédio como o tempo com quem a gente ama.",
+   "refs": [
+    "TEXT_INFO:660210776:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Hmmm. Curioso... Sinto que já nos encontramos... Há muito tempo...",
+   "refs": [
+    "TEXT_INFO:18446744073117894108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Mas não pode ser... pode?",
+   "refs": [
+    "TEXT_INFO:18446744073117894108:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Ah, bom dia a todos! Desde que revogaram a lei que nos obrigava a usar armadura, a vida melhorou um bocado.",
+   "refs": [
+    "TEXT_INFO:18446744072295757130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "O que será que aconteceu com nosso príncipe?",
+   "refs": [
+    "TEXT_INFO:18446744072295757130:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "Eu achava que uma das vantagens de morar em Hamelin era nunca ter chuva nem vento...",
+   "refs": [
+    "TEXT_INFO:850552048:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "E aí começa a nevar... Quem diria que isso era possível?",
+   "refs": [
+    "TEXT_INFO:850552048:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "O quê? Quer saber do Mercado Negro? Cuidado com o que diz, garoto... As paredes têm ouvidos.",
+   "refs": [
+    "TEXT_INFO:18446744072871324210:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Outro dia, fui ao Ministério perguntar sobre abrir uma loja nova. Bastou preencher uns formulários. Simples assim! Como os tempos mudam...",
+   "refs": [
+    "TEXT_INFO:18446744072519326372:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Ainda sonho com todas aquelas regras e regulamentos que a gente tinha que aturar.",
+   "refs": [
+    "TEXT_INFO:537381662:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Tenho sempre um sonho em que estou todo enrolado em burocracia... e um carimbo gigante está prestes a... Argh! Não quero falar disso...",
+   "refs": [
+    "TEXT_INFO:537381662:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Sabe, eu vivia levando pancada dos prédios em movimento nos cortejos reais.",
+   "refs": [
+    "TEXT_INFO:1991626071:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Mas agora que não precisamos usar armadura, consigo saltar com agilidade para fora do caminho, com segundos de sobra!",
+   "refs": [
+    "TEXT_INFO:28507585:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Ah, me sinto tão leve e despreocupado sem aquela maldita armadura pesando!",
+   "refs": [
+    "TEXT_INFO:18446744071977020539:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "Talvez eu deva dar bom uso à minha nova agilidade... Será que me aguarda um futuro como dançarino?",
+   "refs": [
+    "TEXT_INFO:18446744071977020539:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "Em nenhum lugar do mundo há prédios tão sólidos quanto em Hamelin. Mas não se esperaria menos da terra do esforço e da invenção.",
+   "refs": [
+    "TEXT_INFO:18446744073363715566:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "Engrenagens, rodas dentadas, tanques, prédios móveis... A mistura de magia e máquinas de Hamelin tem uma história longa e orgulhosa.",
+   "refs": [
+    "TEXT_INFO:18446744072038499704:0/2",
+    "TEXT_INFO:91002050:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Por mais que eu os adore, esses cortejos reais às vezes dão nos nervos. Da última vez, quase fui achatado por um prédio em alta velocidade...",
+   "refs": [
+    "TEXT_INFO:1407095435:0/2",
+    "TEXT_INFO:618242589:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "O que acabou de acontecer? Aquela coisa branca esvoaçante... Foi algum ensaio para o próximo cortejo real? Parecia um sonho...",
+   "refs": [
+    "TEXT_INFO:18446744072599172007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "Diga, querido, você lembrou de apagar a luz da sala?",
+   "refs": [
+    "TEXT_INFO:1097547109:0/2",
+    "TEXT_INFO:913051123:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 115,
+   "pt": "Diga, querido, você viu aquele pó branco estranho caindo do céu?",
+   "refs": [
+    "TEXT_INFO:18446744072357239881:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "Lembra que te falei dos meus calções de banho importados? Os que os funcionários apreenderam? Pois achei à venda no Mercado Negro!",
+   "refs": [
+    "TEXT_INFO:18446744073203887212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Há todo tipo de força obscura agindo no mundo... Vou te contar tudo quando você for um pouco mais velho.",
+   "refs": [
+    "TEXT_INFO:18446744073203887212:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 118,
+   "pt": "Hi hi! Acabei de fechar negócio para vender peças feitas pelo principal ourives da cidade! Finalmente parece que vou conseguir pagar minhas copiosas dívidas.",
+   "refs": [
+    "TEXT_INFO:18446744071945526522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Pensei ter um bolso cheio de guilders, mas, olhando melhor, era uma pilha inútil de porcas e parafusos.",
+   "refs": [
+    "TEXT_INFO:265440576:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 120,
+   "pt": "Parece que ando com dinheiro na cabeça. Talvez eu precise arranjar outros interesses.",
+   "refs": [
+    "TEXT_INFO:265440576:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 121,
+   "pt": "Ei, você! Pode não ser de Hamelin, mas,\\nse gosta de máquinas, posso aprender a gostar de você.",
+   "refs": [
+    "TEXT_INFO:1272308967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 122,
+   "pt": "Não tenha vergonha de aparecer!",
+   "refs": [
+    "TEXT_INFO:1272308967:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 123,
+   "pt": "Ah! É você! Soube que o Príncipe começou a revogar um monte de leis dele mesmo? Você não teve nada a ver com isso, teve?",
+   "refs": [
+    "TEXT_INFO:1020449905:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 124,
+   "pt": "Quando voltei a mim, levantei e dei uma cabeçada na pobre senhora ao meu lado.",
+   "refs": [
+    "TEXT_INFO:18446744072197211595:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 125,
+   "pt": "Ela tinha uma cabeça dura, vou te contar. Dava pra pregar prego com uma cabeça daquelas.",
+   "refs": [
+    "TEXT_INFO:18446744072197211595:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 126,
+   "pt": "Se quer um serviço bem-feito, procure um profissional. Esse é o meu conselho.",
+   "refs": [
+    "TEXT_INFO:18446744073005096030:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 127,
+   "pt": "Mandei polir a armadura do meu avô com um profissional, mas agora ele não precisa mais dela. Então pensei em usá-la eu mesmo.",
+   "refs": [
+    "TEXT_INFO:18446744072116104392:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 128,
+   "pt": "O que é isso? Eu tinha acabado de deixar esta armadura bonita! Por que tem um amassado enorme do lado!?",
+   "refs": [
+    "TEXT_INFO:940359026:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 129,
+   "pt": "Dizem que as engrenagens debaixo dos prédios são tão grandes que cem homens não conseguiriam levantá-las!",
+   "refs": [
+    "TEXT_INFO:1857993531:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 130,
+   "pt": "Parece que há bueiros por toda Hamelin para ajudar na manutenção das máquinas.",
+   "refs": [
+    "TEXT_INFO:431590317:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 131,
+   "pt": "Já sabia? Hunf. Sabichão. Bom, eu acabei de descobrir.",
+   "refs": [
+    "TEXT_INFO:431590317:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 132,
+   "pt": "Aí eu estava andando pela rua, na minha, quando fui pego por uma roda enorme e dei uma volta completa.",
+   "refs": [
+    "TEXT_INFO:18446744071573658135:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 133,
+   "pt": "Para falar a verdade, até que gostei.",
+   "refs": [
+    "TEXT_INFO:18446744071573658135:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 134,
+   "pt": "Todo homem, mulher e criança em Hamelin sabe a diferença entre um virabrequim e uma biela. Que lugar esclarecido!",
+   "refs": [
+    "TEXT_INFO:18446744072714941360:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 135,
+   "pt": "Que bom que vim a Hamelin. Vi de perto como as coisas são feitas aqui.",
+   "refs": [
+    "TEXT_INFO:18446744072429257510:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 136,
+   "pt": "Acho que devia voltar a Ding Dong Dell, mas queria ficar mais um pouquinho.",
+   "refs": [
+    "TEXT_INFO:18446744072429257510:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 137,
+   "pt": "Espero que todos em casa estejam bem.",
+   "refs": [
+    "TEXT_INFO:716771996:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 138,
+   "pt": "Os prédios de Hamelin ficam bem apertados, mas sempre há becos. É lá que se encontra o Mercado Negro.",
+   "refs": [
+    "TEXT_INFO:515912153:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 139,
+   "pt": "Desde que aboliram o código de vestimenta nacional, os artesãos da cidade têm criado todo tipo de joias e acessórios.",
+   "refs": [
+    "TEXT_INFO:1774649679:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 140,
+   "pt": "Nos velhos tempos ruins, entalhavam desenhos decorativos dentro dos capacetes. Olhando para trás, acho que a lei os forçou a ser criativos.",
+   "refs": [
+    "TEXT_INFO:1774649679:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 141,
+   "pt": "Eu vi... Peixes... Andando... Peixes com pernas. Deve ter sido um sonho... não é?",
+   "refs": [
+    "TEXT_INFO:18446744073454637301:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 142,
+   "pt": "Ela é minha melhor aluna. Um dia, suas descobertas vão mudar o mundo, escreva o que eu digo.",
+   "refs": [
+    "TEXT_INFO:18446744072207750844:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 143,
+   "pt": "Ela é minha melhor aluna. Tem ideias que eu jamais teria.",
+   "refs": [
+    "TEXT_INFO:18446744072929109546:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 144,
+   "pt": "Ela é minha melhor aluna e sempre cuida do seu pobre e velho professor.",
+   "refs": [
+    "TEXT_INFO:1215444880:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 145,
+   "pt": "Ah, fui mesmo abençoado com uma aluna tão boa.",
+   "refs": [
+    "TEXT_INFO:1215444880:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 146,
+   "pt": "A maioria dos prédios que vocês veem aqui foi projetada para se mover. Mas nunca vão vê-los colidir!",
+   "refs": [
+    "TEXT_INFO:18446744072447719762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 147,
+   "pt": "Os segredos da magia mecânica de Hamelin vêm sendo transmitidos fielmente de geração em geração há muito tempo.",
+   "refs": [
+    "TEXT_INFO:18446744072699693508:0/2",
+    "TEXT_INFO:1523030142:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 148,
+   "pt": "Ora, ora! Eu quase tinha esquecido como as pessoas são sem máscara de porco.",
+   "refs": [
+    "TEXT_INFO:209034807:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 149,
+   "pt": "Bem, tirando o criado do Príncipe, é claro. Ele nunca usou uma.",
+   "refs": [
+    "TEXT_INFO:209034807:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 150,
+   "pt": "Agora que ninguém usa máscara, é preciso tentar lembrar o rosto de todo mundo. É difícil!",
+   "refs": [
+    "TEXT_INFO:2071113377:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 151,
+   "pt": "Tive o sonho mais estranho. Todos tínhamos virado criaturas horrendas. Ah, me deu saudade dos bons tempos das máscaras de porco.",
+   "refs": [
+    "TEXT_INFO:18446744073214361371:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 152,
+   "pt": "Esta é uma bela armadura.\\nTem um bom acolchoado na cintura.",
+   "refs": [
+    "TEXT_INFO:18446744071857940110:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 153,
+   "pt": "Ah, não ter que usar aquela armadura volumosa aliviou muito minha dor constante nas costas.",
+   "refs": [
+    "TEXT_INFO:18446744073284195864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 154,
+   "pt": "Ai! Ai! Ai! Escorreguei e machuquei as costas.",
+   "refs": [
+    "TEXT_INFO:2142029730:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 155,
+   "pt": "Fui ao médico, e você nem imagina o que ele recomendou usar! Uma boa armadura!",
+   "refs": [
+    "TEXT_INFO:2142029730:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 156,
+   "pt": "A Trilha das Lápides é a linha que divide o continente de Autumnia em dois.",
+   "refs": [
+    "TEXT_INFO:689881579:0/2",
+    "TEXT_INFO:1578758525:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 157,
+   "pt": "É um caminho tão íngreme que só as almas mais ousadas ou imprudentes pisariam nele.",
+   "refs": [
+    "TEXT_INFO:689881579:1/2",
+    "TEXT_INFO:1578758525:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 158,
+   "pt": "O que foi que acabamos de ver? Os fantasmas da Trilha das Lápides nos fizeram uma visita surpresa?",
+   "refs": [
+    "TEXT_INFO:18446744072754340039:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 159,
+   "pt": "Alguém me disse que o telhado da nossa cidade não serve só para segurar a chuva...",
+   "refs": [
+    "TEXT_INFO:1001090565:0/2",
+    "TEXT_INFO:1286364819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 160,
+   "pt": "Mas não me disseram de que mais nos protege. Sei tanto quanto você.",
+   "refs": [
+    "TEXT_INFO:1001090565:1/2",
+    "TEXT_INFO:1286364819:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 161,
+   "pt": "Sabe, a vida me ensinou que, por mais sólida que seja a fortaleza, a gente nunca está completamente seguro.",
+   "refs": [
+    "TEXT_INFO:18446744072998948649:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 162,
+   "pt": "Já vi um bom número de lugares, mas nenhum com metade do desenvolvimento de Hamelin!",
+   "refs": [
+    "TEXT_INFO:18446744071613909344:0/2",
+    "TEXT_INFO:18446744073509288438:0/2",
+    "TEXT_INFO:1830381644:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 163,
+   "pt": "Estes trilhos na rua precisam de inspeção regular, sabe.",
+   "refs": [
+    "TEXT_INFO:18446744073096403254:0/2",
+    "TEXT_INFO:18446744072307812768:0/2",
+    "TEXT_INFO:897218586:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 164,
+   "pt": "Se não trocarem as peças regularmente, os prédios começam a bater.",
+   "refs": [
+    "TEXT_INFO:18446744073096403254:1/2",
+    "TEXT_INFO:18446744072307812768:1/2",
+    "TEXT_INFO:897218586:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 165,
+   "pt": "Estou tentando cultivar trufas negras no meu quintal.",
+   "refs": [
+    "TEXT_INFO:1674083923:0/2",
+    "TEXT_INFO:349130437:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 166,
+   "pt": "Se tudo correr bem, vou poder me empanturrar dessas delícias de manhã, de tarde e de noite!",
+   "refs": [
+    "TEXT_INFO:1674083923:1/2",
+    "TEXT_INFO:349130437:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 167,
+   "pt": "Consegui cultivar umas trufas, mas comi todas de uma vez só.",
+   "refs": [
+    "TEXT_INFO:18446744071793155967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 168,
+   "pt": "Ainda sinto o gosto... Ah, aquele sabor delicado... Aquele aroma persistente...",
+   "refs": [
+    "TEXT_INFO:18446744071793155967:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 169,
+   "pt": "Vi um traje de banho à venda no Mercado Negro. E, por incrível que pareça, era igualzinho ao que encomendei.",
+   "refs": [
+    "TEXT_INFO:597694569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 170,
+   "pt": "Bom, minha encomenda ainda não chegou. Talvez eu compre aquele do Mercado Negro.",
+   "refs": [
+    "TEXT_INFO:597694569:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 171,
+   "pt": "Que bom estar livre da tirania das armaduras!\\nPodemos vestir o que quisermos!",
+   "refs": [
+    "TEXT_INFO:1420241151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 172,
+   "pt": "Estou pensando... traje de banho. Fica bem, né?",
+   "refs": [
+    "TEXT_INFO:1420241151:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 173,
+   "pt": "Ah, acordei do sonho mais delicioso. Eu corria por uma praia, areia sob os pés, vento no cabelo...",
+   "refs": [
+    "TEXT_INFO:18446744072865347909:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 174,
+   "pt": "O único problema é que eu era um cachorro.\\nO que será que isso quer dizer?",
+   "refs": [
+    "TEXT_INFO:18446744072865347909:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 175,
+   "pt": "Ah, notei que admirava meu calçado em forma de casco... Tem biqueira de aço, então não dói se cair alguma coisa em cima.",
+   "refs": [
+    "TEXT_INFO:18446744072016920332:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 176,
+   "pt": "Bem esperto, não acha?",
+   "refs": [
+    "TEXT_INFO:18446744072016920332:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 177,
+   "pt": "Gostou da variedade de armaduras de Hamelin? Confesso que tinha um carinho por elas. A lei mudou, mas ainda uso a minha para trabalhar.",
+   "refs": [
+    "TEXT_INFO:18446744073375797146:0/2",
+    "TEXT_INFO:1964121632:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 178,
+   "pt": "Gosto desta armadura. Nunca preciso me preocupar com o que vestir.",
+   "refs": [
+    "TEXT_INFO:18446744071724191970:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 179,
+   "pt": "Minha esposa disse que eu ficava melhor de capacete. Não sei bem como interpretar isso...",
+   "refs": [
+    "TEXT_INFO:18446744073687457908:0/2",
+    "TEXT_INFO:1739043278:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 180,
+   "pt": "Ah, parece que você já viu um bocado do mundo. Gostaria de ouvir suas aventuras um dia.",
+   "refs": [
+    "TEXT_INFO:823506823:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 181,
+   "pt": "Espero que aproveite sua estadia em Hamelin.",
+   "refs": [
+    "TEXT_INFO:1175619345:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 182,
+   "pt": "Este mundo é um lugar imprevisível. Cuidado por aí, hein?",
+   "refs": [
+    "TEXT_INFO:18446744073157727915:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 183,
+   "pt": "Rezarei por sua segurança, Vossa Alteza.",
+   "refs": [
+    "TEXT_INFO:18446744073157727915:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 184,
+   "pt": "Não é só nos cortejos, sabe. Às vezes mudam as ruas de lugar só porque podem.",
+   "refs": [
+    "TEXT_INFO:343861339:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 185,
+   "pt": "Dizem que o Mercado Negro muda de lugar toda vez. Onde será que está agora?",
+   "refs": [
+    "TEXT_INFO:343861339:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 186,
+   "pt": "Ouso dizer que o Príncipe mostrará o rosto no próximo cortejo real. Ai, mal posso esperar.",
+   "refs": [
+    "TEXT_INFO:1668929741:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 187,
+   "pt": "Minha nossa! Nosso príncipe é um belo rapaz, não é? Juro que vejo nele os traços do pai.",
+   "refs": [
+    "TEXT_INFO:18446744073616263543:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 188,
+   "pt": "Não se preocupe, apaguei todas as luzes antes de sair de casa.",
+   "refs": [
+    "TEXT_INFO:113985461:0/2",
+    "TEXT_INFO:1909225251:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 189,
+   "pt": "Ai, meu bem! Acho que nunca fiquei tão empolgada!",
+   "refs": [
+    "TEXT_INFO:18446744073319818905:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 190,
+   "pt": "Tenha paciência, já disse! Você é tão fraquinho e frágil que é melhor ficar bem protegido nessa armadura.",
+   "refs": [
+    "TEXT_INFO:1588090851:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 191,
+   "pt": "Será que vamos ter que usar esta armadura para sempre?",
+   "refs": [
+    "TEXT_INFO:1588090851:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 192,
+   "pt": "Tenha paciência, já disse! Também é difícil para a sua velha avó! As solas dos meus pés estão coçando, mas o que posso fazer?",
+   "refs": [
+    "TEXT_INFO:699361141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 193,
+   "pt": "Hm... Talvez enfim seja hora de tirar esta armadura e pendurá-la no fundo do guarda-roupa.",
+   "refs": [
+    "TEXT_INFO:18446744072378267343:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 194,
+   "pt": "Mas parece um desperdício jogar fora, de certo modo.",
+   "refs": [
+    "TEXT_INFO:18446744072378267343:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 195,
+   "pt": "As planícies em volta de Hamelin estão cheias de jackrabbots. Não fazem mal a ninguém, então vá com calma com eles.",
+   "refs": [
+    "TEXT_INFO:18446744071855719545:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 196,
+   "pt": "Ah, as coisas estão mesmo mudando. Não precisamos mais passar metade do dia tentando decorar todas as novas regras e regulamentos.",
+   "refs": [
+    "TEXT_INFO:18446744073282254063:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 197,
+   "pt": "Ah, é bom ver nossos soldados tratando os jovens com respeito, para variar.",
+   "refs": [
+    "TEXT_INFO:2140054869:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 198,
+   "pt": "Bem, parece que tudo está indo às mil maravilhas para você. Fico feliz em ver.",
+   "refs": [
+    "TEXT_INFO:998837490:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 199,
+   "pt": "O negócio é que esta armadura me dá um monte de cantinhos para esconder coisas.",
+   "refs": [
+    "TEXT_INFO:1284389988:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 200,
+   "pt": "Vivem me dizendo para me acalmar e parar de ser tão agressiva. Mas, do meu ponto de vista, uma cabeçadinha nunca matou ninguém...",
+   "refs": [
+    "TEXT_INFO:18446744072997006814:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 201,
+   "pt": "Em Hamelin, não competimos uns com os outros. Todos trabalhamos juntos pelo bem maior do Império.",
+   "refs": [
+    "TEXT_INFO:18446744071615900567:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 202,
+   "pt": "Ouvi dizer que vão reorganizar uma das áreas residenciais da cidade para dar lugar a prédios novos.",
+   "refs": [
+    "TEXT_INFO:18446744073511525121:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 203,
+   "pt": "Talvez você nem precise voltar a Ding Dong Dell... Pensaria em se estabelecer aqui?",
+   "refs": [
+    "TEXT_INFO:18446744073511525121:1/2",
+    "TEXT_INFO:1832585915:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 204,
+   "pt": "Seria bom ter um homem em casa...",
+   "refs": [
+    "TEXT_INFO:1832585915:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 205,
+   "pt": "Podemos dividir o mesmo continente, mas não há contato entre Hamelin e Perdida. Que pena.",
+   "refs": [
+    "TEXT_INFO:18446744072205775947:0/2",
+    "TEXT_INFO:18446744072926856413:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 206,
+   "pt": "Espero que o pessoal de Perdida esteja bem. Bom, falta de notícia é boa notícia, como dizem. Se bem que nunca temos muitas notícias deles...",
+   "refs": [
+    "TEXT_INFO:1213224295:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 207,
+   "pt": "Ah, vejo pelos seus olhos que você também ama máquinas! Pois Hamelin é o seu lugar!",
+   "refs": [
+    "TEXT_INFO:18446744072449924005:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 208,
+   "pt": "Dizem que vai abrir um monte de lojas novas em breve. Com certeza vai deixar o clima mais animado.",
+   "refs": [
+    "TEXT_INFO:18446744072701651763:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 209,
+   "pt": "Aquilo foi... neve?\\nMas... Hamelin é coberta por um telhado enorme!",
+   "refs": [
+    "TEXT_INFO:1525021321:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 210,
+   "pt": "Se um dia aprovarem uma lei obrigando os cachorros a usar armadura, meu plano é guardar meu queridinho dentro da minha própria armadura.",
+   "refs": [
+    "TEXT_INFO:207092928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 211,
+   "pt": "Ah, me sinto tão leve! Vou dar uma bela e longa caminhada, sem nenhum tinido nem rangido!",
+   "refs": [
+    "TEXT_INFO:2068892758:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 212,
+   "pt": "Meu queridinho começou a latir de repente e saiu correndo pela rua principal.",
+   "refs": [
+    "TEXT_INFO:18446744073212108268:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 213,
+   "pt": "Só fico feliz que tenha voltado inteiro!",
+   "refs": [
+    "TEXT_INFO:18446744073212108268:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 214,
+   "pt": "Não entram muitas mercadorias estrangeiras em Hamelin hoje em dia. Não se acha uma babana nem por amor nem por dinheiro.",
+   "refs": [
+    "TEXT_INFO:1412754582:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 215,
+   "pt": "Acho que está na hora de a minha pobre mãe tirar aquela armadura pesada. Mãe! Vamos!",
+   "refs": [
+    "TEXT_INFO:590601216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 216,
+   "pt": "Mãe! Já disse mil vezes. NÃO se dá cabeçada nas pessoas!",
+   "refs": [
+    "TEXT_INFO:18446744072538983866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 217,
+   "pt": "Argh! Malditas roupas idiotas! Chamam a gente de Porcos de Hamelin pelas costas, sabia!",
+   "refs": [
+    "TEXT_INFO:341609132:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 218,
+   "pt": "Ai, não me canso de ver como meu homem fica elegante sem a armadura de porco!",
+   "refs": [
+    "TEXT_INFO:1666955834:0/2",
+    "TEXT_INFO:18446744073614322560:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 219,
+   "pt": "Anda tão difícil achar maquiagem boa nas lojas. Acho que ninguém mais compra.",
+   "refs": [
+    "TEXT_INFO:115942722:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 220,
+   "pt": "Ficar preso numa armadura suada pelo menos impede de engordar!",
+   "refs": [
+    "TEXT_INFO:1911428564:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 221,
+   "pt": "Hum. Aquela coisa branca estranha não parecia fazer bem para a pele.",
+   "refs": [
+    "TEXT_INFO:18446744073322054766:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 222,
+   "pt": "Vovó! Essa armadura é horrível, quente e suada!",
+   "refs": [
+    "TEXT_INFO:18446744072607842855:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 223,
+   "pt": "Vovó! Minhas costas estão coçando, que horror!",
+   "refs": [
+    "TEXT_INFO:18446744072792208049:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 224,
+   "pt": "Vovó! Minha armadura tá com um cheiro esquisito!",
+   "refs": [
+    "TEXT_INFO:1348150027:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 225,
+   "pt": "Quando eu crescer, vou ser explorador e escrever sobre todas as minhas aventuras.",
+   "refs": [
+    "TEXT_INFO:595753630:0/2",
+    "TEXT_INFO:1418021384:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 226,
+   "pt": "Assim vou ter todo tipo de história de façanhas de desafiar a morte, igual ao Mestre de Tarefas da Soluções Andorinha.",
+   "refs": [
+    "TEXT_INFO:595753630:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 227,
+   "pt": "Vou zarpar para terras distantes, enfrentar tempestades violentas, águas-vivas gigantes, batalhar com tanques aterrorizantes... Ei! Tá rindo de quê?",
+   "refs": [
+    "TEXT_INFO:1418021384:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 228,
+   "pt": "O que está acontecendo lá fora?",
+   "refs": [
+    "TEXT_INFO:18446744072863095730:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 229,
+   "pt": "Os guardas usam capacetes diferentes dos outros.\\nQuero usar um quando crescer.",
+   "refs": [
+    "TEXT_INFO:18446744072019123707:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 230,
+   "pt": "Ei! Os soldados não estão mais usando capacete! Será que posso ficar com os velhos?",
+   "refs": [
+    "TEXT_INFO:18446744073377754477:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 231,
+   "pt": "Por que os guardas ficam se curvando quando você passa?",
+   "refs": [
+    "TEXT_INFO:1966111959:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 232,
+   "pt": "Devem achar que você é da realeza ou algo assim. Mas eu sei que não é, porque, se fosse, andaria num trem enorme como o Imperador.",
+   "refs": [
+    "TEXT_INFO:1966111959:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 233,
+   "pt": "Vocês de fora podem nos achar rigorosos, mas nossas regras mantêm o povo na linha, e nossa armadura o mantém seguro. Pergunte a qualquer cidadão leal, e ele dirá que é feliz.",
+   "refs": [
+    "TEXT_INFO:825742704:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 234,
+   "pt": "É verdade o que dizem: o Príncipe Marcassin é outro homem. Começa a me lembrar o pai, e não há elogio maior que esse.",
+   "refs": [
+    "TEXT_INFO:1177609702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 235,
+   "pt": "Vossa Alteza!\\nÉ uma honra!",
+   "refs": [
+    "TEXT_INFO:18446744073159685212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 236,
+   "pt": "Sua bravura é um exemplo para todos nós!",
+   "refs": [
+    "TEXT_INFO:18446744073159685212:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 237,
+   "pt": "O artigo 2678 da constituição exige que toda armadura esteja sempre reluzente...",
+   "refs": [
+    "TEXT_INFO:1767163174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 238,
+   "pt": "Pena que o polidor seja tão caro...",
+   "refs": [
+    "TEXT_INFO:1767163174:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 239,
+   "pt": "Parece que teremos menos regras e regulamentos para decorar. Que alívio!",
+   "refs": [
+    "TEXT_INFO:508818864:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 240,
+   "pt": "Eu já estava misturando tudo. Uma manhã, não lembrava se devia colocar primeiro as luvas ou o capacete...",
+   "refs": [
+    "TEXT_INFO:508818864:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 241,
+   "pt": "Todos no Império estão rezando por seu sucesso.",
+   "refs": [
+    "TEXT_INFO:18446744071685448714:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 242,
+   "pt": "Que a vitória seja sua!",
+   "refs": [
+    "TEXT_INFO:18446744071685448714:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 243,
+   "pt": "Sabe, acho que não tenho sido um bom marido para minha pobre esposa ultimamente. Preciso tomar jeito.",
+   "refs": [
+    "TEXT_INFO:18446744072936268355:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 244,
+   "pt": "Convidei minha querida esposa para um passeiozinho. Estou até com um frio na barriga.",
+   "refs": [
+    "TEXT_INFO:18446744072215302869:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 245,
+   "pt": "Minha querida esposa estava em casa quando tudo aconteceu. Foi poupada dos horrores daquela... daquela... visão, ou o que quer que fosse...",
+   "refs": [
+    "TEXT_INFO:1072087919:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 246,
+   "pt": "Fico tão feliz que ela esteja sã e salva.",
+   "refs": [
+    "TEXT_INFO:1072087919:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 247,
+   "pt": "Há leis proibindo a posse de todo tipo de artigo de luxo, mas ainda dá para consegui-los, se você souber onde procurar.",
+   "refs": [
+    "TEXT_INFO:18446744073361463065:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 248,
+   "pt": "Conheço uma certa loja num beco. O que será que tem no estoque agora...",
+   "refs": [
+    "TEXT_INFO:18446744073361463065:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 249,
+   "pt": "Os formulários oficiais de Hamelin tinham tanta letra miúda que eu precisava de lupa para ler.",
+   "refs": [
+    "TEXT_INFO:18446744072036525967:0/2",
+    "TEXT_INFO:89060917:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 250,
+   "pt": "Se vir algo que quer, melhor estocar. Nunca se sabe quando um item vai sumir das prateleiras.",
+   "refs": [
+    "TEXT_INFO:1409085564:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 251,
+   "pt": "O capacete é como uma saunazinha para o rosto. Respirar pode ser um problema, mas faz maravilhas pela pele!",
+   "refs": [
+    "TEXT_INFO:620478698:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 252,
+   "pt": "O que era aquele pó branco? Lembro de ficar olhando, e aí minha cabeça começou a doer...",
+   "refs": [
+    "TEXT_INFO:18446744072601375056:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 253,
+   "pt": "Agora minha pele está toda ressecada, e estou com umas olheiras enormes. Que provação!",
+   "refs": [
+    "TEXT_INFO:18446744072601375056:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 254,
+   "pt": "Mestre! Comprei um monte de graxa! É perfeita para impedir que as engrenagens enferrujem!",
+   "refs": [
+    "TEXT_INFO:1095327634:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 255,
+   "pt": "Mestre! Trouxe um bando de rabbots e jackrabbots. Parece que nos damos muito bem.",
+   "refs": [
+    "TEXT_INFO:911109892:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 256,
+   "pt": "Estou pensando em aceitá-los como aprendizes!",
+   "refs": [
+    "TEXT_INFO:911109892:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 257,
+   "pt": "Mestre! O senhor está bem!?",
+   "refs": [
+    "TEXT_INFO:18446744072355266238:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 258,
+   "pt": "...Mestre!!!",
+   "refs": [
+    "TEXT_INFO:18446744072355266238:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 259,
+   "pt": "Querem saber por que estou deixando vocês passarem?\\nBem, aquele sujeito que está com vocês me contou umas fofocas bem suculentas.",
+   "refs": [
+    "TEXT_INFO:18446744071693332417:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 260,
+   "pt": "Em troca, decidi deixá-los passar.",
+   "refs": [
+    "TEXT_INFO:18446744071693332417:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 261,
+   "pt": "Não temam! Faremos tudo ao nosso alcance para proteger Hamelin!",
+   "refs": [
+    "TEXT_INFO:18446744073608182007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 262,
+   "pt": "É nosso dever juramentado proteger Hamelin!",
+   "refs": [
+    "TEXT_INFO:1679949902:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 263,
+   "pt": "Soube do que fizeram. Têm minha gratidão. Desejo-lhes o melhor.",
+   "refs": [
+    "TEXT_INFO:18446744073115952939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 264,
+   "pt": "Daríamos a vida para proteger nosso príncipe.",
+   "refs": [
+    "TEXT_INFO:18446744072873560261:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 265,
+   "pt": "Em sua sabedoria, o Príncipe criou aqui um círculo mágico que permite viajar a outro lugar num instante.",
+   "refs": [
+    "TEXT_INFO:1315601830:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 266,
+   "pt": "Pise nele e será levado à entrada da cidade num piscar de olhos.",
+   "refs": [
+    "TEXT_INFO:1315601830:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 267,
+   "pt": "Este é um círculo mágico que permite viajar instantaneamente à rua principal.",
+   "refs": [
+    "TEXT_INFO:18446744073028185116:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 268,
+   "pt": "Se um dia quiserem visitar o palácio, será muito útil.",
+   "refs": [
+    "TEXT_INFO:18446744073028185116:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 270,
+   "pt": "Guarda de Xanadu",
+   "refs": [
+    "NOUN_INFO:18446744071924857405:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

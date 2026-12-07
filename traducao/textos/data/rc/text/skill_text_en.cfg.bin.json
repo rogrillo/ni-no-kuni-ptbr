@@ -1,0 +1,4459 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/skill_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8694c2adb28ee64fcee0aa7a873acfd50c103f8199c9016a3683f5b9e8f7ef9d",
+  "bytes": 76384
+ },
+ "beta": {
+  "sha256": "01f78bc8b813e71e89ac5b4158830d88df3ce93376f5aa152f9b87c91179ebc9",
+  "bytes": 77616
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Uma série de cortes causa dano físico a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:313516031:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Energia contida golpeia um único inimigo, causando dano físico.",
+   "refs": [
+    "TEXT_INFO:1705570153:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O atacante se enrola e rola com força contra um inimigo, causando dano físico.",
+   "refs": [
+    "TEXT_INFO:18446744073653042899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "O atacante se joga com o corpo contra um inimigo, causando dano físico.",
+   "refs": [
+    "TEXT_INFO:365042662:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Um poderoso punho voador atravessa as fileiras inimigas, causando dano físico.",
+   "refs": [
+    "TEXT_INFO:1657088880:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Uma bola de chamas voadora causa dano de fogo a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:196406974:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Um poderoso jato de água corta os inimigos, causando dano de água.",
+   "refs": [
+    "TEXT_INFO:18446744071876493060:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Lâminas salgadas cortam o ar e causam\\ndano de água a um inimigo.",
+   "refs": [
+    "TEXT_INFO:215558823:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Um sopro congelante causa dano de água a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744071928052509:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Uma bola de neve gigante cai e causa dano de água a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:91186828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Uma nevasca engole o campo de batalha, causando dano de água a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:1919440410:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Uma descarga elétrica causa dano de tempestade a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1470008811:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Um raio atinge um único inimigo, causando dano de tempestade.",
+   "refs": [
+    "TEXT_INFO:18446744072880643153:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Raios atingem o campo e causam dano de tempestade a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744072527867079:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Lâminas afiadas de ar cortam um único inimigo, causando dano de tempestade.",
+   "refs": [
+    "TEXT_INFO:18446744072803194952:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Uma pedrinha bem mirada causa dano físico a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:776090959:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Uma pedra certeira causa\\ndano físico a um inimigo.",
+   "refs": [
+    "TEXT_INFO:1497695705:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Pedras chovem sobre o campo de batalha, causando dano físico a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:1317387434:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Flocos de neve afiados rasgam a carne dos inimigos próximos, causando dano de água.",
+   "refs": [
+    "TEXT_INFO:18446744073030921488:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Uma luz sagrada ilumina o campo e causa dano de luz a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744072108105094:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Um laser intenso atravessa os inimigos e causa dano de luz.",
+   "refs": [
+    "TEXT_INFO:1055868965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Um poderoso corte horizontal causa dano físico nos flancos inimigos.",
+   "refs": [
+    "TEXT_INFO:1239972019:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Uma explosão de energia negra causa dano de trevas a um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072919001353:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Um bom e velho soco causa dano físico a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:928580622:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Um poderoso corte descendente causa dano físico a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1079915672:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Uma rajada de cortes aleatórios causa dano físico a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:29633133:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Um uivo ensurdecedor causa dano físico a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:1907285730:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Um golpe giratório com o corpo causa dano físico a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072092696526:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Sopro ardente causa dano de fogo a todos os inimigos próximos.",
+   "refs": [
+    "TEXT_INFO:1876437946:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Um corte horizontal com um clarão causa dano físico nos flancos inimigos.",
+   "refs": [
+    "TEXT_INFO:417274668:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Uma coluna de chamas irrompe do chão e causa dano de fogo a um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744071592888982:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Sopro escaldante causa dano de fogo aos inimigos próximos.",
+   "refs": [
+    "TEXT_INFO:1756753827:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Um enorme incêndio irrompe, causando dano de fogo nos flancos inimigos.",
+   "refs": [
+    "TEXT_INFO:531816245:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Uma espada em chamas corta os flancos inimigos, causando dano de fogo.",
+   "refs": [
+    "TEXT_INFO:18446744071675022991:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Uma torrente irrompe da terra, causando dano de água a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744073470262809:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Uma enorme ponta de gelo cai do céu e causa dano de água em área ampla.",
+   "refs": [
+    "TEXT_INFO:369398558:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Rajadas de ar cortantes causam dano de tempestade aos inimigos próximos.",
+   "refs": [
+    "TEXT_INFO:1156937849:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Uma forte descarga elétrica causa dano de tempestade em área ampla.",
+   "refs": [
+    "TEXT_INFO:871516399:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Golpes de espada geram um vendaval que causa dano de tempestade em área ampla.",
+   "refs": [
+    "TEXT_INFO:18446744072283167061:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Um feixe capaz de derreter ferro causa dano de fogo a todos no caminho.",
+   "refs": [
+    "TEXT_INFO:18446744073138874819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Um enorme jato d'água abre caminho entre os inimigos, causando dano de água.",
+   "refs": [
+    "TEXT_INFO:1134083168:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Um vento feroz corta as fileiras inimigas, causando dano de tempestade.",
+   "refs": [
+    "TEXT_INFO:882871542:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Uma rajada ardente de chamas voadoras causa dano de fogo a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072326929740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Um bloco explosivo de gelo atinge um inimigo e causa dano de água.",
+   "refs": [
+    "TEXT_INFO:18446744073081581018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Um furacão giratório causa dano de tempestade a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1244590155:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Uma enorme pedra é rolada contra um único inimigo, causando dano físico.",
+   "refs": [
+    "TEXT_INFO:1026146525:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "Uma bolha de água ondulante é lançada contra um inimigo, causando dano de água.",
+   "refs": [
+    "TEXT_INFO:1575897400:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "Uma pequena pedra é jogada contra um inimigo, causando dano físico.",
+   "refs": [
+    "TEXT_INFO:719944110:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 50,
+   "pt": "Uma bola elétrica cintilante causa dano de tempestade a um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072432396308:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Presas afiadas cortam o ar, causando dano físico a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072718063746:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Um monte de bolhas é soprado, causando dano de água aos inimigos próximos.",
+   "refs": [
+    "TEXT_INFO:1518570785:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Uma explosão ofuscante causa dano de luz a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:1396031754:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Uma lágrima curativa cai, restaurando um pouco da saúde de um aliado.",
+   "refs": [
+    "TEXT_INFO:288033681:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Uma luz reconfortante restaura parte da saúde de um único aliado.",
+   "refs": [
+    "TEXT_INFO:1714174727:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Um feixe de luz desce dos céus, restaurando toda a saúde de um aliado.",
+   "refs": [
+    "TEXT_INFO:18446744073695226557:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Uma chuva abençoada cai, restaurando um pouco da saúde de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744071698537003:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Um vento curativo acaricia todos os aliados, restaurando parte da saúde deles.",
+   "refs": [
+    "TEXT_INFO:373739400:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Uma luz misteriosa restaura a saúde dos aliados e cura seus efeitos negativos.",
+   "refs": [
+    "TEXT_INFO:1631715102:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Um despertar brusco livra um aliado dos efeitos do sono.",
+   "refs": [
+    "TEXT_INFO:18446744071818944050:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Uma palavra amiga no ouvido de um aliado cura a confusão.",
+   "refs": [
+    "TEXT_INFO:535856035:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Uma brisa celestial cura os efeitos negativos de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744073277430780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Uma parede de água pura aumenta a defesa mágica de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744071936716659:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Uma energia maligna é lançada contra um inimigo, causando um efeito negativo aleatório.",
+   "refs": [
+    "TEXT_INFO:611364106:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Um vento sinistro e maligno causa dano de trevas a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1400348060:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Espíritos malignos são invocados e deixam todos os inimigos inconscientes.",
+   "refs": [
+    "TEXT_INFO:18446744072811891750:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Uma nuvem de hálito tóxico envenena os inimigos próximos.",
+   "refs": [
+    "TEXT_INFO:768008481:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Esporos tóxicos caem, envenenando um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1522651575:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 69,
+   "pt": "Lâminas cruéis banhadas em veneno mortal atingem um único inimigo.",
+   "refs": [
+    "TEXT_INFO:973494354:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 70,
+   "pt": "Uma nuvem de areia irritante é levantada, cegando um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1030462539:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 71,
+   "pt": "Um sopro maléfico transforma instantaneamente um único inimigo em pedra.",
+   "refs": [
+    "TEXT_INFO:1138417910:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 72,
+   "pt": "Um encantamento secreto aumenta a defesa de um único aliado.",
+   "refs": [
+    "TEXT_INFO:18446744073359547190:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Um encantamento secreto aumenta o ataque de um único aliado.",
+   "refs": [
+    "TEXT_INFO:18446744073530617454:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Um encantamento secreto aumenta a evasão de um único aliado.",
+   "refs": [
+    "TEXT_INFO:1798388685:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Uma bomba que solta fumaça desorienta todos os inimigos, reduzindo sua evasão.",
+   "refs": [
+    "TEXT_INFO:473303899:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 76,
+   "pt": "Uma técnica misteriosa e desanimadora reduz o ataque de um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744071650106081:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Uma curiosa técnica que drena a força reduz a defesa de um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744073478367863:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "O usuário solta um rugido empolgante, aumentando o ataque.",
+   "refs": [
+    "TEXT_INFO:1653045222:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Uma suave canção de ninar faz todos os inimigos tirarem uma soneca.",
+   "refs": [
+    "TEXT_INFO:813079681:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Um clarão dolorosamente forte cega um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744073147055533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Um encantamento secreto aumenta o ataque mágico de um único aliado.",
+   "refs": [
+    "TEXT_INFO:1075603470:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Uma prece sincera restaura a saúde de quem a faz e cura efeitos negativos.",
+   "refs": [
+    "TEXT_INFO:924539032:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Concentra a mente do usuário, aumentando tanto o ataque quanto o ataque mágico.",
+   "refs": [
+    "TEXT_INFO:18446744073056631220:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 84,
+   "pt": "Abre a mente do usuário, aumentando o ataque mágico.",
+   "refs": [
+    "TEXT_INFO:1235887141:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 85,
+   "pt": "Uma voz sinistra vinda do além deixa um inimigo inconsciente.",
+   "refs": [
+    "TEXT_INFO:695053760:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Um inimigo recebe um choque rápido e forte, ficando totalmente confuso.",
+   "refs": [
+    "TEXT_INFO:18446744072373992570:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Um espírito sinistro é invocado, amaldiçoando um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1353782628:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 88,
+   "pt": "Bolhas soporíferas mandam um único inimigo para o mundo dos sonhos.",
+   "refs": [
+    "TEXT_INFO:666248690:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Um encantamento secreto aumenta a defesa mágica de um único aliado.",
+   "refs": [
+    "TEXT_INFO:18446744073071133081:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Uma força negra envolve um único inimigo, causando cegueira.",
+   "refs": [
+    "TEXT_INFO:18446744072349921551:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 91,
+   "pt": "Uma cutucada certeira em um ponto sensível transforma um único inimigo em pedra.",
+   "refs": [
+    "TEXT_INFO:1090244643:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Um uivo diabólico ecoa, amaldiçoando um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744073149564288:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 93,
+   "pt": "Um imenso poder curativo é liberado, restaurando bastante a saúde de um aliado.",
+   "refs": [
+    "TEXT_INFO:1201017914:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Luz divina desce do alto, resgatando um aliado da inconsciência.",
+   "refs": [
+    "TEXT_INFO:18446744072101968189:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 95,
+   "pt": "Uma técnica chamativa atrai a atenção dos inimigos para o usuário.",
+   "refs": [
+    "TEXT_INFO:213730914:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Uma esfera misteriosa drena saúde de um inimigo e a concede ao usuário.",
+   "refs": [
+    "TEXT_INFO:2094510829:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 97,
+   "pt": "Uma cantiga irritante faz todos os inimigos atacarem quem canta, que se defende bem.",
+   "refs": [
+    "TEXT_INFO:18446744072797189261:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Lança uma cortina de chamas ardentes, causando dano de fogo em uma área ampla.",
+   "refs": [
+    "TEXT_INFO:1481619044:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "Invoca uma luz curativa que restaura bastante a saúde de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744072657233886:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "Uma luz radiante aumenta tanto o ataque quanto o ataque mágico de um aliado.",
+   "refs": [
+    "TEXT_INFO:18446744072472352584:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 101,
+   "pt": "Uma curiosa força de contenção restringe a evasão de um único inimigo.",
+   "refs": [
+    "TEXT_INFO:673530603:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "Uma bomba explosiva de nozes causa dano de fogo a um inimigo.",
+   "refs": [
+    "TEXT_INFO:1596093053:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Um sopro doce e sonífero faz os inimigos próximos tirarem uma soneca.",
+   "refs": [
+    "TEXT_INFO:18446744072739300295:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Um vendaval giratório causa dano de tempestade a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072387040081:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Uma luz sagrada e purificadora cura um único aliado amaldiçoado.",
+   "refs": [
+    "TEXT_INFO:563285696:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 106,
+   "pt": "Uma runa misteriosa impede um inimigo de lançar magias ou usar truques.",
+   "refs": [
+    "TEXT_INFO:1452555862:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "A saúde do usuário é recarregada com a ajuda da eletricidade.",
+   "refs": [
+    "TEXT_INFO:911456179:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 108,
+   "pt": "Uma onda explosiva de som causa dano físico a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:1096058661:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 109,
+   "pt": "Uma canção de amor encantadora deixa todos os inimigos confusos.",
+   "refs": [
+    "TEXT_INFO:18446744073044612767:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "Mãos gigantes de pedra surgem da terra e causam dano físico a um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072356554249:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "O ritmo animador desta canção aumenta a evasão de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:1629852635:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "A melodia doce e animada desta canção aumenta a defesa de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744073578267233:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "Esta canção inspiradora eleva o moral e o ataque de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744071816606455:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "Este barulho digno da realeza causa estragos nos tímpanos dos inimigos próximos.",
+   "refs": [
+    "TEXT_INFO:290416468:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 115,
+   "pt": "As harmonias celestiais desta canção restauram boa parte da saúde de um aliado.",
+   "refs": [
+    "TEXT_INFO:255431180:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "O mantra desta canção cura todos os males de um aliado.",
+   "refs": [
+    "TEXT_INFO:18446744071934362550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Uma emoção exuberante aumenta o ataque mágico de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:139744789:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 118,
+   "pt": "Um tiro astuto que rouba um item do inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744073279256377:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Um tiro que envenena um único inimigo com uma bala banhada em veneno.",
+   "refs": [
+    "TEXT_INFO:31595070:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 120,
+   "pt": "Um tiro que lança uma cortina de fumaça, cegando um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1994730152:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 121,
+   "pt": "Um tiro que faz um único inimigo dormir com uma bala embebida em sedativo.",
+   "refs": [
+    "TEXT_INFO:605340111:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 122,
+   "pt": "Um tiro que confunde um único inimigo com uma cápsula de ervas inebriantes.",
+   "refs": [
+    "TEXT_INFO:18446744072805327075:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 123,
+   "pt": "Um tiro que transforma um único inimigo em pedra com uma bala de poção petrificante.",
+   "refs": [
+    "TEXT_INFO:18446744072587415669:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 124,
+   "pt": "Um tiro que amaldiçoa um único inimigo, usando uma bala de origem sinistra.",
+   "refs": [
+    "TEXT_INFO:595133910:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 125,
+   "pt": "Um tiro perfeitamente certeiro que nocauteia um único inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072861738234:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 126,
+   "pt": "Um tiro precisíssimo no ponto mais vulnerável de um inimigo.",
+   "refs": [
+    "TEXT_INFO:718227965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 127,
+   "pt": "Dispara três tiros em rajada contra um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1573419371:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 128,
+   "pt": "O ritmo contagiante desta canção restaura um pouco da saúde de um aliado.",
+   "refs": [
+    "TEXT_INFO:2109304213:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 129,
+   "pt": "Estrela Caída",
+   "refs": [
+    "TEXT_INFO:18446744072364485069:0/2",
+    "TEXT_INFO:957854643:0/2",
+    "NOUN_INFO:18446744071705849486:0/5",
+    "NOUN_INFO:508933360:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 131,
+   "pt": "Cinzas da Ressurreição",
+   "refs": [
+    "TEXT_INFO:18446744072063650639:0/2",
+    "NOUN_INFO:18446744072546126860:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 132,
+   "pt": "O usuário recorre à força interior para aumentar o ataque por um tempo.",
+   "refs": [
+    "TEXT_INFO:482119239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 133,
+   "pt": "Um foco aprimorado permite esquivar de todos os ataques inimigos por pouco tempo.",
+   "refs": [
+    "TEXT_INFO:1807466193:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 134,
+   "pt": "Um chamado do além-túmulo leva todos os inimigos para longe do mundo dos vivos.",
+   "refs": [
+    "TEXT_INFO:18446744073486397291:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 135,
+   "pt": "Um sol dourado brilha, curando todos os aliados e seus efeitos negativos.",
+   "refs": [
+    "TEXT_INFO:18446744071657873405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 136,
+   "pt": "Um vórtice causa dano de trevas a todos os inimigos, cegando-os no processo.",
+   "refs": [
+    "TEXT_INFO:1825995464:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 137,
+   "pt": "Olhos demoníacos fitam o campo de batalha e petrificam todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744073539627890:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 138,
+   "pt": "Um rugido bestial faz a terra tremer, causando dano físico a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:1700804323:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 139,
+   "pt": "Eleva o ânimo do usuário, aumentando o ataque mágico.",
+   "refs": [
+    "TEXT_INFO:94879494:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 140,
+   "pt": "Luz rosa e pétalas aromáticas restauram a saúde dos aliados e curam efeitos negativos.",
+   "refs": [
+    "TEXT_INFO:18446744073368362538:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 141,
+   "pt": "Um único inimigo fica encharcado, sofrendo dano de água.",
+   "refs": [
+    "TEXT_INFO:1976388489:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 142,
+   "pt": "O poder de quem ataca atinge um inimigo numa explosão concentrada, com dano físico.",
+   "refs": [
+    "TEXT_INFO:18446744073386859059:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 143,
+   "pt": "Um inferno arde sobre o campo de batalha, causando dano de fogo a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744072027843237:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 144,
+   "pt": "Raios chovem do céu, causando dano de tempestade a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:192689972:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 145,
+   "pt": "Uma rajada veloz de cortes aleatórios causa dano físico a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:780856517:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 146,
+   "pt": "Uma sinfonia brilhante aumenta as habilidades de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:703015132:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 147,
+   "pt": "Uma chuva de lágrimas de fada restaura a saúde de todos os aliados e aumenta a defesa.",
+   "refs": [
+    "TEXT_INFO:1591744586:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 148,
+   "pt": "Um tornado feroz surge e causa dano de tempestade a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744072768539120:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 149,
+   "pt": "O usuário se revigora, aumentando a defesa e a defesa mágica.",
+   "refs": [
+    "TEXT_INFO:1465275489:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 150,
+   "pt": "Todos os aliados ficam cheios de energia e vigor, aumentando a velocidade.",
+   "refs": [
+    "TEXT_INFO:1083632914:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 151,
+   "pt": "Esporos suspeitos causam um efeito negativo aleatório em todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:821827997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 152,
+   "pt": "Pedras de granizo gigantes caem do céu, causando dano de água a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744073155016881:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 153,
+   "pt": "Pontas de gelo gigantes rasgam o chão, causando dano de água a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:961172918:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 154,
+   "pt": "O chão sob um único inimigo irrompe, causando dano de fogo.",
+   "refs": [
+    "TEXT_INFO:1313695008:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 155,
+   "pt": "Um tiro divino que rouba com certeza um item raro de um inimigo.",
+   "refs": [
+    "TEXT_INFO:265780181:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 156,
+   "pt": "Forma uma bola de fogo gigante, causando dano de fogo a um único inimigo.",
+   "refs": [
+    "TEXT_INFO:1640724994:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 157,
+   "pt": "A ira da terra irrompe, causando dano físico a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:382487188:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 158,
+   "pt": "Uma magia poderosa conjura uma aura sagrada, restaurando a saúde de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744071826643758:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 159,
+   "pt": "Ver Estrelas",
+   "refs": [
+    "TEXT_INFO:18446744072776064698:0/2",
+    "NOUN_INFO:18446744073443349771:0/5",
+    "NOUN_INFO:18446744071698053067:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 160,
+   "pt": "Raio do Nada",
+   "refs": [
+    "TEXT_INFO:18446744072625008172:0/2",
+    "NOUN_INFO:18446744073694725981:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 161,
+   "pt": "Furtar",
+   "refs": [
+    "TEXT_INFO:18446744072118721396:0/2",
+    "NOUN_INFO:18446744073196483077:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 162,
+   "pt": "Amnésia",
+   "refs": [
+    "TEXT_INFO:831702757:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 163,
+   "pt": "Círculos do Inferno",
+   "refs": [
+    "TEXT_INFO:475162526:0/2",
+    "NOUN_INFO:1544851183:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 164,
+   "pt": "Explosão do Além",
+   "refs": [
+    "TEXT_INFO:18446744071651931684:0/2",
+    "NOUN_INFO:18446744072721653589:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 165,
+   "pt": "Raio do Julgamento",
+   "refs": [
+    "TEXT_INFO:1815646993:0/2",
+    "NOUN_INFO:746486368:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 167,
+   "pt": "Tridente de Fogo",
+   "refs": [
+    "TEXT_INFO:1703862074:0/2",
+    "NOUN_INFO:633878091:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 168,
+   "pt": "Zero Absoluto",
+   "refs": [
+    "TEXT_INFO:311029676:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 169,
+   "pt": "Vendaval",
+   "refs": [
+    "TEXT_INFO:400607610:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 170,
+   "pt": "Ulk Incrível",
+   "refs": [
+    "TEXT_INFO:18446744071812257984:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 172,
+   "pt": "Cauda Giratória",
+   "refs": [
+    "TEXT_INFO:18446744071721737433:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 173,
+   "pt": "Lâmina Eterna",
+   "refs": [
+    "TEXT_INFO:423313736:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 174,
+   "pt": "Patada Selvagem",
+   "refs": [
+    "TEXT_INFO:1849455070:0/2",
+    "NOUN_INFO:779786415:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 175,
+   "pt": "Coração de Pedra",
+   "refs": [
+    "TEXT_INFO:251394107:0/2",
+    "NOUN_INFO:1321013578:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 177,
+   "pt": "Devastação",
+   "refs": [
+    "TEXT_INFO:18446744071963847041:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 178,
+   "pt": "Selo da Alma",
+   "refs": [
+    "TEXT_INFO:160840738:0/2",
+    "NOUN_INFO:1238422867:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 179,
+   "pt": "Chicote de Cauda",
+   "refs": [
+    "TEXT_INFO:2123435188:0/2",
+    "NOUN_INFO:1054336453:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 180,
+   "pt": "Rugido Vulcânico",
+   "refs": [
+    "TEXT_INFO:18446744073300106510:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 183,
+   "pt": "Canhão de Presunto",
+   "refs": [
+    "TEXT_INFO:18446744072834566868:0/2",
+    "NOUN_INFO:18446744071756981157:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 184,
+   "pt": "Sopro de Dragão",
+   "refs": [
+    "TEXT_INFO:18446744072583379522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 185,
+   "pt": "Escamas de Dragão",
+   "refs": [
+    "TEXT_INFO:582709217:0/2",
+    "NOUN_INFO:1660782224:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 186,
+   "pt": "Sopro Vil",
+   "refs": [
+    "TEXT_INFO:18446744072849002189:0/2",
+    "NOUN_INFO:18446744071779379132:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 187,
+   "pt": "Rugido Vil",
+   "refs": [
+    "TEXT_INFO:18446744072563605083:0/2",
+    "NOUN_INFO:18446744073641711402:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 188,
+   "pt": "Chuva Cruel",
+   "refs": [
+    "TEXT_INFO:1544164188:0/2",
+    "NOUN_INFO:474806829:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 189,
+   "pt": "Rancor",
+   "refs": [
+    "TEXT_INFO:18446744072950643605:0/2",
+    "NOUN_INFO:18446744071872778980:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 190,
+   "pt": "Chuva de Terror",
+   "refs": [
+    "TEXT_INFO:1000365728:0/2",
+    "NOUN_INFO:2078717905:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 191,
+   "pt": "Nevasca Uivante",
+   "refs": [
+    "TEXT_INFO:1286041142:0/2",
+    "NOUN_INFO:216106823:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 192,
+   "pt": "Guarda Glacial",
+   "refs": [
+    "TEXT_INFO:18446744072999550860:0/2",
+    "NOUN_INFO:18446744071929648893:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 193,
+   "pt": "Pedra Gélida",
+   "refs": [
+    "TEXT_INFO:18446744072143572762:0/2",
+    "NOUN_INFO:18446744073221957227:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 194,
+   "pt": "Golpe da Serpente",
+   "refs": [
+    "TEXT_INFO:18446744072057154898:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 195,
+   "pt": "Raio Negro",
+   "refs": [
+    "TEXT_INFO:18446744073349193156:0/2",
+    "NOUN_INFO:18446744072279536821:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 196,
+   "pt": "Sopro Ardente",
+   "refs": [
+    "TEXT_INFO:65468657:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 197,
+   "pt": "Pira",
+   "refs": [
+    "TEXT_INFO:18446744071628429322:0/2",
+    "NOUN_INFO:18446744072697835899:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 198,
+   "pt": "Inverno Implacável",
+   "refs": [
+    "TEXT_INFO:18446744073524193436:0/2",
+    "NOUN_INFO:18446744072446362093:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 199,
+   "pt": "Vento Funesto",
+   "refs": [
+    "TEXT_INFO:1682748685:0/2",
+    "NOUN_INFO:604658812:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 201,
+   "pt": "Explosão de Barril",
+   "refs": [
+    "TEXT_INFO:918380138:0/2",
+    "NOUN_INFO:1996207899:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 202,
+   "pt": "Investida",
+   "refs": [
+    "TEXT_INFO:18446744072362397648:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 203,
+   "pt": "Égide Sombria",
+   "refs": [
+    "TEXT_INFO:18446744073050210118:0/2",
+    "NOUN_INFO:18446744071980832311:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 204,
+   "pt": "Megaexplosão",
+   "refs": [
+    "TEXT_INFO:684436274:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 205,
+   "pt": "Grilhões",
+   "refs": [
+    "TEXT_INFO:18446744072237249508:0/2",
+    "NOUN_INFO:18446744073314802325:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 206,
+   "pt": "Golpe de Rede",
+   "refs": [
+    "TEXT_INFO:1481041808:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 207,
+   "pt": "Espadachim",
+   "refs": [
+    "TEXT_INFO:18446744072786409985:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 208,
+   "pt": "Assado de Porco",
+   "refs": [
+    "TEXT_INFO:50860328:0/2",
+    "NOUN_INFO:1129248857:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 209,
+   "pt": "Jato de Fogo",
+   "refs": [
+    "TEXT_INFO:1947148734:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 210,
+   "pt": "Breu Total",
+   "refs": [
+    "TEXT_INFO:18446744073391206404:0/2",
+    "NOUN_INFO:18446744072321276277:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 211,
+   "pt": "Lanterna Maluca",
+   "refs": [
+    "TEXT_INFO:1596662665:0/2",
+    "TEXT_INFO:18446744073210590212:0/2",
+    "NOUN_INFO:527289080:0/5",
+    "NOUN_INFO:18446744072719725383:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 212,
+   "pt": "Buu!",
+   "refs": [
+    "TEXT_INFO:18446744072657810986:0/2",
+    "NOUN_INFO:18446744071579459419:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 213,
+   "pt": "Berro",
+   "refs": [
+    "TEXT_INFO:18446744072425379739:0/2",
+    "NOUN_INFO:18446744071901221080:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 214,
+   "pt": "Investida Desenfreada",
+   "refs": [
+    "TEXT_INFO:18446744072710399757:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 215,
+   "pt": "Fúria",
+   "refs": [
+    "TEXT_INFO:1568372407:0/2",
+    "NOUN_INFO:2050585076:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 216,
+   "pt": "Fumaça Fétida",
+   "refs": [
+    "TEXT_INFO:712787489:0/2",
+    "NOUN_INFO:222183778:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 217,
+   "pt": "Mente sobre a Matéria",
+   "refs": [
+    "TEXT_INFO:18446744072436110210:0/2",
+    "NOUN_INFO:18446744071886787777:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 218,
+   "pt": "Sonho Ruim",
+   "refs": [
+    "TEXT_INFO:18446744072688231188:0/2",
+    "NOUN_INFO:18446744073245942871:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 219,
+   "pt": "Má Vontade",
+   "refs": [
+    "TEXT_INFO:1511436974:0/2",
+    "NOUN_INFO:2102703597:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 221,
+   "pt": "Borbulhar",
+   "refs": [
+    "TEXT_INFO:18446744072596922281:0/2",
+    "TEXT_INFO:18446744071583266073:0/2",
+    "NOUN_INFO:18446744072013781226:0/5",
+    "NOUN_INFO:18446744072199696986:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 222,
+   "pt": "Porco Estradeiro",
+   "refs": [
+    "TEXT_INFO:18446744072814702399:0/2",
+    "NOUN_INFO:18446744073406228604:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 223,
+   "pt": "Extinguir",
+   "refs": [
+    "TEXT_INFO:18446744072273929946:0/2",
+    "NOUN_INFO:18446744071783063961:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 224,
+   "pt": "Saquear",
+   "refs": [
+    "TEXT_INFO:18446744073129236044:0/2",
+    "NOUN_INFO:18446744073611710735:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 225,
+   "pt": "Último Suspiro",
+   "refs": [
+    "TEXT_INFO:1147160566:0/2",
+    "NOUN_INFO:1663189173:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 226,
+   "pt": "Sono Agitado",
+   "refs": [
+    "TEXT_INFO:862418784:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 227,
+   "pt": "Derramamento de Óleo",
+   "refs": [
+    "TEXT_INFO:18446744072317297347:0/2",
+    "NOUN_INFO:18446744071734158720:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 228,
+   "pt": "Hálito Fétido",
+   "refs": [
+    "TEXT_INFO:18446744073072333397:0/2",
+    "NOUN_INFO:18446744073663862038:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 229,
+   "pt": "Rajada de Raios",
+   "refs": [
+    "TEXT_INFO:1124959215:0/2",
+    "NOUN_INFO:1682932908:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 230,
+   "pt": "Bate-Estaca Vil",
+   "refs": [
+    "TEXT_INFO:873116537:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 231,
+   "pt": "Vilência",
+   "refs": [
+    "TEXT_INFO:18446744072177954536:0/2",
+    "NOUN_INFO:18446744071628630443:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 232,
+   "pt": "Varredura Funesta",
+   "refs": [
+    "TEXT_INFO:18446744073546253711:0/2",
+    "NOUN_INFO:18446744072921432780:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 233,
+   "pt": "Desespero",
+   "refs": [
+    "TEXT_INFO:1867322421:0/2",
+    "NOUN_INFO:1208947574:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 234,
+   "pt": "Fim do Mundo",
+   "refs": [
+    "TEXT_INFO:407512227:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 235,
+   "pt": "Rugido Real",
+   "refs": [
+    "TEXT_INFO:18446744071665791232:0/2",
+    "NOUN_INFO:18446744072122840643:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 236,
+   "pt": "Garras Loucas",
+   "refs": [
+    "TEXT_INFO:18446744073460613526:0/2",
+    "NOUN_INFO:18446744073011955413:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 237,
+   "pt": "Arranha-Arranha",
+   "refs": [
+    "TEXT_INFO:1746980908:0/2",
+    "NOUN_INFO:1331877743:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 238,
+   "pt": "Tapa de Gato",
+   "refs": [
+    "TEXT_INFO:522707130:0/2",
+    "NOUN_INFO:946202617:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 239,
+   "pt": "Bufada Arrogante",
+   "refs": [
+    "TEXT_INFO:18446744071823752491:0/2",
+    "NOUN_INFO:18446744072247507560:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 240,
+   "pt": "Corrida Real",
+   "refs": [
+    "TEXT_INFO:18446744073585806781:0/2",
+    "NOUN_INFO:18446744073170438910:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 241,
+   "pt": "Sopro Altivo",
+   "refs": [
+    "TEXT_INFO:18446744071970505816:0/2",
+    "NOUN_INFO:18446744072620753691:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 242,
+   "pt": "Vaca Voadora",
+   "refs": [
+    "TEXT_INFO:18446744073430594766:0/2",
+    "NOUN_INFO:18446744072771957645:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 243,
+   "pt": "Tiro de Porco",
+   "refs": [
+    "TEXT_INFO:1985357172:0/2",
+    "TEXT_INFO:18446744071918929042:0/2",
+    "NOUN_INFO:1360273975:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 244,
+   "pt": "Lavagem de Porco",
+   "refs": [
+    "TEXT_INFO:22091234:0/2",
+    "TEXT_INFO:206312744:0/2",
+    "NOUN_INFO:638784161:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 245,
+   "pt": "Enrolado de Salsicha",
+   "refs": [
+    "TEXT_INFO:18446744072085667905:0/2",
+    "NOUN_INFO:18446744072509425410:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 246,
+   "pt": "Torresmos",
+   "refs": [
+    "TEXT_INFO:18446744073310220503:0/2",
+    "NOUN_INFO:18446744072894855060:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 247,
+   "pt": "Chuva de Bebês",
+   "refs": [
+    "TEXT_INFO:18446744071939804266:0/2",
+    "NOUN_INFO:18446744072396852009:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 248,
+   "pt": "Outro Eu",
+   "refs": [
+    "TEXT_INFO:18446744073198173436:0/2",
+    "NOUN_INFO:18446744072749513663:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 249,
+   "pt": "Raio Estelar",
+   "refs": [
+    "TEXT_INFO:18446744073023378079:0/2",
+    "NOUN_INFO:18446744073447134684:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 250,
+   "pt": "Pilares das Trevas",
+   "refs": [
+    "TEXT_INFO:18446744072100962825:0/2",
+    "TEXT_INFO:18446744072650058732:0/2",
+    "NOUN_INFO:18446744071685596490:0/5",
+    "NOUN_INFO:18446744073300307119:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 251,
+   "pt": "Beladona",
+   "refs": [
+    "TEXT_INFO:1309704997:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 252,
+   "pt": "Chifres Aterrorizantes",
+   "refs": [
+    "TEXT_INFO:18446744072911853190:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 253,
+   "pt": "Aniquilação",
+   "refs": [
+    "TEXT_INFO:18446744072223925776:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 254,
+   "pt": "Investida Furiosa",
+   "refs": [
+    "TEXT_INFO:1048213418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 255,
+   "pt": "Queda Mortal",
+   "refs": [
+    "TEXT_INFO:1232947004:0/2",
+    "NOUN_INFO:1849639039:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 256,
+   "pt": "Salto de Fé",
+   "refs": [
+    "TEXT_INFO:18446744073067977389:0/2",
+    "NOUN_INFO:18446744073684409838:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 257,
+   "pt": "Provocação",
+   "refs": [
+    "TEXT_INFO:18446744072346757691:0/2",
+    "NOUN_INFO:18446744071721938296:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 258,
+   "pt": "Abóbada Celeste",
+   "refs": [
+    "TEXT_INFO:18446744072870880222:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 259,
+   "pt": "Suspiro de Tristeza",
+   "refs": [
+    "TEXT_INFO:18446744072518751048:0/2",
+    "NOUN_INFO:18446744072070091787:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 260,
+   "pt": "Olhar Penetrante",
+   "refs": [
+    "TEXT_INFO:537690866:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 261,
+   "pt": "Caos",
+   "refs": [
+    "TEXT_INFO:1460384356:0/2",
+    "NOUN_INFO:1883878695:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 262,
+   "pt": "Choque Explosivo",
+   "refs": [
+    "TEXT_INFO:18446744072794089415:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 263,
+   "pt": "Sobrecarga",
+   "refs": [
+    "TEXT_INFO:18446744072499387258:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 264,
+   "pt": "O Grande Divisor",
+   "refs": [
+    "TEXT_INFO:18446744073259692061:0/2",
+    "NOUN_INFO:18446744072676554590:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 265,
+   "pt": "Corta e Pica",
+   "refs": [
+    "NOUN_INFO:1391015566:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 266,
+   "pt": "Golpe Esmagador",
+   "refs": [
+    "NOUN_INFO:636356120:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 267,
+   "pt": "Rola-Rola",
+   "refs": [
+    "NOUN_INFO:18446744072583862178:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 268,
+   "pt": "Barrigada",
+   "refs": [
+    "NOUN_INFO:1434776215:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 269,
+   "pt": "Pancada",
+   "refs": [
+    "NOUN_INFO:579060225:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 270,
+   "pt": "Lança-Chamas",
+   "refs": [
+    "NOUN_INFO:1274152911:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 271,
+   "pt": "Esgui<->cho",
+   "refs": [
+    "NOUN_INFO:18446744072954271349:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 272,
+   "pt": "Corte Molhado",
+   "refs": [
+    "NOUN_INFO:1285538774:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 273,
+   "pt": "Sopro Polar",
+   "refs": [
+    "NOUN_INFO:18446744072997999212:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 274,
+   "pt": "Bola de Neve<->",
+   "refs": [
+    "NOUN_INFO:1160351741:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 275,
+   "pt": "Nevas<->ca",
+   "refs": [
+    "NOUN_INFO:841924459:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 276,
+   "pt": "Cente<->lha",
+   "refs": [
+    "NOUN_INFO:400057498:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 277,
+   "pt": "Relâm<->pago",
+   "refs": [
+    "NOUN_INFO:18446744071810659616:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 278,
+   "pt": "Tempes<->tade",
+   "refs": [
+    "NOUN_INFO:18446744073606137270:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 279,
+   "pt": "Rodo<->pio",
+   "refs": [
+    "NOUN_INFO:18446744071725445433:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 280,
+   "pt": "Chuva de Seixos",
+   "refs": [
+    "NOUN_INFO:1845812286:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 281,
+   "pt": "Pedrada",
+   "refs": [
+    "NOUN_INFO:419687592:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 282,
+   "pt": "Terremoto",
+   "refs": [
+    "NOUN_INFO:2042914125:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 283,
+   "pt": "Desaba<->mento",
+   "refs": [
+    "NOUN_INFO:247682523:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 284,
+   "pt": "Sopra-Ne<->ve",
+   "refs": [
+    "NOUN_INFO:18446744071961183329:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 285,
+   "pt": "Brilha, Brilha",
+   "refs": [
+    "NOUN_INFO:18446744073186129143:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 286,
+   "pt": "Pistola de Raios",
+   "refs": [
+    "NOUN_INFO:2125046100:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 287,
+   "pt": "Super Corte",
+   "refs": [
+    "NOUN_INFO:162435522:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 288,
+   "pt": "Explosão Negra",
+   "refs": [
+    "NOUN_INFO:18446744071841497208:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 289,
+   "pt": "Pan<->cadão",
+   "refs": [
+    "NOUN_INFO:1998581119:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 290,
+   "pt": "Corte Descendente",
+   "refs": [
+    "NOUN_INFO:1629673:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 291,
+   "pt": "Corte Solto",
+   "refs": [
+    "NOUN_INFO:1099088668:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 292,
+   "pt": "Ensurde<->cedor",
+   "refs": [
+    "NOUN_INFO:837302163:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 293,
+   "pt": "Encontrão",
+   "refs": [
+    "NOUN_INFO:18446744073170998975:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 294,
+   "pt": "Bafo Quente",
+   "refs": [
+    "NOUN_INFO:798933707:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 295,
+   "pt": "Raio de Luz",
+   "refs": [
+    "NOUN_INFO:1486484061:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 296,
+   "pt": "Torre de Fogo",
+   "refs": [
+    "NOUN_INFO:18446744072662066151:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 297,
+   "pt": "Baforada de Fogo",
+   "refs": [
+    "NOUN_INFO:687015634:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 298,
+   "pt": "Muralha de Fogo",
+   "refs": [
+    "NOUN_INFO:1609840196:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 299,
+   "pt": "Corta e Queima",
+   "refs": [
+    "NOUN_INFO:18446744072753080318:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 300,
+   "pt": "Gêiser",
+   "refs": [
+    "NOUN_INFO:18446744072400557928:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 301,
+   "pt": "Estalac<->tite",
+   "refs": [
+    "NOUN_INFO:1447197295:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 302,
+   "pt": "Redemoinhos",
+   "refs": [
+    "NOUN_INFO:78876936:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 303,
+   "pt": "Curto-Circuito",
+   "refs": [
+    "NOUN_INFO:1941217694:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 304,
+   "pt": "Venta<->nia",
+   "refs": [
+    "NOUN_INFO:18446744073352900644:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 305,
+   "pt": "Raio de Calor",
+   "refs": [
+    "NOUN_INFO:18446744072060846258:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 306,
+   "pt": "Canhão de Água",
+   "refs": [
+    "NOUN_INFO:64902417:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 307,
+   "pt": "Túnel de Vento",
+   "refs": [
+    "NOUN_INFO:1960404359:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 308,
+   "pt": "Inferno na Torre",
+   "refs": [
+    "NOUN_INFO:18446744073404429373:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 309,
+   "pt": "Grani<->zo",
+   "refs": [
+    "NOUN_INFO:18446744072012367019:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 310,
+   "pt": "Tornado",
+   "refs": [
+    "NOUN_INFO:174594362:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 311,
+   "pt": "Pedregulho",
+   "refs": [
+    "NOUN_INFO:2104437164:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 312,
+   "pt": "Bomba d'Água",
+   "refs": [
+    "NOUN_INFO:497590345:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 313,
+   "pt": "Pedra Rolante",
+   "refs": [
+    "NOUN_INFO:1789890783:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 314,
+   "pt": "Bola de Plasma",
+   "refs": [
+    "NOUN_INFO:18446744073502376293:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 315,
+   "pt": "Presas Fantasmas",
+   "refs": [
+    "NOUN_INFO:18446744071639790067:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 316,
+   "pt": "Banho de Bolhas",
+   "refs": [
+    "NOUN_INFO:449143888:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 317,
+   "pt": "Luz Poderosa",
+   "refs": [
+    "NOUN_INFO:326314107:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 318,
+   "pt": "Lágrima Curativa",
+   "refs": [
+    "NOUN_INFO:1366156000:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 319,
+   "pt": "Brilho Saudável",
+   "refs": [
+    "NOUN_INFO:644534902:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 320,
+   "pt": "Luz da Vida",
+   "refs": [
+    "NOUN_INFO:18446744072625554380:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 321,
+   "pt": "Chuva Curativa",
+   "refs": [
+    "NOUN_INFO:18446744072776627034:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 322,
+   "pt": "Novo Fôlego",
+   "refs": [
+    "NOUN_INFO:1442850553:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 324,
+   "pt": "Hora de Acordar",
+   "refs": [
+    "NOUN_INFO:18446744072888088387:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 325,
+   "pt": "Caia em Si",
+   "refs": [
+    "NOUN_INFO:1605790418:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 326,
+   "pt": "Alívio Luminoso",
+   "refs": [
+    "NOUN_INFO:18446744072207512205:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 327,
+   "pt": "Cortina d'Água",
+   "refs": [
+    "NOUN_INFO:18446744073006106114:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 328,
+   "pt": "Abraço Maligno",
+   "refs": [
+    "NOUN_INFO:1681278075:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 329,
+   "pt": "Vento Mau",
+   "refs": [
+    "NOUN_INFO:322008301:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 330,
+   "pt": "Cortina Final",
+   "refs": [
+    "NOUN_INFO:18446744071733519703:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 331,
+   "pt": "Halitose Infernal<->",
+   "refs": [
+    "NOUN_INFO:1837107280:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 332,
+   "pt": "Esporos Doentios",
+   "refs": [
+    "NOUN_INFO:445069510:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 333,
+   "pt": "Beliscão Venenoso",
+   "refs": [
+    "NOUN_INFO:2051060003:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 334,
+   "pt": "Jato de Areia",
+   "refs": [
+    "NOUN_INFO:2100131130:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 335,
+   "pt": "Sopro Petrificante<->",
+   "refs": [
+    "NOUN_INFO:60557703:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 336,
+   "pt": "Fortificante",
+   "refs": [
+    "NOUN_INFO:18446744072290153031:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 337,
+   "pt": "Afiador",
+   "refs": [
+    "NOUN_INFO:18446744072452523807:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 338,
+   "pt": "Revigorante",
+   "refs": [
+    "NOUN_INFO:729273020:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 339,
+   "pt": "Bomba de Fumaça",
+   "refs": [
+    "NOUN_INFO:1550901802:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 340,
+   "pt": "Embotar",
+   "refs": [
+    "NOUN_INFO:18446744072727671696:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 341,
+   "pt": "Sabo<->tagem",
+   "refs": [
+    "NOUN_INFO:18446744072409219846:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 342,
+   "pt": "Grito de Guerra",
+   "refs": [
+    "NOUN_INFO:583114391:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 343,
+   "pt": "Nana Neném",
+   "refs": [
+    "NOUN_INFO:1882224112:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 344,
+   "pt": "Deslumbre",
+   "refs": [
+    "NOUN_INFO:18446744072069453020:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 346,
+   "pt": "Raio de Vida",
+   "refs": [
+    "NOUN_INFO:2002629097:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 347,
+   "pt": "Hora de Brilhar",
+   "refs": [
+    "NOUN_INFO:18446744071986991301:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 348,
+   "pt": "Ilumi<->nar",
+   "refs": [
+    "NOUN_INFO:166514004:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 349,
+   "pt": "Chamado das Trevas<->",
+   "refs": [
+    "NOUN_INFO:1764443313:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 350,
+   "pt": "Despeito",
+   "refs": [
+    "NOUN_INFO:284687381:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 351,
+   "pt": "Gotas Sonolentas",
+   "refs": [
+    "NOUN_INFO:1743834243:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 352,
+   "pt": "Escudo da Alma<->",
+   "refs": [
+    "NOUN_INFO:18446744071993321704:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 353,
+   "pt": "Nuvem Escura",
+   "refs": [
+    "NOUN_INFO:18446744073419315326:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 354,
+   "pt": "Cutucada Petrificante<->",
+   "refs": [
+    "NOUN_INFO:12400978:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 355,
+   "pt": "Fúria Demoníaca",
+   "refs": [
+    "NOUN_INFO:18446744072079650033:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 356,
+   "pt": "Sopro de Vida",
+   "refs": [
+    "NOUN_INFO:131136843:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 357,
+   "pt": "Upa, Upa",
+   "refs": [
+    "NOUN_INFO:18446744073179549772:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 358,
+   "pt": "Ei, Você!",
+   "refs": [
+    "NOUN_INFO:1291562771:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 359,
+   "pt": "Sanguessuga",
+   "refs": [
+    "NOUN_INFO:1016159132:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 360,
+   "pt": "Melodia Enlou<->quecedora",
+   "refs": [
+    "NOUN_INFO:18446744071727259132:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 361,
+   "pt": "Leque de Chamas",
+   "refs": [
+    "NOUN_INFO:403267349:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 362,
+   "pt": "Aurora Restauradora<->",
+   "refs": [
+    "NOUN_INFO:18446744071578848943:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 363,
+   "pt": "Fantasia Luminosa<->",
+   "refs": [
+    "NOUN_INFO:18446744073542254137:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 364,
+   "pt": "Lerdeza",
+   "refs": [
+    "NOUN_INFO:1751362458:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 365,
+   "pt": "Casca de Noz",
+   "refs": [
+    "NOUN_INFO:526686988:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 366,
+   "pt": "Suspiro da Sesta",
+   "refs": [
+    "NOUN_INFO:18446744071669926582:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 367,
+   "pt": "Rajada Certeira",
+   "refs": [
+    "NOUN_INFO:18446744073464904224:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 368,
+   "pt": "Pulso Purificador<->",
+   "refs": [
+    "NOUN_INFO:1641408433:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 369,
+   "pt": "Nix Ardiloso",
+   "refs": [
+    "NOUN_INFO:382916391:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 370,
+   "pt": "Gera<->dor",
+   "refs": [
+    "NOUN_INFO:1981112002:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 371,
+   "pt": "Bi-Bi",
+   "refs": [
+    "NOUN_INFO:17985108:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 372,
+   "pt": "Paixão Súbita",
+   "refs": [
+    "NOUN_INFO:18446744071966506990:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 373,
+   "pt": "Estalag<->mãos",
+   "refs": [
+    "NOUN_INFO:18446744073426177912:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 374,
+   "pt": "Marcha Rápida",
+   "refs": [
+    "NOUN_INFO:560167594:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 375,
+   "pt": "Refrão",
+   "refs": [
+    "NOUN_INFO:18446744072508549904:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 376,
+   "pt": "Hino",
+   "refs": [
+    "NOUN_INFO:18446744072894618502:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 377,
+   "pt": "Caco<->fonia",
+   "refs": [
+    "NOUN_INFO:1359580709:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 378,
+   "pt": "Hino Curativo<->",
+   "refs": [
+    "NOUN_INFO:1333754749:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 379,
+   "pt": "Canto",
+   "refs": [
+    "NOUN_INFO:18446744073012652743:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 380,
+   "pt": "Viva!",
+   "refs": [
+    "NOUN_INFO:1209188196:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 381,
+   "pt": "Tiro de Assalto<->",
+   "refs": [
+    "NOUN_INFO:18446744072201494088:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 382,
+   "pt": "Tiro Podre",
+   "refs": [
+    "NOUN_INFO:1101329231:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 383,
+   "pt": "Tiro Cegante<->",
+   "refs": [
+    "NOUN_INFO:916702169:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 384,
+   "pt": "Tiro Soneca",
+   "refs": [
+    "NOUN_INFO:1683105982:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 385,
+   "pt": "Tiro Confuso<->",
+   "refs": [
+    "NOUN_INFO:18446744071735888274:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 386,
+   "pt": "Tiro de Pedra<->",
+   "refs": [
+    "NOUN_INFO:18446744073665214724:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 387,
+   "pt": "Tiro Maldito<->",
+   "refs": [
+    "NOUN_INFO:1665133735:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 388,
+   "pt": "Tiro Mortal<->",
+   "refs": [
+    "NOUN_INFO:18446744071783419275:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 389,
+   "pt": "Tiro Certeiro<->",
+   "refs": [
+    "NOUN_INFO:1787404428:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 390,
+   "pt": "Tiro Triplo",
+   "refs": [
+    "NOUN_INFO:495882266:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 391,
+   "pt": "Melodia Animada",
+   "refs": [
+    "NOUN_INFO:1040155876:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 392,
+   "pt": "Am<->nésia",
+   "refs": [
+    "NOUN_INFO:1909731220:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 393,
+   "pt": "Zero Absoluto<->",
+   "refs": [
+    "NOUN_INFO:1389299421:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 394,
+   "pt": "Venda<->val",
+   "refs": [
+    "NOUN_INFO:1470504971:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 395,
+   "pt": "Ulk Incrível<->",
+   "refs": [
+    "NOUN_INFO:18446744072882188721:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 397,
+   "pt": "Cauda Giratória<->",
+   "refs": [
+    "NOUN_INFO:18446744072799565224:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 398,
+   "pt": "Lâmina Eterna<->",
+   "refs": [
+    "NOUN_INFO:1501407289:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 399,
+   "pt": "Devas<->tação",
+   "refs": [
+    "NOUN_INFO:18446744073033498864:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 400,
+   "pt": "Rugido Vulcânico<->",
+   "refs": [
+    "NOUN_INFO:18446744072230974591:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 401,
+   "pt": "Sopro de Dragão<->",
+   "refs": [
+    "NOUN_INFO:18446744073652474675:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 402,
+   "pt": "Golpe da Serpente<->",
+   "refs": [
+    "NOUN_INFO:18446744073135227939:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 403,
+   "pt": "Sopro Ardente<->",
+   "refs": [
+    "NOUN_INFO:1134563712:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 404,
+   "pt": "Inves<->tida",
+   "refs": [
+    "NOUN_INFO:18446744073440257697:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 405,
+   "pt": "Mega<->explosão",
+   "refs": [
+    "NOUN_INFO:1754088003:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 406,
+   "pt": "Golpe de Rede<->",
+   "refs": [
+    "NOUN_INFO:402656993:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 407,
+   "pt": "Espada<->chim",
+   "refs": [
+    "NOUN_INFO:18446744071708808048:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 408,
+   "pt": "Jato de Fogo<->",
+   "refs": [
+    "NOUN_INFO:877250767:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 409,
+   "pt": "Investida Desenfreada<->",
+   "refs": [
+    "NOUN_INFO:18446744073226166350:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 411,
+   "pt": "Sono Agitado<->",
+   "refs": [
+    "NOUN_INFO:337997859:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 412,
+   "pt": "Bate-Estaca Vil<->",
+   "refs": [
+    "NOUN_INFO:323531834:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 413,
+   "pt": "Fim do Mundo",
+   "refs": [
+    "NOUN_INFO:1057498080:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 414,
+   "pt": "Bela<->dona",
+   "refs": [
+    "NOUN_INFO:1767015526:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 415,
+   "pt": "Chifres Aterrori<->zantes",
+   "refs": [
+    "NOUN_INFO:18446744073562100165:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 416,
+   "pt": "Aniqui<->lação",
+   "refs": [
+    "NOUN_INFO:18446744071565287763:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 417,
+   "pt": "Investida Furiosa<->",
+   "refs": [
+    "NOUN_INFO:423129321:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 418,
+   "pt": "Abóbada Celeste<->",
+   "refs": [
+    "NOUN_INFO:18446744073327928477:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 419,
+   "pt": "Olhar Penetrante<->",
+   "refs": [
+    "NOUN_INFO:122586545:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 420,
+   "pt": "Choque Explosivo<->",
+   "refs": [
+    "NOUN_INFO:18446744073410519172:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 421,
+   "pt": "Sobre<->carga",
+   "refs": [
+    "NOUN_INFO:18446744071840750649:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 422,
+   "pt": "Tiro de Porco<->",
+   "refs": [
+    "NOUN_INFO:18446744072401404881:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 423,
+   "pt": "Lavagem de Porco<->",
+   "refs": [
+    "NOUN_INFO:722342507:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 424,
+   "pt": "Força Interior",
+   "refs": [
+    "NOUN_INFO:1559914294:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 425,
+   "pt": "Impu<->nidade",
+   "refs": [
+    "NOUN_INFO:738023328:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 426,
+   "pt": "Ceifador",
+   "refs": [
+    "NOUN_INFO:18446744072416921114:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 427,
+   "pt": "Novo Amanhecer",
+   "refs": [
+    "NOUN_INFO:18446744072735635084:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 428,
+   "pt": "Buraco Negro",
+   "refs": [
+    "NOUN_INFO:747672505:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 429,
+   "pt": "Olhar de Pedra",
+   "refs": [
+    "NOUN_INFO:18446744072461337091:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 430,
+   "pt": "Rugido Primordial",
+   "refs": [
+    "NOUN_INFO:623304594:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 431,
+   "pt": "Canção da Alma",
+   "refs": [
+    "NOUN_INFO:1172395639:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 432,
+   "pt": "Brilho Rosado",
+   "refs": [
+    "NOUN_INFO:18446744072299165531:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 433,
+   "pt": "Mergu<->lho",
+   "refs": [
+    "NOUN_INFO:898343672:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 434,
+   "pt": "Surto de Energia",
+   "refs": [
+    "NOUN_INFO:18446744072308847426:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 435,
+   "pt": "Confla<->gração",
+   "refs": [
+    "NOUN_INFO:18446744073097561044:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 436,
+   "pt": "Chuva de Raios",
+   "refs": [
+    "NOUN_INFO:1262149189:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 438,
+   "pt": "Dança do Corte",
+   "refs": [
+    "NOUN_INFO:1858864564:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 440,
+   "pt": "Lágrimas Puras",
+   "refs": [
+    "NOUN_INFO:514257211:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 441,
+   "pt": "Redemo<->inho",
+   "refs": [
+    "NOUN_INFO:18446744071691018369:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 442,
+   "pt": "Guarda Prismática",
+   "refs": [
+    "NOUN_INFO:386972944:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 443,
+   "pt": "O Tempo Voa",
+   "refs": [
+    "NOUN_INFO:13632611:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 444,
+   "pt": "Tempestade de Esporos<->",
+   "refs": [
+    "NOUN_INFO:1891299564:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 445,
+   "pt": "Chuva Glacial",
+   "refs": [
+    "NOUN_INFO:18446744072077218240:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 446,
+   "pt": "Era de Gelo",
+   "refs": [
+    "NOUN_INFO:2030877895:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 447,
+   "pt": "Vulcão",
+   "refs": [
+    "NOUN_INFO:235637841:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 448,
+   "pt": "Dedos Leves",
+   "refs": [
+    "NOUN_INFO:1334940324:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 449,
+   "pt": "Coração Ardente",
+   "refs": [
+    "NOUN_INFO:562926451:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 450,
+   "pt": "Maremoto Terrestre<->",
+   "refs": [
+    "NOUN_INFO:1451926501:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 451,
+   "pt": "Bênção dos Príncipes<->",
+   "refs": [
+    "NOUN_INFO:18446744072896115295:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

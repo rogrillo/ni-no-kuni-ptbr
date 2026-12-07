@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0130/evn0130_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "75052b8f134604cbc447fbef73116e85585b3db6370a80ba5a361e2128e9d54f",
+  "bytes": 1712
+ },
+ "beta": {
+  "sha256": "85bf7d746b3e9a0796775783f01e2cc3bd7663d44f06901460a4a8b57b32191f",
+  "bytes": 1696
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "...Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:107536579:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Todo esse poder de fogo e nem um arranhão!",
+   "refs": [
+    "EVENT_TEXT_INFO:107536579:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Como eu imaginava. É invulnerável.",
+   "refs": [
+    "EVENT_TEXT_INFO:1563379599:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Não importa.",
+   "refs": [
+    "EVENT_TEXT_INFO:1563379599:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "O principal objetivo desse ataque era\\nunir nossas forças por uma causa comum.",
+   "refs": [
+    "EVENT_TEXT_INFO:1563379599:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ah...? Sério?",
+   "refs": [
+    "EVENT_TEXT_INFO:878608961:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Sim, eu bem que imaginei!",
+   "refs": [
+    "EVENT_TEXT_INFO:1129951959:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Mentiroso!\\nVocê estava morrendo de medo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072430722702:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Com medo? Eu!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072281239503:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Você está claramente histérica!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072281239503:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Gente!",
+   "refs": [
+    "EVENT_TEXT_INFO:2061336241:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Ela está nos esperando...",
+   "refs": [
+    "EVENT_TEXT_INFO:232410663:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "A Bruxa Branca...",
+   "refs": [
+    "EVENT_TEXT_INFO:232410663:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

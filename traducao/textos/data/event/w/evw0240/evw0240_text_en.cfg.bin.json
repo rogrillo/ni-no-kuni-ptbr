@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0240/evw0240_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ab4aea0e5d5ab526fe0b00e5bf6f408888a3830519d4dd017cc3165ea61a265e",
+  "bytes": 400
+ },
+ "beta": {
+  "sha256": "f7d683e8195176cf769f1583a41c5143ec578ce0b690e0c50447401b40bb0a11",
+  "bytes": 416
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Uau! Nós estamos tendo ganhado!\\nIsso está sendo muito ótimo, sim!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

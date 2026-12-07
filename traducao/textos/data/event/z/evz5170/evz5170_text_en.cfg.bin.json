@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz5170/evz5170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "020ed1fbefb803fcb0b22760d9747952be5aac2304cc578bce4b1eeeda16fea7",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "54ca1bd1318aa4fa55c154502d865291aca00492c9c6a82d5ab4218e0d8ab782",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Estão todos bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072841661067:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Desculpem, não posso dar tempo para eles usarem ataques assim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072556263965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Ajuda ela, Ollie! Você tem que acertar eles antes que eles acertem você, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:575368103:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

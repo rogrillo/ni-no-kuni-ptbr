@@ -1,0 +1,165 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0140/eve0140_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d2547407537207f77972596697390dfac23c2cb9092819ea72c2d9db23e1a34e",
+  "bytes": 2496
+ },
+ "beta": {
+  "sha256": "af048c8f76edb9e6e36c6efcdc46e93371d23e88e46b02cc745efdc5791bb7ac",
+  "bytes": 2496
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Todos aqui! Todos aqui!\\nBeleza! Beleza, beleza, beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Belo trabalho, pessoal.\\nParece que todos os pequeninos estão sãos e salvos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Tem certeza? Que alívio!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Vamos fazer uma contagem rápida...\\nUm, dois, três, quatro, cinco, seis, vivinhos todos vocês!\\nSete, oito, nove e dez, não fujam mais de uma vez!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Onze, doze, quem mais vem?\\nEi, é o Bevan, primo meu também!\\nTudo bem, rapaz? Oba, a turma está toda aqui! Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Caramba, que rima! Beleza! Beleza!\\nDrippy! Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Argh, eles nunca calam a boca!? Que chatos!\\nComo a gente se livra deles?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "A gente leva até a saída, né? Tem um escorregador lá fora. É só descer, e a saída fica logo ali\\nembaixo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Um escorregador? Por que tem um escorregador?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "É pra lembrar que aqui dentro eles podem escorregar nas cascas de banana da vida, mas lá fora,\\nesse tipo de coisa não passa, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Bem típico da Mamãe.\\nEla é grande fã da boa e velha disciplina com amor...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Não faço a menor ideia do que você está falando.\\nVocês, fadas, são todas completamente doidas?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Hi hi! Nem ligo pro que ele quis dizer!\\nSó quero ir no escorregador!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ah, quem dera ser jovem e simples...\\nE flexível. Isso parece que vai doer.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Falta pouco pros pequeninos finalmente nascerem!\\nVamos levá-los até a saída!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

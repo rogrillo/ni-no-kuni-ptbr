@@ -1,0 +1,1046 @@
+{
+ "spread": "LR0051",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 3 — Equipamento: Armas (Espadas e adagas; Machados e martelos)",
+ "atlasOwn": false,
+ "skeleton": "ffd1e593757682ce",
+ "preservadas": [
+  {
+   "id": "b37",
+   "rect": [
+    1964,
+    700,
+    56,
+    456
+   ],
+   "motivo": "aba lateral (texto em @x81 e @x82; o marcador • fica o original)"
+  },
+  {
+   "id": "b28",
+   "rect": [
+    1569,
+    367,
+    52,
+    17
+   ],
+   "motivo": "origem do Racha-planetas: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b29",
+   "rect": [
+    1567,
+    383,
+    186,
+    24
+   ],
+   "motivo": "origem do Racha-planetas: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b46",
+   "rect": [
+    1150,
+    1241,
+    131,
+    18
+   ],
+   "motivo": "última linha da descrição da Alma do feiticeiro (texto em @45)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    130,
+    362,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x1 e @x2; marcadores ficam na arte)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    547,
+    362,
+    149,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x3 e @x4; marcadores ficam na arte)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    130,
+    687,
+    335,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x5 e @x6; marcadores ficam na arte)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    547,
+    687,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x7 e @x8; marcadores ficam na arte)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    130,
+    1012,
+    203,
+    48
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x9 e @x10; marcadores ficam na arte)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    547,
+    1012,
+    309,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x11 e @x12; marcadores ficam na arte)"
+  },
+  {
+   "id": "b24",
+   "rect": [
+    130,
+    1337,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x13 e @x14; marcadores ficam na arte)"
+  },
+  {
+   "id": "b25",
+   "rect": [
+    547,
+    1337,
+    149,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x15 e @x16; marcadores ficam na arte)"
+  },
+  {
+   "id": "b30",
+   "rect": [
+    1150,
+    362,
+    122,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x17 e @x18; marcadores ficam na arte)"
+  },
+  {
+   "id": "b36",
+   "rect": [
+    1149,
+    687,
+    98,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x21 e @x22; marcadores ficam na arte)"
+  },
+  {
+   "id": "b42",
+   "rect": [
+    1149,
+    1012,
+    188,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x23 e @x24; marcadores ficam na arte)"
+  },
+  {
+   "id": "b43",
+   "rect": [
+    1567,
+    1012,
+    335,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x25 e @x26; marcadores ficam na arte)"
+  },
+  {
+   "id": "b49",
+   "rect": [
+    1149,
+    1337,
+    99,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x27 e @x28; marcadores ficam na arte)"
+  },
+  {
+   "id": "b50",
+   "rect": [
+    1567,
+    1337,
+    203,
+    48
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x29 e @x30; marcadores ficam na arte)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1640,
+    253,
+    218,
+    47
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r9",
+   "rect": [
+    40,
+    508,
+    64,
+    172
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0051:ab:r9"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    40,
+    696,
+    64,
+    240
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0051:ab:r14"
+  },
+  {
+   "id": "r34",
+   "rect": [
+    1964,
+    488,
+    56,
+    188
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0051:ab:r34"
+  },
+  {
+   "id": "rx81",
+   "rect": [
+    1964,
+    700,
+    56,
+    222
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0051:ab:rx81"
+  },
+  {
+   "id": "rx82",
+   "rect": [
+    1964,
+    942,
+    56,
+    226
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0051:ab:rx82"
+  },
+  {
+   "id": "r32",
+   "rect": [
+    1744,
+    502,
+    186,
+    93
+   ],
+   "family": "titulo",
+   "unit": "book:LR0051:ab:r32"
+  },
+  {
+   "id": "r35",
+   "rect": [
+    1590,
+    625,
+    323,
+    103
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0051:ab:r35"
+  },
+  {
+   "id": "r1",
+   "rect": [
+    124,
+    122,
+    376,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    130,
+    186,
+    228,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "right": 350,
+   "unit": "book:LR0051:ab:r2"
+  },
+  {
+   "id": "rx1",
+   "rect": [
+    126,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx1"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    154,
+    380,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    542,
+    127,
+    418,
+    50
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    542,
+    181,
+    235,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r4"
+  },
+  {
+   "id": "rx3",
+   "rect": [
+    543,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx3"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    571,
+    380,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx4"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    125,
+    451,
+    375,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r7"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    124,
+    506,
+    236,
+    119
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r10"
+  },
+  {
+   "id": "rx5",
+   "rect": [
+    126,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx5"
+  },
+  {
+   "id": "rx6",
+   "rect": [
+    154,
+    705,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx6"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    541,
+    447,
+    419,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r8"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    541,
+    506,
+    236,
+    144
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r11"
+  },
+  {
+   "id": "rx7",
+   "rect": [
+    543,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx7"
+  },
+  {
+   "id": "rx8",
+   "rect": [
+    571,
+    705,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx8"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    124,
+    776,
+    376,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r16"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    124,
+    831,
+    236,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r17"
+  },
+  {
+   "id": "rx9",
+   "rect": [
+    126,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx9"
+  },
+  {
+   "id": "rx10",
+   "rect": [
+    154,
+    1030,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx10"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    541,
+    772,
+    419,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r15"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    542,
+    831,
+    235,
+    143
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r18"
+  },
+  {
+   "id": "rx11",
+   "rect": [
+    543,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx11"
+  },
+  {
+   "id": "rx12",
+   "rect": [
+    571,
+    1030,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx12"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    125,
+    1097,
+    375,
+    51
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    124,
+    1156,
+    236,
+    118
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r22"
+  },
+  {
+   "id": "rx13",
+   "rect": [
+    126,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx13"
+  },
+  {
+   "id": "rx14",
+   "rect": [
+    154,
+    1355,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx14"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    541,
+    1097,
+    419,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r23"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    545,
+    1160,
+    230,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:rx105"
+  },
+  {
+   "id": "rx15",
+   "rect": [
+    543,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx15"
+  },
+  {
+   "id": "rx16",
+   "rect": [
+    571,
+    1355,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx16"
+  },
+  {
+   "id": "r26",
+   "rect": [
+    1144,
+    122,
+    376,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r26"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    1148,
+    186,
+    230,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:rx107"
+  },
+  {
+   "id": "rx17",
+   "rect": [
+    1146,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx17"
+  },
+  {
+   "id": "rx18",
+   "rect": [
+    1174,
+    380,
+    351,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx18"
+  },
+  {
+   "id": "r27",
+   "rect": [
+    1561,
+    122,
+    389,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:b:r27"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1565,
+    184,
+    230,
+    152
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:b:rx109"
+  },
+  {
+   "id": "rx19",
+   "rect": [
+    1563,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:b:rx19"
+  },
+  {
+   "id": "rx20",
+   "rect": [
+    1591,
+    380,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:b:rx20"
+  },
+  {
+   "id": "r31",
+   "rect": [
+    1144,
+    447,
+    376,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r31"
+  },
+  {
+   "id": "r33",
+   "rect": [
+    1144,
+    506,
+    236,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r33"
+  },
+  {
+   "id": "rx21",
+   "rect": [
+    1145,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx21"
+  },
+  {
+   "id": "rx22",
+   "rect": [
+    1173,
+    705,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx22"
+  },
+  {
+   "id": "r38",
+   "rect": [
+    1145,
+    772,
+    375,
+    51
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r38"
+  },
+  {
+   "id": "r40",
+   "rect": [
+    1144,
+    831,
+    236,
+    115
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r40"
+  },
+  {
+   "id": "rx23",
+   "rect": [
+    1145,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx23"
+  },
+  {
+   "id": "rx24",
+   "rect": [
+    1173,
+    1030,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx24"
+  },
+  {
+   "id": "r39",
+   "rect": [
+    1561,
+    776,
+    389,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r39"
+  },
+  {
+   "id": "r41",
+   "rect": [
+    1561,
+    831,
+    237,
+    90
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r41"
+  },
+  {
+   "id": "rx25",
+   "rect": [
+    1563,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx25"
+  },
+  {
+   "id": "rx26",
+   "rect": [
+    1591,
+    1030,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx26"
+  },
+  {
+   "id": "r44",
+   "rect": [
+    1144,
+    1097,
+    376,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r44"
+  },
+  {
+   "id": "r45",
+   "rect": [
+    1148,
+    1158,
+    230,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r45"
+  },
+  {
+   "id": "rx27",
+   "rect": [
+    1145,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx27"
+  },
+  {
+   "id": "rx28",
+   "rect": [
+    1173,
+    1355,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx28"
+  },
+  {
+   "id": "r47",
+   "rect": [
+    1561,
+    1101,
+    389,
+    44
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0051:ab:r47"
+  },
+  {
+   "id": "r48",
+   "rect": [
+    1561,
+    1156,
+    236,
+    119
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0051:ab:r48"
+  },
+  {
+   "id": "rx29",
+   "rect": [
+    1563,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx29"
+  },
+  {
+   "id": "rx30",
+   "rect": [
+    1591,
+    1355,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0051:ab:rx30"
+  }
+ ]
+}

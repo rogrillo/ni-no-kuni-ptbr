@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_040_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6aced2387f2f127ad48b70fcb861fc4854c4f200ac215bf7936a6ef2ac5345bd",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "3d96464b9c00656abc7d7258a93713247b71acd25852b174338bd3322d26afcb",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Volte a Motorville e fale com a Leila!",
+   "refs": [
+    "TEXT_INFO:1084031450:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

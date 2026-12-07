@@ -1,0 +1,85 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0025/evc0025_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "24e4d401be711ca0d6c7e2ad6265b641d6be707d877f4122bc69ebef83355ff7",
+  "bytes": 1472
+ },
+ "beta": {
+  "sha256": "7906a910b5b415aa9dc6077ad4d394df0da1e0c73d57ca448e1ad0faf6b20db8",
+  "bytes": 1504
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Ora, olha quem é! É o pequenino de antes!\\nComo vai, rapazinho?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Ele seguiu a gente?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Parece que ele quer que a gente o siga agora!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Será que ele quer mostrar alguma coisa pra gente?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Sei lá. Vai ver achou alguns dos meus chapas fadas, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Falando em fadas, ele se parece bem mais com o que eu imaginava que uma fada fosse do que você, Sr. Drippy...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ah, é mesmo? Pois isso só mostra o quanto você entende do assunto, né? Hmph! Que atrevimento!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

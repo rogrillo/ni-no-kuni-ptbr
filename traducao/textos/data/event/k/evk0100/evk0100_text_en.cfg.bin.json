@@ -1,0 +1,275 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0100/evk0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d9033fb2a0aab6ca05c0e9d8cd9ade98125feeb7c6b4baf0acf53b5de795398b",
+  "bytes": 4368
+ },
+ "beta": {
+  "sha256": "63cd1eb83a7e100bb71ce8e930b981aa317bcfbecd773b903d73947eb70d43d3",
+  "bytes": 4352
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Que bom ver a senhora de novo, Vossa Mugestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Ora, ora! Você voltou! Diga-nos, garoto: encontrou aquele belo rapaz do retrato que tão generosamente lhe demos?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Sim, nós encontramos, Vossa Mugestade! E agora o Príncipe Marcassin voltou a ser quem era.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Aquele seu retrato acabou sendo bem útil, Vossa Mugestade. Mesmo que a senhora só tivesse ele porque estava caidinha pelo coitado do rapaz...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hm hm hm!\\nMuito nos agrada saber que cumpriu seus objetivos. Mas diga-nos, o que o traz de volta?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Hã... Vossa Mugestade, a senhora já ouviu falar do <color:#1>Clarion</color>?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Certamente! Devemos entender que necessita do referido instrumento? Enfim chegou a hora?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Isso mesmo, Vossa Mugestade!\\nPrecisamos dele para atravessar os Pântanos do Miasma.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Abull! Ouviu o rapaz!\\nTraga você-sabe-o-quê imediatamente!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "S-Sim, Bovinidade Abundantíssima...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Apresento-lhes a madeira sagrada!",
+   "refs": [
+    "EVENT_TEXT_INFO:1729611676:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Hm hm hm! Guardem essa madeira com a própria vida, ouviram? Quem sabe quanto tempo levará para crescer outro galho assim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Puxa! Obrigado, Vossa Mugestade!\\nAgora podemos lutar contra o Shadar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Então pretende mesmo enfrentá-lo? Diga-nos, conhece os acontecimentos das Guerras dos Magos?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Sim, Vossa Mugestade. Ouvi falar alguma coisa.\\nO mundo inteiro estava em guerra, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Foi um conflito longuíssimo e sangrento. E, ao final, restaram apenas três reinos: Al Mamoon, Ding Dong Dell e Hamelin.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "As três famílias reinantes juraram então manter a paz, e o Clarion passou a simbolizar esse juramento sagrado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Mas, quando a sombra do Djinn das Trevas caiu sobre o mundo, nossos três reinos foram arrastados para uma série de disputas simplesmente pavorosas.",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Olhando para trás, é uma lástima que não tenhamos unido forças e feito um novo Clarion naquela época...",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Unir forças, Vossa Mugestade?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Isso mesmo, garoto. Ora, se bem nos lembramos, você já visitou cada um dos três reinos...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Isso mesmo, Vossa Mugestade! A gente é amigo íntimo dos grandes... hã... queijos de cada reino!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Hm hm hm! Diverte-nos pensar que um garotinho tão querido venha a reconstruir as pontes entre\\nnossos reinos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Hã... obrigado, Vossa Mugestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Isso, obrigado, Vossa Mugestade! Adoraríamos ficar de conversa, mas esse Clarion não vai se fazer sozinho! Vamos para o próximo reino?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Sim! Hora de ir a <color:#1>Ding Dong Dell</color> falar com o Rei Tom!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

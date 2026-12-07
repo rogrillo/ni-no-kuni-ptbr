@@ -1,0 +1,265 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0170/evb0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e69e6b8dee446dc336927191a66d1132efaa8747e6425f345c5c243a0e361b20",
+  "bytes": 3264
+ },
+ "beta": {
+  "sha256": "2ad80965feb5522adddf0c05e81d90ad56883754d4b0bdc69a86b44ae38b27b2",
+  "bytes": 3328
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Que lindo! Funcionou!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073356500689:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Que legal!",
+   "refs": [
+    "EVENT_TEXT_INFO:1835844126:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Beleza! Parece que ele voltou pro mundo dos vivos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072173855265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "O que está acontecendo? Onde estou?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072592560992:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Ora, ora, ora!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071935443107:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Vejo que você voltou para nós!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071935443107:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071819653602:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Eu me sinto tão... estranho... Como se tirassem um peso\\ndo meu coração... Estou me sentindo... melhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071819653602:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Que alívio!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072637638437:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Você me deu uma preocupação...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072637638437:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Me desculpe. Eu não era eu mesmo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073055295076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Mas agora voltei, e pronto para trabalhar mais do que nunca!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073055295076:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Bom, então...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073477653927:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Todas estas boas pessoas vieram\\nvisitar nosso grande reino.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073477653927:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Acho melhor deixarmos todos entrar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073477653927:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Com certeza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073360815334:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Por aqui, pessoal!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073360815334:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Não tenho como agradecer! Mas tenho certeza de que você vai receber muitos carimbos de mérito por uma façanha tão heroica!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "\"Carimbos de mérito\"? O que é isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Quer dizer que me ajudou sem nem pensar nos carimbos de mérito que ganharia? Você tem um <color:#1>cartão de carimbos de mérito</color>, não tem?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Ele serve para juntar os carimbos que você ganha por\\najudar quem precisa.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Se não tiver, passe na Soluções Andorinha, na cidade, e pegue um.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Olha eu aqui tagarelando! Preciso abrir este portão! É isso que vocês estão esperando, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Sim, por favor, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Beleza! Finalmente podemos entrar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

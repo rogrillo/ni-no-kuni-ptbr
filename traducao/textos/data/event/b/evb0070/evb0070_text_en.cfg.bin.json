@@ -1,0 +1,187 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0070/evb0070_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c6f7ed456a0bd8d8e096ee01c7931dc89657625460d845f5deff1ff0a5d69e64",
+  "bytes": 2272
+ },
+ "beta": {
+  "sha256": "b948d885280398f21d87e45f1e2a661f049ebf25a0fc9e84805f4c4b79a8cee9",
+  "bytes": 2288
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072832252298:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "O que é isso...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073182653001:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Mandou bem, Ollie! Olha só!\\nUm guerreiro do seu próprio coração—um familiar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073600703240:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Isso é um familiar?",
+   "refs": [
+    "EVENT_TEXT_INFO:2115700679:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Isso mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1728067206:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "O espírito de luta dentro de você em carne e osso!\\nUm soldado da sua alma!",
+   "refs": [
+    "EVENT_TEXT_INFO:1728067206:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "(O Mite faz um barulho.)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072443147158:0/2",
+    "EVENT_TEXT_INFO:18446744071674417428:0/2",
+    "EVENT_TEXT_INFO:18446744072802781139:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E ele pode mesmo me ajudar a lutar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072327463639:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Nossa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073220822032:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Mm mm mm! (Faz um gesto para Oliver com a espada.)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073638618449:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:2086517150:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "(Bate na cabeça de Oliver com a espada.)",
+   "refs": [
+    "EVENT_TEXT_INFO:1699121375:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Ai!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072455870881:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Que golpe baixo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071686863651:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "E, quanto mais forte você ficar,\\nmais forte ele vai bater também!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072072399458:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "(Faz que sim.) Bwow!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072923815077:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Hã...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072773283300:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

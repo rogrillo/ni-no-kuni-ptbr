@@ -1,0 +1,358 @@
+{
+ "spread": "LR0166",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Outras Ilhas (Ilhas Invernais e Teeheeti)",
+ "atlasOwn": false,
+ "skeleton": "153ad5598ad701aa",
+ "preservadas": [
+  {
+   "id": "b4",
+   "rect": [
+    464,
+    608,
+    490,
+    72
+   ],
+   "motivo": "ícone e título The Glittering Grotto juntos (texto em @x101)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    737,
+    695,
+    233,
+    101
+   ],
+   "motivo": "descrição de Gruta Cintilante parte 1 (texto em @x102)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    456,
+    794,
+    513,
+    59
+   ],
+   "motivo": "descrição de Gruta Cintilante parte 2 e linha de guia juntos (texto em @x102)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    504,
+    848,
+    49,
+    22
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    528,
+    868,
+    35,
+    13
+   ],
+   "motivo": "linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    548,
+    883,
+    302,
+    32
+   ],
+   "motivo": "nome preservado Yule e ícone (preservados)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    468,
+    621,
+    16,
+    15
+   ],
+   "motivo": "trecho da linha de guia no mapa (arte)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    159,
+    1260,
+    564,
+    45
+   ],
+   "motivo": "título The Winter Isles com volutas (texto em @x103)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1832,
+    338,
+    67,
+    22
+   ],
+   "motivo": "nome preservado Teeheeti no minimapa"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1977,
+    452,
+    26,
+    19
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1479,
+    478,
+    524,
+    56
+   ],
+   "motivo": "nome preservado Teeheeti com volutas (preservado)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1399,
+    545,
+    604,
+    106
+   ],
+   "motivo": "descrição de Teeheeti e aba direita juntos (texto em @x110 e @x111)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    1977,
+    661,
+    26,
+    12
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    142,
+    116,
+    350,
+    62
+   ],
+   "family": "titulo",
+   "unit": "book:LR0166:b:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    148,
+    248,
+    808,
+    58
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0166:b:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0166:b:r3"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    720,
+    932,
+    252,
+    188
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0166:b:r10"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    44,
+    700,
+    48,
+    210
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0166:b:r12"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    154,
+    1318,
+    744,
+    86
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0166:b:r14"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1572,
+    118,
+    148,
+    30
+   ],
+   "family": "texto",
+   "align": "center",
+   "xh": 8,
+   "unit": "book:LR0166:b:r15"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1964,
+    700,
+    40,
+    210
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0166:b:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1150,
+    880,
+    264,
+    42
+   ],
+   "family": "titulo",
+   "unit": "book:LR0166:b:r22"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    1106,
+    932,
+    330,
+    114
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0166:b:r23"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    736,
+    604,
+    230,
+    78
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "residuoOk": "ícone/linha guia adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0166:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    732,
+    692,
+    242,
+    166
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0166:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    280,
+    1258,
+    320,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17,
+   "residuoOk": "volutas laterais do título (arte); sem tinta inglesa",
+   "unit": "book:LR0166:b:rx103"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0166:b:rx110"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1396,
+    542,
+    546,
+    114
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0166:b:rx111"
+  }
+ ]
+}

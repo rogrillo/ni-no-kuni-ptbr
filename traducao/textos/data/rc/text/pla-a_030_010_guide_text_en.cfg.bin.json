@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-a_030_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1f0431a8525edc45a1f52de130793661b2864e4068bf085b9ceaf10ea030e9dc",
+  "bytes": 752
+ },
+ "beta": {
+  "sha256": "9df69e4c8f60173254e0b3ebc8da17ff414cdaa04b0094284b56e537f5f05a5e",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Um livro de magias na lareira? Vá dar uma olhada!",
+   "refs": [
+    "TEXT_INFO:241809673:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Encontre um graveto para usar como varinha!",
+   "refs": [
+    "TEXT_INFO:18446744071954294963:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

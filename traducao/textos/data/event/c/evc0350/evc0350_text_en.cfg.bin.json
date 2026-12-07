@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0350/evc0350_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a823b108bfd3bb5b02b6c015a340c1b51bb84720270517a1ab350a7fb9c795ff",
+  "bytes": 752
+ },
+ "beta": {
+  "sha256": "a9651987d18c9fabf77258cb48a46a9567040912c016ccd60f985173d4078c57",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Este é o Desafio final...",
+   "refs": [
+    "EVENT_TEXT_INFO:494921692:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Isso parece sério pra valer.",
+   "refs": [
+    "EVENT_TEXT_INFO:73717405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Minha nossa!",
+   "refs": [
+    "EVENT_TEXT_INFO:793347422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Olha!",
+   "refs": [
+    "EVENT_TEXT_INFO:911389727:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

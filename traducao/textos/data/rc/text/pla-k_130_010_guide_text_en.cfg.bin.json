@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_130_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "fbf3cd581328ccd0f66b6f86ee7f4d6bd284b939d6227d14d2aca36a5ef548f9",
+  "bytes": 624
+ },
+ "beta": {
+  "sha256": "c364fcdefb0aeae62949beec026bda334c95667ee31d58b5537466c7f2c7ca2d",
+  "bytes": 624
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Que lugar é esse...?",
+   "refs": [
+    "TEXT_INFO:18446744073515115881:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

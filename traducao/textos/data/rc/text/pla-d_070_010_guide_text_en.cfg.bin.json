@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_070_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b9b96c5cb801583645af64df6f805d292863b20a9d03d71e72915b2ad5642f67",
+  "bytes": 768
+ },
+ "beta": {
+  "sha256": "b72660f4780480de365c9f2c7349656b410fc0cfb88c4e04274434c3239092e4",
+  "bytes": 784
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá para a Enseada dos Náufragos, com a carta de passagem em mãos!",
+   "refs": [
+    "TEXT_INFO:18446744073664949524:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Recupere a carta de passagem e o retrato que foram roubados!",
+   "refs": [
+    "TEXT_INFO:1683897518:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

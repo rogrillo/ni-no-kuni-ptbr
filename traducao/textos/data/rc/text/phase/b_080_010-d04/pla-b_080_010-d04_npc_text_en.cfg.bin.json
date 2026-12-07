@@ -1,0 +1,125 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/b_080_010-d04/pla-b_080_010-d04_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d2611de7fad27fdf413ad4ce644f4e06b97ba00538fcc2e96caac6c50c0f37ef",
+  "bytes": 2032
+ },
+ "beta": {
+  "sha256": "88d50db7a72cb06034e561049e765c62da22fd0b896fe7076c4b2c6d3c02c904",
+  "bytes": 2000
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Atenção, Ollie!\\nTem um monstro vindo na sua direção!\\n",
+   "refs": [
+    "TEXT_INFO:18446744072369118861:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Bom, vamos resolver isso rápido e procurar o Rei!",
+   "refs": [
+    "TEXT_INFO:689164087:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "É assim que se fala! E lembra que agora você tem o outro familiar que aquele garoto te deu, né?",
+   "refs": [
+    "TEXT_INFO:1578434465:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "As batalhas devem ficar um pouco mais fáceis com dois desses pestinhas no time! Encrenca em dobro!",
+   "refs": [
+    "TEXT_INFO:1578434465:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Legal!",
+   "refs": [
+    "TEXT_INFO:18446744072643176962:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Hmm... Acho que vale a pena tentar acender esses aqui, Ollie... Mas tá úmido pra caramba... As chamas não vão durar muito...",
+   "refs": [
+    "TEXT_INFO:1946027864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "A mesma coisa, é? Mas não parece ter outras lamparinas perto desta...",
+   "refs": [
+    "TEXT_INFO:18446744073356662498:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "E o que essa lamparina tá fazendo aqui...?",
+   "refs": [
+    "TEXT_INFO:18446744072064362100:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "E mais uma lamparina aqui...\\nJá são três, pelas minhas contas...",
+   "refs": [
+    "TEXT_INFO:60093399:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Espera aí! Já entendi!\\nA gente precisa acender todas ao mesmo tempo, né!?",
+   "refs": [
+    "TEXT_INFO:60093399:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Agora, qual será que a gente acende primeiro...?",
+   "refs": [
+    "TEXT_INFO:60093399:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

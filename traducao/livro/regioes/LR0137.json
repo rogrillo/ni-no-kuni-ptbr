@@ -1,0 +1,284 @@
+{
+ "spread": "LR0137",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Quarto Conto: O Homem-Urso e as Lágrimas da Princesa (início)",
+ "atlasOwn": false,
+ "skeleton": "5f4b491e41727691",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    59,
+    166,
+    892,
+    274
+   ],
+   "motivo": "faixa do título e abas juntos pela caixa automática (texto em @x100, @x101, @x102, @x103, @x104)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    44,
+    380,
+    52,
+    296
+   ],
+   "motivo": "aba lateral esquerda (texto em @x100)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    349,
+    409,
+    317,
+    41
+   ],
+   "motivo": "subtítulo \"A Kidnapped Princess\" (texto em @x103)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    44,
+    700,
+    52,
+    628
+   ],
+   "motivo": "aba inferior esquerda (texto em @x104)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    1160,
+    543,
+    576,
+    12
+   ],
+   "motivo": "brilho mágico da varinha (arte)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1500,
+    579,
+    113,
+    16
+   ],
+   "motivo": "filete ornamental direito (arte)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1169,
+    659,
+    769,
+    570
+   ],
+   "motivo": "subtítulo e corpo direito juntos pela caixa automática (texto em @x111 e @x112)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1964,
+    704,
+    40,
+    612
+   ],
+   "motivo": "aba inferior direita (texto em @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r4",
+   "rect": [
+    118,
+    470,
+    782,
+    866
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     15,
+     25
+    ]
+   ],
+   "maxStretch": 2.4,
+   "atlas": true,
+   "residuoOk": "pétalas da ilustração da Princesa (arte); sem tinta inglesa",
+   "unit": "book:LR0137:b:r4"
+  },
+  {
+   "id": "r6-7",
+   "rect": [
+    1164,
+    186,
+    526,
+    364
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     1,
+     10
+    ]
+   ],
+   "maxStretch": 2.4,
+   "residuoOk": "feixe dourado da varinha da Bruxa (arte); sem tinta inglesa",
+   "unit": "book:LR0137:b:r6-7"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0137:b:r9"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0137:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    670
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0137:b:rx104"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    670
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0137:b:rx114"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    438,
+    186,
+    140,
+    54
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 10.5,
+   "firstBase": 206,
+   "pitch": 23,
+   "synth": "Q",
+   "unit": "book:LR0137:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    246,
+    246,
+    524,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 22,
+   "arco": 14,
+   "firstBase": 292,
+   "pitch": 48,
+   "residuoOk": "voluta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0137:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    260,
+    406,
+    496,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0137:b:rx103"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1300,
+    654,
+    510,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "residuoOk": "feixe dourado da varinha da Bruxa (arte); sem tinta inglesa",
+   "unit": "book:LR0137:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    716,
+    782,
+    520
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "feixe dourado da varinha da Bruxa (arte); sem tinta inglesa",
+   "unit": "book:LR0137:b:rx112"
+  }
+ ]
+}

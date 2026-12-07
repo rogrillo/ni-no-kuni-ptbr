@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-m_040_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f37620a15c4c6f9d3985488eb91c3c3f8be2119e4d04ff35fd619a8a15094cd9",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "ad6d301dbf7f442ac9c73d6b4aca9f414a7385e3d1be1dedc60a6709264e763d",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Ajude a Pea a salvar o povo dos três reinos das cinzas!",
+   "refs": [
+    "TEXT_INFO:921638581:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

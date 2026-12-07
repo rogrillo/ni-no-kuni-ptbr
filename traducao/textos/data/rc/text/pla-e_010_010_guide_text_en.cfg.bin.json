@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-e_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3a9abc09f971300f895918f7d1b0aaf250f6629d8fea2d7608ca752b77425b24",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "7ba1f02c400a983b7701bb2672293d80b077d98758fccd0091786a181cde74c2",
+  "bytes": 688
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Próxima parada, Hamelin! Navegue para o leste em direção ao continente de Autumnia!",
+   "refs": [
+    "TEXT_INFO:18446744073244600609:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

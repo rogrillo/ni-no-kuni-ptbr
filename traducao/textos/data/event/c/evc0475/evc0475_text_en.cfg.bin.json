@@ -1,0 +1,95 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0475/evc0475_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "30218d727522fa8f3452211b5e8db0ba976d3b787bb02b41e2d8423c9300b4e4",
+  "bytes": 1440
+ },
+ "beta": {
+  "sha256": "830002d5018a3eeb9a7173ad145b644ecf7ee335243d6a38ae26ae370a1c055a",
+  "bytes": 1440
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Mas o quê—!?\\nEsse foi um tremor enorme!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ah, droga!\\nDroga, droga, droga!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O que houve, Sr. Drippy?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "O grandão está vindo!\\nSinto na minha lanterna!\\nEsse velhote vai explodir!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Você consegue sentir mesmo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Claro que consigo! Sou o Grão-Senhor das Fadas, né? Sentir erupção de vulcão é brincadeira de criança pra alguém como eu, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Então temos que correr!\\nTemos que impedir isso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Tem razão, rapaz. Se não impedirmos, viramos torrada.\\nVamos lá, pro topo com você!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

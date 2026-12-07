@@ -1,0 +1,335 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d52/pla-d52_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "765838b49c556b7b3dd5b91789a1d400434dcc8e53717ff77286cd276c0afdc2",
+  "bytes": 7600
+ },
+ "beta": {
+  "sha256": "f0e42ac93887faf8ca5da19e3fd1ee5ad3557a2a13383b15ed46e078aa71f970",
+  "bytes": 7568
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Ei, olha! Tem uma coisa no chão aqui...\\nParece o diário daquele senhor!",
+   "refs": [
+    "TEXT_INFO:18446744073621080507:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Acho que você tem razão, Ollie. Vamos dar uma olhada— Ah, droga! Tá encharcado, rapaz!",
+   "refs": [
+    "TEXT_INFO:1672697857:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Puxa, está mesmo, né...",
+   "refs": [
+    "TEXT_INFO:347367575:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas ainda dá pra ler, mais ou menos...\\nAcho que vai servir!",
+   "refs": [
+    "TEXT_INFO:347367575:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Me belisca se eu estiver sonhando, mas... você é humano? A gente não vê muitos humanos nesta caverna!",
+   "refs": [
+    "TEXT_INFO:964312235:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Bom, não tem muita coisa pra fazer aqui, mas espero que você se divirta à beça mesmo assim!",
+   "refs": [
+    "TEXT_INFO:964312235:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ei, escuta só...",
+   "refs": [
+    "TEXT_INFO:735023941:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Ouvi dizer que tem uma ilha bem a oeste daqui, sempre coberta por uma névoa espessa.",
+   "refs": [
+    "TEXT_INFO:735023941:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Nós, caranguejos, nem chegamos perto de lá, é claro. Os monstros de lá são ferozes, a gente viraria petisco\\nnum instante!",
+   "refs": [
+    "TEXT_INFO:735023941:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Viu!? Eu disse que as minhas pinças eram as maiores!",
+   "refs": [
+    "TEXT_INFO:18446744071888434208:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Do que você tá falando!? As minhas são bem maiores! Ahh, era piada, né? Engraçada. Que nem as suas garrinhas minúsculas.",
+   "refs": [
+    "TEXT_INFO:245681305:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "O que será que tem naquele baú verde?\\nAposto que eu conseguiria quebrar ele se tentasse...",
+   "refs": [
+    "TEXT_INFO:18446744072469654524:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Tem um navio, é?\\nBom, só cuidado com os monstros marinhos, tá?",
+   "refs": [
+    "TEXT_INFO:18446744072177386514:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Eles se escondem debaixo das ondas, sabe. Você só descobre com o que está lidando quando já é tarde demais.",
+   "refs": [
+    "TEXT_INFO:18446744072177386514:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Aaahhh... Ui! Oh oh oh... Uuui!\\nAhhh... Isso é uma—ui!—delícia!",
+   "refs": [
+    "TEXT_INFO:470901623:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ora, ora. Não é todo dia que recebemos a visita de um humano.",
+   "refs": [
+    "TEXT_INFO:1148351265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Melhor marcar esta ocasião memorável com um conselho. Imagino que já tenha encontrado um ou dois escudos pelo caminho, né?",
+   "refs": [
+    "TEXT_INFO:1148351265:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Pois me disseram, e não pergunte quem, que, se você equipar seus familiares com escudos, eles têm chance de bloquear ataques inimigos automaticamente.",
+   "refs": [
+    "TEXT_INFO:1148351265:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "E tem mais: escudos com \"defesa\" baixa podem até ser melhores para o bloqueio automático. Vale ter isso em mente!",
+   "refs": [
+    "TEXT_INFO:1148351265:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Ah! Vejo que trouxe familiares!",
+   "refs": [
+    "TEXT_INFO:18446744073655948356:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Você dá uma guloseima pra eles de vez em quando, né?",
+   "refs": [
+    "TEXT_INFO:18446744073655948356:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ofereça a favorita deles, e eles vão quase arrancar a sua garra! Isso também os ajuda a ficar mais fortes!",
+   "refs": [
+    "TEXT_INFO:18446744073655948356:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Caso esteja se perguntando, não existe guloseima que eu goste mais que um belo e suculento linguado-pasmo...",
+   "refs": [
+    "TEXT_INFO:18446744073655948356:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Ver você me lembra de outros humanos que vieram dar aqui, ih, já faz um bom tempo.",
+   "refs": [
+    "TEXT_INFO:18446744072579609214:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Ouvi eles dizendo que tinham achado uma caverna abarrotada de criaturas em outra ilha.",
+   "refs": [
+    "TEXT_INFO:18446744072579609214:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Eu teria perguntado onde, mas eles não entendiam nem o mais simples gesto de garra. Humanos, né? Ah, sem ofensa.",
+   "refs": [
+    "TEXT_INFO:18446744072579609214:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Ora, vejam só! Uma caverna dessas em Teeheeti? Achei que conhecia cada cantinho daqui, rapaz. Pelo jeito, não!",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Tá cheio de caranguejo, né? Acho que vieram pra cá pra não serem comidos. Desculpa, rapazes, má notícia: eu adoro caranguejo!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Droga! Que dor... Ah, relaxa, rapaz, só tava imaginando levar um beliscão de um desses. (estremece)",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Mora alguém aqui, ou o quê? Olha esses potes e barris todos arrumadinhos. Isso não é coisa de caranguejo, rapaz...",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Caranguejos? Em Teeheeti? Tenho que subir até a Terra das Fadas e contar pros rapazes! Isso vai fazer o maior sucesso nos restaurantes de lá!",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Fada Madrinha",
+   "refs": [
+    "NOUN_INFO:18446744072137282697:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

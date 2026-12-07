@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0200/evb0200_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "80f65f768f13568a082f4562a30961c9dd32ca95fd6b345bdd5ad987dbbc8d3e",
+  "bytes": 928
+ },
+ "beta": {
+  "sha256": "6ba5b6572de6204cc96ac1984c84a9ed39249cf8b27ebf14411d9b1e88c76fe3",
+  "bytes": 912
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Bom dia, rapazinho! E que manhã miaravilhosa, não? Dormiu bem, espero?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Excelente! Imagino que já vá seguir viagem. Bem, se encontrar outra Cama de Gato pelo caminho, não deixe de se hospedar conosco de novo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Valeu, senhora! Até mais!\\nCerto, Ollie! De volta àquela loja da coruja, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "C-Certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Mãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

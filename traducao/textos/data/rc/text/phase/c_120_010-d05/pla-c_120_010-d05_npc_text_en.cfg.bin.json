@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/c_120_010-d05/pla-c_120_010-d05_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "06b8cec9746644c0a16766f3fd7b9f94c24d767f1a65a90fde35b31ea2921d1f",
+  "bytes": 1088
+ },
+ "beta": {
+  "sha256": "fe975aa8cee3426f2946bec405976b3ab04efe87fe2a514e23867ce5ad167e94",
+  "bytes": 1104
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Droga! É um beco sem saída! Raios, raios, raios...\\nHã, você podia... tentar congelar aquela lava ali!\\nIsso, tenta aí!",
+   "refs": [
+    "TEXT_INFO:18446744073576882770:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Raios! Mais lava! A gente não tem tempo pra isso! Rápido, Ollie, você sabe qual feitiço lançar, né? Então anda! Rápido, rapaz! Raios, rapaz!",
+   "refs": [
+    "TEXT_INFO:18446744073351073212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Droga! Nossos três minutos acabaram!\\nÉ isso! Acabou tudo! É agora! Ele... vai... EXPLODIIIR!!!",
+   "refs": [
+    "TEXT_INFO:18446744073238034810:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

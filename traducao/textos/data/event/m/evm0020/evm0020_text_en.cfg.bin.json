@@ -1,0 +1,366 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0020/evm0020_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "2e17fcb54dfd913cd710292507119aecb8c7b07e3575f58ca4aba36269f592d6",
+  "bytes": 4528
+ },
+ "beta": {
+  "sha256": "7b259258b39c27d4f1ee8984958653eae81bc280a3e6f780e5362455ec7cc02d",
+  "bytes": 4544
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Então, adeus...",
+   "refs": [
+    "EVENT_TEXT_INFO:1654085772:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Hmm...",
+   "refs": [
+    "EVENT_TEXT_INFO:318614531:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:2072799693:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Obrigado por tudo, Vossa Miaujestade.",
+   "refs": [
+    "EVENT_TEXT_INFO:2072799693:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Então é o fim da nossa dupla, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1352743438:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Você foi um parceiro e tanto, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:665193112:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Quando chegar em casa, vai cuidar da Myrtle, não vai?",
+   "refs": [
+    "EVENT_TEXT_INFO:1236929359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ei!",
+   "refs": [
+    "EVENT_TEXT_INFO:117153160:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Volte pra nos visitar, ouviu?",
+   "refs": [
+    "EVENT_TEXT_INFO:1912384798:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "A gente vai a algum lugar perigoso—pelos velhos tempos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073323019428:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Pode deixar! Obrigado, pessoal.",
+   "refs": [
+    "EVENT_TEXT_INFO:534817993:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Comporte-se, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:885915402:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mas não demais!",
+   "refs": [
+    "EVENT_TEXT_INFO:769052235:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Até a próxima vez que o nosso mundo estiver numa enrascada!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072271876740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Se cuidem! Todos vocês!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072423334853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Obrigado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072708346707:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Adeus, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071762673081:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "O fim da dor...",
+   "refs": [
+    "EVENT_TEXT_INFO:1666527931:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "O que foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073658420527:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:2051933178:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "O que você fez, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:1365463097:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Nada, juro!",
+   "refs": [
+    "EVENT_TEXT_INFO:1215848824:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Pobres tolos...",
+   "refs": [
+    "EVENT_TEXT_INFO:121239487:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Meu dom do maná purificará suas almas corrompidas.",
+   "refs": [
+    "EVENT_TEXT_INFO:2001929008:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Essa coisa...",
+   "refs": [
+    "EVENT_TEXT_INFO:505595646:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "O que é isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:505595646:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1764095592:0/2",
+    "EVENT_TEXT_INFO:92228070:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Neve...? Mas não está frio...",
+   "refs": [
+    "EVENT_TEXT_INFO:890213693:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Aaaaaagh! Minha cabeça... É...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072292710579:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "(suspiros de horror)",
+   "refs": [
+    "EVENT_TEXT_INFO:1812892712:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "O que é isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072410860018:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "Mas o que é isso!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1628671202:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "V-Vossa Miaujestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:1394994784:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Você tem que vir comigo!",
+   "refs": [
+    "EVENT_TEXT_INFO:927542116:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 46,
+   "pt": "\"Muito, muito longe!\"",
+   "refs": [
+    "EVENT_TEXT_INFO:1193533419:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

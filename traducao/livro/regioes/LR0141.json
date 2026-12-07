@@ -1,0 +1,204 @@
+{
+ "spread": "LR0141",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Quinto Conto: O Menino que Queria Ser Deus (fim)",
+ "atlasOwn": false,
+ "skeleton": "629ddea8a033be46",
+ "preservadas": [
+  {
+   "id": "b9",
+   "rect": [
+    1500,
+    571,
+    116,
+    16
+   ],
+   "motivo": "filete ornamental direito (arte)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1977,
+    600,
+    26,
+    13
+   ],
+   "motivo": "trecho da aba direita (coberto por @10)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1169,
+    648,
+    834,
+    567
+   ],
+   "motivo": "subtítulo direito, corpo e aba juntos (texto em @x111, @x112 e @x114)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1164,
+    1244,
+    752,
+    32
+   ],
+   "motivo": "sombra residual abaixo do texto (sem texto inglês)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1187,
+    1271,
+    717,
+    13
+   ],
+   "motivo": "sombra residual abaixo do texto (sem texto inglês)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    310,
+    188,
+    416,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0141:b:r1"
+  },
+  {
+   "id": "r2-3-4",
+   "rect": [
+    128,
+    254,
+    778,
+    384
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0141:b:r2-3-4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0141:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    44,
+    700,
+    52,
+    620
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0141:b:r6"
+  },
+  {
+   "id": "r7-8",
+   "rect": [
+    1164,
+    186,
+    782,
+    332
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0141:b:r7-8"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0141:b:r10"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    590
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0141:b:rx114"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1340,
+    644,
+    430,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0141:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    708,
+    782,
+    516
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0141:b:rx112"
+  }
+ ]
+}

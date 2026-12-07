@@ -1,0 +1,717 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0190/evn0190_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "68c76ec825157a70045eaf545d3fe896457fa026e31b04724c1b96c8a2e6a49b",
+  "bytes": 9008
+ },
+ "beta": {
+  "sha256": "9deda6de337b411b8b51ca22aa73fc51914eb7ce6f3893e0ca28013c1ceee082",
+  "bytes": 9104
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Não... Por quê...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072170988169:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Este mundo é imperfeito...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072170988169:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Precisa ser destruído para que um novo possa começar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072170988169:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Não! Você não pode simplesmente rasgar tudo e começar de novo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072590742472:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Pode não ser perfeito, mas nada é.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072590742472:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Então a gente faz o melhor com o que tem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072590742472:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Quando as coisas dão errado, a gente tem que tentar consertar. E continuar tentando, por mais difícil que fique.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072809309022:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "A vida é isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072809309022:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "...Vida?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071939358731:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "(soluça violentamente)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073274913924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Mesmo quando se está completamente só, não dá pra desistir.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071820423498:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Cedo ou tarde, alguém acaba aparecendo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071820423498:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Eu conheci a Pea, não foi? E ela...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071820423498:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Bem, ela faz parte de você.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071820423498:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Aham! E eu conheci o Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:150875525:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Oliver, você é meu amigo!",
+   "refs": [
+    "EVENT_TEXT_INFO:150875525:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Ah, Pea...",
+   "refs": [
+    "EVENT_TEXT_INFO:300227780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "A vida nunca é perfeita... Está sempre mudando.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072667647418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Encontros... Despedidas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072667647418:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Momentos felizes... Momentos tristes...\\nA gente aceita as coisas como vêm e segue em frente.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072667647418:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "É assim que é.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072667647418:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Você é tão gentil, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073055173883:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Mas, Oliver...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073505320760:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Não fique bravo com a Cassiopeia.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073505320760:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Ela estava tão triste. Não sabia o que fazer.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073505320760:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Foi por isso que eu nasci!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073505320760:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Mas agora você a curou, e eu não preciso mais cuidar dela.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071643111342:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073353600633:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Oliver... Tenho que ir agora.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072191805630:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "Tchau, tchau.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072947120168:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Obrigada por tudo, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071960488508:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Esta deve ser...",
+   "refs": [
+    "EVENT_TEXT_INFO:154945458:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "A verdadeira Cassiopeia.",
+   "refs": [
+    "EVENT_TEXT_INFO:271021811:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "É um prazer conhecê-lo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072696853475:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Eu sou a Rainha Cassiopeia... como era há muito tempo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072445248373:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "Serei eternamente grata a você.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073084093090:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Você me devolveu ao meu verdadeiro eu.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073084093090:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Ouvi suas palavras.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071778264356:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "E agora, posso começar a viver de novo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073640727986:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 43,
+   "pt": "Obrigada, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:367768734:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "(arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:192608747:0/2",
+    "EVENT_TEXT_INFO:308398250:0/2",
+    "EVENT_TEXT_INFO:18446744072675727828:0/2",
+    "EVENT_TEXT_INFO:18446744073096800405:0/2",
+    "EVENT_TEXT_INFO:18446744073446849366:0/2",
+    "EVENT_TEXT_INFO:18446744073328675351:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "O que está acontecendo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072200510672:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 46,
+   "pt": "Somos os Zodiarchs, o Conselho que decide\\no destino do mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:561150002:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Somos os Zodiarchs,",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072620535185:0/2",
+    "EVENT_TEXT_INFO:18446744072895600926:0/2",
+    "EVENT_TEXT_INFO:1450526884:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "o Conselho que decide",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072620535185:1/2",
+    "EVENT_TEXT_INFO:18446744072895600926:1/2",
+    "EVENT_TEXT_INFO:1450526884:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "o destino do mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072620535185:2/2",
+    "EVENT_TEXT_INFO:18446744072895600926:2/2",
+    "EVENT_TEXT_INFO:1450526884:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 50,
+   "pt": "Os Zodiarchs?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071901527634:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Mas não foi você que os imaginou?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071901527634:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Não... Isso... Isso não tem nada a ver comigo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071782305555:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 53,
+   "pt": "Será que eles...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073611493253:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Será que se tornaram reais?",
+   "refs": [
+    "EVENT_TEXT_INFO:1664020031:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Exatamente!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071912031871:0/2",
+    "EVENT_TEXT_INFO:179868636:0/2",
+    "EVENT_TEXT_INFO:2060609363:0/2",
+    "EVENT_TEXT_INFO:18446744073237378793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Nós nos soltamos das rédeas da sua magia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071912031871:1/2",
+    "EVENT_TEXT_INFO:179868636:1/2",
+    "EVENT_TEXT_INFO:2060609363:1/2",
+    "EVENT_TEXT_INFO:18446744073237378793:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Mas que atrevimento!",
+   "refs": [
+    "EVENT_TEXT_INFO:329491101:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Voltem pra cabeça dela, seus canalhas!",
+   "refs": [
+    "EVENT_TEXT_INFO:329491101:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Será que isso é... uma declaração de independência?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072790826729:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 60,
+   "pt": "A culpa é toda minha.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072906764200:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Fujam daqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072906764200:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "De jeito nenhum! A gente fica!\\nVocê não precisa fazer isso sozinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073626401899:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Podemos derrotar os Zodiarchs juntos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073626401899:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 64,
+   "pt": "Sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073207287082:0/2",
+    "EVENT_TEXT_INFO:18446744072088975727:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 65,
+   "pt": "Podemos, sim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072322391021:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Vamos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072439376556:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 67,
+   "pt": "Muito bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071670908974:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 68,
+   "pt": "Este mundo logo chegará ao fim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072090566978:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 69,
+   "pt": "...e uma nova Bruxa Branca reinará suprema!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072090566978:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Este mundo logo chegará ao fim,",
+   "refs": [
+    "EVENT_TEXT_INFO:31773921:0/2",
+    "EVENT_TEXT_INFO:1905139822:0/2",
+    "EVENT_TEXT_INFO:18446744073315774932:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 71,
+   "pt": "quando começar o reinado da nova Bruxa Branca!",
+   "refs": [
+    "EVENT_TEXT_INFO:31773921:1/2",
+    "EVENT_TEXT_INFO:1905139822:1/2",
+    "EVENT_TEXT_INFO:18446744073315774932:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

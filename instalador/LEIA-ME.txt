@@ -1,0 +1,52 @@
+NI NO KUNI REMASTERED EM PT-BR
+Beta 0.1.0-beta.1 | Sujeira Technologies | Tradução de fãs
+
+Pré-requisitos
+- Ni no Kuni: Wrath of the White Witch Remastered original na Steam
+  (app 798460, build 4428219), configurado em inglês e com o jogo fechado.
+- Aproximadamente 4,1 GiB livres no volume do jogo para instalar. A
+  restauração precisa de aproximadamente 2,1 GiB livres.
+- Use uma instalação original. Instalações de desenvolvimento, versões
+  anteriores da tradução e alterações conflitantes precisam de uma cópia
+  original separada. O instalador mostra a pasta e uma simulação está
+  disponível no menu.
+
+Windows x86-64
+- Confira SHA256SUMS com Get-FileHash -Algorithm SHA256 no PowerShell.
+- Abra o EXE com duplo clique. É um executável local sem assinatura digital.
+- Use a instalação detectada ou informe a pasta do jogo em steamapps/common.
+
+Linux e Steam Deck x86-64
+- No modo Desktop, extraia todo o TAR.GZ em uma pasta própria em Downloads.
+  Abra instalar.sh e escolha Executar se o gerenciador perguntar. Também é
+  possível abrir ninokuni-ptbr. A janela usa KDialog ou Zenity.
+- Escolha a pasta do jogo e Simular instalação. Aguarde a janela de resultado.
+  Depois escolha Instalar tradução e confirme. Em Verificar arquivos,
+  aguarde a confirmação de 625/625. Feche a janela com Sair.
+- Se o gerenciador abrir o script como texto, abra o terminal na pasta extraída
+  e execute bash instalar.sh. Para usar o menu de texto, execute
+  bash instalar.sh --terminal. Nesse modo, reabra o menu para cada operação.
+- Bibliotecas Steam e Flatpak são detectadas quando disponíveis. Para uma
+  biblioteca extra ou microSD, informe a pasta do jogo em steamapps/common.
+- Em volume noexec, extraia o instalador numa pasta executável do usuário.
+  O jogo pode continuar na biblioteca original. Não é preciso sudo.
+
+Menu e recuperação
+- Simular confere a instalação e o espaço. Instalar pede confirmação.
+- Depois de instalar, escolha Verificar. Se a instalação foi interrompida,
+  escolha Recuperar interrupção para voltar aos originais.
+- Restaurar original usa o backup .nnk-ptbr-beta/ativa/originais na pasta do
+  jogo. Mantenha essa pasta enquanto a tradução estiver ativa. Backups de
+  operações encerradas ficam em .nnk-ptbr-beta/encerrada-<id>.
+- Se houver conflito, preserve o registro e os backups. Informe a versão,
+  a etapa e a mensagem de erro. Para erros no texto, inclua tela, cena ou
+  página e, se possível, uma captura sem dados pessoais.
+
+Terminal
+  <instalador> --game "<pasta do jogo>" --action plan
+  <instalador> --game "<pasta do jogo>" --action verify
+No Linux, substitua <instalador> por bash instalar.sh. As ações de escrita
+são install, restore e recover e pedem confirmação.
+
+O instalador funciona offline e escreve somente nos recursos do manifesto
+e na sua pasta de backup. A tradução não é oficial.

@@ -1,0 +1,494 @@
+{
+ "spread": "LR0104",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Automata): Fuddy-Daddy; Feras Lendárias: Bashura",
+ "atlasOwn": false,
+ "skeleton": "0dc014cd65725fa3",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    312,
+    126,
+    41,
+    25
+   ],
+   "motivo": "cabeçalho do gênero Automata (preservado)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    190,
+    454,
+    127,
+    36
+   ],
+   "motivo": "nome da forma Big Daddy (preservado)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    450,
+    455,
+    163,
+    35
+   ],
+   "motivo": "nome da forma Grand-Daddy (preservado)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    730,
+    455,
+    160,
+    36
+   ],
+   "motivo": "nome da forma Baddy-Daddy (preservado)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    122,
+    512,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    402,
+    642,
+    77,
+    17
+   ],
+   "motivo": "(texto em @x105)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    152,
+    670,
+    695,
+    24
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    152,
+    703,
+    591,
+    17
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    132,
+    725,
+    652,
+    24
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    153,
+    757,
+    631,
+    17
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    132,
+    779,
+    739,
+    47
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    136,
+    669,
+    208,
+    159
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    696,
+    669,
+    176,
+    161
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    44,
+    700,
+    40,
+    120
+   ],
+   "motivo": "aba lateral do gênero Automata (preservada)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    595,
+    950,
+    244,
+    52
+   ],
+   "motivo": "nome da espécie Fuddy-Daddy (preservado)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    492,
+    1028,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    502,
+    1142,
+    341,
+    159
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    1964,
+    700,
+    40,
+    136
+   ],
+   "motivo": "aba lateral do Bashura (preservada)"
+  },
+  {
+   "id": "b21",
+   "rect": [
+    1324,
+    815,
+    407,
+    49
+   ],
+   "motivo": "título Bashura com ornamentos (preservado)"
+  },
+  {
+   "id": "b23",
+   "rect": [
+    1213,
+    1136,
+    302,
+    134
+   ],
+   "motivo": "(texto em @x112 e @x113)"
+  },
+  {
+   "id": "b24",
+   "rect": [
+    1544,
+    1136,
+    314,
+    157
+   ],
+   "motivo": "(texto em @x114 e @x115)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    312,
+    126,
+    41,
+    25
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    190,
+    454,
+    127,
+    36
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    450,
+    455,
+    163,
+    35
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    730,
+    455,
+    160,
+    36
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    44,
+    700,
+    40,
+    120
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    595,
+    950,
+    244,
+    52
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r2",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0104:ab:r2"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0104:b:r19"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1179,
+    998,
+    691,
+    94
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0104:b:r22"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0104:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0104:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0104:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0104:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0104:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0104:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0104:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0104:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0104:ab:rx109"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1213,
+    1134,
+    132,
+    140
+   ],
+   "family": "texto",
+   "unit": "book:LR0104:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1347,
+    1134,
+    196,
+    140
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0104:b:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1562,
+    1134,
+    96,
+    64
+   ],
+   "family": "texto",
+   "left": 1570,
+   "unit": "book:LR0104:b:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1640,
+    1134,
+    224,
+    164
+   ],
+   "family": "texto",
+   "xh": 9,
+   "left": 1660,
+   "unit": "book:LR0104:b:rx115"
+  }
+ ]
+}

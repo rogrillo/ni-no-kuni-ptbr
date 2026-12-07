@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/h/evh0030/evh0030_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e3fecb9e46bc0a884e90ef62433edb91bf3f3799354bf8e3738110d69b5282aa",
+  "bytes": 1024
+ },
+ "beta": {
+  "sha256": "133e0b6bb326fd5ca679f19b5b62b7fe8188dcb1f772b042e9c20bb2a3213eaa",
+  "bytes": 1056
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Rarebit? Rarebit, rarebit...\\n(Hmm? Tenho certeza de que aquele sapo veio por aqui...)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Ribbit! Ribbit, ribbit!\\n(Ah! Ali está ele! Pare, por favor!)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Ribbit, ribbit!\\n(Vamos, pessoal! Temos que ir atrás dele!)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Rob-it! RRRob-it!\\n(Ele tem razão! Não podemos deixá-lo escapar!)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

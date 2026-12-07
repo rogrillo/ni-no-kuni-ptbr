@@ -1,0 +1,285 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/a_030_010-t01/pla-a_030_010-t01_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e31bfde9a94c17b3f4465e871aea61e2533b1e458be333ff5c59eed4e9bf4b50",
+  "bytes": 6208
+ },
+ "beta": {
+  "sha256": "9079a57fbb55ee3454f075c4f357787969e1447febc711cdc82a7ee5d09c0d50",
+  "bytes": 6048
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Espero que esteja se sentindo um pouco melhor, Oliver.",
+   "refs": [
+    "TEXT_INFO:18446744071903644600:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Não faça mais nada perigoso como aquilo, tá? Você precisa se cuidar, filho. É o que sua mãe ia querer.",
+   "refs": [
+    "TEXT_INFO:18446744071903644600:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Puxa, logo vai escurecer.\\nPreciso começar a fazer o jantar...",
+   "refs": [
+    "TEXT_INFO:1045807923:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Droga, agora fiz besteira! Nunca devia ter fechado com o motor ligado...",
+   "refs": [
+    "TEXT_INFO:457088239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Os adultos aqui de Motorville são todos cidadãos de bem. O que quer dizer que você também vai crescer um cidadão de bem!",
+   "refs": [
+    "TEXT_INFO:18446744072387777636:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Sua mãe pode ter certeza disso.\\nOnde quer que esteja agora...",
+   "refs": [
+    "TEXT_INFO:18446744072387777636:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Meu turno acabou um pouco mais cedo hoje. Vou aproveitar pra ir pra casa brincar com meus filhos. Faz tempo...",
+   "refs": [
+    "TEXT_INFO:1374167895:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Urrrgh... Acho que meus olhos são maiores que a barriga... Comi demais no jantar...",
+   "refs": [
+    "TEXT_INFO:293619053:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Puxa, espero que a velhinha pegue...",
+   "refs": [
+    "TEXT_INFO:1936261782:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "O que eu tô dizendo? Eu consertei ela, vai andar que é uma beleza...",
+   "refs": [
+    "TEXT_INFO:1936261782:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "O que acha, Oliver, querido? Ficou bem melhor agora que limpei todas aquelas folhas e galhos, não é?",
+   "refs": [
+    "TEXT_INFO:1442995530:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Ora, não sobrou nem um gravetinho!\\nEstá impecável!",
+   "refs": [
+    "TEXT_INFO:1442995530:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Hã, sim, senhora.\\nObrigado por fazer isso.",
+   "refs": [
+    "TEXT_INFO:554003932:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ah, não precisa agradecer, querido.\\nFoi um prazer.",
+   "refs": [
+    "TEXT_INFO:18446744072502393958:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Limpei até a última folha e o último galho.\\nOra, não se vê nem um gravetinho!",
+   "refs": [
+    "TEXT_INFO:1327066123:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Uma boa e longa caminhada ajuda na dieta... Ah, não na minha, bobinho! Estou falando do Rover!",
+   "refs": [
+    "TEXT_INFO:18446744073239847853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Hã? O que tá olhando? Não vai me dizer que tá pensando em usar esse poste como varinha, raios!",
+   "refs": [
+    "TEXT_INFO:18446744071682487764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Bom, pode ir tirando da cabeça.\\nÉ grande demais, raios!",
+   "refs": [
+    "TEXT_INFO:18446744071682487764:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "A gente precisa de um <color:#1>graveto</color> ou algo assim, né?\\nVamos dar uma olhada ali, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744071682487764:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "T-Tá bom...",
+   "refs": [
+    "TEXT_INFO:505685102:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Que belo carango, hein?\\nAcho que vou arranjar um desses...",
+   "refs": [
+    "TEXT_INFO:18446744071924406842:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "...Hum! Desculpa, agora não é bem a hora, né.",
+   "refs": [
+    "TEXT_INFO:18446744071924406842:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Não tem nada com cara de varinha por aqui também.\\nVamos olhar do outro lado, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744071924406842:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Hã... Tá bom...",
+   "refs": [
+    "TEXT_INFO:210865024:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Ah, e quando achar alguma coisa, não esquece de guardar na bolsa.",
+   "refs": [
+    "TEXT_INFO:2073475862:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Guardar na <color:#1>bolsa</color>...\\nTá bom.",
+   "refs": [
+    "TEXT_INFO:18446744072097373929:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Ei, aonde você pensa que vai!?\\nVocê tem uma <color:#1>lareira</color> lá fora, por acaso?",
+   "refs": [
+    "TEXT_INFO:1557850629:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

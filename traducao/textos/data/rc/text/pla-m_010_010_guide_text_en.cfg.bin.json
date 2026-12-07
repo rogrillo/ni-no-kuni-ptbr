@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-m_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1aa1855d60d490b70f3b2aacb464a59a198d9f3b161f5aa5ca4a4e3f6890f5ec",
+  "bytes": 768
+ },
+ "beta": {
+  "sha256": "20947ef4af9c668df635c2b2349600426697006ca23ecc9feead174eaca5578b",
+  "bytes": 768
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "O mundo está em paz outra vez! Hora de comemorar!",
+   "refs": [
+    "TEXT_INFO:734045606:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Vá dar a boa notícia ao Rei Tom quando estiver pronto!",
+   "refs": [
+    "TEXT_INFO:18446744072414163996:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0090/eva0090_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1b0e1cf965e80146b7065aa43ff36037ac26575773ff597ea0a06cc79f24e91c",
+  "bytes": 3968
+ },
+ "beta": {
+  "sha256": "b9ea9c81c6b49fe8cd6e4f38838d592c0dd3ecbe6298053a88bc59b217596de1",
+  "bytes": 3968
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah, escuta só esse ronronar!",
+   "refs": [
+    "EVENT_TEXT_INFO:1273678287:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 1,
+   "pt": "Pronto?",
+   "refs": [
+    "EVENT_TEXT_INFO:1273678287:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 2,
+   "pt": "Vai devagar no começo, tá bom?",
+   "refs": [
+    "EVENT_TEXT_INFO:1273678287:2/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 3,
+   "pt": "Tá. Entendi.",
+   "refs": [
+    "EVENT_TEXT_INFO:1623693836:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "Tá bom!",
+   "refs": [
+    "EVENT_TEXT_INFO:2044504909:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 5,
+   "pt": "Estamos decolando!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073680500610:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 11,
+   "pt": "Philip, o que aconteceu?",
+   "refs": [
+    "EVENT_TEXT_INFO:1395888825:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 12,
+   "pt": "É o Ollie—!",
+   "refs": [
+    "EVENT_TEXT_INFO:1244177400:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 14,
+   "pt": "Oliver! Acorda!",
+   "refs": [
+    "EVENT_TEXT_INFO:2015281530:2/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 16,
+   "pt": "M... Mãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073701612981:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 17,
+   "pt": "Ah, meu bem, que alívio saber que você está bem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073283693812:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 18,
+   "pt": "Desculpa, mãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:890890724:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 19,
+   "pt": "Desculpa...",
+   "refs": [
+    "EVENT_TEXT_INFO:738384037:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 20,
+   "pt": "Juro, se eu soubesse disso, nunca teria—",
+   "refs": [
+    "EVENT_TEXT_INFO:738384037:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 21,
+   "pt": "Para de ser bobo, Phil. E o seu carro?",
+   "refs": [
+    "EVENT_TEXT_INFO:120556390:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 22,
+   "pt": "Essa lata-velha? Faço outra num instante!",
+   "refs": [
+    "EVENT_TEXT_INFO:506772007:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 23,
+   "pt": "Acho que vocês dois já passaram por emoções\\ndemais por hoje.",
+   "refs": [
+    "EVENT_TEXT_INFO:1366633696:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 24,
+   "pt": "Sim, senhora.",
+   "refs": [
+    "EVENT_TEXT_INFO:1215176097:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 26,
+   "pt": "Você está bem, Phil?",
+   "refs": [
+    "EVENT_TEXT_INFO:1665355362:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 27,
+   "pt": "Dei uma torção no tornozelo ali atrás...",
+   "refs": [
+    "EVENT_TEXT_INFO:2052620067:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 28,
+   "pt": "Em que confusão vocês vão se meter agora?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073671828460:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 31,
+   "pt": "Você está bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:116253009:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 32,
+   "pt": "Mãe, o que houve!?",
+   "refs": [
+    "EVENT_TEXT_INFO:536268816:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 34,
+   "pt": "Mãe!",
+   "refs": [
+    "EVENT_TEXT_INFO:1236039574:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 35,
+   "pt": "Ei, o que houve!?",
+   "refs": [
+    "EVENT_TEXT_INFO:2073695508:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 36,
+   "pt": "Você está bem!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073642576347:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 37,
+   "pt": "Ela sempre teve o coração frágil, coitada.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073258219674:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 38,
+   "pt": "Vou buscar o médico!",
+   "refs": [
+    "EVENT_TEXT_INFO:1065862382:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 39,
+   "pt": "Mamãe!",
+   "refs": [
+    "EVENT_TEXT_INFO:647820719:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

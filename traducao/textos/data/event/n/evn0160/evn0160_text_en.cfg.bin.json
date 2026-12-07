@@ -1,0 +1,537 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0160/evn0160_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e8bcce4fcbdcd6755c744009ca856fccf9b6890feb9310297c3cf5f73b7fcc15",
+  "bytes": 6784
+ },
+ "beta": {
+  "sha256": "dac08316c7cf02b2d9d4564d37a3cf50184a142f214e362b5de412754b067c5c",
+  "bytes": 6944
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Nossa!",
+   "refs": [
+    "EVENT_TEXT_INFO:1374694770:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Vocês estão atrasados, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:514964405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Então você é—",
+   "refs": [
+    "EVENT_TEXT_INFO:128617204:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Contemplem os supervisores do destino do mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:747100471:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "...Os Zodiarchs.",
+   "refs": [
+    "EVENT_TEXT_INFO:1535175073:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Então você compartilhou a alma com o Djinn das Trevas.",
+   "refs": [
+    "EVENT_TEXT_INFO:899475574:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Saiba, então, que foi este mundo que o fez ser o que era.",
+   "refs": [
+    "EVENT_TEXT_INFO:1117509856:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "O desespero dele nasceu da imperfeição grosseira deste mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1117509856:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Dei a ele a chance de pôr fim a este mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1117509856:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ele fracassou. Mas eu não fracassarei.",
+   "refs": [
+    "EVENT_TEXT_INFO:1117509856:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "E, ainda assim, querem nos fazer crer que este é\\num mundo que vale a pena salvar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073098398042:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Gostaria muito de ouvir essa defesa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072285570552:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Vamos... digam-nos quanto vale o mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072285570552:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Vamos, garoto.",
+   "refs": [
+    "EVENT_TEXT_INFO:1904294284:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Queremos ouvir o que tem a dizer.",
+   "refs": [
+    "EVENT_TEXT_INFO:1904294284:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "(risada zombeteira)",
+   "refs": [
+    "EVENT_TEXT_INFO:1754925261:0/2",
+    "EVENT_TEXT_INFO:418446402:0/2",
+    "EVENT_TEXT_INFO:18446744071595208184:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "(arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:1136089870:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Está tudo bem, Pea...",
+   "refs": [
+    "EVENT_TEXT_INFO:367918216:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Vai ficar tudo bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:367918216:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Este mundo está cheio de gente fazendo o melhor que pode para viver. O mundo é deles, e eu não vou deixar você destruí-lo!",
+   "refs": [
+    "EVENT_TEXT_INFO:217501129:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Palavras ousadas para um pirralho como você...",
+   "refs": [
+    "EVENT_TEXT_INFO:668704266:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Pah! Este é o menino de que falam as profecias?",
+   "refs": [
+    "EVENT_TEXT_INFO:1052815179:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "E pensar que Gallus nos traiu por alguém tão tolo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1052815179:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Ele está tentando dizer que a humanidade",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072524182404:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "tem algum valor?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072524182404:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Ele acha mesmo que essas objeções tolas",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072103363269:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "vão convencer o Conselho?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072103363269:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Ele não vai deixar a gente destruir?",
+   "refs": [
+    "EVENT_TEXT_INFO:1883460539:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Não me faça rir!",
+   "refs": [
+    "EVENT_TEXT_INFO:1883460539:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Defender a humanidade é tarefa de tolos.",
+   "refs": [
+    "EVENT_TEXT_INFO:1767400186:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Derrotar Gallus lhe deu delírios de grandeza!",
+   "refs": [
+    "EVENT_TEXT_INFO:1114976569:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Ele acha que brincar com pedaços de coração\\no torna especialista na condição humana?",
+   "refs": [
+    "EVENT_TEXT_INFO:1533935736:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Por que ele não fala da fraqueza humana?",
+   "refs": [
+    "EVENT_TEXT_INFO:338663103:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Como ele ousa sequer sonhar em se opor a nós?",
+   "refs": [
+    "EVENT_TEXT_INFO:221554686:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Patético! Precisamos ouvir isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:639235133:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Nós somos o Conselho!\\nNossas decisões determinam o destino do mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1057146236:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "Você está errada.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511740339:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Você está sozinha, Cassiopeia...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511740339:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Sempre esteve!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124229874:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 44,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072756268881:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Eles sumiram...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073142615568:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 46,
+   "pt": "Você está bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073526603219:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "Hã? O que acabou de acontecer?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073374227602:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "Foi uma coisa que o Gallus disse.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072153647701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Ele disse que ela estava trancada no próprio mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072975940291:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Quer dizer que aquele conselho inteiro era\\nfruto da imaginação dela?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072541043476:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "...A magia dela era tão forte que transformou seus pensamentos em realidade.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071854926039:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Espera! Só um segundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071703599510:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Então, o que fez a Bruxa Branca desaparecer?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071703599510:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Ela também era uma ilusão?",
+   "refs": [
+    "EVENT_TEXT_INFO:267879769:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Não! A Bruxa Branca é real...",
+   "refs": [
+    "EVENT_TEXT_INFO:384611352:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 56,
+   "pt": "...e ela está lá dentro.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072751965542:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

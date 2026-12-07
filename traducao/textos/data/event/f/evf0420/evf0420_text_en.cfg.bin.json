@@ -1,0 +1,288 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0420/evf0420_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "805cadb6fa1580b0871cd8ecad37357c539f4a11a347ece1648f521ecf29ddf5",
+  "bytes": 5696
+ },
+ "beta": {
+  "sha256": "ff658f691fa77bf341016de82e8101c271686f94c20e7bfb21ea45029e9fc8f3",
+  "bytes": 5728
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah! O Imperador!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073227306810:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Vossa Majestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073614833275:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "(arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:710567685:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hã!",
+   "refs": [
+    "EVENT_TEXT_INFO:859919940:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Pai!",
+   "refs": [
+    "EVENT_TEXT_INFO:409732487:0/2",
+    "EVENT_TEXT_INFO:468242921:2/2",
+    "EVENT_TEXT_INFO:468242921:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Mas por quê?",
+   "refs": [
+    "EVENT_TEXT_INFO:24589510:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "O que aconteceu!?",
+   "refs": [
+    "EVENT_TEXT_INFO:24589510:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Sim... Ele esteve aqui... Veio...\\nExigir nossa rendição... incondicional.",
+   "refs": [
+    "EVENT_TEXT_INFO:2080424067:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1696330178:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "M-Mas saibam...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073214881037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Eu o desafiei...\\nNão me curvaria àquele miserável...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073214881037:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Não, não...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073635683404:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Não tente falar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073635683404:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:822601757:0/2",
+    "EVENT_TEXT_INFO:53578399:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Meu filho...",
+   "refs": [
+    "EVENT_TEXT_INFO:439008222:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Meu filho amado...",
+   "refs": [
+    "EVENT_TEXT_INFO:439008222:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Achou mesmo que eu não saberia?",
+   "refs": [
+    "EVENT_TEXT_INFO:1282415704:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Você sabia...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1433087257:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Sua aparência pode ter mudado...\\nmas reconheço meu próprio sangue.",
+   "refs": [
+    "EVENT_TEXT_INFO:2118549210:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "O que o futuro reserva é um mistério para todos os homens...",
+   "refs": [
+    "EVENT_TEXT_INFO:2118549210:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Mas eu sei... Sei que, juntos... você e Marcassin podem...",
+   "refs": [
+    "EVENT_TEXT_INFO:2118549210:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Acredito em você... Proteja o Império...\\nAgora... e no futuro...",
+   "refs": [
+    "EVENT_TEXT_INFO:2118549210:11/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Pai! Não!",
+   "refs": [
+    "EVENT_TEXT_INFO:468242921:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Por favor!",
+   "refs": [
+    "EVENT_TEXT_INFO:468242921:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Pude reencontrar o senhor... e agora isso?\\nEu só queria... Eu só queria deixar o senhor orgulhoso.",
+   "refs": [
+    "EVENT_TEXT_INFO:468242921:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "E agora... isso tinha que acontecer!\\nDroga!",
+   "refs": [
+    "EVENT_TEXT_INFO:468242921:13/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Nãoooooooo!!!",
+   "refs": [
+    "EVENT_TEXT_INFO:1303541359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

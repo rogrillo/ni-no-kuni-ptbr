@@ -1,0 +1,307 @@
+{
+ "spread": "LR0115",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Feras Lendárias: Cerboreas; Bestiário (Dracones): introdução ao gênero; Feras Lendárias 10 (A Maravilha das Águas)",
+ "atlasOwn": false,
+ "skeleton": "d76915b7cb15ad1f",
+ "preservadas": [
+  {
+   "id": "b2",
+   "rect": [
+    44,
+    700,
+    40,
+    132
+   ],
+   "motivo": "aba lateral do Cerboreas (preservada)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    321,
+    815,
+    439,
+    49
+   ],
+   "motivo": "título Cerboreas com ornamentos (preservado)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    225,
+    1158,
+    304,
+    134
+   ],
+   "motivo": "(texto em @x102 e @x103)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    572,
+    1159,
+    290,
+    90
+   ],
+   "motivo": "(texto em @x104 e @x105)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1288,
+    291,
+    63,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Dracones (preservado)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1267,
+    1005,
+    234,
+    27
+   ],
+   "motivo": "subtítulo (texto em @x108)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1209,
+    1039,
+    490,
+    191
+   ],
+   "motivo": "subtítulo e lenda (texto em @x108 e @x109)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1209,
+    1235,
+    70,
+    17
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página esquerda em escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1288,
+    291,
+    63,
+    38
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página esquerda em escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    40,
+    412,
+    60,
+    268
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0115:b:r1"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    191,
+    998,
+    689,
+    94
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0115:b:r4"
+  },
+  {
+   "id": "r8-9",
+   "rect": [
+    1120,
+    388,
+    594,
+    78
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0115:ab:r8-9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1120,
+    472,
+    595,
+    188
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0115:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0115:ab:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1960,
+    696,
+    48,
+    368
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0115:ab:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1375,
+    792,
+    231,
+    34
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 1398,
+   "unit": "book:LR0115:ab:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    1186,
+    919,
+    400,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0115:ab:r14"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    1203,
+    1261,
+    597,
+    93
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0115:ab:r18"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    221,
+    1154,
+    132,
+    140
+   ],
+   "family": "texto",
+   "unit": "book:LR0115:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    355,
+    1154,
+    185,
+    140
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0115:b:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    568,
+    1154,
+    96,
+    64
+   ],
+   "family": "texto",
+   "left": 576,
+   "unit": "book:LR0115:b:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    646,
+    1154,
+    226,
+    110
+   ],
+   "family": "texto",
+   "xh": 9,
+   "left": 660,
+   "unit": "book:LR0115:b:rx105"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    1206,
+    1001,
+    360,
+    64
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0115:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1206,
+    1068,
+    382,
+    190
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0115:ab:rx109"
+  }
+ ]
+}

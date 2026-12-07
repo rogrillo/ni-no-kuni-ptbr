@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-l_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c007e7c5078893e57b51f3eb4384f294e5b6e53010bd501497fc26e19a3aeac6",
+  "bytes": 704
+ },
+ "beta": {
+  "sha256": "472c2079e9a233b6c0fcbdb10746a8904ff4a10c9cee75e920f72e0644f53f62",
+  "bytes": 720
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Entre em Nevermore!",
+   "refs": [
+    "TEXT_INFO:18446744071867956814:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Derrote o Shadar, o Djinn das Trevas!",
+   "refs": [
+    "TEXT_INFO:187838452:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "spread": "LR0095",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Aves): Fightingale e Tu-Whit",
+ "limpar": [
+  {
+   "rect": [
+    153,
+    754,
+    38,
+    14
+   ],
+   "motivo": "resto de letra verde no papel recuperado (itens do Knightingale)"
+  },
+  {
+   "rect": [
+    712,
+    702,
+    28,
+    16
+   ],
+   "motivo": "resto de letra verde no papel recuperado (signo do Bushido Bantam)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "bd2709be0c3da610",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    252,
+    128,
+    41,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Aves (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    53,
+    453,
+    887,
+    181
+   ],
+   "motivo": "nomes das formas Knightingale, Paladin Partridge e Bushido Bantam (preservados); descrições em @x104–@x106; aba esquerda em @x100"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    178,
+    453,
+    151,
+    35
+   ],
+   "motivo": "nome da forma Knightingale (preservado)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    430,
+    453,
+    203,
+    35
+   ],
+   "motivo": "nome da forma Paladin Partridge (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    715,
+    453,
+    190,
+    29
+   ],
+   "motivo": "nome da forma Bushido Bantam (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    136,
+    671,
+    228,
+    156
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    430,
+    670,
+    194,
+    160
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    696,
+    671,
+    210,
+    157
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    44,
+    700,
+    40,
+    68
+   ],
+   "motivo": "aba lateral do gênero Aves (preservada)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    616,
+    950,
+    202,
+    51
+   ],
+   "motivo": "nome da espécie Fightingale (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    492,
+    1028,
+    449,
+    75
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    504,
+    1144,
+    309,
+    130
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    656,
+    1284,
+    73,
+    16
+   ],
+   "motivo": "(texto em @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1769,
+    120,
+    63,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Aves (preservado)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1193,
+    453,
+    805,
+    34
+   ],
+   "motivo": "nomes das formas Tu-Whoo, Sharp-Hooter e Hooting-Star (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1122,
+    512,
+    874,
+    51
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1123,
+    560,
+    880,
+    76
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1192,
+    453,
+    120,
+    29
+   ],
+   "motivo": "nome da forma Tu-Whoo (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1451,
+    453,
+    163,
+    35
+   ],
+   "motivo": "nome da forma Sharp-Hooter (preservado)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1733,
+    453,
+    155,
+    35
+   ],
+   "motivo": "nome da forma Hooting-Star (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1122,
+    670,
+    236,
+    235
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1412,
+    669,
+    204,
+    182
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1692,
+    669,
+    212,
+    161
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1964,
+    700,
+    40,
+    68
+   ],
+   "motivo": "aba lateral do gênero Aves (preservada)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1261,
+    950,
+    167,
+    42
+   ],
+   "motivo": "nome da espécie Tu-Whit (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1122,
+    1028,
+    448,
+    75
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1150,
+    1143,
+    347,
+    188
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1124,
+    1180,
+    16,
+    15
+   ],
+   "motivo": "marcador do signo do Tu-Whit (preservado)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1122,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0095:ab:rx100"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0095:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0095:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0095:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0095:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0095:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0095:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0095:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0095:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0095:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0095:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0095:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    1137,
+    134,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0095:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0095:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0095:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0095:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0095:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0095:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0095:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0095:ab:rx119"
+  }
+ ]
+}

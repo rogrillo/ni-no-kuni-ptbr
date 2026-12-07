@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0110/evw0110_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b4475b6ee583376ff6d7364ec515c4536e624d84cc8ef19422eb52a54bf49b0f",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "47f02687174746fcd8175439ac9a2f686b68b20bbd59132d562fc30a600fb406",
+  "bytes": 736
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Imagino que agora queiram que a gente os leve à praia, não? Bem... quem sabe quando forem um pouquinho mais velhos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Quanto tempo, Oliver! Agora você vai enfrentar a mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Conhece meu novo amigo? Encontrei ele brincando na praia. Cuidado—ele é bem forte!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

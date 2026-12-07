@@ -1,0 +1,240 @@
+{
+ "spread": "LR0015",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Magias — Runas n.º 9 e 10",
+ "atlasOwn": false,
+ "skeleton": "b9e69afacfa7c549",
+ "preservadas": [
+  {
+   "id": "b3",
+   "rect": [
+    444,
+    245,
+    32,
+    15
+   ],
+   "motivo": "ornamento da cartela (sem texto)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1574,
+    184,
+    34,
+    12
+   ],
+   "motivo": "ornamento da cartela (sem texto)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    652,
+    505,
+    100
+   ],
+   "motivo": "página bloqueada (estado antes de aprender a runa): só escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1312,
+    652,
+    514,
+    96
+   ],
+   "motivo": "página bloqueada (estado antes de aprender a runa): só escrita fictícia"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    1616,
+    743,
+    156,
+    13
+   ],
+   "motivo": "página bloqueada (estado antes de aprender a runa): só escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    730,
+    127,
+    102,
+    99
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0015:b:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    410,
+    192,
+    118,
+    55
+   ],
+   "family": "titulo",
+   "align": "center",
+   "refs": [
+    "magic_text#94"
+   ],
+   "limit": 330,
+   "unit": "book:LR0015:b:r2"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    47,
+    598,
+    44,
+    88
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0015:b:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    696,
+    48,
+    304
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "align": "right",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0015:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    193,
+    1010,
+    621,
+    47
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 800,
+   "unit": "book:LR0015:b:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    116,
+    1093,
+    476,
+    246
+   ],
+   "family": "texto",
+   "shape": [
+    [
+     3,
+     0
+    ]
+   ],
+   "unit": "book:LR0015:b:r7"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    1785,
+    132,
+    116,
+    91
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0015:b:r8"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1455,
+    192,
+    146,
+    55
+   ],
+   "family": "titulo",
+   "align": "center",
+   "refs": [
+    "magic_text#95"
+   ],
+   "limit": 330,
+   "unit": "book:LR0015:b:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1960,
+    588,
+    48,
+    92
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0015:b:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1960,
+    696,
+    48,
+    304
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0015:b:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1318,
+    1010,
+    484,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 800,
+   "unit": "book:LR0015:b:r13"
+  },
+  {
+   "id": "r14-15",
+   "rect": [
+    1171,
+    1093,
+    531,
+    217
+   ],
+   "family": "texto",
+   "shape": [
+    [
+     3,
+     0
+    ]
+   ],
+   "unit": "book:LR0015:b:r14-15"
+  }
+ ]
+}

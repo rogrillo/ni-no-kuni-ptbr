@@ -1,0 +1,315 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0110/evm0110_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "dc5393a051a4079e61e463198ed298adb1d5936c90f9c7b838fd58720bb78aa0",
+  "bytes": 3824
+ },
+ "beta": {
+  "sha256": "2d1af55738e3622a0057002d7e19db1b4d86acdba69924e04d1be0b146baa50c",
+  "bytes": 3856
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "O maná era alimentado pela energia que fluía\\ndos cristais negros.",
+   "refs": [
+    "EVENT_TEXT_INFO:1291132362:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Eles eram os alicerces da Magia Proibida.",
+   "refs": [
+    "EVENT_TEXT_INFO:1017112901:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Sem dúvida, mas agora foram destruídos!",
+   "refs": [
+    "EVENT_TEXT_INFO:62163725:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Certamente um simples humano não poderia\\nter feito tal coisa, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:447724108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Será mesmo ele o escolhido?",
+   "refs": [
+    "EVENT_TEXT_INFO:830663055:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Vossa Radiância...",
+   "refs": [
+    "EVENT_TEXT_INFO:681171150:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "O que pretende fazer a respeito?",
+   "refs": [
+    "EVENT_TEXT_INFO:1604249688:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Nada temam.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072350712833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "O maná é apenas uma amostra\\ndo que ainda está por vir.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073162928270:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Esta vitória insignificante apenas adia o inevitável.",
+   "refs": [
+    "EVENT_TEXT_INFO:1180852532:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "De fato. Quanto mais a humanidade luta, mais certo\\nfica seu destino.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072469804352:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Sim. Eles se agarram a uma esperança frágil e passageira,\\nmas ela logo lhes será arrancada.",
+   "refs": [
+    "EVENT_TEXT_INFO:1820592436:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ver meros mortais erguendo armas contra Vossa Radiância...",
+   "refs": [
+    "EVENT_TEXT_INFO:1973368949:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Um espetáculo divertido!",
+   "refs": [
+    "EVENT_TEXT_INFO:99994874:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Mal podemos esperar.",
+   "refs": [
+    "EVENT_TEXT_INFO:99994874:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Agora, Gallus...",
+   "refs": [
+    "EVENT_TEXT_INFO:1588751286:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Devemos entender que você\\nteve contato com o garoto?",
+   "refs": [
+    "EVENT_TEXT_INFO:699751200:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Tive.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072379697818:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Quis avaliar o poder dele.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072379697818:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Avaliar o poder dele?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072765520396:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "...E espera que acreditemos nisso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072765520396:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Será possível!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1507831727:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Primeiro Shadar... e agora você!",
+   "refs": [
+    "EVENT_TEXT_INFO:1507831727:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Duvida da palavra de um colega conselheiro?",
+   "refs": [
+    "EVENT_TEXT_INFO:785948473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Hah! Que bobagem—!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072498564739:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Basta!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072649899541:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "V-Vossa Radiância—",
+   "refs": [
+    "EVENT_TEXT_INFO:1349116804:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Basta, eu disse!",
+   "refs": [
+    "EVENT_TEXT_INFO:661574418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Sim, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:1202281207:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Posso, Vossa Radiância?",
+   "refs": [
+    "EVENT_TEXT_INFO:816736865:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz2000/evz2000_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f4b13db41d26697911a87a51ac02b4928bc805cb54cd6725bce31ea923570738",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "e4672dbc169170b80c8c86aa628ee6df3a95eaaede098ac7b7029d4c67997de1",
+  "bytes": 624
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ei, Ollie, é impressão minha ou ele faz ataques diferentes quando a aura muda de cor? Eu acho que faz, viu!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072841661067:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Saber que tipo vem aí pode ajudar a escolher um familiar com a afinidade certa pra cada cor, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072556263965:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

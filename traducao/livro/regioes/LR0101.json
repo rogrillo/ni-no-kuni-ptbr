@@ -1,0 +1,413 @@
+{
+ "spread": "LR0101",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Minima): Spitoo; Bestiário (Automata): introdução ao gênero; Feras Lendárias 6 (O Monumento Móvel)",
+ "atlasOwn": false,
+ "skeleton": "bbdccf59eca64026",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    282,
+    121,
+    12,
+    12
+   ],
+   "motivo": "ponto do i do cabeçalho Minima (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    266,
+    128,
+    66,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Minima (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    53,
+    455,
+    838,
+    38
+   ],
+   "motivo": "nomes das formas Spitooligan, Lickety-Spitoo e Sniper Spitoo (preservados); aba esquerda em @x100"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    53,
+    511,
+    888,
+    123
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    187,
+    455,
+    133,
+    35
+   ],
+   "motivo": "nome da forma Spitooligan (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    444,
+    454,
+    175,
+    37
+   ],
+   "motivo": "nome da forma Lickety-Spitoo (preservado)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    730,
+    455,
+    161,
+    35
+   ],
+   "motivo": "nome da forma Sniper Spitoo (preservado)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    136,
+    669,
+    186,
+    183
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    401,
+    670,
+    234,
+    185
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    696,
+    669,
+    203,
+    182
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Minima (preservada)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    287,
+    950,
+    117,
+    51
+   ],
+   "motivo": "nome da espécie Spitoo (preservado)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    123,
+    1028,
+    448,
+    51
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    132,
+    1142,
+    323,
+    186
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    122,
+    1276,
+    86,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1304,
+    286,
+    61,
+    43
+   ],
+   "motivo": "cabeçalho do gênero Automata (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1126,
+    394,
+    567,
+    218
+   ],
+   "motivo": "lema e descrição dos Automata juntos pela caixa automática (texto em @x111 e @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r18",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0101:ab:r18"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1960,
+    696,
+    48,
+    368
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0101:ab:r19"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1375,
+    792,
+    231,
+    34
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 1398,
+   "unit": "book:LR0101:ab:r20"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1280,
+    919,
+    440,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0101:ab:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1348,
+    1001,
+    310,
+    40
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0101:ab:r22"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    1201,
+    1051,
+    406,
+    225
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0101:ab:r23"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0101:ab:rx100"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1124,
+    390,
+    572,
+    38
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0101:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1124,
+    440,
+    572,
+    172
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0101:ab:rx112"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0101:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0101:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0101:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0101:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0101:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0101:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0101:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0101:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0101:ab:rx109"
+  }
+ ]
+}

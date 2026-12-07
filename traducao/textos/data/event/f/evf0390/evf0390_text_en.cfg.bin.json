@@ -1,0 +1,216 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0390/evf0390_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "aed547a6da58b3592547b3a6f3471e80ff3fed27cf53bedcf1ae38b78553bdfd",
+  "bytes": 2944
+ },
+ "beta": {
+  "sha256": "7822ec7c4a772da1235e6b76b4bbeced2cf50b1c3f2c23e7387e9c2ff9bd465e",
+  "bytes": 2944
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "A varinha lendária deve estar aqui...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073274298815:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Hã!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071847911721:0/2",
+    "EVENT_TEXT_INFO:568904161:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Olha só! Que beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073694191870:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Pode ser mais velha que a minha mãe,\\nmas ainda tem força de sobra!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073694191870:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Então esta é a varinha lendária—",
+   "refs": [
+    "EVENT_TEXT_INFO:731385138:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Aaaargh!",
+   "refs": [
+    "EVENT_TEXT_INFO:847461491:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Vocês se saíram bem.",
+   "refs": [
+    "EVENT_TEXT_INFO:430862256:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Quem é você?",
+   "refs": [
+    "EVENT_TEXT_INFO:11886321:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073050746142:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "(arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:548381252:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Sou aquele que guia o destino deste mundo. E sim, fui eu quem os convocou a este tempo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1341442102:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "...Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1458567543:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Não tive alternativa senão trazê-los aqui, pois, em seu tempo, a Mornstar foi... extraviada.",
+   "refs": [
+    "EVENT_TEXT_INFO:2109909684:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Peço que aceitem minhas desculpas pela ousadia.",
+   "refs": [
+    "EVENT_TEXT_INFO:2109909684:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Saibam que inúmeras provações ainda os aguardam.",
+   "refs": [
+    "EVENT_TEXT_INFO:2109909684:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Preparem-se e mantenham os olhos no objetivo.",
+   "refs": [
+    "EVENT_TEXT_INFO:2109909684:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Até o dia em que vocês finalmente chegarem...",
+   "refs": [
+    "EVENT_TEXT_INFO:2109909684:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "...estarei aguardando.",
+   "refs": [
+    "EVENT_TEXT_INFO:2109909684:6/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072902584525:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Ele sumiu...",
+   "refs": [
+    "EVENT_TEXT_INFO:1691982837:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

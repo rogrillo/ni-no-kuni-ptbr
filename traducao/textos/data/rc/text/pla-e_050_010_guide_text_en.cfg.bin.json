@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-e_050_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "791608bd3edfd09f10b6886be94bdd6944b2923985dfddb4e81327d6dfef641b",
+  "bytes": 880
+ },
+ "beta": {
+  "sha256": "24b91fc625c9d7aa0ce582b635fd1e1a898fccb45d47c1c9dfa426d129f8b1bc",
+  "bytes": 896
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Descubra o que está impedindo os pequeninos de nascer!",
+   "refs": [
+    "TEXT_INFO:619709367:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Um monstro no Mummy's Tummy!? Você tem que salvar os pequeninos!",
+   "refs": [
+    "TEXT_INFO:18446744072601817613:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Desça pelo escorregador e saia do Mummy's Tummy!",
+   "refs": [
+    "TEXT_INFO:18446744072820253339:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

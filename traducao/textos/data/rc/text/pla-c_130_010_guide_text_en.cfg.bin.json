@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_130_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d6e7f90cff51ede07608d80c65d3cafc9814d16461f122894b47f99c32f0c7c3",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "fc2347df7c90b0f47f21d285ec124443febb9c6e60d19505704dfcd28a5ef57a",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "O Velho Fumegante foi silenciado! Volte para Al Mamoon!",
+   "refs": [
+    "TEXT_INFO:1004595694:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

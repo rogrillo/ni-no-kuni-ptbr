@@ -1,0 +1,374 @@
+{
+ "spread": "LR0009",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 1 — Magia: Como Lançar Magias / Lições para Aspirantes a Mago 3 (A Varinha Lendária) / Desenhar Runas",
+ "limpar": [
+  {
+   "rect": [
+    136,
+    68,
+    68,
+    29
+   ],
+   "motivo": "\"Mag\" do cabeçalho é igual nas edições europeias (Magia/Magie) e ficava no papel como arte comum"
+  },
+  {
+   "rect": [
+    457,
+    186,
+    8,
+    8
+   ],
+   "motivo": "pingo vermelho no papel recuperado entre \"Como\" e \"Lançar\" (3 px; nenhuma edição o tem)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "bd558631c087b04e",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    168,
+    72,
+    35,
+    30
+   ],
+   "motivo": "parte do cabeçalho \"Magic\" (texto em @x1)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    152,
+    336,
+    12,
+    12
+   ],
+   "motivo": "marca da ilustração (sem texto)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    44,
+    700,
+    56,
+    660
+   ],
+   "motivo": "aba lateral (texto em @x2 e @x3; o marcador • fica o original)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    225,
+    1089,
+    615,
+    189
+   ],
+   "motivo": "caixa automática com título e texto juntos (em @x4 e @x5)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    1334,
+    175,
+    438,
+    42
+   ],
+   "motivo": "fechos ornamentais do título (texto em @x6)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    1169,
+    244,
+    771,
+    131
+   ],
+   "motivo": "duas colunas juntas pelas caixas automáticas (texto em @x7, @x8 e @x9)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    1170,
+    376,
+    771,
+    118
+   ],
+   "motivo": "duas colunas juntas pelas caixas automáticas (texto em @x7, @x8 e @x9)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    1517,
+    500,
+    57,
+    16
+   ],
+   "motivo": "última palavra da segunda coluna (texto em @x9)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx1",
+   "rect": [
+    136,
+    68,
+    68,
+    29
+   ],
+   "family": "titulo",
+   "xh": 10,
+   "left": 141,
+   "residuoOk": "fio do cabeçalho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0009:ab:rx1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    362,
+    148,
+    330,
+    68
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0009:ab:r2"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    47,
+    598,
+    44,
+    88
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0009:ab:r4"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    44,
+    1080,
+    48,
+    234
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0009:ab:rx2"
+  },
+  {
+   "id": "rx3",
+   "rect": [
+    44,
+    700,
+    48,
+    362
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0009:ab:rx3"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    156,
+    763,
+    744,
+    123
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0009:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    331,
+    1000,
+    393,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0009:ab:r7"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    380,
+    1086,
+    300,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0009:ab:rx4"
+  },
+  {
+   "id": "rx5",
+   "rect": [
+    222,
+    1140,
+    604,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "artDesc": 0.6,
+   "unit": "book:LR0009:ab:rx5"
+  },
+  {
+   "id": "rx6",
+   "rect": [
+    1438,
+    175,
+    234,
+    42
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17,
+   "residuoOk": "fechos ornamentais (preservados) dentro da caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0009:ab:rx6"
+  },
+  {
+   "id": "rx7",
+   "rect": [
+    1166,
+    244,
+    306,
+    232
+   ],
+   "family": "texto",
+   "align": "justify",
+   "atlas": true,
+   "maxStretch": 1.6,
+   "residuoOk": "ponta do chapéu da ilustração toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0009:ab:rx7"
+  },
+  {
+   "id": "rx8",
+   "rect": [
+    1518,
+    244,
+    424,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "right": 1937,
+   "maxStretch": 1.6,
+   "unit": "book:LR0009:ab:rx8"
+  },
+  {
+   "id": "rx9",
+   "rect": [
+    1518,
+    388,
+    424,
+    130
+   ],
+   "family": "texto",
+   "align": "justify",
+   "right": 1937,
+   "maxStretch": 1.6,
+   "unit": "book:LR0009:ab:rx9"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1960,
+    596,
+    48,
+    84
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0009:ab:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    1960,
+    696,
+    48,
+    304
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0009:ab:r14"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1163,
+    734,
+    249,
+    120
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.5,
+   "unit": "book:LR0009:ab:r15"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1213,
+    889,
+    249,
+    97
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.5,
+   "unit": "book:LR0009:ab:r16"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1187,
+    1060,
+    146,
+    109
+   ],
+   "family": "texto",
+   "unit": "book:LR0009:ab:r17"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    1448,
+    1181,
+    146,
+    108
+   ],
+   "family": "texto",
+   "unit": "book:LR0009:ab:r18"
+  },
+  {
+   "id": "r19",
+   "rect": [
+    1697,
+    1195,
+    250,
+    120
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.5,
+   "unit": "book:LR0009:ab:r19"
+  }
+ ]
+}

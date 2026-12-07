@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0296/evk0296_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6d5f9eda2db1ac5894f71878dee54ac596ec448f845ad07cc6bcf18dfe9708bd",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "00412d6606a5cd565a867d22f84a8ffe4b898e78984a01cbd9da500d3876d425",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Os Pântanos do Miasma...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Agora podemos atravessá-las.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Ele está lá na frente, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Sim. Ele está esperando.\\nShadar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

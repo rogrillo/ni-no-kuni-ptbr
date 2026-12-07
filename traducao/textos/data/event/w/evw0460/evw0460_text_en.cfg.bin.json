@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0460/evw0460_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a174c973fd075271c83dba8f891ca9c2d7f2dc4a31ca1f97bdf721c9575da7ab",
+  "bytes": 480
+ },
+ "beta": {
+  "sha256": "7e2da5293f23f5f518ff388e0f68d65a29bd8947a1469fb5be92b20f6ae5c568",
+  "bytes": 448
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Rá! Você perdeu! Como eu previ. Ainda falta muito se quiser ser um sábio, e mais ainda se quiser me vencer!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

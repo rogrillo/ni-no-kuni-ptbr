@@ -1,0 +1,185 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d62b/pla-d62b_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "098b3cdf99cc0070769d420dda8bcb4312299d7f42d8532c0dc5511d2f715503",
+  "bytes": 3056
+ },
+ "beta": {
+  "sha256": "96e12799c416f91b2031b35e0233863305057523fbb58ffe8966f4a299cdd3f8",
+  "bytes": 3024
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "...? (encara) ......!",
+   "refs": [
+    "TEXT_INFO:18446744072630993005:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Hã...?",
+   "refs": [
+    "TEXT_INFO:18446744072781672699:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "...! (franze a testa) ...! .........!",
+   "refs": [
+    "TEXT_INFO:1371070785:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Hã... não sei o que ele está tentando dizer, Sr. Drippy...",
+   "refs": [
+    "TEXT_INFO:650105303:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Ahh, mas é justamente isso, rapaz! Ele não está tentando dizer nada, né? Esse sujeito claramente fez um voto ascético de silêncio pra vida toda, sabe.",
+   "refs": [
+    "TEXT_INFO:18446744072515961972:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Um... voto?",
+   "refs": [
+    "TEXT_INFO:18446744072901915874:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Isso mesmo! Ele não precisa de palavras pra se comunicar. Ele domina um modo de comunicação muito mais profundo e... profundoso. Que espiritual! Imagina só—",
+   "refs": [
+    "TEXT_INFO:1456809304:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Eu... eu fala! Oh, feliz! Alegria!\\nMuito, muito tempo, ninguém vem aqui...",
+   "refs": [
+    "TEXT_INFO:567416270:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Tempo demais. Eu esquece.\\nEsquece como falar.",
+   "refs": [
+    "TEXT_INFO:567416270:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Hã, Sr. Drippy...?\\nAquela história do voto de—",
+   "refs": [
+    "TEXT_INFO:18446744072391297119:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Caramba! Tá escurecendo mesmo, Ollie!\\nMelhor a gente ir andando. Vamos, vamos, depressa!",
+   "refs": [
+    "TEXT_INFO:18446744072743434441:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "M-Mas—!",
+   "refs": [
+    "TEXT_INFO:18446744072210985260:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Olha o tamanho desse buraco, rapaz! Deve ter caído alguma coisa gigantesca aqui pra fazer isso!",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Olha só, gente da floresta. Vamos ver o que eles têm a dizer, que tal?",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Tá vendo aquele baú verde, Ollie?\\nOu eu tô vendo coisas...?",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ahh, luar... Que beleza...",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Ahh, a floresta ao luar... Me lembra das noites que eu passava com os rapazes. Que nostalgia...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz5150/evz5150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "10311db38e31a490787e25e734da500082cb290351df6a63acf79d815c062f97",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "7d960a75aa2439507154807743a03b6ddd761c12e322f4c637e6180fe3c62fa1",
+  "bytes": 464
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba... Sinto o poder da Bruxa Branca daqui, rapaz... Trate de desviar das magias dela, Ollie. Ou bloquear... Ou sei lá!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

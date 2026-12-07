@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-b_050_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "6a4e6467d63bf08601d830d602f881076e7b961ef3d4d512aa118093070b33d4",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "c48aeff493270a351babbf4e892d4f55381f54584db6752773ea51e255f711d5",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Volte ao palácio para pegar sua varinha!",
+   "refs": [
+    "TEXT_INFO:18446744072634829997:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/titleMenu03/titleMenu03.2.06e_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/titleMenu03/text/bin/t03_en.cfg.bin",
+ "original": {
+  "sha256": "dcc963d4f77916d7ff64ba8a00334e5855a438522f7d01977859e41f8f928ead",
+  "bytes": 10430208,
+  "membroSha256": "593afb1dcfb29e03c9ec4a96595e0ab6f3d741eaef16f260351b884fa273d6b7"
+ },
+ "beta": {
+  "sha256": "7d3d0f66c97f001db12f23be8118f79e547f80a2af138e3b0d9fa3168bdb87af",
+  "bytes": 10430240
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Escolha uma história.",
+   "refs": [
+    "TEXT_INFO:18446744071896067714:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Escolher",
+   "refs": [
+    "TEXT_INFO:1704825096:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Confirmar",
+   "refs": [
+    "TEXT_INFO:18446744072921614254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Voltar à Tela Inicial",
+   "refs": [
+    "TEXT_INFO:2021244602:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Voltar",
+   "refs": [
+    "TEXT_INFO:18446744072731035762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Começar a história da Floresta Profunda e Escura?",
+   "refs": [
+    "TEXT_INFO:43804725:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Começar a história da Montanha de Fogo?",
+   "refs": [
+    "TEXT_INFO:18446744072024832399:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "[btn_ok]Sim",
+   "refs": [
+    "TEXT_INFO:18446744073646818521:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "[btn_can]Não",
+   "refs": [
+    "TEXT_INFO:1261093949:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "<color:#11>(Áudio: inglês)</color>",
+   "refs": [
+    "TEXT_INFO:2034850000:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "<color:#11>(Áudio: japonês)</color>",
+   "refs": [
+    "TEXT_INFO:1578350189:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

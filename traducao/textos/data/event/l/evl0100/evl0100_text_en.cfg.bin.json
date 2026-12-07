@@ -1,0 +1,28 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/l/evl0100/evl0100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "11bfe43c0271c041d2a1b7caa6943dbeda8652c9d3d1d1ea910b45751c34153b",
+  "bytes": 608
+ },
+ "beta": {
+  "sha256": "4b81ff57ed367b5d4da9bef47e1d3f9144faa1f7f82494f163525012af3b31a4",
+  "bytes": 624
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "(arqueja)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073598070340:0/2",
+    "EVENT_TEXT_INFO:18446744073176997637:0/2",
+    "EVENT_TEXT_INFO:1742324682:0/2",
+    "EVENT_TEXT_INFO:18446744072321693595:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "spread": "LR0085",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Bestiae): Baatender e Sore Boar",
+ "atlasOwn": false,
+ "skeleton": "94ea4e2915c56e27",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    255,
+    214,
+    180,
+    40
+   ],
+   "motivo": "nome da espécie Baatender (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    122,
+    279,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    136,
+    394,
+    285,
+    109
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    136,
+    504,
+    343,
+    75
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    150,
+    408,
+    68,
+    13
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    53,
+    422,
+    179,
+    102
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    53,
+    527,
+    155,
+    42
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    53,
+    571,
+    27,
+    102
+   ],
+   "motivo": "(texto em @x100)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Bestiae (preservada)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    192,
+    942,
+    117,
+    29
+   ],
+   "motivo": "nome da forma Baabarian (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    490,
+    942,
+    81,
+    29
+   ],
+   "motivo": "nome da forma Baabie (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    735,
+    942,
+    147,
+    29
+   ],
+   "motivo": "nome da forma Baarndancer (preservado)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    122,
+    996,
+    818,
+    123
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    122,
+    1154,
+    818,
+    183
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    155,
+    1344,
+    133,
+    16
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    122,
+    1154,
+    247,
+    210
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1623,
+    213,
+    181,
+    41
+   ],
+   "motivo": "nome da espécie Sore Boar (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1492,
+    280,
+    448,
+    75
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1520,
+    394,
+    338,
+    162
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Bestiae (preservada)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1167,
+    942,
+    170,
+    35
+   ],
+   "motivo": "nome da forma Crashing Boar (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1467,
+    942,
+    128,
+    36
+   ],
+   "motivo": "nome da forma Hyperboar (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1753,
+    942,
+    114,
+    29
+   ],
+   "motivo": "nome da forma Full Boar (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1122,
+    996,
+    819,
+    97
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1150,
+    1154,
+    166,
+    182
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1416,
+    1154,
+    198,
+    182
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1709,
+    1154,
+    184,
+    161
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r20",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0085:ab:r20"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0085:ab:rx100"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0085:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0085:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0085:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0085:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0085:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0085:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0085:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0085:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0085:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    272,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0085:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    389,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0085:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0085:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0085:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0085:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0085:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0085:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0085:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0085:ab:rx119"
+  }
+ ]
+}

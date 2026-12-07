@@ -1,0 +1,115 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/y/evy0110/evy0110_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "747f6b281bd854de2af8e3f38cc7cbf3efdee1879df154e08a4e57acd761f718",
+  "bytes": 1456
+ },
+ "beta": {
+  "sha256": "3f3eda3f4b7c7056321f2064fab5d031f7b3a8cc80cc731e1cad925db07fff72",
+  "bytes": 1472
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Ainda bem que você me achou. Adivinha?\\nEla finalmente está pronta!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072038102151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Quer dizer...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072956551744:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "O que mais seria, seu bobo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072803914497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Nossa! Será que ele quer dizer...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073424505198:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Desculpe ter feito você esperar, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073543465007:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Phil! V-Você... Você construiu isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073125817324:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Claro que construí! Ouve só o ronco desse motor!\\nVamos, Ollie! Você vai no volante!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072706054829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "E-Eu vou no volante?",
+   "refs": [
+    "EVENT_TEXT_INFO:1136117346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Uou! Uoooa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073578705283:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Uoooooooooa!",
+   "refs": [
+    "EVENT_TEXT_INFO:2141941068:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

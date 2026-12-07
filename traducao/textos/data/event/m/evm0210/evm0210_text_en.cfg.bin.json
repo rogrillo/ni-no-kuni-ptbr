@@ -1,0 +1,506 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0210/evm0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b91e2a9f712f8302be902a911798f6aa6ac46ac4ba6686494f626aedef7f6f70",
+  "bytes": 7712
+ },
+ "beta": {
+  "sha256": "9933b56f92056c6cd8d6a5ad99cda773762cd817ed3a0879d484a339a06b7489",
+  "bytes": 7696
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Como...?",
+   "refs": [
+    "EVENT_TEXT_INFO:292970895:0/2",
+    "EVENT_TEXT_INFO:18446744073576760506:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Como isso pôde acontecer?",
+   "refs": [
+    "EVENT_TEXT_INFO:292970895:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Cada homem, mulher e criança do meu reino!",
+   "refs": [
+    "EVENT_TEXT_INFO:1629263104:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Por que isso aconteceu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073576760506:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "O maná devia ajudá-los...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071814968364:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Não... Não... isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:531491261:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Me diga por quê!",
+   "refs": [
+    "EVENT_TEXT_INFO:1756027179:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Meu nome é Cassiopeia.",
+   "refs": [
+    "EVENT_TEXT_INFO:141381838:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Sou a Rainha de Nazcaä.",
+   "refs": [
+    "EVENT_TEXT_INFO:141381838:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Quando era criança, eu era conhecida como Pea.",
+   "refs": [
+    "EVENT_TEXT_INFO:2013766721:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Eu vivia com meu pai\\ne nada me faltava.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073190438395:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Então, quando meu amado pai faleceu,\\nsubi ao trono...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071931807085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "...mal sabendo os horrores que me aguardavam.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071931807085:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Ignorante dos assuntos de Estado, deixei que o Conselho dos Doze controlasse tudo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073045639600:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Mas o Conselho não deu a menor atenção\\nao bem-estar dos meus súditos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072233645375:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Sempre considerei Nazcaä um reino pacífico.",
+   "refs": [
+    "EVENT_TEXT_INFO:823010437:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Mas então vi que ele estava arruinado pela\\nganância e dilacerado por conflitos.",
+   "refs": [
+    "EVENT_TEXT_INFO:1175000083:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "As escamas caíram dos meus olhos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072660365553:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Senti o desespero dos que eram esmagados pela pobreza.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072386004094:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Senti a dor dos que lutavam para sobreviver.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072386004094:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "E vi como eu levava uma vida dourada de luxo.\\nUma vida com que eles jamais poderiam sonhar.",
+   "refs": [
+    "EVENT_TEXT_INFO:672470468:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Decidi que tinha de mudar.",
+   "refs": [
+    "EVENT_TEXT_INFO:1595024722:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Trabalharia pelo bem dos outros e faria tudo o que pudesse para acabar com os conflitos.",
+   "refs": [
+    "EVENT_TEXT_INFO:1595024722:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Foi assim que cheguei à minha decisão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072898820291:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Foi isso que me levou ao feitiço que salvaria o mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072898820291:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "...Maná.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072512735317:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Quando usei aquele feitiço, nenhuma dúvida turvava minha mente.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073346474802:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Eu tinha certeza de que o maná\\npurificaria o coração do meu povo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1950316177:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Mas então...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073248205568:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Meu sonho de paz virou pesadelo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073495695987:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Todos os que o maná tocou viraram feras e se voltaram uns contra os outros.",
+   "refs": [
+    "EVENT_TEXT_INFO:438531910:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Durante anos, o pesadelo continuou.",
+   "refs": [
+    "EVENT_TEXT_INFO:1831094224:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Os anos viraram décadas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073669401153:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "...e ainda assim continuava.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071740091095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Então, um dia, percebi que não havia mais ninguém.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072568784052:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "O Conselho se foi...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072820782114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Os guardas se foram...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072820782114:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Minhas damas de companhia também...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072820782114:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "Todos se foram.",
+   "refs": [
+    "EVENT_TEXT_INFO:1376724376:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "O maná que libertei tirou a vida de cada um deles.",
+   "refs": [
+    "EVENT_TEXT_INFO:1376724376:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Estou completa e absolutamente sozinha.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072559034541:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Mas... a morte é um privilégio que nunca conhecerei...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072844193851:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 43,
+   "pt": "E quem pode dizer o que esta solidão sem fim fará de mim?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072844193851:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Por isso decidi encher estas flores\\ncom minhas memórias.",
+   "refs": [
+    "EVENT_TEXT_INFO:1432543617:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Se você encontrou esta flor, rogo que encontre o caminho até mim.",
+   "refs": [
+    "EVENT_TEXT_INFO:577098007:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Este é meu único desejo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072734243856:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Até lá, estarei esperando...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072184559093:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Sempre esperando...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072939717987:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Sozinha em Nazcaä...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072939717987:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

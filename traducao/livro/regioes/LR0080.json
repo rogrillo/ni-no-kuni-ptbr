@@ -1,0 +1,485 @@
+{
+ "spread": "LR0080",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "pages": [
+  158,
+  159
+ ],
+ "secao": "Criaturas e Familiares",
+ "limpar": [
+  {
+   "rect": [
+    759,
+    290,
+    9,
+    8
+   ],
+   "motivo": "3S.2B (§3): marca escura residual em desc0 (x=763, y=292..295, coincidência de hastes nas doadoras); limpa localmente sem afetar textura."
+  }
+ ],
+ "regions": [
+  {
+   "id": "abaE",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "unit": "book:LR0080:ab:abaE"
+  },
+  {
+   "id": "abaD",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "unit": "book:LR0080:ab:abaD"
+  },
+  {
+   "id": "desc0",
+   "rect": [
+    492,
+    276,
+    452,
+    80
+   ],
+   "family": "texto",
+   "maxBase": 352,
+   "donors": {
+    "fr": [
+     "Ces créatures arborent deux grandes cornes pesant presque le",
+     "double de leur poids. Nul n’a jamais aperçu une cornebuse sans",
+     "son masque, même dans les températures les plus étouffantes."
+    ],
+    "es": [
+     "Criaturas que cargan con dos grandes cuernos que pesan casi el",
+     "doble del resto de su cuerpo. Nunca se les ve sin sus máscaras,",
+     "ni siquiera en las situaciones más acuciantes."
+    ],
+    "it": [
+     "Queste creature sopportano il peso di due grandi corna che",
+     "pesano il doppio del loro corpo. Non tolgono mai la maschera",
+     "che indossano, neppure quando la temperatura è elevatissima."
+    ]
+   },
+   "unit": "book:LR0080:ab:desc0"
+  },
+  {
+   "id": "rot0",
+   "rect": [
+    519,
+    393,
+    130,
+    165
+   ],
+   "family": "texto",
+   "catalogo": {
+    "Habitat:": "mm01 Habitat",
+    "Truques:": "mm01 Tricks"
+   },
+   "donors": {
+    "fr": [
+     "Inclination :",
+     "Signe habituel :",
+     "Habitat :",
+     "Butin :",
+     "Talents :"
+    ],
+    "es": [
+     "Afinidad:",
+     "Signo común:",
+     "Hábitat:",
+     "Posible botín:",
+     "Poderes:"
+    ],
+    "it": {
+     "lines": [
+      "Affinità:",
+      "Segno più comune:",
+      "Habitat:",
+      "Lascia cadere:",
+      "Abilità:"
+     ],
+     "rect": [
+      519,
+      393,
+      185,
+      165
+     ]
+    }
+   },
+   "unit": "book:LR0080:ab:rot0"
+  },
+  {
+   "id": "val0",
+   "rect": [
+    651,
+    393,
+    290,
+    190
+   ],
+   "family": "texto",
+   "donors": {
+    "fr": [
+     "Attaques physiques ✓",
+     "Étoile",
+     "Près du Kraa",
+     "Carotte croquante",
+     "Sundae acidulé",
+     "Venin mortel, Colonne infernale et",
+     "autres"
+    ],
+    "es": {
+     "lines": [
+      "Ataque físico ✓",
+      "Estrella",
+      "Cerca de la Fumarola",
+      "Zanahoria fresca",
+      "Sorbete de naranja",
+      "Pellizco venenoso, ciclón de fuego y",
+      "otros"
+     ],
+     "rect": [
+      643,
+      393,
+      260,
+      190
+     ]
+    },
+    "it": {
+     "lines": [
+      "attacchi fisici ✓",
+      "Stella",
+      "nei pressi del Monte Fornace",
+      "carote croccanti",
+      "coppe allo yogurt",
+      "lame velenose, fuociclone et altre"
+     ],
+     "rect": [
+      705,
+      393,
+      240,
+      190
+     ]
+    }
+   },
+   "unit": "book:LR0080:ab:val0"
+  },
+  {
+   "id": "c1",
+   "rect": [
+    122,
+    994,
+    262,
+    128
+   ],
+   "family": "texto",
+   "maxBase": 1112,
+   "unit": "book:LR0080:ab:c1"
+  },
+  {
+   "id": "c2",
+   "rect": [
+    401,
+    994,
+    262,
+    104
+   ],
+   "family": "texto",
+   "maxBase": 1112,
+   "unit": "book:LR0080:ab:c2"
+  },
+  {
+   "id": "c3",
+   "rect": [
+    681,
+    994,
+    262,
+    128
+   ],
+   "family": "texto",
+   "maxBase": 1118,
+   "unit": "book:LR0080:ab:c3"
+  },
+  {
+   "id": "s1",
+   "rect": [
+    150,
+    1154,
+    236,
+    186
+   ],
+   "family": "texto",
+   "unit": "book:LR0080:ab:s1"
+  },
+  {
+   "id": "s2",
+   "rect": [
+    430,
+    1154,
+    236,
+    160
+   ],
+   "family": "texto",
+   "catalogo": {
+    "Iluminar": "skill_text#348"
+   },
+   "refs": [
+    "u1-0ed864346f1bc4630b7358f33d9ad3d89190b8d9f5525fc1010eda6bcb359093"
+   ],
+   "unit": "book:LR0080:ab:s2"
+  },
+  {
+   "id": "s3",
+   "rect": [
+    709,
+    1154,
+    236,
+    212
+   ],
+   "family": "texto",
+   "catalogo": {
+    "Cutucada Petrificante": "skill_text#354"
+   },
+   "refs": [
+    "u1-487dd31900539bc4a024c22babacc03ee070249f092ad83e899d35f854b1eebc"
+   ],
+   "unit": "book:LR0080:ab:s3"
+  },
+  {
+   "id": "desc1",
+   "rect": [
+    1122,
+    276,
+    452,
+    80
+   ],
+   "family": "texto",
+   "maxBase": 352,
+   "donors": {
+    "fr": {
+     "lines": [
+      "Ces créatures agaçantes prennent pour cible les humains fortunés",
+      "et leur dérobent leurs objets de valeur. Elles ne recherchent",
+      "presque toujours qu’un défi à relever, aussi restituent-elles le",
+      "butin acquis peu après."
+     ],
+     "rect": [
+      1122,
+      276,
+      460,
+      100
+     ]
+    },
+    "es": [
+     "Criaturas fastidiosas que suelen atacar a los humanos adinerados",
+     "para robarles sus riquezas. Esto casi siempre lo hacen por pura",
+     "diversión, por lo que acaban devolviendo el botín a su dueño."
+    ],
+    "it": {
+     "lines": [
+      "Queste irritanti creature sono tristemente note per la loro",
+      "tendenza ad assalire et derubare gli esseri umani benestanti.",
+      "La maggior parte delle volte lo fanno per puro divertimento,",
+      "et restituiscono subito il bottino."
+     ],
+     "rect": [
+      1122,
+      276,
+      460,
+      100
+     ]
+    }
+   },
+   "unit": "book:LR0080:ab:desc1"
+  },
+  {
+   "id": "rot1",
+   "rect": [
+    1150,
+    393,
+    128,
+    165
+   ],
+   "family": "texto",
+   "donors": {
+    "fr": [
+     "Inclination :",
+     "Signe habituel :",
+     "Habitat :",
+     "Butin :",
+     "Talents :"
+    ],
+    "es": [
+     "Afinidad:",
+     "Signo común:",
+     "Hábitat:",
+     "Posible botín:",
+     "Poderes:"
+    ],
+    "it": {
+     "lines": [
+      "Affinità:",
+      "Segno più comune:",
+      "Habitat:",
+      "Lascia cadere:",
+      "Abilità:"
+     ],
+     "rect": [
+      1150,
+      393,
+      170,
+      165
+     ]
+    }
+   },
+   "unit": "book:LR0080:ab:rot1"
+  },
+  {
+   "id": "val1",
+   "rect": [
+    1282,
+    393,
+    280,
+    190
+   ],
+   "family": "texto",
+   "donors": {
+    "fr": [
+     "Eau ✗",
+     "Lune",
+     "Près de Port-Maillot",
+     "Cuir souple",
+     "Perlette de lune",
+     "Rayon de lumière, Somnibulles,",
+     "Trente-six étoiles"
+    ],
+    "es": {
+     "lines": [
+      "Agua ✗",
+      "Luna",
+      "Cerca de Puerto Bikini",
+      "Piel suave",
+      "Perla lunar",
+      "Rayo de luz, sopor, constelación"
+     ],
+     "rect": [
+      1274,
+      393,
+      260,
+      190
+     ]
+    },
+    "it": {
+     "lines": [
+      "acqua ✗",
+      "Luna",
+      "nei pressi di Porto Goa",
+      "pelle conciata",
+      "gocce di luna",
+      "lama di luce, gocciasonno,",
+      "teleskopeos"
+     ],
+     "rect": [
+      1318,
+      393,
+      240,
+      190
+     ]
+    }
+   },
+   "unit": "book:LR0080:ab:val1"
+  },
+  {
+   "id": "c4",
+   "rect": [
+    1122,
+    994,
+    262,
+    128
+   ],
+   "family": "texto",
+   "maxBase": 1118,
+   "unit": "book:LR0080:ab:c4"
+  },
+  {
+   "id": "c5",
+   "rect": [
+    1401,
+    994,
+    262,
+    104
+   ],
+   "family": "texto",
+   "maxBase": 1112,
+   "unit": "book:LR0080:ab:c5"
+  },
+  {
+   "id": "c6",
+   "rect": [
+    1681,
+    994,
+    262,
+    104
+   ],
+   "family": "texto",
+   "maxBase": 1112,
+   "unit": "book:LR0080:ab:c6"
+  },
+  {
+   "id": "s4",
+   "rect": [
+    1150,
+    1154,
+    236,
+    212
+   ],
+   "family": "texto",
+   "unit": "book:LR0080:ab:s4"
+  },
+  {
+   "id": "s5",
+   "rect": [
+    1430,
+    1154,
+    236,
+    212
+   ],
+   "family": "texto",
+   "catalogo": {
+    "Relâmpago": "skill_text#277"
+   },
+   "refs": [
+    "u1-2a797ee6c5b62536bccd374ca8d3120bbae144b5627fa5ff90d6488e2bff2b8d"
+   ],
+   "unit": "book:LR0080:ab:s5"
+  },
+  {
+   "id": "s6",
+   "rect": [
+    1709,
+    1154,
+    240,
+    212
+   ],
+   "family": "texto",
+   "catalogo": {
+    "Melodia Enlouquecedora": "skill_text#360"
+   },
+   "refs": [
+    "u1-2e38be627e8e760306f2f44d8b06ea90fec14cf5b67b0423444aa890ab74a8c5"
+   ],
+   "unit": "book:LR0080:ab:s6"
+  }
+ ]
+}

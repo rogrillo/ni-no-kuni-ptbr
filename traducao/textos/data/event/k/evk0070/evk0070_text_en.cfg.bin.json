@@ -1,0 +1,447 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0070/evk0070_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4e4f0a59d0bdf4712bd6862d0abb1dc98bc7365cb9a45ef1a5d898abab6d54df",
+  "bytes": 6848
+ },
+ "beta": {
+  "sha256": "03856c1ed1fdc0b305da3062a78f713b1ccf7f0253f3c0633b747e5ce79ded39",
+  "bytes": 6944
+ },
+ "entradas": [
+  {
+   "i": 4,
+   "pt": "Você está bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:2055309935:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Vossa Alteza!",
+   "refs": [
+    "EVENT_TEXT_INFO:1671084846:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Fique longe de mim!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073239963617:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "(arqueja)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071904449390:0/2",
+    "EVENT_TEXT_INFO:1985929362:0/2",
+    "EVENT_TEXT_INFO:2068045912:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Você me decepciona, Rainha dos Céus!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660896928:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Lorde Shadar...!",
+   "refs": [
+    "EVENT_TEXT_INFO:756631518:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Onde ele está?",
+   "refs": [
+    "EVENT_TEXT_INFO:872576671:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "... (arqueja, sem fôlego)",
+   "refs": [
+    "EVENT_TEXT_INFO:1567863633:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ouça-me, Rainha dos Céus.",
+   "refs": [
+    "EVENT_TEXT_INFO:523183452:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "O poder do seu Pesadelo...",
+   "refs": [
+    "EVENT_TEXT_INFO:523183452:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "...está praticamente esgotado.",
+   "refs": [
+    "EVENT_TEXT_INFO:523183452:4/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Embora seja uma sábia, parece que é humana demais.",
+   "refs": [
+    "EVENT_TEXT_INFO:523183452:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Talvez eu tenha errado ao escolhê-la como minha representante...",
+   "refs": [
+    "EVENT_TEXT_INFO:523183452:8/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Lorde Shadar! Eu lhe imploro!\\nDê-me mais uma—!",
+   "refs": [
+    "EVENT_TEXT_INFO:104076317:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Já é tarde demais!",
+   "refs": [
+    "EVENT_TEXT_INFO:1232437978:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Sem o poder do seu Pesadelo,\\nde que me serve alguém como você?",
+   "refs": [
+    "EVENT_TEXT_INFO:1232437978:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Rainha Khulan!",
+   "refs": [
+    "EVENT_TEXT_INFO:1349432219:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Ha! Desculpem a demora!",
+   "refs": [
+    "EVENT_TEXT_INFO:827154458:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Mas como?",
+   "refs": [
+    "EVENT_TEXT_INFO:442512345:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Entendo! Eis que chega a escória de Xanadu!\\nQue divertido!",
+   "refs": [
+    "EVENT_TEXT_INFO:58393240:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Estou ansioso para ver quanta\\nresistência vocês oferecerão desta vez...",
+   "refs": [
+    "EVENT_TEXT_INFO:58393240:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Será que a Rainha Khulan voltou a ser quem era?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073596438204:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Kublai! ...Como ousa!? Um rufião de baixa estirpe como você se atrever a interferir nos assuntos de uma rainha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Grahaharrr! Minhas desculpas, Vossa Alteza!\\nNunca soube o meu lugar, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "E o mesmo vale para vocês! Que assunto pode ter a sua laia indisciplinada com alguém como eu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072838815783:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Encantadora, não? Parece que a Rainha dos Céus continua bem de coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:1427173789:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Isso parece trabalho para você, rapaz!\\nConsegue fazer pela Rainha o que fez pelo Tengri?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "C-Claro que consigo! Posso consertar o coração partido dela.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Não há dúvida. O que falta à Sua Alteza Toda-Poderosa é um pouquinho de <color:#1>amor</color>. E é isso que faz o mundo girar, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Então é de <color:#1>amor</color> que ela precisa, é? Quem a gente conhece que transborda de amor?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Se é <color:#1>amor</color> que procuram, eu sou o homem certo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Como é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Vocês ouviram! Nenhum homem tem mais <color:#1>amor</color> por uma mulher do que eu por Khulan!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "V-Você ama a Rainha Khulan!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Nunca!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "Ha ha ha! Ele ama ela! Ele ama ela!\\nAgora a gente sabe! Agora a gente sabe!\\n...Aham.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Basta dessa conversa nauseante de amor!\\nSó de ouvir a palavra, meu estômago revira!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Grahahahaharrr! Assim fala a donzela ardente por quem me apaixonei! É música para meus ouvidos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Caramba! Só pode ser amor, pra ele ficar feliz levando uma dessas na cara!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Sim! Qual é a história entre o Kublai e a Rainha Khulan? Eu preciso saber!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Calma aí, vai?",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Esquece isso agora! Só precisamos saber que o Kublai tem que dividir um pouco do <color:#1>amor</color> do coração dele com\\na Rainha Khulan!",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Grahahahaharrr! Isso mesmo! Vá em frente, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

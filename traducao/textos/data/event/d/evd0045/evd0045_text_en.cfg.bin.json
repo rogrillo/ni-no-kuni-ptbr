@@ -1,0 +1,185 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0045/evd0045_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d25aec21314d679e37fd454ad1ea602cc6be604918c3fb888bd3fde97975ac7e",
+  "bytes": 2368
+ },
+ "beta": {
+  "sha256": "14640f92dd7ccd595d22065489ead356c7a7a43c09f754626b861bef76d85bd8",
+  "bytes": 2416
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "O que ela está comendo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072632604893:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "É queijo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072213506460:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Uma montanha de queijo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072213506460:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Isso mesmo, queridinho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073668890320:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "E não está à venda, nem um pedacinho!\\nÉ tudo pra esta velhinha aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073668890320:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Rápido, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:326784977:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Ela vai devorar tudo\\nse você não tomar cuidado!",
+   "refs": [
+    "EVENT_TEXT_INFO:326784977:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Corre e pega um pouco!\\nRapidinho!",
+   "refs": [
+    "EVENT_TEXT_INFO:174155408:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Tá bom...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073154644828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Por favor, Miss Leila...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072769501725:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Pode me dar um pedaço do seu queijo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072769501725:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Nã-nã-nã-não!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072043388241:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Você sabe que eu faria qualquer coisa por você, queridinho, mas isso não!\\nAh, não, não, não...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072043388241:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "P-Por favor! Só um pedaço!\\nSó um... minúsculo... pedacinho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073537689759:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Puxa, Oliver! Vai, puxa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072159444761:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Força, rapaz!\\nPuxa com toda a sua força!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071708241114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "É meu, estou dizendo!\\nTodo meeeu!",
+   "refs": [
+    "EVENT_TEXT_INFO:372588884:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

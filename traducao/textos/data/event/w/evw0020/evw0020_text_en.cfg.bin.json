@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0020/evw0020_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b2f83d14ad431077fedf9e4d448f2c5bc1bbbabffa89123542b95877f3801188",
+  "bytes": 688
+ },
+ "beta": {
+  "sha256": "68d75891975925e2da54e246a214d5e9e18597f68ff62fc260bdae4c271aba61",
+  "bytes": 688
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Não precisava levar tão a sério...\\nA gente é pequeno, sabia?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Agora vocês lutarão contra nós!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Somos os mercadores de babana de Al Mamoon! Lutamos para que o mundo conheça as delícias de tudo que é babana!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

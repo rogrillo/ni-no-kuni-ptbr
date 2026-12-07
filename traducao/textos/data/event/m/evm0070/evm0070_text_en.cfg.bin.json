@@ -1,0 +1,696 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0070/evm0070_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "36044421e8ad6d3826b1e80ecc6f7c52f871acbd1bced77f0a34ec5c784924a3",
+  "bytes": 9968
+ },
+ "beta": {
+  "sha256": "591263d4f46c00dfa1015ba7820d942e55eb12ad3b5101e3ae2468163716f39a",
+  "bytes": 10048
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "(arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:797995026:0/2",
+    "EVENT_TEXT_INFO:217003422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O que está acontecendo, rapaz?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072233708765:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Não! Achei que estaríamos seguros aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072385420700:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Oh, não!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072660560147:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Este lugar deveria estar fora do alcance do maná.",
+   "refs": [
+    "EVENT_TEXT_INFO:1704915024:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Será que esses coitados são mesmo a tripulação do navio?",
+   "refs": [
+    "EVENT_TEXT_INFO:2089140497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Viraram monstros!",
+   "refs": [
+    "EVENT_TEXT_INFO:2089140497:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Hmph. Hora de praticar a pontaria.",
+   "refs": [
+    "EVENT_TEXT_INFO:1470665426:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Não pode!",
+   "refs": [
+    "EVENT_TEXT_INFO:1320395667:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Não podemos lutar contra essas pessoas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1320395667:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "O quê? Prefere deixar que eles façam a gente em pedaços?",
+   "refs": [
+    "EVENT_TEXT_INFO:32650580:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ei!",
+   "refs": [
+    "EVENT_TEXT_INFO:1995769282:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Deixa com a Pea!",
+   "refs": [
+    "EVENT_TEXT_INFO:417924117:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Pea! Cuidado!",
+   "refs": [
+    "EVENT_TEXT_INFO:868505558:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Por favor, melhore...",
+   "refs": [
+    "EVENT_TEXT_INFO:719283863:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Caramba! Você viu isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072321727064:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Ela curou todos... assim, na hora!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072440531737:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Minha nossa... Uma pinguinha de gente como ela soltando um feitiço desse tamanho? Que incrível!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Então essa é a amiga imaginária do Oliver, é?\\nA jovem como-é-mesmo... \"Bean\", era isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Você quer dizer a Pea?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Sou eu! Sou a Pea!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Mas por que de repente a gente consegue ver ela?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Ah, essa é fácil! Deixem o Prof. Drippy explicar... A gente vê ela porque ela está no nosso mundo, né? E o Ollie sempre viu porque ela é do mundo dele, óbvio.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Hummm... Espera um pouco...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Isso não quer dizer que... a gente devia ter conseguido ver ela quando foi a Motorville?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "...Ah-ah-ah, agora tenho que explicar cada coisinha, é? Posso ser uma fonte de sabedoria, mas tenho meus limites, viu!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Exato. O que sabemos é que esta menina destruiu o cristal. Está claro que ela tem o poder de purificar o maná.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "O feitiço que ela usou... Nunca vi igual.\\nFoi... milagroso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Milagroso?\\nNão, foi Sanckify!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "Então a Pea pode devolver aquelas pobres pessoas de Ding Dong Dell ao que eram antes!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "...De fato. Nesta criança, vocês têm a solução para esse... problema tão infeliz que enfrentam.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "É você!",
+   "refs": [
+    "EVENT_TEXT_INFO:1683790439:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "Foi você quem nos mandou de volta ao passado!",
+   "refs": [
+    "EVENT_TEXT_INFO:2101848870:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Sim. Podem me chamar de Gallus.",
+   "refs": [
+    "EVENT_TEXT_INFO:2101848870:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Sou membro do Conselho\\nque decide o destino deste mundo... os Zodiarchs.",
+   "refs": [
+    "EVENT_TEXT_INFO:1332857252:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Os Zodiarchs...?",
+   "refs": [
+    "EVENT_TEXT_INFO:3170147:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "O destino do mundo...?",
+   "refs": [
+    "EVENT_TEXT_INFO:3170147:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Ah, é... E o que um sujeito tão ocupado como você quer\\ncom gente como nós?",
+   "refs": [
+    "EVENT_TEXT_INFO:422276642:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Vim agradecer.",
+   "refs": [
+    "EVENT_TEXT_INFO:839269857:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "O poder de vocês despertou a criança.",
+   "refs": [
+    "EVENT_TEXT_INFO:839269857:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "A criança?",
+   "refs": [
+    "EVENT_TEXT_INFO:723324064:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "Ah, você está falando da Pea?",
+   "refs": [
+    "EVENT_TEXT_INFO:723324064:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Sim. Por meio dela, vocês agora têm o poder necessário para purificar este mundo—Sanctify.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072308985967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Quer dizer que a magia da Pea pode salvar o mundo inteiro?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072461623598:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Pode sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:1712989246:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 54,
+   "pt": "Quando você une o seu poder ao dela...",
+   "refs": [
+    "EVENT_TEXT_INFO:1712989246:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Ah, jovem Pea!",
+   "refs": [
+    "EVENT_TEXT_INFO:1412187836:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 57,
+   "pt": "Enfim, aquele por quem você esperava chegou.",
+   "refs": [
+    "EVENT_TEXT_INFO:1412187836:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "É!",
+   "refs": [
+    "EVENT_TEXT_INFO:1295480829:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 59,
+   "pt": "Agora a gente é amigo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1295480829:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "O momento está próximo.\\nPara você, jovem Pea, e para você, Oliver.",
+   "refs": [
+    "EVENT_TEXT_INFO:41345338:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 61,
+   "pt": "Desejo-lhes o melhor.",
+   "refs": [
+    "EVENT_TEXT_INFO:41345338:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Tchau, Doodle-Doo!",
+   "refs": [
+    "EVENT_TEXT_INFO:460181627:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 63,
+   "pt": "Gallus...? Os Zodiarchs...?\\nNão estou entendendo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Parece que alguns aspectos do nosso mundo permanecem ocultos\\naté para nós...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Deixa isso pra lá, você ouviu o que ele disse?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Ouvi, sim! A magia da Pea pode salvar o mundo!\\nEla pode curar todas as pessoas doentes!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Mas os três reinos estão repletos de horrores. Não podemos mandá-la para o meio deles. Ela é só uma criança.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Eu não sou uma criança!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 69,
+   "pt": "Espera aí, Vossa Santidade, já viu com quem está viajando? Essa turma não é exatamente de adultos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Podemos proteger a Pea. Por favor, Vossa Majestade, confie em nós... e nela.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Agora ela é uma de nós.\\nÉ nossa amiga!",
+   "refs": [
+    "EVENT_TEXT_INFO:1115008085:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Hi hi!\\nMelhores amigos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1533975828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Quer que eu deposite minha fé nela? Como amiga e aliada? ...Parece que tenho pouca escolha.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071753845866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Heh. Tudo bem, pequena maga, parece que estamos contando com você.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071871757611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Pea! Vamos salvar o mundo!\\nJuntos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072524148456:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 76,
+   "pt": "Hurra!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072103337897:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

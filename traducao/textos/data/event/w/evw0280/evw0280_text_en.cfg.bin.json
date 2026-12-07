@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0280/evw0280_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ea8dd11c7831758ef2dd2e893c25ecc879a7fbf2dbd430383cab397481aba13e",
+  "bytes": 464
+ },
+ "beta": {
+  "sha256": "45eb822c1fdea7292c269c6e0201b16a1cd8e1c3231137507e921e50f43ad42b",
+  "bytes": 464
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Podemos ter vencido, mas ainda tenho uma bendita montanha de fogos pra fazer! Já passou da hora de voltar ao trabalho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

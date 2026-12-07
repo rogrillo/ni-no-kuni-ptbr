@@ -1,0 +1,125 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-e_040_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "60d376dd93db16249f6925daf3478f8b884413439c68c045749aa3796357d46d",
+  "bytes": 1680
+ },
+ "beta": {
+  "sha256": "ccfbfa15cc1566781955b34febb60d6da979947ff519036045e2313424d865f5",
+  "bytes": 1728
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Encontre oito peças de arte!",
+   "refs": [
+    "TEXT_INFO:18446744072558909563:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Encontre mais sete peças de arte!",
+   "refs": [
+    "TEXT_INFO:735413738:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Encontre mais seis peças de arte!",
+   "refs": [
+    "TEXT_INFO:1557312892:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Encontre mais cinco peças de arte!",
+   "refs": [
+    "TEXT_INFO:18446744072734106822:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Encontre mais quatro peças de arte!",
+   "refs": [
+    "TEXT_INFO:18446744072415401040:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Encontre mais três peças de arte!",
+   "refs": [
+    "TEXT_INFO:750273011:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Encontre mais duas peças de arte!",
+   "refs": [
+    "TEXT_INFO:1539273061:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Encontre a última peça de arte!",
+   "refs": [
+    "TEXT_INFO:18446744072681300191:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Entregue as peças de arte a Smiley 'n' Surly e cure a arte partida deles!",
+   "refs": [
+    "TEXT_INFO:18446744073598851634:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Avise Smiley ou Surly quando estiver pronto para eles subirem ao palco.",
+   "refs": [
+    "TEXT_INFO:1617922952:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "A Fada Madrinha está rindo! Corra e pule na garganta dela!",
+   "refs": [
+    "TEXT_INFO:392739614:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

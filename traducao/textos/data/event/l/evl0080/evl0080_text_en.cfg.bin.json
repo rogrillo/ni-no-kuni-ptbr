@@ -1,0 +1,86 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/l/evl0080/evl0080_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a4f4d53994b8cf39015f4edf3c768ce2e1a5f849eae3cd4246bb95653db7689f",
+  "bytes": 1216
+ },
+ "beta": {
+  "sha256": "9d4c6458a7e0948acf7a0011e8e7e52cf03f145077a6fbd2d95b3b50210bf600",
+  "bytes": 1232
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Eu devia ter imaginado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073198089522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Afinal, compartilhamos a mesma alma.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073198089522:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Mas a escuridão vai muito mais fundo do que você imagina...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073198089522:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Muito, muito mais fundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073198089522:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "(som de Oliver se preparando)",
+   "refs": [
+    "EVENT_TEXT_INFO:1713089021:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "E agora?",
+   "refs": [
+    "EVENT_TEXT_INFO:2130745532:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "(arqueja)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072350616002:0/2",
+    "EVENT_TEXT_INFO:18446744072469837955:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

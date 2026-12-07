@@ -1,0 +1,576 @@
+{
+ "spread": "LR0110",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Vermes): Whippersnapper e Sillymander",
+ "atlasOwn": false,
+ "skeleton": "1278d3a9df4081e0",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    229,
+    120,
+    96,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Vermes (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    53,
+    453,
+    888,
+    163
+   ],
+   "motivo": "nomes das formas Trapper Snapper, Snaptrap e Claptrap (preservados); descrições em @x104–@x106; aba esquerda em @x100"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    58,
+    612,
+    440,
+    22
+   ],
+   "motivo": "(texto em @x104, @x105)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    154,
+    453,
+    199,
+    35
+   ],
+   "motivo": "nome da forma Trapper Snapper (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    478,
+    453,
+    106,
+    35
+   ],
+   "motivo": "nome da forma Snaptrap (preservado)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    758,
+    452,
+    105,
+    36
+   ],
+   "motivo": "nome da forma Claptrap (preservado)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    136,
+    669,
+    204,
+    183
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    429,
+    669,
+    204,
+    183
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    710,
+    669,
+    61,
+    26
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    696,
+    703,
+    47,
+    19
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    696,
+    725,
+    211,
+    130
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Vermes (preservada)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    199,
+    950,
+    294,
+    52
+   ],
+   "motivo": "nome da espécie Whippersnapper (preservado)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    122,
+    1028,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    124,
+    1142,
+    334,
+    189
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    122,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1736,
+    120,
+    96,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Vermes (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1191,
+    453,
+    807,
+    32
+   ],
+   "motivo": "nomes das formas Slamander, Pyromander e Petramander (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1122,
+    512,
+    874,
+    51
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1122,
+    560,
+    881,
+    78
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1682,
+    640,
+    315,
+    21
+   ],
+   "motivo": "(texto em @x116); aba direita em @x110"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1190,
+    453,
+    125,
+    29
+   ],
+   "motivo": "nome da forma Slamander (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1461,
+    453,
+    142,
+    35
+   ],
+   "motivo": "nome da forma Pyromander (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1736,
+    453,
+    149,
+    29
+   ],
+   "motivo": "nome da forma Petramander (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1122,
+    671,
+    232,
+    180
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1412,
+    669,
+    518,
+    186
+   ],
+   "motivo": "(texto em @x118, @x119)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Vermes (preservada)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1607,
+    950,
+    217,
+    52
+   ],
+   "motivo": "nome da espécie Sillymander (preservado)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1492,
+    1028,
+    449,
+    76
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1520,
+    1142,
+    360,
+    189
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a31",
+   "rect": [
+    1492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0110:ab:rx100"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0110:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0110:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    149,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0110:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0110:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0110:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0110:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0110:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0110:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0110:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0110:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0110:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0110:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0110:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0110:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0110:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0110:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0110:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0110:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    8.2
+   ],
+   "unit": "book:LR0110:ab:rx119"
+  }
+ ]
+}

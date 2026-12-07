@@ -1,0 +1,378 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0050/evc0050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "789afb7d94e786ad9075e3b44cebc2d84d480cc749065bb6b81b6869dd72f425",
+  "bytes": 4512
+ },
+ "beta": {
+  "sha256": "1a3042d3a8ac1062f06112f6db5ef0195f9102d2a33a528db92f0d5aa3304fb6",
+  "bytes": 4608
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Com licença...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073559890829:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "O senhor é o Sr... Rashaad?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073559890829:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Sim. Sou.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073408572108:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Sr. Rashaad, senhor...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072120892427:0/2",
+    "EVENT_TEXT_INFO:18446744071851352272:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Preciso que o senhor me ensine magia.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072120892427:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Preciso que me ensine as magias mais poderosas que existem pra eu derrotar o Shadar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072120892427:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Derrotar o Shadar? Você?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072507215178:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Sim, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071888739977:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "...Sua viagem foi em vão.\\nNão pratico mais as artes mágicas.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071736373192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:234599175:0/2",
+    "EVENT_TEXT_INFO:18446744073399942818:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Mas por quê?",
+   "refs": [
+    "EVENT_TEXT_INFO:234599175:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Achei que o senhor fosse um dos Quatro Grandes Sábios, que sabe tudo sobre magia.",
+   "refs": [
+    "EVENT_TEXT_INFO:234599175:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Não importa o que fui. Não uso mais magia.",
+   "refs": [
+    "EVENT_TEXT_INFO:350257734:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Ela é...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072759838550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "...O que você quer?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073147495959:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "...Quem é você?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073147495959:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Caramba...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073530435028:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "A coitadinha está de coração partido, pelo jeito.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073378845845:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "O Shadar roubou um pedaço do coração dela...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072536421139:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "A culpa foi minha.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072536421139:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Eu o desafiei e, para me punir... ele fez isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072536421139:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "É por isso que não luto mais.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072536421139:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Não posso arriscar a vida da minha filha. Não vou.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072536421139:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Devemos aceitar nosso destino e viver nossos dias em paz.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072536421139:5/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "O senhor está errado.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071698715025:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Ela não gostaria disso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071698715025:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:264047966:0/2",
+    "EVENT_TEXT_INFO:18446744072747412833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "Ela não está sofrendo porque roubaram um pedaço do coração dela.",
+   "refs": [
+    "EVENT_TEXT_INFO:379993119:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "É porque... o senhor desistiu de lutar—porque desistiu de tudo—é por isso que ela está sofrendo!",
+   "refs": [
+    "EVENT_TEXT_INFO:379993119:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Tem certeza disso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072747412833:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Tenho.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073168346144:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Entendo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073517699043:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Agora vejo que você diria qualquer coisa para obter minha ajuda!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073517699043:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Saia daqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072145741925:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Deixem-nos em paz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072145741925:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "O senhor está cometendo um erro!\\nEu não estava tentando—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072565627172:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

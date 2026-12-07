@@ -1,0 +1,1947 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/magic_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5787f14190ddd3bedf14be3f9fe0a9f415e38f4b10decee88231d83b910edb51",
+  "bytes": 33552
+ },
+ "beta": {
+  "sha256": "8df5b146775d4d6c7db9aacf87aeaea8bdf7a3ce90960eb4991aa6e5f4b174d0",
+  "bytes": 33456
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Invoca um familiar do coração de quem lança a magia para lutar ao seu lado.",
+   "refs": [
+    "TEXT_INFO:385249581:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Abre uma passagem que leva quem a lança de um mundo a outro.",
+   "refs": [
+    "TEXT_INFO:267206764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Cura ferimentos com uma calorosa onda de bondade.",
+   "refs": [
+    "TEXT_INFO:616567727:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Cura quem está sendo enfraquecido por veneno.",
+   "refs": [
+    "TEXT_INFO:1037771502:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Cura por completo até os ferimentos mais graves.",
+   "refs": [
+    "TEXT_INFO:1922741289:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Libera parte da essência emocional de alguém que consente.",
+   "refs": [
+    "TEXT_INFO:1803650408:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Restaura o equilíbrio de corações partidos.",
+   "refs": [
+    "TEXT_INFO:1085068971:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Faz abrir o que está bem fechado. Não funciona em corações humanos.",
+   "refs": [
+    "TEXT_INFO:1505224682:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Transporta instantaneamente quem a lança a um lugar já visitado.",
+   "refs": [
+    "TEXT_INFO:18446744073142270757:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ergue suavemente quem a lança do chão por um breve período.",
+   "refs": [
+    "TEXT_INFO:18446744072756709988:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Cria um sósia de curta duração de quem a lança.",
+   "refs": [
+    "TEXT_INFO:389290778:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Torna quem a lança invisível a olho nu. Útil para se esconder.",
+   "refs": [
+    "TEXT_INFO:237972059:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Revela a localização de baús de tesouro próximos em locais fechados.",
+   "refs": [
+    "TEXT_INFO:620919192:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Disfarça o cheiro de quem a lança, evitando que as criaturas selvagens o detectem.",
+   "refs": [
+    "TEXT_INFO:1008290009:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Ilumina o que está escuro, ainda que por pouco tempo.",
+   "refs": [
+    "TEXT_INFO:1935203870:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Permite falar com animais e plantas e até pedir ajuda a eles.",
+   "refs": [
+    "TEXT_INFO:1782837087:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Acelera o crescimento das plantas, mas encurta a vida delas.",
+   "refs": [
+    "TEXT_INFO:1097776284:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Permite imitar qualquer voz, seja de homem, mulher ou criança.",
+   "refs": [
+    "TEXT_INFO:1484099037:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Tira quem a lança, num instante, até do lugar mais perigoso.",
+   "refs": [
+    "TEXT_INFO:18446744073171472658:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Revela a localização de baús de tesouro próximos ao ar livre.",
+   "refs": [
+    "TEXT_INFO:18446744072752635987:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Faz o tempo voltar para um objeto, devolvendo seu antigo esplendor.",
+   "refs": [
+    "TEXT_INFO:359834947:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Permite criar certos itens que não podem ser feitos no caldeirão.",
+   "refs": [
+    "TEXT_INFO:208245762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Transporta quem a lança a um momento desejado.\\nSó pode ser usada uma vez na vida.",
+   "refs": [
+    "TEXT_INFO:658819009:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Protege contra ataques mágicos, reduzindo o dano de magias e truques.",
+   "refs": [
+    "TEXT_INFO:1046476416:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Permite que magos experientes impeçam os oponentes de usar magia.",
+   "refs": [
+    "TEXT_INFO:1897816135:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Prepara pratos de sabor verdadeiramente mágico.",
+   "refs": [
+    "TEXT_INFO:1745178886:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Produz rações de emergência nos momentos de maior necessidade.",
+   "refs": [
+    "TEXT_INFO:1126695621:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Cria pontes mágicas sobre rios e abismos onde antes não havia nada.",
+   "refs": [
+    "TEXT_INFO:1513304964:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Permite falar com os espíritos dos mortos, bons e maus.",
+   "refs": [
+    "TEXT_INFO:18446744073133567819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Permite manipular estátuas e outros objetos como se tivessem vida própria.",
+   "refs": [
+    "TEXT_INFO:18446744072714460682:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Revela o passado de um objeto muito amado e de seu dono.",
+   "refs": [
+    "TEXT_INFO:347131764:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Canaliza a preocupação por uma alma aflita para tornar audíveis os pensamentos dela.",
+   "refs": [
+    "TEXT_INFO:229375541:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Torna certos alvos mais pesados, reduzindo seus movimentos.",
+   "refs": [
+    "TEXT_INFO:646360566:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Entrega o destino de quem a lança a um poder superior. Quem sabe o que pode acontecer?",
+   "refs": [
+    "TEXT_INFO:1067293879:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Permite assumir a forma de outro ser vivo e usar as habilidades dele.",
+   "refs": [
+    "TEXT_INFO:1893468784:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Deixa quem a lança minúsculo. Lançá-la de novo reverte o efeito.",
+   "refs": [
+    "TEXT_INFO:1774664497:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Transforma quem a lança em gato, revelando a essência felina.",
+   "refs": [
+    "TEXT_INFO:1122658546:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Transforma quem a lança em peixe, permitindo entender a língua das profundezas.",
+   "refs": [
+    "TEXT_INFO:1542543795:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Faz cair uma chuva torrencial, como se os céus tivessem se aberto.",
+   "refs": [
+    "TEXT_INFO:18446744073112470908:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Invoca uma tempestade violenta que causa grande dano ao inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072727196733:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Lança uma bola de fogo que queima o inimigo.\\nTambém pode acender lanternas.",
+   "refs": [
+    "TEXT_INFO:301980145:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Emite uma onda de energia que fere inimigos e também move objetos distantes.",
+   "refs": [
+    "TEXT_INFO:149219504:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Congela inimigos e objetos. Também pode apagar incêndios.",
+   "refs": [
+    "TEXT_INFO:600423283:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Dispara um raio de luz veloz, dizem que capaz de exorcizar demônios.",
+   "refs": [
+    "TEXT_INFO:986876466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Invoca seres de grande poder para ajudar. Exige considerável força mental.",
+   "refs": [
+    "TEXT_INFO:1972575477:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Invoca calamidade e trevas, mergulhando tudo em desespero.",
+   "refs": [
+    "TEXT_INFO:1820863924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Uma magia cujo nome só existe em lendas e que só as varinhas mais lendárias podem lançar.",
+   "refs": [
+    "TEXT_INFO:1202028151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Sacode a terra com um tremor violento, ferindo inimigos e até derrubando construções.",
+   "refs": [
+    "TEXT_INFO:1589530422:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Cria uma maçã envenenada que causa um estado semelhante à morte em quem a come.",
+   "refs": [
+    "TEXT_INFO:18446744073057752057:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Dá vida a vassouras, Varre-Nuvens e outros objetos do tipo.",
+   "refs": [
+    "TEXT_INFO:18446744072639832760:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Traz os mortos de volta à vida, mas a um alto preço. O uso desta magia é proibido.",
+   "refs": [
+    "TEXT_INFO:272479174:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Envia esferas de luz para punir os malfeitores. A magia que leva o nome da varinha lendária.",
+   "refs": [
+    "TEXT_INFO:153518727:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Estrela Caída",
+   "refs": [
+    "TEXT_INFO:417669269:0/2",
+    "TEXT_INFO:18446744072071902267:0/2",
+    "NOUN_INFO:18446744071642050892:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Cinzas da Ressurreição",
+   "refs": [
+    "TEXT_INFO:718488087:0/2",
+    "TEXT_INFO:18446744072305841849:0/2",
+    "NOUN_INFO:18446744071765287455:0/5",
+    "NOUN_INFO:18446744072483902414:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 57,
+   "pt": "Restaura o HP de um aliado.",
+   "refs": [
+    "TEXT_INFO:18446744072137099009:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Cura o veneno de um aliado.",
+   "refs": [
+    "TEXT_INFO:18446744072558048832:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Restaura todo o HP de um aliado.",
+   "refs": [
+    "TEXT_INFO:18446744073510117511:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Aumenta a defesa mágica de todos os aliados.",
+   "refs": [
+    "TEXT_INFO:18446744072515854894:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 61,
+   "pt": "Impede um inimigo de usar magia.",
+   "refs": [
+    "TEXT_INFO:18446744073568531689:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Reduz a agilidade de um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072099002712:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Tente a sorte.",
+   "refs": [
+    "TEXT_INFO:18446744072520189977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Uma pedra cai do nada!",
+   "refs": [
+    "TEXT_INFO:18446744072872589455:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 65,
+   "pt": "Um raio cai!",
+   "refs": [
+    "TEXT_INFO:1461037365:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Seu HP foi restaurado!",
+   "refs": [
+    "TEXT_INFO:538089891:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Uma voz sinistra ecoa!",
+   "refs": [
+    "TEXT_INFO:18446744072609991680:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 68,
+   "pt": "Seu MP foi restaurado!",
+   "refs": [
+    "TEXT_INFO:18446744072794225814:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Assume outra forma.",
+   "refs": [
+    "TEXT_INFO:18446744073547701982:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Causa dano a todos os inimigos e pode aplicar nix.",
+   "refs": [
+    "TEXT_INFO:1525617106:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Causa dano com raios a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:1140072595:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Causa dano com fogo a um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744071955909983:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "Causa dano a um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744071803419678:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Causa dano com gelo a um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072188063709:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Causa dano com luz a um inimigo.",
+   "refs": [
+    "TEXT_INFO:18446744072574262940:0/2",
+    "TEXT_INFO:18446744071824266793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Invoca um ser poderoso.",
+   "refs": [
+    "TEXT_INFO:18446744073492842587:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Causa dano de tempestade a inimigos próximos.",
+   "refs": [
+    "TEXT_INFO:18446744071630387405:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Causa dano físico a um inimigo.",
+   "refs": [
+    "TEXT_INFO:488319351:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Causa dano físico a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:1780226529:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 80,
+   "pt": "Causa dano de fogo a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744073516125250:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 81,
+   "pt": "Causa dano de tempestade a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744071620771028:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 82,
+   "pt": "Causa dano de água a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:444001646:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 83,
+   "pt": "Causa dano de trevas a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744073341401370:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Causa dano de luz a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744072654891737:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Causa dano com um tremor a todos os inimigos.",
+   "refs": [
+    "TEXT_INFO:18446744073042140056:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "Criar Familiar",
+   "refs": [
+    "NOUN_INFO:18446744071743938804:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 87,
+   "pt": "Portal",
+   "refs": [
+    "NOUN_INFO:18446744071894208949:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 88,
+   "pt": "Toque Curativo",
+   "refs": [
+    "NOUN_INFO:18446744072516354678:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 89,
+   "pt": "Extrair Veneno",
+   "refs": [
+    "NOUN_INFO:18446744072132129591:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Mão Curativa",
+   "refs": [
+    "NOUN_INFO:18446744073419875824:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 91,
+   "pt": "Colher Coração",
+   "refs": [
+    "NOUN_INFO:18446744073569096881:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 92,
+   "pt": "Doar Coração",
+   "refs": [
+    "NOUN_INFO:18446744073114847090:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 93,
+   "pt": "Destrancar",
+   "refs": [
+    "NOUN_INFO:18446744072729572915:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Viajar",
+   "refs": [
+    "NOUN_INFO:1108257532:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 95,
+   "pt": "Levitar",
+   "refs": [
+    "NOUN_INFO:1528142781:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Outro Eu",
+   "refs": [
+    "NOUN_INFO:18446744071748012739:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Sumir",
+   "refs": [
+    "NOUN_INFO:18446744071865006978:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Mapear Baús",
+   "refs": [
+    "NOUN_INFO:18446744072520673345:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 99,
+   "pt": "Véu",
+   "refs": [
+    "NOUN_INFO:18446744072102615296:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "Lâmpada Mágica",
+   "refs": [
+    "NOUN_INFO:18446744073432305607:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 101,
+   "pt": "Língua da Natureza",
+   "refs": [
+    "NOUN_INFO:18446744073548250758:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 102,
+   "pt": "Crescimento",
+   "refs": [
+    "NOUN_INFO:18446744073127587141:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-4-8"
+  },
+  {
+   "i": 103,
+   "pt": "Imitar",
+   "refs": [
+    "NOUN_INFO:18446744072708480004:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 104,
+   "pt": "Evacuar",
+   "refs": [
+    "NOUN_INFO:1137492171:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Buscar Fortuna",
+   "refs": [
+    "NOUN_INFO:1524101514:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Rejuvenescer",
+   "refs": [
+    "NOUN_INFO:18446744071718565018:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Fundir",
+   "refs": [
+    "NOUN_INFO:18446744071835272667:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Ruptura Temporal",
+   "refs": [
+    "NOUN_INFO:18446744072558581272:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "Proteção",
+   "refs": [
+    "NOUN_INFO:18446744072140793689:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "Ingrediente Secreto",
+   "refs": [
+    "NOUN_INFO:18446744073510584543:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 111,
+   "pt": "Pão da Vida",
+   "refs": [
+    "NOUN_INFO:18446744073156514588:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 112,
+   "pt": "Ponte",
+   "refs": [
+    "NOUN_INFO:18446744072737677917:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 113,
+   "pt": "Mediunidade",
+   "refs": [
+    "NOUN_INFO:1099595410:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "Fio de Marionete",
+   "refs": [
+    "NOUN_INFO:1485918163:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 115,
+   "pt": "Visão do Passado",
+   "refs": [
+    "NOUN_INFO:18446744071705829037:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "Mente Aberta",
+   "refs": [
+    "NOUN_INFO:18446744071856369644:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 117,
+   "pt": "Fardo",
+   "refs": [
+    "NOUN_INFO:18446744072546155567:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 118,
+   "pt": "Bobo da Sorte",
+   "refs": [
+    "NOUN_INFO:18446744072161643886:0/5",
+    "NOUN_INFO:18446744072983674360:0/5",
+    "NOUN_INFO:1303555138:0/5",
+    "NOUN_INFO:984980692:0/5",
+    "NOUN_INFO:18446744072179747191:0/5",
+    "NOUN_INFO:18446744072968616417:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Mudar Forma",
+   "refs": [
+    "NOUN_INFO:18446744073390611369:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 120,
+   "pt": "Encolher",
+   "refs": [
+    "NOUN_INFO:18446744073540102888:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 121,
+   "pt": "Virar Gato",
+   "refs": [
+    "NOUN_INFO:18446744073152444715:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 122,
+   "pt": "Virar Peixe",
+   "refs": [
+    "NOUN_INFO:18446744072766883946:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 123,
+   "pt": "Aguaceiro",
+   "refs": [
+    "NOUN_INFO:1078465701:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 124,
+   "pt": "Tempes<->tade",
+   "refs": [
+    "NOUN_INFO:1498621412:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 125,
+   "pt": "Bola de Fogo",
+   "refs": [
+    "NOUN_INFO:18446744071794755624:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 126,
+   "pt": "Pulso",
+   "refs": [
+    "NOUN_INFO:18446744071910570345:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 127,
+   "pt": "Congelamento",
+   "refs": [
+    "NOUN_INFO:18446744072634297002:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 128,
+   "pt": "Flecha de Luz",
+   "refs": [
+    "NOUN_INFO:18446744072215583723:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 129,
+   "pt": "Desencadear",
+   "refs": [
+    "NOUN_INFO:18446744073335360812:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 130,
+   "pt": "Vendaval",
+   "refs": [
+    "NOUN_INFO:18446744072077278650:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 131,
+   "pt": "Lâmina Eterna",
+   "refs": [
+    "NOUN_INFO:129772544:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 132,
+   "pt": "Devastação",
+   "refs": [
+    "NOUN_INFO:1891310742:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 133,
+   "pt": "Rugido Vulcânico",
+   "refs": [
+    "NOUN_INFO:18446744073422211381:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 134,
+   "pt": "Raio do Nada",
+   "refs": [
+    "NOUN_INFO:18446744071995701667:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 135,
+   "pt": "Nevasca Uivante",
+   "refs": [
+    "NOUN_INFO:13756441:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 138,
+   "pt": "Terremoto",
+   "refs": [
+    "NOUN_INFO:18446744072679792367:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 139,
+   "pt": "Maçã Envenenada",
+   "refs": [
+    "NOUN_INFO:1158087200:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 140,
+   "pt": "Vassoura Viva",
+   "refs": [
+    "NOUN_INFO:1545352033:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 142,
+   "pt": "Magia Nº 1",
+   "refs": [
+    "NOUN_INFO:18446744073357246772:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 143,
+   "pt": "Magia Nº 2",
+   "refs": [
+    "NOUN_INFO:18446744073476468853:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 144,
+   "pt": "Magia Nº 3",
+   "refs": [
+    "NOUN_INFO:18446744073058788278:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 145,
+   "pt": "Magia Nº 4",
+   "refs": [
+    "NOUN_INFO:18446744072638763767:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 146,
+   "pt": "Magia Nº 5",
+   "refs": [
+    "NOUN_INFO:18446744071820837936:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 147,
+   "pt": "Magia Nº 6",
+   "refs": [
+    "NOUN_INFO:18446744071939011953:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 148,
+   "pt": "Magia Nº 7",
+   "refs": [
+    "NOUN_INFO:18446744072591435442:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 149,
+   "pt": "Magia Nº 8",
+   "refs": [
+    "NOUN_INFO:18446744072170362867:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 150,
+   "pt": "Magia Nº 9",
+   "refs": [
+    "NOUN_INFO:601475900:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 151,
+   "pt": "Magia Nº 10",
+   "refs": [
+    "NOUN_INFO:985856637:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 152,
+   "pt": "Magia Nº 11",
+   "refs": [
+    "NOUN_INFO:18446744073353177859:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 153,
+   "pt": "Magia Nº 12",
+   "refs": [
+    "NOUN_INFO:18446744073505675842:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 154,
+   "pt": "Magia Nº 13",
+   "refs": [
+    "NOUN_INFO:18446744073054472577:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 155,
+   "pt": "Magia Nº 14",
+   "refs": [
+    "NOUN_INFO:18446744072668281024:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 156,
+   "pt": "Magia Nº 15",
+   "refs": [
+    "NOUN_INFO:18446744071808413191:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 157,
+   "pt": "Magia Nº 16",
+   "refs": [
+    "NOUN_INFO:18446744071959863110:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 158,
+   "pt": "Magia Nº 17",
+   "refs": [
+    "NOUN_INFO:18446744072578698373:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 159,
+   "pt": "Magia Nº 18",
+   "refs": [
+    "NOUN_INFO:18446744072191458756:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 160,
+   "pt": "Magia Nº 19",
+   "refs": [
+    "NOUN_INFO:572236043:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 161,
+   "pt": "Magia Nº 20",
+   "refs": [
+    "NOUN_INFO:989892682:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 162,
+   "pt": "Magia Nº 21",
+   "refs": [
+    "NOUN_INFO:18446744073315587418:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 163,
+   "pt": "Magia Nº 22",
+   "refs": [
+    "NOUN_INFO:18446744073468355611:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 164,
+   "pt": "Magia Nº 23",
+   "refs": [
+    "NOUN_INFO:18446744073083746264:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 165,
+   "pt": "Magia Nº 24",
+   "refs": [
+    "NOUN_INFO:18446744072697267865:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 166,
+   "pt": "Magia Nº 25",
+   "refs": [
+    "NOUN_INFO:18446744071778619486:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 167,
+   "pt": "Magia Nº 26",
+   "refs": [
+    "NOUN_INFO:18446744071930339615:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 168,
+   "pt": "Magia Nº 27",
+   "refs": [
+    "NOUN_INFO:18446744072616817372:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 169,
+   "pt": "Magia Nº 28",
+   "refs": [
+    "NOUN_INFO:18446744072229290909:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 170,
+   "pt": "Magia Nº 29",
+   "refs": [
+    "NOUN_INFO:542973778:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 171,
+   "pt": "Magia Nº 30",
+   "refs": [
+    "NOUN_INFO:960900627:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 172,
+   "pt": "Magia Nº 31",
+   "refs": [
+    "NOUN_INFO:18446744073328328557:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 173,
+   "pt": "Magia Nº 32",
+   "refs": [
+    "NOUN_INFO:18446744073447263788:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 174,
+   "pt": "Magia Nº 33",
+   "refs": [
+    "NOUN_INFO:18446744073096175087:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 175,
+   "pt": "Magia Nº 34",
+   "refs": [
+    "NOUN_INFO:18446744072676420782:0/5",
+    "NOUN_INFO:18446744072458378296:0/5",
+    "NOUN_INFO:744869250:0/5",
+    "NOUN_INFO:1533213972:0/5",
+    "NOUN_INFO:18446744072720115895:0/5",
+    "NOUN_INFO:18446744072401016865:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 176,
+   "pt": "Magia Nº 35",
+   "refs": [
+    "NOUN_INFO:18446744071782939241:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 177,
+   "pt": "Magia Nº 36",
+   "refs": [
+    "NOUN_INFO:18446744071900826408:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 178,
+   "pt": "Magia Nº 37",
+   "refs": [
+    "NOUN_INFO:18446744072620890347:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 179,
+   "pt": "Magia Nº 38",
+   "refs": [
+    "NOUN_INFO:18446744072200087978:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 180,
+   "pt": "Magia Nº 39",
+   "refs": [
+    "NOUN_INFO:564098405:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 181,
+   "pt": "Magia Nº 40",
+   "refs": [
+    "NOUN_INFO:948192292:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 182,
+   "pt": "Magia Nº 41",
+   "refs": [
+    "NOUN_INFO:18446744073374657000:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 183,
+   "pt": "Magia Nº 42",
+   "refs": [
+    "NOUN_INFO:18446744073526237353:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 184,
+   "pt": "Magia Nº 43",
+   "refs": [
+    "NOUN_INFO:18446744073143290730:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 185,
+   "pt": "Magia Nº 44",
+   "refs": [
+    "NOUN_INFO:18446744072755657259:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 186,
+   "pt": "Magia Nº 45",
+   "refs": [
+    "NOUN_INFO:18446744071702916332:0/5",
+    "NOUN_INFO:18446744073699204218:0/5",
+    "NOUN_INFO:1718308288:0/5",
+    "NOUN_INFO:292322646:0/5",
+    "NOUN_INFO:18446744071814310133:0/5",
+    "NOUN_INFO:18446744073576372323:0/5",
+    "NOUN_INFO:1627818457:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 187,
+   "pt": "Magia Nº 46",
+   "refs": [
+    "NOUN_INFO:18446744071855545773:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 188,
+   "pt": "Magia Nº 47",
+   "refs": [
+    "NOUN_INFO:18446744072540606062:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 189,
+   "pt": "Magia Nº 48",
+   "refs": [
+    "NOUN_INFO:18446744072154021679:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 190,
+   "pt": "Magia Nº 49",
+   "refs": [
+    "NOUN_INFO:617636832:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 191,
+   "pt": "Magia Nº 50",
+   "refs": [
+    "NOUN_INFO:1036735137:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 192,
+   "pt": "Magia Nº 51",
+   "refs": [
+    "NOUN_INFO:18446744073404122079:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 193,
+   "pt": "Magia Nº 52",
+   "refs": [
+    "NOUN_INFO:18446744073521902238:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 194,
+   "pt": "Magia Nº 53",
+   "refs": [
+    "NOUN_INFO:18446744073257816204:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 195,
+   "pt": "Magia Nº 54",
+   "refs": [
+    "NOUN_INFO:18446744073642975693:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 196,
+   "pt": "Magia Nº 55",
+   "refs": [
+    "NOUN_INFO:18446744073024139790:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

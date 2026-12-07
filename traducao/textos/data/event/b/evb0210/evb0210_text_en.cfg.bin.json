@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0210/evb0210_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1579c55df1caa5a3e7f4160aa5b8b258ddf7feb2fb56c4dd6106cde2c9885826",
+  "bytes": 848
+ },
+ "beta": {
+  "sha256": "12822756718b26e771764f950a105d356e3463ba2bf68b52219932812d7df0ab",
+  "bytes": 832
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Hu hu! Aí está você, querido!\\nVai gostar de saber que suas roupas estão prontas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Beleza! Melhor experimentar, hein, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Claro!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Vou buscá-las para você, querido.\\nEspere aí, não demoro nada!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Sim, senhora! Muito obrigado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

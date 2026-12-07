@@ -1,0 +1,1247 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/e_060_010-t12/pla-e_060_010-t12_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "178e8903f40b09ea52fedfcef482216e0edebb010f8002001e502d9274c1f6bb",
+  "bytes": 28016
+ },
+ "beta": {
+  "sha256": "2cb8d7ae7691e6f1e02c2fe2676080f260ad1bad3af855371da93b0fa5160e00",
+  "bytes": 27840
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Beleza! Os pequeninos nasceram! Ahh, isso faz a gente ver o que andava faltando por aqui: uma boa e velha festa de aniversário!",
+   "refs": [
+    "TEXT_INFO:1998033729:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Sempre esqueço o espetáculo que é ver a velha Mamãe soltar uma leva de pequeninos... Nojento... mas estranhamente fascinante.",
+   "refs": [
+    "TEXT_INFO:18446744072927353077:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Como vão, meus amores!",
+   "refs": [
+    "TEXT_INFO:1191152092:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Eu não disse pra me avisar antes de aparecer, Drippy, meu bem? Aqui estou eu sem maquiagem nem nada! Como devo estar!?",
+   "refs": [
+    "TEXT_INFO:838383946:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ei, você engordou um pouco, meu bem?",
+   "refs": [
+    "TEXT_INFO:18446744072249010416:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "A gente ficou tão triste quando viu você lá do seu lado, chorando e abatido, Oliver, querido. Sorte que nós, fadas, sabemos animar uma pessoa, né?",
+   "refs": [
+    "TEXT_INFO:18446744073172080742:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Aquela pestinha preta voadora finalmente foi embora, foi?",
+   "refs": [
+    "TEXT_INFO:1100107205:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ainda bem, rapaz! Que chateação, zumbindo na minha cabeça quando eu tentava dormir e aprontando! Já vai tarde, digo eu!",
+   "refs": [
+    "TEXT_INFO:915766611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Quando os pequeninos nascem, caem no rio, e todo mundo faz festa! É uma das datas favoritas do calendário de festas das fadas!",
+   "refs": [
+    "TEXT_INFO:229120024:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Mas o que você estava fazendo saindo da Mamãe junto com eles? Deu um baita susto na gente! Rá rá rá!",
+   "refs": [
+    "TEXT_INFO:229120024:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Ah, você é aquele menininho viajante, né?\\nConta uma história de onde você andou, vai.",
+   "refs": [
+    "TEXT_INFO:2058299534:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Preciso de material novo, sabe. Vamos!\\nE capricha no tempero! Rá rá rá!",
+   "refs": [
+    "TEXT_INFO:2058299534:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Os pequeninos fizeram um belo trabalho saindo da Mamãe. Forma perfeita, pouso lindo... pelo menos um 9,0, acho.",
+   "refs": [
+    "TEXT_INFO:522041334:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Ploft, ploft, ploft, ploft, ploft!\\nAssim mesmo! Uma beleza!",
+   "refs": [
+    "TEXT_INFO:522041334:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Bem-vindo ao lar, você!\\n...Hã? Aqui não é o seu lar?",
+   "refs": [
+    "TEXT_INFO:1746569056:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Não seja assim, rapaz! Você nasceu com os pequeninos!\\nAgora é um de nós!",
+   "refs": [
+    "TEXT_INFO:1746569056:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "O Smiley e o Surly são bem engraçados, mas tem uma concorrência séria vindo por aí.",
+   "refs": [
+    "TEXT_INFO:980871210:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "O Festival de Comédia Tidy Titters vai ser uma competição e tanto este ano, raios! Mal posso esperar, rapaz!",
+   "refs": [
+    "TEXT_INFO:980871210:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Vamos, rapaz...\\nQuando começa o próximo show?",
+   "refs": [
+    "TEXT_INFO:18446744071608897359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Soube que você nasceu junto com os pequeninos! Incrível!",
+   "refs": [
+    "TEXT_INFO:18446744071838834849:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Ah, e feliz aniversário!",
+   "refs": [
+    "TEXT_INFO:18446744071838834849:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "O Drippy tem mandado pra gente os melhores momentos das suas aventuras pela velha telepatia!",
+   "refs": [
+    "TEXT_INFO:18446744073297989687:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Cada episódio é de roer as unhas!\\nFico na beira do assento toda vez!\\nContinuem assim, pessoal!",
+   "refs": [
+    "TEXT_INFO:18446744073297989687:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "A volta surpresa do Smiley e do Surly me deu um baita ânimo. Me inspirou a tentar a sorte na velha comédia também.",
+   "refs": [
+    "TEXT_INFO:1889556370:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "É. Vou ganhar o Festival de Comédia Tidy Titters e ser o assunto da Terra das Fadas, espera só pra ver!",
+   "refs": [
+    "TEXT_INFO:1889556370:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "E aí, Drippy!\\nVai ver o próximo show antes de ir embora?",
+   "refs": [
+    "TEXT_INFO:818426280:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "O número que vem aí é só de novatos.\\nA próxima sensação, acho.\\nVocê devia dar uma olhada.",
+   "refs": [
+    "TEXT_INFO:818426280:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "O renascimento do Smiley e do Surly revigorou mesmo o circuito da comédia.",
+   "refs": [
+    "TEXT_INFO:18446744072010987811:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Eles subiram o nível, e todo mundo tá se esforçando um pouco mais por causa disso.",
+   "refs": [
+    "TEXT_INFO:18446744072010987811:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Viu a leva de pequeninos deste ano?\\nTão redondinhos e lisinhos!\\nEu adoraria dar uma boa pancada cômica num deles!",
+   "refs": [
+    "TEXT_INFO:18446744072630216447:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Se quer saber, vão dar ótimos ajudantes! Todos eles!",
+   "refs": [
+    "TEXT_INFO:18446744072630216447:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Se quer saber, essa leva de pequeninos precisa de treinamento intensivo de ajudante desde já!",
+   "refs": [
+    "TEXT_INFO:18446744072781403753:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "A gente não pode ficar preguiçoso só porque todo mundo tá comemorando o nascimento dos pequeninos. Precisamos botar eles numa dieta rigorosa de comédia agora mesmo!",
+   "refs": [
+    "TEXT_INFO:363032180:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Certo, meu parceiro: hora de ensinar a próxima geração de engraçados! Vamos engraçadificaaar!",
+   "refs": [
+    "TEXT_INFO:363032180:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Parece que todo mundo quer ser comediante hoje em dia. A concorrência esquentou de vez!",
+   "refs": [
+    "TEXT_INFO:1654939362:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Certo, meu parceiro: a gente vai ter que lutar ainda mais pra ganhar a coroa da comédia!",
+   "refs": [
+    "TEXT_INFO:1654939362:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Ahh, que dia, rapaz! Isso pede uma comemoração! Um prato dos seus melhores lábios de peixe, meu caro, e capricha no confeito colorido!",
+   "refs": [
+    "TEXT_INFO:1304460834:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Você nasceu pra ser ajudante! Dá pra ver só de olhar. Certo, vamos montar um número juntos, que tal?",
+   "refs": [
+    "TEXT_INFO:986140340:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Hã... Aí eu digo... Hã... Droga.",
+   "refs": [
+    "TEXT_INFO:986140340:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Só tem uma coisa a fazer num dia de festa como este: comer! Vou me entupir até passar mal!",
+   "refs": [
+    "TEXT_INFO:18446744073533135175:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Que nem faço todo dia!",
+   "refs": [
+    "TEXT_INFO:18446744073533135175:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Ei! Para de olhar pro meu jantar! Pega o seu!\\nBolinho de unha do pé não é barato, viu!",
+   "refs": [
+    "TEXT_INFO:18446744071603694033:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Vai, então. Pode pegar um se der uma bela pancada cômica no camarada aqui do lado. Gyuk gyuk gyuk!",
+   "refs": [
+    "TEXT_INFO:18446744071603694033:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Puxa, por que todo mundo tá tão agitado?\\n...Ah, nasceram uns pequeninos, foi? Beleza!",
+   "refs": [
+    "TEXT_INFO:2003323768:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Um brinde à Terra das Fadas ainda mais animada!",
+   "refs": [
+    "TEXT_INFO:2003323768:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Pouca gente sabe apreciar um cantinho sossegado e afastado como este. Bom, tem o Dai, acho. E o Rhys. E o Rhodri e o Huw e o Dafydd e o Iestyn e...",
+   "refs": [
+    "TEXT_INFO:7306222:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Por que você só parece feliz quando tá me dando pancada na cabeça?",
+   "refs": [
+    "TEXT_INFO:18446744073128739827:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Tem certeza de que quer ser comediante?\\nNão lutador, professor ou algo assim?",
+   "refs": [
+    "TEXT_INFO:18446744072273441637:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Ahh, parabéns a todos!\\nIsso pede uma comemoração!",
+   "refs": [
+    "TEXT_INFO:1085717322:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Eu pago o jantar de todo mundo aqui dentro!\\nOu seja... eu! Myaaa-hahahaha!",
+   "refs": [
+    "TEXT_INFO:1085717322:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Senta, camarada, senta! Vem comer alguma coisa.\\nO sorvete de piolho daqui é uma delícia!",
+   "refs": [
+    "TEXT_INFO:934382556:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Aquele número agora... O tempo foi perfeito...\\nPreciso aprender como eles fazem...",
+   "refs": [
+    "TEXT_INFO:18446744073352999873:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Ebaaa! Todo mundo comemorando!",
+   "refs": [
+    "TEXT_INFO:174064882:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "...O quê? Por que a Mamãe tem uma saída de emergência nos fundos? Bom, isso, meu rapaz...",
+   "refs": [
+    "TEXT_INFO:2103915620:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "...é coisa que os adultos sabem e os pequeninos descobrem!",
+   "refs": [
+    "TEXT_INFO:2103915620:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Uhohohoho! Esses pequeninos são fofos demais, rapaz! Parecem ovinhos cozidos! Dá vontade de devorar!",
+   "refs": [
+    "TEXT_INFO:18446744073486468525:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "...S-Só brincando.\\nEu nunca comeria o futuro das fadas.\\nClaro que não... A não ser que eu estivesse morrendo de fome, né...",
+   "refs": [
+    "TEXT_INFO:18446744073486468525:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Pode trazer, chefe! Como o que tiver!\\nBolo de cabelo, almôndega de cuspe, tanto faz!",
+   "refs": [
+    "TEXT_INFO:18446744071657698619:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Ver esses pequeninos puros e inocentes quase me faz largar a minha ganância... Quase...",
+   "refs": [
+    "TEXT_INFO:1242063560:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Nós, fadas, temos orgulho da nossa culinária de qualidade e da nossa comédia de primeira! E vou exportar nossa cultura pro mundo!",
+   "refs": [
+    "TEXT_INFO:1024414302:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "...Não por lucro, você entende, só pra ensinar às pessoas o nosso modo de vida, sabe. Tipo um embaixador. ...Juro!",
+   "refs": [
+    "TEXT_INFO:1024414302:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Não sou muito fã de me molhar, mas pular no rio parece bem divertido...",
+   "refs": [
+    "TEXT_INFO:18446744072726705567:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Será que eu pulo...?\\nSerá que não pulo...?\\nRaios, rapaz, não sei!",
+   "refs": [
+    "TEXT_INFO:18446744072726705567:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "A gente precisa tomar cuidado pra não deixar lixo, meia suja nem nada assim na barriga da Mamãe. Não queremos deixar ela doente, viu.",
+   "refs": [
+    "TEXT_INFO:18446744072408122633:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Porque, quando ela adoece, é perigoso de verdade. Um espirro pode derrubar metade da cidade, raios!",
+   "refs": [
+    "TEXT_INFO:18446744072408122633:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Para com isso, rapaz!\\nVocê comemora até quando não nasce pequenino nenhum.",
+   "refs": [
+    "TEXT_INFO:18446744073036323441:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 68,
+   "pt": "Pra você, qualquer desculpa serve pra uma festa, raios!",
+   "refs": [
+    "TEXT_INFO:18446744072113122023:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Não é culpa minha, rapaz! É que você faz uma cara tão boba toda vez que eu bato. Me mata de rir! Yuk yuk yuk!",
+   "refs": [
+    "TEXT_INFO:922758466:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "O que você tá dizendo, rapaz?\\nQuer que eu largue a comédia?",
+   "refs": [
+    "TEXT_INFO:1074208212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "E perder a chance de ver essa sua cara boba toda vez que te dou uma pancada? Nem em um milhão de anos! Yuk yuk yuk!",
+   "refs": [
+    "TEXT_INFO:1074208212:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Iahoy! É o aniversário dos pequeninos!\\nIsso pede uma comemoração!",
+   "refs": [
+    "TEXT_INFO:18446744071826065959:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "A rodada de vômito de leite é por minha conta!",
+   "refs": [
+    "TEXT_INFO:18446744071826065959:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Eba! Não é todo dia que a gente recebe visita por aqui. Isso pede uma comemoração!",
+   "refs": [
+    "TEXT_INFO:18446744073587620529:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Milk-shake de suor pra todo mundo!",
+   "refs": [
+    "TEXT_INFO:18446744073587620529:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "O que será que vem agora...\\nEspero que seja bom...",
+   "refs": [
+    "TEXT_INFO:1083496893:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Duas caras de esquilo, quando puder, camarada. Ah, e uns rins com cobertura de chocolate. Valeu!",
+   "refs": [
+    "TEXT_INFO:18446744073578004184:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "(suspiro) Entrei pra comédia só pra me divertir, mas meu parceiro é entusiasmado demais, raios. Me sinto um baita preguiçoso...",
+   "refs": [
+    "TEXT_INFO:18446744071816842830:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "...Tá bom. Vamos lá, parceiro! Vamos tentar um desses números que você vive querendo que eu faça, que tal?",
+   "refs": [
+    "TEXT_INFO:18446744071816842830:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Viu quantos pequeninos saíram voando? A Terra das Fadas vai ficar bem mais animada daqui pra frente!",
+   "refs": [
+    "TEXT_INFO:1377924691:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Mas eu ainda vou ser o mais animado!\\nNa-ah-ah-ah!",
+   "refs": [
+    "TEXT_INFO:1377924691:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Não sei por quê, mas sempre rio, mesmo quando não tem graça. Acha que tem algo errado comigo?",
+   "refs": [
+    "TEXT_INFO:623265477:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "...O quê? Se levei pancada na cabeça? Bom, algumas vezes... E chute na canela, e dedo no olho... Na-ah-ah-ah!",
+   "refs": [
+    "TEXT_INFO:623265477:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 84,
+   "pt": "Adoro a temporada de pequeninos, adoro! Todo mundo feliz, e dá pra dar risada com quase qualquer um! Maravilha!",
+   "refs": [
+    "TEXT_INFO:1711244897:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "O Salvador que, segundo as lendas da Terra das Fadas, vai nos livrar do mal... Oliver!",
+   "refs": [
+    "TEXT_INFO:318289655:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "...Pelo menos é assim que a gente vai te vender pros turistas, então não vai estragar, tá?",
+   "refs": [
+    "TEXT_INFO:318289655:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "Fico muito feliz que essa leva de pequeninos tenha saído a salvo!",
+   "refs": [
+    "TEXT_INFO:18446744071648112978:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "Se quer saber, esses novos pequeninos precisam de treinamento pra ser bons escadas desde já!",
+   "refs": [
+    "TEXT_INFO:18446744073477276100:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Ai, tô me sentindo mal, rapaz... Deve ser de pular naquele rio. Você cuida de mim se eu ficar doente, né, Drippy?",
+   "refs": [
+    "TEXT_INFO:2113204237:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 90,
+   "pt": "Todo mês, a gente sobe pra ver a Mamãe e dá uma boa lavada de mangueira e uma esfregada nela. É tipo um daqueles banhos que vocês, humanos, tomam. ",
+   "refs": [
+    "TEXT_INFO:183746715:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 91,
+   "pt": "...O quê? Vocês tomam banho mais de uma vez por mês?\\nBom, não é culpa minha se você é maníaco por limpeza, né?",
+   "refs": [
+    "TEXT_INFO:183746715:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "Fazia muito tempo que não nasciam pequeninos novos. E foi graças a vocês, pelo que ouvi. Valeu e tal!",
+   "refs": [
+    "TEXT_INFO:18446744073038280838:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 93,
+   "pt": "Aproveitem a estadia na Terra das Fadas! É um lugar agitado, mas esse pessoal é gente boa!",
+   "refs": [
+    "TEXT_INFO:18446744072115324944:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "Beleza! Os pequeninos nasceram!\\nBoa, Mamãe! Boa, pessoal!",
+   "refs": [
+    "TEXT_INFO:1866555363:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 95,
+   "pt": "Agora podem ser coisinhas redondas de ovo, mas logo esses pequeninos vão começar a ganhar todo tipo de forma.",
+   "refs": [
+    "TEXT_INFO:407269237:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "Essa é só uma das Sete Maravilhas da Terra das Fadas! ...O quê? As outras seis? Sei tanto quanto você, rapaz!",
+   "refs": [
+    "TEXT_INFO:407269237:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 97,
+   "pt": "Todo mundo anda tentando a sorte na velha comédia ultimamente.",
+   "refs": [
+    "TEXT_INFO:18446744073484527450:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 98,
+   "pt": "Todos trabalhando juntos pra fazer uns aos outros rir.\\nAhh, que lindo!",
+   "refs": [
+    "TEXT_INFO:18446744073484527450:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "Zzz... (ronco) Hmm... Zzz...",
+   "refs": [
+    "TEXT_INFO:1244266559:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 100,
+   "pt": "Brinca! Brinca! Legal! Legal!\\nBeleza! Beleza! Beleza!",
+   "refs": [
+    "TEXT_INFO:18446744071836615254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 101,
+   "pt": "Vem, rapaz! Vem, rapaz!\\nVeeem!",
+   "refs": [
+    "TEXT_INFO:18446744073296048832:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 102,
+   "pt": "Eu primeiro! Eu primeiro! Eeeu!",
+   "refs": [
+    "TEXT_INFO:685843763:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 103,
+   "pt": "Né, hein! Né!\\nNé, hein!",
+   "refs": [
+    "TEXT_INFO:1608914341:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "É, hein! É, hein!\\nNé, hein!",
+   "refs": [
+    "TEXT_INFO:18446744072454806922:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "É mesmo? É mesmo?\\nÉ?",
+   "refs": [
+    "TEXT_INFO:18446744072672587036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 106,
+   "pt": "Deixa eu! Eu!\\nMinha vez! Minha vez!",
+   "refs": [
+    "TEXT_INFO:227179247:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "Não vale! Não vale! Não vale!",
+   "refs": [
+    "TEXT_INFO:2056079993:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 108,
+   "pt": "Drippy! Drippy!\\nDrippy!",
+   "refs": [
+    "TEXT_INFO:524276993:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 109,
+   "pt": "Tranquilo, rapaz!\\nTranquilo!",
+   "refs": [
+    "TEXT_INFO:1748559255:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 110,
+   "pt": "Drippy! Drippy! Drippyzinho!",
+   "refs": [
+    "TEXT_INFO:18446744072225010276:0/2",
+    "TEXT_INFO:1197262167:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 111,
+   "pt": "Brinca! Brinca! Legal!",
+   "refs": [
+    "TEXT_INFO:18446744072912929522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 112,
+   "pt": "Minha vez! Eu!\\nNhom nhom nheee!",
+   "refs": [
+    "TEXT_INFO:18446744073707495986:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 113,
+   "pt": "Mastiga! Mastiga!",
+   "refs": [
+    "TEXT_INFO:18446744073707495986:1/2",
+    "TEXT_INFO:18446744071711462052:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 114,
+   "pt": "Nada, rapaz, nada!\\nNhada, rhapaz, nhada!",
+   "refs": [
+    "TEXT_INFO:18446744071711462052:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 115,
+   "pt": "Bom! Bom! Beleza!",
+   "refs": [
+    "TEXT_INFO:811333057:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 116,
+   "pt": "Eba! Eba!\\nViva!",
+   "refs": [
+    "TEXT_INFO:120890221:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 117,
+   "pt": "Hi hi! Ha ha!\\nEngraçado! Engraçado!",
+   "refs": [
+    "TEXT_INFO:1882428411:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 118,
+   "pt": "Camarada! Camarada!",
+   "refs": [
+    "TEXT_INFO:18446744072627995656:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 119,
+   "pt": "Come! Come!\\nPapá!",
+   "refs": [
+    "TEXT_INFO:18446744072779461790:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 120,
+   "pt": "Engraçado! Engraçado!\\nHi hi! Ha ha!",
+   "refs": [
+    "TEXT_INFO:18446744072321068006:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 121,
+   "pt": "Legal! Legal! Legal!",
+   "refs": [
+    "TEXT_INFO:18446744073075841904:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 122,
+   "pt": "Beleza-teza! Beleza-teza!",
+   "refs": [
+    "TEXT_INFO:360778883:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 123,
+   "pt": "Brinca! Brinca!\\nLegal! Legal! Legal!",
+   "refs": [
+    "TEXT_INFO:1652964373:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 126,
+   "pt": "Fada Madrinha",
+   "refs": [
+    "NOUN_INFO:18446744072137282697:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

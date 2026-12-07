@@ -1,0 +1,1169 @@
+{
+ "spread": "LR0052",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 3 — Equipamento: Armas (Machados e martelos)",
+ "manter": [
+  {
+   "rect": [
+    726,
+    1335,
+    30,
+    26
+   ],
+   "motivo": "ponta inferior do cabo do Machado titânico dentro da caixa da origem"
+  },
+  {
+   "rect": [
+    790,
+    1140,
+    170,
+    225
+   ],
+   "motivo": "Machado titânico (arte) dentro da caixa automática; o papel recuperado apagava o cabo e parte da lâmina"
+  },
+  {
+   "rect": [
+    340,
+    950,
+    25,
+    30
+   ],
+   "motivo": "ponta do cabo do Machado de relojoeiro dentro da caixa da descrição"
+  },
+  {
+   "rect": [
+    1370,
+    945,
+    22,
+    30
+   ],
+   "motivo": "ponta do cabo do Derruba-torres dentro da caixa da descrição"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "b7f9556f76150f64",
+ "preservadas": [
+  {
+   "id": "b17",
+   "rect": [
+    130,
+    937,
+    230,
+    51
+   ],
+   "motivo": "fim da descrição do Machado de relojoeiro (texto em @16)"
+  },
+  {
+   "id": "b21",
+   "rect": [
+    548,
+    1292,
+    233,
+    70
+   ],
+   "motivo": "origem do Machado titânico: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b22",
+   "rect": [
+    548,
+    1357,
+    196,
+    24
+   ],
+   "motivo": "origem do Machado titânico: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b29",
+   "rect": [
+    1567,
+    317,
+    233,
+    17
+   ],
+   "motivo": "última linha da descrição do Porrete de tomte (texto em @28)"
+  },
+  {
+   "id": "b43",
+   "rect": [
+    1150,
+    1017,
+    61,
+    17
+   ],
+   "motivo": "origem do Derruba-torres: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b44",
+   "rect": [
+    1151,
+    1033,
+    307,
+    23
+   ],
+   "motivo": "origem do Derruba-torres: \"Source:\" e linha separados pelas caixas automáticas (texto nas regiões @x do item)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    130,
+    362,
+    98,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x1 e @x2; marcadores ficam na arte)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    547,
+    362,
+    145,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x3 e @x4; marcadores ficam na arte)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    130,
+    687,
+    308,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x5 e @x6; marcadores ficam na arte)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    547,
+    665,
+    273,
+    68
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x7 e @x8; marcadores ficam na arte)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    130,
+    1012,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x9 e @x10; marcadores ficam na arte)"
+  },
+  {
+   "id": "b24",
+   "rect": [
+    130,
+    1337,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x15 e @x16; marcadores ficam na arte)"
+  },
+  {
+   "id": "b30",
+   "rect": [
+    1150,
+    363,
+    335,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x17 e @x18; marcadores ficam na arte)"
+  },
+  {
+   "id": "b31",
+   "rect": [
+    1567,
+    362,
+    122,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x19 e @x20; marcadores ficam na arte)"
+  },
+  {
+   "id": "b37",
+   "rect": [
+    1149,
+    687,
+    334,
+    48
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x21 e @x22; marcadores ficam na arte)"
+  },
+  {
+   "id": "b38",
+   "rect": [
+    1567,
+    687,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x23 e @x24; marcadores ficam na arte)"
+  },
+  {
+   "id": "b46",
+   "rect": [
+    1567,
+    1012,
+    330,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x27 e @x28; marcadores ficam na arte)"
+  },
+  {
+   "id": "b51",
+   "rect": [
+    1149,
+    1337,
+    188,
+    45
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x29 e @x30; marcadores ficam na arte)"
+  },
+  {
+   "id": "b52",
+   "rect": [
+    1567,
+    1337,
+    187,
+    46
+   ],
+   "motivo": "origem: \"Source:\" e linhas (texto em @x31 e @x32; marcadores ficam na arte)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    571,
+    1088,
+    341,
+    32
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    558,
+    1137,
+    354,
+    29
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    568,
+    1188,
+    337,
+    12
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    559,
+    1222,
+    354,
+    46
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    563,
+    1303,
+    345,
+    14
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    564,
+    1326,
+    345,
+    17
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    564,
+    1346,
+    345,
+    42
+   ],
+   "motivo": "item ainda não obtido (plano a): escrita fictícia no lugar do nome e do texto"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r8",
+   "rect": [
+    40,
+    508,
+    64,
+    172
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0052:ab:r8"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    40,
+    696,
+    60,
+    240
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0052:ab:r13"
+  },
+  {
+   "id": "r36",
+   "rect": [
+    1964,
+    488,
+    56,
+    188
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0052:ab:r36"
+  },
+  {
+   "id": "r39",
+   "rect": [
+    1960,
+    696,
+    64,
+    240
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0052:ab:r39"
+  },
+  {
+   "id": "r1",
+   "rect": [
+    125,
+    122,
+    375,
+    51
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    124,
+    181,
+    236,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r2"
+  },
+  {
+   "id": "rx1",
+   "rect": [
+    126,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx1"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    154,
+    380,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    541,
+    123,
+    419,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r3"
+  },
+  {
+   "id": "rx93",
+   "rect": [
+    545,
+    184,
+    230,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:rx93"
+  },
+  {
+   "id": "rx3",
+   "rect": [
+    543,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx3"
+  },
+  {
+   "id": "rx4",
+   "rect": [
+    571,
+    380,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx4"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    125,
+    451,
+    375,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r6"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    124,
+    506,
+    236,
+    169
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r9"
+  },
+  {
+   "id": "rx5",
+   "rect": [
+    126,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx5"
+  },
+  {
+   "id": "rx6",
+   "rect": [
+    154,
+    705,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    542,
+    451,
+    418,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r7"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    542,
+    506,
+    235,
+    119
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r10"
+  },
+  {
+   "id": "rx7",
+   "rect": [
+    543,
+    659,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx7"
+  },
+  {
+   "id": "rx8",
+   "rect": [
+    571,
+    683,
+    389,
+    52
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx8"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    124,
+    772,
+    376,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r14"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    128,
+    833,
+    232,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r16"
+  },
+  {
+   "id": "rx9",
+   "rect": [
+    126,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx9"
+  },
+  {
+   "id": "rx10",
+   "rect": [
+    154,
+    1030,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx10"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    541,
+    776,
+    419,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r15"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    546,
+    833,
+    214,
+    156
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r18"
+  },
+  {
+   "id": "rx11",
+   "rect": [
+    543,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx11"
+  },
+  {
+   "id": "rx12",
+   "rect": [
+    571,
+    1030,
+    389,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx12"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    541,
+    1093,
+    262,
+    44
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:b:r20"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    545,
+    1158,
+    262,
+    104
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "residuoOk": "penacho do Machado titânico (arte preservada) toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0052:b:rx103"
+  },
+  {
+   "id": "rx13",
+   "rect": [
+    543,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:b:rx13"
+  },
+  {
+   "id": "rx14",
+   "rect": [
+    571,
+    1355,
+    169,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "residuoOk": "ponta do cabo do machado (arte preservada) toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0052:b:rx14"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    124,
+    1097,
+    376,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r23"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    128,
+    1158,
+    232,
+    128
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:rx105"
+  },
+  {
+   "id": "rx15",
+   "rect": [
+    126,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx15"
+  },
+  {
+   "id": "rx16",
+   "rect": [
+    154,
+    1355,
+    346,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx16"
+  },
+  {
+   "id": "r25",
+   "rect": [
+    1144,
+    122,
+    376,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r25"
+  },
+  {
+   "id": "r26",
+   "rect": [
+    1144,
+    181,
+    243,
+    144
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r26"
+  },
+  {
+   "id": "rx17",
+   "rect": [
+    1146,
+    357,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx17"
+  },
+  {
+   "id": "rx18",
+   "rect": [
+    1174,
+    381,
+    351,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx18"
+  },
+  {
+   "id": "r27",
+   "rect": [
+    1561,
+    122,
+    389,
+    46
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r27"
+  },
+  {
+   "id": "r28",
+   "rect": [
+    1565,
+    186,
+    232,
+    152
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r28"
+  },
+  {
+   "id": "rx19",
+   "rect": [
+    1563,
+    356,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx19"
+  },
+  {
+   "id": "rx20",
+   "rect": [
+    1591,
+    380,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx20"
+  },
+  {
+   "id": "r32",
+   "rect": [
+    1144,
+    447,
+    376,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r32"
+  },
+  {
+   "id": "r34",
+   "rect": [
+    1144,
+    506,
+    246,
+    94
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r34"
+  },
+  {
+   "id": "rx21",
+   "rect": [
+    1145,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx21"
+  },
+  {
+   "id": "rx22",
+   "rect": [
+    1173,
+    705,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx22"
+  },
+  {
+   "id": "r33",
+   "rect": [
+    1561,
+    447,
+    389,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r33"
+  },
+  {
+   "id": "r35",
+   "rect": [
+    1561,
+    506,
+    236,
+    144
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r35"
+  },
+  {
+   "id": "rx23",
+   "rect": [
+    1563,
+    681,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx23"
+  },
+  {
+   "id": "rx24",
+   "rect": [
+    1591,
+    705,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx24"
+  },
+  {
+   "id": "r40",
+   "rect": [
+    1144,
+    772,
+    376,
+    52
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r40"
+  },
+  {
+   "id": "r42",
+   "rect": [
+    1144,
+    831,
+    250,
+    148
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r42"
+  },
+  {
+   "id": "rx25",
+   "rect": [
+    1146,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx25"
+  },
+  {
+   "id": "rx26",
+   "rect": [
+    1174,
+    1030,
+    351,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx26"
+  },
+  {
+   "id": "r41",
+   "rect": [
+    1562,
+    772,
+    388,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r41"
+  },
+  {
+   "id": "r45",
+   "rect": [
+    1561,
+    831,
+    236,
+    144
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r45"
+  },
+  {
+   "id": "rx27",
+   "rect": [
+    1563,
+    1006,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx27"
+  },
+  {
+   "id": "rx28",
+   "rect": [
+    1591,
+    1030,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx28"
+  },
+  {
+   "id": "r47",
+   "rect": [
+    1145,
+    1101,
+    375,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r47"
+  },
+  {
+   "id": "r48",
+   "rect": [
+    1144,
+    1156,
+    237,
+    144
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r48"
+  },
+  {
+   "id": "rx29",
+   "rect": [
+    1145,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx29"
+  },
+  {
+   "id": "rx30",
+   "rect": [
+    1173,
+    1355,
+    352,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx30"
+  },
+  {
+   "id": "r49",
+   "rect": [
+    1561,
+    1097,
+    389,
+    45
+   ],
+   "family": "titulo",
+   "xh": 16,
+   "unit": "book:LR0052:ab:r49"
+  },
+  {
+   "id": "r50",
+   "rect": [
+    1561,
+    1156,
+    225,
+    144
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9.5,
+   "maxStretch": 1.6,
+   "unit": "book:LR0052:ab:r50"
+  },
+  {
+   "id": "rx31",
+   "rect": [
+    1563,
+    1331,
+    96,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx31"
+  },
+  {
+   "id": "rx32",
+   "rect": [
+    1591,
+    1355,
+    359,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0052:ab:rx32"
+  }
+ ]
+}

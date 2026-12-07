@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0040/evw0040_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1c52c1ce2f21b9474ddad2ecc60db981886e83a00111cba8c8cc3895458b6aff",
+  "bytes": 848
+ },
+ "beta": {
+  "sha256": "196047851e72b1f6bf4e4e1d54858b1f6eca4f9fced4c7c4f12386f9d93f7b4a",
+  "bytes": 848
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Que apresentação maravilhosa! ...Você não teria\\ninteresse em fazer um trabalho de divulgação\\npara a minha barraca de babanas?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Ah, parece que seremos seus próximos oponentes. Nem é preciso dizer que o prêmio em dinheiro pouco nos importa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Mas, se vencermos, aceitaremos mesmo assim. Afinal, não juntamos nossa fortuna olhando os dentes de cavalo dado! Aham.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

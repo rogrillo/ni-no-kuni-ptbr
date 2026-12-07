@@ -1,0 +1,1902 @@
+{
+ "spread": "LR0073",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 4 — Provisões: Guloseimas e seus efeitos",
+ "atlasOwn": false,
+ "skeleton": "7604662533d48fe4",
+ "preservadas": [
+  {
+   "id": "a19",
+   "rect": [
+    44,
+    460,
+    40,
+    216
+   ],
+   "motivo": "aba lateral esquerda (texto em @x81)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    44,
+    700,
+    52,
+    136
+   ],
+   "motivo": "aba lateral esquerda (texto em @x82)"
+  },
+  {
+   "id": "a73",
+   "rect": [
+    1964,
+    700,
+    40,
+    580
+   ],
+   "motivo": "aba lateral direita (texto em @x84)"
+  },
+  {
+   "id": "a69",
+   "rect": [
+    1977,
+    588,
+    19,
+    28
+   ],
+   "motivo": "aba lateral direita (ornamento)"
+  },
+  {
+   "id": "a70",
+   "rect": [
+    1976,
+    618,
+    20,
+    14
+   ],
+   "motivo": "aba lateral direita (ornamento)"
+  },
+  {
+   "id": "a71",
+   "rect": [
+    1976,
+    628,
+    27,
+    30
+   ],
+   "motivo": "aba lateral direita (ornamento)"
+  },
+  {
+   "id": "a72",
+   "rect": [
+    1976,
+    653,
+    20,
+    19
+   ],
+   "motivo": "aba lateral direita (ornamento)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    274,
+    131,
+    14,
+    15
+   ],
+   "motivo": "parte do nome do Sundae de salsaparrilha (texto em @1)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    636,
+    132,
+    9,
+    14
+   ],
+   "motivo": "parte do nome da Torta de caça (texto em @3)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    199,
+    165,
+    68,
+    18
+   ],
+   "motivo": "categoria do Sundae de salsaparrilha (texto na região de categoria do item)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    252,
+    429,
+    9,
+    18
+   ],
+   "motivo": "categoria do Sundae supremo (texto na região de categoria do item)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    536,
+    165,
+    400,
+    12
+   ],
+   "motivo": "categoria da Torta de caça (texto na região de categoria do item)"
+  },
+  {
+   "id": "a32",
+   "rect": [
+    238,
+    957,
+    29,
+    18
+   ],
+   "motivo": "categoria da Torta doce (texto na região de categoria do item)"
+  },
+  {
+   "id": "a38",
+   "rect": [
+    665,
+    957,
+    15,
+    18
+   ],
+   "motivo": "categoria do Sorvete (texto na região de categoria do item)"
+  },
+  {
+   "id": "a43",
+   "rect": [
+    196,
+    1221,
+    16,
+    19
+   ],
+   "motivo": "categoria da Torta transparente (texto na região de categoria do item)"
+  },
+  {
+   "id": "a47",
+   "rect": [
+    628,
+    1221,
+    17,
+    19
+   ],
+   "motivo": "categoria do Sorvete salgado (texto na região de categoria do item)"
+  },
+  {
+   "id": "a56",
+   "rect": [
+    1128,
+    165,
+    384,
+    12
+   ],
+   "motivo": "categoria do Sorvete rubi (texto na região de categoria do item)"
+  },
+  {
+   "id": "a61",
+   "rect": [
+    1234,
+    429,
+    50,
+    18
+   ],
+   "motivo": "categoria do Sorvete cremoso (texto na região de categoria do item)"
+  },
+  {
+   "id": "a75",
+   "rect": [
+    1205,
+    1019,
+    322,
+    91
+   ],
+   "motivo": "bloco Chocolate (texto em @x91 e @x92; o losango fica o original)"
+  },
+  {
+   "id": "a76",
+   "rect": [
+    1205,
+    1143,
+    322,
+    91
+   ],
+   "motivo": "bloco Pudins (texto em @x93 e @x94)"
+  },
+  {
+   "id": "a77",
+   "rect": [
+    1205,
+    1268,
+    322,
+    95
+   ],
+   "motivo": "bloco Bolos (texto em @x95 e @x96)"
+  },
+  {
+   "id": "a78",
+   "rect": [
+    1556,
+    1019,
+    321,
+    94
+   ],
+   "motivo": "bloco Sundaes (texto em @x97 e @x98)"
+  },
+  {
+   "id": "a79",
+   "rect": [
+    1556,
+    1144,
+    322,
+    90
+   ],
+   "motivo": "bloco Tortas (texto em @x99 e @x100)"
+  },
+  {
+   "id": "a80",
+   "rect": [
+    1555,
+    1268,
+    323,
+    91
+   ],
+   "motivo": "bloco Sorvetes (texto em @x101 e @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    123,
+    249,
+    61,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1010)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    122,
+    265,
+    347,
+    68
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1011 em diante)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    556,
+    249,
+    61,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1020)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    555,
+    266,
+    187,
+    67
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1021 em diante)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    124,
+    513,
+    59,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1030)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    122,
+    530,
+    186,
+    22
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1031 em diante)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    556,
+    513,
+    61,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1040)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    555,
+    530,
+    189,
+    67
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1041 em diante)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    123,
+    777,
+    61,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1050)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    122,
+    793,
+    151,
+    68
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1051 em diante)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    122,
+    693,
+    370,
+    83
+   ],
+   "motivo": "categoria e descrição juntas pela caixa automática (texto nas regiões do item)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    556,
+    777,
+    60,
+    16
+   ],
+   "motivo": "\"Source:\" (texto em @x1060)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    555,
+    794,
+    187,
+    22
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1061 em diante)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    555,
+    693,
+    370,
+    82
+   ],
+   "motivo": "categoria e descrição juntas pela caixa automática (texto nas regiões do item)"
+  },
+  {
+   "id": "a34",
+   "rect": [
+    123,
+    1041,
+    61,
+    16
+   ],
+   "motivo": "\"Source:\" (texto em @x1070)"
+  },
+  {
+   "id": "a35",
+   "rect": [
+    122,
+    1057,
+    206,
+    67
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1071 em diante)"
+  },
+  {
+   "id": "a40",
+   "rect": [
+    556,
+    1041,
+    61,
+    16
+   ],
+   "motivo": "\"Source:\" (texto em @x1080)"
+  },
+  {
+   "id": "a41",
+   "rect": [
+    555,
+    1058,
+    331,
+    46
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1081 em diante)"
+  },
+  {
+   "id": "a45",
+   "rect": [
+    123,
+    1305,
+    61,
+    16
+   ],
+   "motivo": "\"Source:\" (texto em @x1090)"
+  },
+  {
+   "id": "a46",
+   "rect": [
+    122,
+    1322,
+    186,
+    66
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1091 em diante)"
+  },
+  {
+   "id": "a49",
+   "rect": [
+    556,
+    1305,
+    61,
+    16
+   ],
+   "motivo": "\"Source:\" (texto em @x1100)"
+  },
+  {
+   "id": "a50",
+   "rect": [
+    555,
+    1322,
+    336,
+    66
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1101 em diante)"
+  },
+  {
+   "id": "a58",
+   "rect": [
+    1139,
+    249,
+    61,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1110)"
+  },
+  {
+   "id": "a59",
+   "rect": [
+    1138,
+    266,
+    187,
+    67
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1111 em diante)"
+  },
+  {
+   "id": "a54",
+   "rect": [
+    1572,
+    249,
+    61,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1120)"
+  },
+  {
+   "id": "a55",
+   "rect": [
+    1571,
+    265,
+    213,
+    68
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1121 em diante)"
+  },
+  {
+   "id": "a64",
+   "rect": [
+    1139,
+    513,
+    60,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1130)"
+  },
+  {
+   "id": "a65",
+   "rect": [
+    1138,
+    530,
+    186,
+    67
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1131 em diante)"
+  },
+  {
+   "id": "a67",
+   "rect": [
+    1572,
+    513,
+    60,
+    17
+   ],
+   "motivo": "\"Source:\" (texto em @x1140)"
+  },
+  {
+   "id": "a68",
+   "rect": [
+    1571,
+    530,
+    432,
+    62
+   ],
+   "motivo": "linhas de origem (texto nas regiões @x1141 em diante)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx81",
+   "rect": [
+    44,
+    560,
+    56,
+    120
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0073:ab:rx81"
+  },
+  {
+   "id": "rx82",
+   "rect": [
+    44,
+    705,
+    56,
+    140
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx82"
+  },
+  {
+   "id": "rx83",
+   "rect": [
+    1964,
+    560,
+    56,
+    120
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0073:ab:rx83"
+  },
+  {
+   "id": "rx84",
+   "rect": [
+    1964,
+    710,
+    56,
+    445
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0073:ab:rx84"
+  },
+  {
+   "id": "r74",
+   "rect": [
+    1348,
+    956,
+    392,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 13,
+   "atlas": true,
+   "residuoOk": "volutas do cabeçalho encostadas nas pontas do texto (arte comum às edições, preservada fora da caixa)",
+   "unit": "book:LR0073:ab:r74"
+  },
+  {
+   "id": "rx91",
+   "rect": [
+    1221,
+    1016,
+    300,
+    27
+   ],
+   "family": "titulo",
+   "unit": "book:LR0073:ab:rx91"
+  },
+  {
+   "id": "rx92",
+   "rect": [
+    1224,
+    1051,
+    302,
+    66
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx92"
+  },
+  {
+   "id": "rx93",
+   "rect": [
+    1221,
+    1141,
+    300,
+    27
+   ],
+   "family": "titulo",
+   "unit": "book:LR0073:ab:rx93"
+  },
+  {
+   "id": "rx94",
+   "rect": [
+    1224,
+    1175,
+    302,
+    66
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx94"
+  },
+  {
+   "id": "rx95",
+   "rect": [
+    1221,
+    1265,
+    300,
+    27
+   ],
+   "family": "titulo",
+   "unit": "book:LR0073:ab:rx95"
+  },
+  {
+   "id": "rx96",
+   "rect": [
+    1224,
+    1300,
+    302,
+    66
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx96"
+  },
+  {
+   "id": "rx97",
+   "rect": [
+    1571,
+    1016,
+    300,
+    27
+   ],
+   "family": "titulo",
+   "unit": "book:LR0073:ab:rx97"
+  },
+  {
+   "id": "rx98",
+   "rect": [
+    1574,
+    1051,
+    302,
+    66
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx98"
+  },
+  {
+   "id": "rx99",
+   "rect": [
+    1571,
+    1141,
+    300,
+    27
+   ],
+   "family": "titulo",
+   "unit": "book:LR0073:ab:rx99"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    1574,
+    1175,
+    302,
+    66
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx100"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    1571,
+    1265,
+    300,
+    27
+   ],
+   "family": "titulo",
+   "unit": "book:LR0073:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    1574,
+    1300,
+    302,
+    66
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx102"
+  },
+  {
+   "id": "r1",
+   "rect": [
+    210,
+    98,
+    282,
+    43
+   ],
+   "family": "titulo",
+   "xh": 13.5,
+   "unit": "book:LR0073:ab:r1"
+  },
+  {
+   "id": "rx1018",
+   "rect": [
+    210,
+    156,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1018"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    116,
+    191,
+    382,
+    68
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r6"
+  },
+  {
+   "id": "rx1010",
+   "rect": [
+    119,
+    245,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1010"
+  },
+  {
+   "id": "rx1011",
+   "rect": [
+    144,
+    264,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1011"
+  },
+  {
+   "id": "rx1013",
+   "rect": [
+    144,
+    286,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1013"
+  },
+  {
+   "id": "rx1015",
+   "rect": [
+    144,
+    308,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1015"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    643,
+    94,
+    282,
+    47
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r3"
+  },
+  {
+   "id": "rx1028",
+   "rect": [
+    643,
+    152,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1028"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    549,
+    191,
+    382,
+    69
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r12"
+  },
+  {
+   "id": "rx1020",
+   "rect": [
+    552,
+    245,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1020"
+  },
+  {
+   "id": "rx1021",
+   "rect": [
+    577,
+    264,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1021"
+  },
+  {
+   "id": "rx1023",
+   "rect": [
+    577,
+    286,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1023"
+  },
+  {
+   "id": "rx1025",
+   "rect": [
+    577,
+    308,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1025"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    210,
+    362,
+    282,
+    43
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r9"
+  },
+  {
+   "id": "rx1038",
+   "rect": [
+    210,
+    420,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1038"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    116,
+    455,
+    382,
+    68
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r20"
+  },
+  {
+   "id": "rx1030",
+   "rect": [
+    120,
+    509,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1030"
+  },
+  {
+   "id": "rx1031",
+   "rect": [
+    145,
+    528,
+    347,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1031"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    643,
+    362,
+    282,
+    44
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r15"
+  },
+  {
+   "id": "rx1048",
+   "rect": [
+    643,
+    414,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1048"
+  },
+  {
+   "id": "rx1049",
+   "rect": [
+    553,
+    457,
+    374,
+    54
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx1049"
+  },
+  {
+   "id": "rx1040",
+   "rect": [
+    552,
+    509,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1040"
+  },
+  {
+   "id": "rx1041",
+   "rect": [
+    577,
+    528,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1041"
+  },
+  {
+   "id": "rx1043",
+   "rect": [
+    577,
+    550,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1043"
+  },
+  {
+   "id": "rx1045",
+   "rect": [
+    577,
+    572,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1045"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    210,
+    626,
+    282,
+    60
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r23"
+  },
+  {
+   "id": "rx1058",
+   "rect": [
+    210,
+    684,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1058"
+  },
+  {
+   "id": "rx1059",
+   "rect": [
+    120,
+    719,
+    374,
+    54
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx1059"
+  },
+  {
+   "id": "rx1050",
+   "rect": [
+    119,
+    773,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1050"
+  },
+  {
+   "id": "rx1051",
+   "rect": [
+    144,
+    792,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1051"
+  },
+  {
+   "id": "rx1053",
+   "rect": [
+    144,
+    814,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1053"
+  },
+  {
+   "id": "rx1055",
+   "rect": [
+    144,
+    836,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1055"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    643,
+    626,
+    282,
+    43
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r18"
+  },
+  {
+   "id": "rx1068",
+   "rect": [
+    643,
+    684,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1068"
+  },
+  {
+   "id": "rx1069",
+   "rect": [
+    553,
+    719,
+    374,
+    54
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:rx1069"
+  },
+  {
+   "id": "rx1060",
+   "rect": [
+    552,
+    773,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1060"
+  },
+  {
+   "id": "rx1061",
+   "rect": [
+    577,
+    792,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1061"
+  },
+  {
+   "id": "r31",
+   "rect": [
+    210,
+    891,
+    282,
+    42
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r31"
+  },
+  {
+   "id": "rx1078",
+   "rect": [
+    210,
+    949,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1078"
+  },
+  {
+   "id": "r33",
+   "rect": [
+    116,
+    982,
+    381,
+    69
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r33"
+  },
+  {
+   "id": "rx1070",
+   "rect": [
+    119,
+    1037,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1070"
+  },
+  {
+   "id": "rx1071",
+   "rect": [
+    144,
+    1056,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1071"
+  },
+  {
+   "id": "rx1073",
+   "rect": [
+    144,
+    1078,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1073"
+  },
+  {
+   "id": "rx1075",
+   "rect": [
+    144,
+    1100,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1075"
+  },
+  {
+   "id": "r37",
+   "rect": [
+    643,
+    891,
+    282,
+    42
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r37"
+  },
+  {
+   "id": "rx1088",
+   "rect": [
+    643,
+    949,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1088"
+  },
+  {
+   "id": "r39",
+   "rect": [
+    550,
+    982,
+    381,
+    69
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r39"
+  },
+  {
+   "id": "rx1080",
+   "rect": [
+    552,
+    1037,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1080"
+  },
+  {
+   "id": "rx1081",
+   "rect": [
+    577,
+    1056,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1081"
+  },
+  {
+   "id": "rx1083",
+   "rect": [
+    577,
+    1078,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1083"
+  },
+  {
+   "id": "r36",
+   "rect": [
+    210,
+    1151,
+    282,
+    52
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r36"
+  },
+  {
+   "id": "rx1098",
+   "rect": [
+    210,
+    1209,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1098"
+  },
+  {
+   "id": "r44",
+   "rect": [
+    115,
+    1246,
+    383,
+    70
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r44"
+  },
+  {
+   "id": "rx1090",
+   "rect": [
+    119,
+    1301,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1090"
+  },
+  {
+   "id": "rx1091",
+   "rect": [
+    144,
+    1320,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1091"
+  },
+  {
+   "id": "rx1093",
+   "rect": [
+    144,
+    1342,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1093"
+  },
+  {
+   "id": "rx1095",
+   "rect": [
+    144,
+    1364,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1095"
+  },
+  {
+   "id": "r42",
+   "rect": [
+    643,
+    1151,
+    282,
+    46
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r42"
+  },
+  {
+   "id": "rx1108",
+   "rect": [
+    643,
+    1209,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1108"
+  },
+  {
+   "id": "r48",
+   "rect": [
+    549,
+    1246,
+    381,
+    69
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r48"
+  },
+  {
+   "id": "rx1100",
+   "rect": [
+    552,
+    1301,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1100"
+  },
+  {
+   "id": "rx1101",
+   "rect": [
+    577,
+    1320,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1101"
+  },
+  {
+   "id": "rx1103",
+   "rect": [
+    577,
+    1342,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1103"
+  },
+  {
+   "id": "rx1105",
+   "rect": [
+    577,
+    1364,
+    126,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "tracking": -0.03,
+   "unit": "book:LR0073:ab:rx1105"
+  },
+  {
+   "id": "rx1106",
+   "rect": [
+    727,
+    1364,
+    198,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1106"
+  },
+  {
+   "id": "r51",
+   "rect": [
+    1227,
+    94,
+    295,
+    52
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r51"
+  },
+  {
+   "id": "rx1118",
+   "rect": [
+    1227,
+    146,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1118"
+  },
+  {
+   "id": "r57",
+   "rect": [
+    1132,
+    191,
+    381,
+    68
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r57"
+  },
+  {
+   "id": "rx1110",
+   "rect": [
+    1135,
+    245,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1110"
+  },
+  {
+   "id": "rx1111",
+   "rect": [
+    1160,
+    264,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1111"
+  },
+  {
+   "id": "rx1113",
+   "rect": [
+    1160,
+    286,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1113"
+  },
+  {
+   "id": "rx1115",
+   "rect": [
+    1160,
+    308,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1115"
+  },
+  {
+   "id": "r52",
+   "rect": [
+    1660,
+    98,
+    295,
+    44
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r52"
+  },
+  {
+   "id": "rx1128",
+   "rect": [
+    1660,
+    150,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1128"
+  },
+  {
+   "id": "r53",
+   "rect": [
+    1565,
+    191,
+    381,
+    68
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "right": 1941,
+   "unit": "book:LR0073:ab:r53"
+  },
+  {
+   "id": "rx1120",
+   "rect": [
+    1568,
+    245,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1120"
+  },
+  {
+   "id": "rx1121",
+   "rect": [
+    1593,
+    264,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1121"
+  },
+  {
+   "id": "rx1123",
+   "rect": [
+    1593,
+    286,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1123"
+  },
+  {
+   "id": "rx1125",
+   "rect": [
+    1593,
+    308,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1125"
+  },
+  {
+   "id": "r60",
+   "rect": [
+    1227,
+    362,
+    281,
+    43
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r60"
+  },
+  {
+   "id": "rx1138",
+   "rect": [
+    1227,
+    420,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1138"
+  },
+  {
+   "id": "r63",
+   "rect": [
+    1132,
+    455,
+    381,
+    68
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r63"
+  },
+  {
+   "id": "rx1130",
+   "rect": [
+    1135,
+    509,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1130"
+  },
+  {
+   "id": "rx1131",
+   "rect": [
+    1160,
+    528,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1131"
+  },
+  {
+   "id": "rx1133",
+   "rect": [
+    1160,
+    550,
+    348,
+    23
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1133"
+  },
+  {
+   "id": "rx1135",
+   "rect": [
+    1160,
+    572,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1135"
+  },
+  {
+   "id": "r62",
+   "rect": [
+    1660,
+    363,
+    281,
+    44
+   ],
+   "family": "titulo",
+   "xh": 15,
+   "unit": "book:LR0073:ab:r62"
+  },
+  {
+   "id": "rx1148",
+   "rect": [
+    1660,
+    415,
+    150,
+    34
+   ],
+   "family": "texto",
+   "xh": 11,
+   "unit": "book:LR0073:ab:rx1148"
+  },
+  {
+   "id": "r66",
+   "rect": [
+    1565,
+    455,
+    381,
+    69
+   ],
+   "family": "texto",
+   "align": "justify",
+   "xh": 9,
+   "maxStretch": 2.4,
+   "unit": "book:LR0073:ab:r66"
+  },
+  {
+   "id": "rx1140",
+   "rect": [
+    1568,
+    509,
+    96,
+    20
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1140"
+  },
+  {
+   "id": "rx1141",
+   "rect": [
+    1593,
+    528,
+    348,
+    26
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0073:ab:rx1141"
+  }
+ ]
+}

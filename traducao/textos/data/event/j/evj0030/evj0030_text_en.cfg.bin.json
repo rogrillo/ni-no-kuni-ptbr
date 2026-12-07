@@ -1,0 +1,75 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/j/evj0030/evj0030_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4b2923dd2b50e75e746c9ab46f33b309cae90f1f88fb57673af70e936e513da4",
+  "bytes": 1184
+ },
+ "beta": {
+  "sha256": "f97210088a130e15124d4f6f5fd0d3560463816feafb61ab71eb9f0603e02aaa",
+  "bytes": 1168
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ora, ora... É você, a famosa Alicia.\\nA que devo este... prazer?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073239996962:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Entendo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Então veio para lutar?\\nQue insensatez. E você, uma Grande Sábia...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O que espera conseguir?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071569403686:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Você sabe que toda magia é impotente diante de mim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071569403686:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Menina tola... Tenho o lugar perfeito para você.\\nUma prisão de escuridão eterna!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071989157479:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

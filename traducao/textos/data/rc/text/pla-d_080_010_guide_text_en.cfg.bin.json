@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_080_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b7725cd0ad30e659495bb8771687bd4bd4c35fee934a7374ed21d4195e4261c0",
+  "bytes": 864
+ },
+ "beta": {
+  "sha256": "0004565f6a9e9a956c042266bd13802d9149b65b5274b6762be7eaaf30943ca7",
+  "bytes": 880
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Encontre um pouco de moderação na Enseada dos Náufragos!",
+   "refs": [
+    "TEXT_INFO:18446744073074620449:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Vá até o cais e devolva ao ladrão a moderação perdida!",
+   "refs": [
+    "TEXT_INFO:1127147931:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Aproxime-se do baú de tesouro verde!",
+   "refs": [
+    "TEXT_INFO:875157773:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "spread": "LR0162",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Enseada dos Náufragos / Lições para Aspirantes a Mago 13 (O Templo dos Desafios; O Sábio Supremo)",
+ "manter": [
+  {
+   "rect": [
+    1541,
+    166,
+    34,
+    24
+   ],
+   "motivo": "numeral \"13\" do título (arte)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "b195fd53ae82bac9",
+ "preservadas": [
+  {
+   "id": "b2",
+   "rect": [
+    489,
+    186,
+    27,
+    12
+   ],
+   "motivo": "ornamento sob a faixa do título (arte)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    123,
+    817,
+    731,
+    94
+   ],
+   "motivo": "faixa escura Essential Information e primeira linha da ficha juntos (texto em @x101, @x102 e @x103)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    147,
+    909,
+    439,
+    20
+   ],
+   "motivo": "segunda linha da ficha (texto em @x102 e @x103)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    123,
+    934,
+    641,
+    29
+   ],
+   "motivo": "terceira linha da ficha (texto em @x104 e @x105)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1576,
+    326,
+    128,
+    18
+   ],
+   "motivo": "borda inferior da faixa curva do título (arte)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1272,
+    386,
+    566,
+    339
+   ],
+   "motivo": "texto de O Templo dos Desafios (texto em @x111)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1272,
+    734,
+    134,
+    17
+   ],
+   "motivo": "última linha \"to become sages.\" (texto em @x111)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1445,
+    824,
+    79,
+    14
+   ],
+   "motivo": "borda superior da faixa de The Supreme Sage (arte)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    1384,
+    836,
+    300,
+    12
+   ],
+   "motivo": "borda superior da faixa de The Supreme Sage (arte)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    306,
+    136,
+    386,
+    58
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 16.5,
+   "firstBase": 174,
+   "residuoOk": "ornamento da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0162:b:r1"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    526,
+    314,
+    394,
+    76
+   ],
+   "family": "titulo",
+   "xh": 13.5,
+   "unit": "book:LR0162:b:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    624,
+    424,
+    274,
+    274
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0162:b:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0162:b:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    44,
+    700,
+    52,
+    550
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0162:b:r6"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    556,
+    1066,
+    320,
+    66
+   ],
+   "family": "titulo",
+   "xh": 12,
+   "unit": "book:LR0162:b:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    530,
+    1152,
+    364,
+    114
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0162:b:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1363,
+    130,
+    388,
+    40
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0162:b:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1370,
+    272,
+    374,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 15.5,
+   "firstBase": 308,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0162:b:r13"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0162:b:r17"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    1964,
+    746,
+    40,
+    368
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "residuoOk": "borda inferior do selo 13 (arte); sem tinta inglesa",
+   "unit": "book:LR0162:b:r18"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1370,
+    842,
+    374,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 15.5,
+   "firstBase": 878,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0162:b:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    1268,
+    948,
+    410,
+    296
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     5,
+     11
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0162:b:r22"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    396,
+    812,
+    238,
+    56
+   ],
+   "family": "titulo",
+   "align": "center",
+   "claro": true,
+   "arco": 14,
+   "ink": [
+    178,
+    60,
+    42
+   ],
+   "xh": 10.2,
+   "firstBase": 845,
+   "restoCor": 25,
+   "residuoOk": "borda da faixa escura (arte); sem tinta inglesa",
+   "unit": "book:LR0162:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    144,
+    884,
+    352,
+    48
+   ],
+   "family": "texto",
+   "xh": 8.4,
+   "unit": "book:LR0162:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    526,
+    884,
+    368,
+    48
+   ],
+   "family": "texto",
+   "xh": 8.4,
+   "unit": "book:LR0162:b:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    144,
+    936,
+    352,
+    26
+   ],
+   "family": "texto",
+   "xh": 8.4,
+   "unit": "book:LR0162:b:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    526,
+    936,
+    368,
+    26
+   ],
+   "family": "texto",
+   "xh": 8.4,
+   "unit": "book:LR0162:b:rx105"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1268,
+    382,
+    576,
+    374
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     4,
+     14
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0162:b:rx111"
+  }
+ ]
+}

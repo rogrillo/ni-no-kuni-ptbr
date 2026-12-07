@@ -1,0 +1,195 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0020/evb0020_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "24259c5561de2fc233a02469bc2efb67f123aa39fedbbf4c58f51c0a3d03fa91",
+  "bytes": 2704
+ },
+ "beta": {
+  "sha256": "4bbc5aa139c5f776d758f505ba47526db10caab97a78e97e17892702ac5dddea",
+  "bytes": 2800
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Pra mim, parece um caso clássico de coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:597195650:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "\"Coração partido...\"? Você quer dizer aquela coisa de que você estava falando antes?",
+   "refs": [
+    "EVENT_TEXT_INFO:1826221381:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Exatamente.",
+   "refs": [
+    "EVENT_TEXT_INFO:1975704580:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "As pessoas de coração partido são aquelas que\\ntiveram parte do coração roubada.",
+   "refs": [
+    "EVENT_TEXT_INFO:1975704580:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Os coitados não são mais os mesmos...\\nFicam esquisitos e não servem pra nada, ficam sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:1975704580:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Então, o coração dele foi partido por...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1592758215:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Presta atenção, vai? É o Shadar, ora! Se alguém tenta enfrentá-lo ou faz qualquer coisa de que ele não goste...",
+   "refs": [
+    "EVENT_TEXT_INFO:1207221894:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "...ele despedaça o coração da pessoa pra que ela não consiga\\nreagir!",
+   "refs": [
+    "EVENT_TEXT_INFO:1207221894:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Nossa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072642929225:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Mas... se ele ficar assim, não vamos conseguir entrar em Ding Dong Dell!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072642929225:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Então é melhor você curá-lo, né, Ollie?\\nHora de consertar o seu primeiro coração partido!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Consertar? Mas como eu faço isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Bem, você não pode fazer isso agora.\\nPrecisamos de algumas coisas antes...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Mas eu conheço um velho que tem exatamente o que a gente precisa! Sou mesmo útil, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Um velho? Que velho?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Como assim, \"que velho\"? O Velho, ora! Ele mora numa floresta ao norte daqui. Bem profunda e bem escura, ela é!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "É por isso que chamam de Floresta Profunda e Escura!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Faz sentido, eu acho...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

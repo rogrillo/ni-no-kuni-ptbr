@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-g_070_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9d3f4855ad364255e3790b861d05a289eb660979ef3a1a0500456b1a15de0ed4",
+  "bytes": 768
+ },
+ "beta": {
+  "sha256": "c5d79905428d38c05f0941435704321929c307e769d2314ab57a18e9c7e42d72",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Vá até a ilha marcada no mapa das pedras!",
+   "refs": [
+    "TEXT_INFO:18446744073376761709:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Confira o mapa das pedras na Montanha da Caveira!",
+   "refs": [
+    "TEXT_INFO:1965250263:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

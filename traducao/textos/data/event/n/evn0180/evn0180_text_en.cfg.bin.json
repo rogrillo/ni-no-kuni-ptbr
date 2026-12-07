@@ -1,0 +1,109 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0180/evn0180_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a3c750658a4cc3a087ef36656788fa97c0977db72d6430bcfa5746749c8ddb2a",
+  "bytes": 1584
+ },
+ "beta": {
+  "sha256": "501b72d9a0bf8a9d8fe80ee83102a6209e3203fe65f562724b934cceb7885c77",
+  "bytes": 1616
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Exatamente como a profecia previu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073113141321:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Muito bem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073113141321:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073564771210:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Onde é isto, afinal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073412141771:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Olha!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072116007948:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Ah, não...\\nTô com um mau pressentimento...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072503641421:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Ela está... mudando...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071884117646:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "(arfa)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071732537295:0/2",
+    "EVENT_TEXT_INFO:229718784:0/2",
+    "EVENT_TEXT_INFO:18446744072638408589:0/2",
+    "EVENT_TEXT_INFO:18446744073059210956:0/2",
+    "EVENT_TEXT_INFO:18446744073475835151:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Cassiopeia! Você não pode destruir o mundo!\\nNão vou deixar você!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073357947982:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

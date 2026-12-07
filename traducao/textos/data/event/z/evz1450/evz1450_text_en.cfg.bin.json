@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1450/evz1450_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "667147f9286d29944a238750c6661d14dc305b8fa8587112cc57f27ff12cea17",
+  "bytes": 672
+ },
+ "beta": {
+  "sha256": "8f0e48bb9e4537351c9b826bfacfa20e3181fc28bb0e943719283ada440cb1b9",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba! Nunca vi um dragão tão grande, rapaz!\\nO bendito parece bem feroz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Nossa única esperança é veneno, Ollie. Dragões odeiam essa coisa, sabe. Espera ele baixar a guarda e manda o Swaine encher o danado dessa gosma podre, né!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

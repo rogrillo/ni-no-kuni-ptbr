@@ -1,0 +1,401 @@
+{
+ "spread": "LR0163",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 7 — Regiões do Mundo: Lições para Aspirantes a Mago 14 (A Costa dos Naufrágios; O Cofre das Lágrimas) e 15 (A Cultura da Pedra)",
+ "manter": [
+  {
+   "rect": [
+    494,
+    166,
+    34,
+    24
+   ],
+   "motivo": "numeral \"14\" do título (arte)"
+  },
+  {
+   "rect": [
+    1541,
+    166,
+    34,
+    24
+   ],
+   "motivo": "numeral \"15\" do título (arte)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "3eef304cc5825b4a",
+ "preservadas": [
+  {
+   "id": "b3",
+   "rect": [
+    580,
+    331,
+    70,
+    13
+   ],
+   "motivo": "borda inferior da faixa curva do título (arte)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    224,
+    386,
+    567,
+    132
+   ],
+   "motivo": "início do texto de Costa dos Naufrágios (texto em @x101)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    223,
+    518,
+    575,
+    288
+   ],
+   "motivo": "fim do texto de Costa dos Naufrágios e ilustração juntos (texto em @x101)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    225,
+    985,
+    566,
+    79
+   ],
+   "motivo": "topo do texto de O Cofre das Lágrimas (texto em @x102)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    228,
+    1065,
+    563,
+    269
+   ],
+   "motivo": "resto do texto de O Cofre das Lágrimas e ilustração juntos (texto em @x103)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1620,
+    313,
+    36,
+    15
+   ],
+   "motivo": "borda inferior da faixa curva do título (arte)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1256,
+    368,
+    596,
+    594
+   ],
+   "motivo": "subtítulo e texto de As Origens da Cultura da Pedra juntos (texto em @x111, @x112, @x113 e @x114)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1256,
+    1037,
+    596,
+    241
+   ],
+   "motivo": "subtítulo e texto de Guardiões da Cidade juntos (texto em @x115 e @x116)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "região bloqueada (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    316,
+    130,
+    388,
+    40
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0163:b:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    304,
+    272,
+    380,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 15.5,
+   "firstBase": 308,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:r2"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    304,
+    858,
+    380,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 15.5,
+   "firstBase": 894,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:r6"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    44,
+    444,
+    52,
+    232
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0163:b:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    44,
+    746,
+    52,
+    368
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda inferior do selo 14 (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1363,
+    130,
+    388,
+    40
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0163:b:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1370,
+    256,
+    374,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 15.5,
+   "firstBase": 292,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:r12"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1964,
+    444,
+    40,
+    232
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0163:b:r15"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1964,
+    746,
+    40,
+    368
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "residuoOk": "borda inferior do selo 15 (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:r16"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    220,
+    382,
+    576,
+    374
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     6,
+     14
+    ]
+   ],
+   "maxStretch": 2.4,
+   "residuoOk": "ilustração do navio contornada pelo texto (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    220,
+    980,
+    576,
+    84
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0163:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    624,
+    1062,
+    172,
+    272
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0163:b:rx103"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1360,
+    362,
+    460,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "residuoOk": "ilustração da pedra-guia adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1358,
+    408,
+    496,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "residuoOk": "ilustração da pedra-guia adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1252,
+    576,
+    602,
+    168
+   ],
+   "family": "texto",
+   "align": "justify",
+   "shape": [
+    [
+     1,
+     0
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0163:b:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1252,
+    750,
+    602,
+    216
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     2,
+     8
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0163:b:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1380,
+    1034,
+    340,
+    34
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 12,
+   "residuoOk": "ilustração adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0163:b:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1252,
+    1078,
+    602,
+    204
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0163:b:rx116"
+  }
+ ]
+}

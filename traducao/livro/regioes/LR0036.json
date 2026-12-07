@@ -1,0 +1,438 @@
+{
+ "spread": "LR0036",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Magias — Runas n.º 51 e 52",
+ "limpar": [
+  {
+   "rect": [
+    212,
+    1093,
+    392,
+    87
+   ],
+   "motivo": "vestígios claros do texto das edições no papel branco (o X é refeito depois pelo risco)"
+  },
+  {
+   "rect": [
+    116,
+    1180,
+    488,
+    125
+   ],
+   "motivo": "vestígios claros do texto das edições no papel branco (o X é refeito depois pelo risco)"
+  },
+  {
+   "rect": [
+    187,
+    1010,
+    629,
+    53
+   ],
+   "motivo": "vestígios claros da legenda no papel branco (o X é refeito depois pelo risco)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "615cd6679c3923f5",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    0,
+    0,
+    1048,
+    8
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    0,
+    65,
+    981,
+    280
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    622,
+    564,
+    50
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    59,
+    721,
+    21,
+    16
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    59,
+    769,
+    510,
+    19
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    59,
+    804,
+    518,
+    25
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    53,
+    824,
+    531,
+    20
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    54,
+    850,
+    588,
+    73
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    53,
+    920,
+    619,
+    20
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    60,
+    936,
+    620,
+    20
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    59,
+    953,
+    616,
+    15
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    53,
+    988,
+    649,
+    19
+   ],
+   "motivo": "X cinza, escrita fictícia, arte da runa e moldura (a runa e o nome estão em @x1 e @20)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    842,
+    1314,
+    68,
+    12
+   ],
+   "motivo": "X cinza, rodapé e número da página"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    68,
+    1410,
+    892,
+    14
+   ],
+   "motivo": "X cinza, rodapé e número da página"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    59,
+    1431,
+    942,
+    17
+   ],
+   "motivo": "X cinza, rodapé e número da página"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    0,
+    1448,
+    1019,
+    22
+   ],
+   "motivo": "X cinza, rodapé e número da página"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    147,
+    1093,
+    662,
+    97
+   ],
+   "motivo": "caixas automáticas com texto e ilustração juntos (texto em @x2)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    122,
+    1185,
+    776,
+    130
+   ],
+   "motivo": "caixas automáticas com texto e ilustração juntos (texto em @x2)"
+  },
+  {
+   "id": "b24",
+   "rect": [
+    1574,
+    184,
+    66,
+    12
+   ],
+   "motivo": "ornamento da cartela (sem texto)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    262,
+    652,
+    510,
+    100
+   ],
+   "motivo": "página bloqueada (estado antes de aprender a runa): só escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1312,
+    652,
+    514,
+    104
+   ],
+   "motivo": "página bloqueada (estado antes de aprender a runa): só escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx1",
+   "rect": [
+    723,
+    127,
+    117,
+    95
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0036:b:rx1"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    288,
+    192,
+    362,
+    55
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 360,
+   "refs": [
+    "magic_text#56"
+   ],
+   "residuoOk": "X cinza e moldura cruzam a borda da caixa; sem tinta inglesa (1:1)",
+   "unit": "book:LR0036:b:r20"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    44,
+    604,
+    48,
+    76
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0036:b:r21"
+  },
+  {
+   "id": "r22",
+   "rect": [
+    40,
+    700,
+    48,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0036:b:r22"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    187,
+    1010,
+    629,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "residuoOk": "o X cinza cruza a borda da caixa (comum às edições, mantido fora da caixa); sem tinta inglesa (1:1)",
+   "limit": 800,
+   "unit": "book:LR0036:b:r13"
+  },
+  {
+   "id": "rx2",
+   "rect": [
+    116,
+    1093,
+    488,
+    212
+   ],
+   "family": "texto",
+   "shape": [
+    [
+     3,
+     232
+    ]
+   ],
+   "rightEn": [
+    [
+     1,
+     7
+    ]
+   ],
+   "artDelta": 120,
+   "residuoOk": "o X cinza cruza a borda da caixa (comum às edições, mantido fora da caixa); sem tinta inglesa (1:1)",
+   "unit": "book:LR0036:b:rx2"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    1785,
+    132,
+    116,
+    100
+   ],
+   "family": "titulo",
+   "align": "center",
+   "atlas": true,
+   "unit": "book:LR0036:b:r23"
+  },
+  {
+   "id": "r25",
+   "rect": [
+    1447,
+    192,
+    162,
+    55
+   ],
+   "family": "titulo",
+   "align": "center",
+   "refs": [
+    "magic_text#141"
+   ],
+   "limit": 330,
+   "unit": "book:LR0036:b:r25"
+  },
+  {
+   "id": "r26",
+   "rect": [
+    1960,
+    596,
+    48,
+    84
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0036:b:r26"
+  },
+  {
+   "id": "r27",
+   "rect": [
+    1960,
+    696,
+    48,
+    304
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "limit": 300,
+   "unit": "book:LR0036:b:r27"
+  },
+  {
+   "id": "r28",
+   "rect": [
+    1276,
+    1010,
+    574,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 800,
+   "unit": "book:LR0036:b:r28"
+  },
+  {
+   "id": "r29",
+   "rect": [
+    1171,
+    1093,
+    463,
+    246
+   ],
+   "family": "texto",
+   "shape": [
+    [
+     3,
+     0
+    ]
+   ],
+   "unit": "book:LR0036:b:r29"
+  }
+ ]
+}

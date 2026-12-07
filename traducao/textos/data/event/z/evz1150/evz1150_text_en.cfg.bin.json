@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1150/evz1150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e8e3465f16aa92fc80cf8cedc3747e5ccf6bcdf7f196ad44a1b4487792f6b613",
+  "bytes": 704
+ },
+ "beta": {
+  "sha256": "2537839f1cbfc77dedddf3eb06baa31acb64a17a210d9e1584ae6953f3e41c3e",
+  "bytes": 688
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Eca... Odeio cobras, odeio mesmo... Não deixa essa coisa nojenta chegar perto de mim, Ollie! Eu desmaio!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Eu e minhas fobias... Pesam na minha vida, pesam... Oooh! Aí está uma ideia! Joga alguma coisa pesada em cima dessa coisa e ela logo para de rastejar! Use magia, se precisar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0120/evw0120_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "a22f4ea3688b78bed94dca7b2ac1268ca1016b7b2c3d9eb032c5e115847c154f",
+  "bytes": 416
+ },
+ "beta": {
+  "sha256": "8b73b8b2e7d79e9e064c2c3accec355e332d092d5d34ad4c20cac71ddbabab36",
+  "bytes": 416
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah, puxa... Acho que vocês estavam ocupados demais\\npensando na praia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

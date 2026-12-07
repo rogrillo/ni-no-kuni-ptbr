@@ -1,0 +1,185 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/b_010_010-d03/pla-b_010_010-d03_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f8f879692437d0604c4f917cdba5174664a519caf1327ea97a309fc27e1210c3",
+  "bytes": 3136
+ },
+ "beta": {
+  "sha256": "7289332d665cc389aa252097ba58baeeeaf0822ad7c0186edb7d0def8dc18a5c",
+  "bytes": 3152
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Primeiro feitiços, agora familiares... Você tá virando um mago de verdade, né, Ollie!?",
+   "refs": [
+    "TEXT_INFO:342452987:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Acho que sim, né!",
+   "refs": [
+    "TEXT_INFO:18446744071786478401:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Agora, que tal dar uma olhada melhor no seu novo amigo, hein?",
+   "refs": [
+    "TEXT_INFO:18446744073615641559:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Hã... Como eu faço isso, Sr. Drippy?",
+   "refs": [
+    "TEXT_INFO:1677958772:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "É moleza, rapaz! Agora, presta atenção!",
+   "refs": [
+    "TEXT_INFO:319074018:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Bom, você ainda é novato nesse negócio de magia, então tem um limite pro que consegue fazer, né?",
+   "refs": [
+    "TEXT_INFO:1763614398:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Mas continua lutando com monstros que uma hora você fica mais forte. A gente chama isso de <color:#1>subir de nível</color>, viu!",
+   "refs": [
+    "TEXT_INFO:1763614398:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Logo você deve fazer novos amigos também, então não esquece de dar uma olhada melhor neles, como eu mostrei.",
+   "refs": [
+    "TEXT_INFO:1763614398:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Pode deixar, Sr. Drippy!",
+   "refs": [
+    "TEXT_INFO:18446744073442676484:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Caramba! Eu sabia que tinha esquecido de te contar uma coisa sobre os familiares!",
+   "refs": [
+    "TEXT_INFO:18446744073048621741:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Hã? O que foi?",
+   "refs": [
+    "TEXT_INFO:1100108567:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Isto é importante, Ollie, então escuta direitinho, tá?",
+   "refs": [
+    "TEXT_INFO:915760001:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Eu te mostrei como seus familiares podem usar <color:#1>truques</color>, não mostrei?",
+   "refs": [
+    "TEXT_INFO:915760001:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Bom, conforme os pequeninos ficam mais fortes, vão aprendendo truques novos!",
+   "refs": [
+    "TEXT_INFO:915760001:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Enfim, o importante é colocar o truque na roda de comandos do familiar. Se não colocar, não vai conseguir usar. Simples assim.",
+   "refs": [
+    "TEXT_INFO:18446744072198354664:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Tá bom, acho que entendi!",
+   "refs": [
+    "TEXT_INFO:1021683538:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Não deixe de me contar como vai sua jornada, meu jovem.",
+   "refs": [
+    "TEXT_INFO:1209260952:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

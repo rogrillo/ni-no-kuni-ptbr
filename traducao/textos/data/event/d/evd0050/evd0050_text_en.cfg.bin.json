@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/d/evd0050/evd0050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1f29c4c49c56a5d88ba50219deaeb3f5efe685fc8a3ae14b61d71492437fe4cf",
+  "bytes": 1696
+ },
+ "beta": {
+  "sha256": "e2f5b5d64222074c29e7188cb8376ecd2c650047010f268bbbfb7ad5778c80d9",
+  "bytes": 1680
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Então estas são as fontes de leite?\\nNossa, é leite de verdade? Sério?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hi hi!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Claro! O leite mais fresco e cremoso que existe! E tem tanto que você pode continuar tentando até acertar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Continuar tentando?\\nVocê acha que eu não consigo, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Não foi por mal! Vamos, você precisa conjurar um pouco de queijo. Concentre-se.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Agora, você sabe como se faz queijo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Claro, você esquenta um pouco de leite, depois põe limão e sal, tira a parte sólida de cima e ela vira\\nqueijo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Caramba! Um verdadeiro queijeiro, você!\\nEntão vai ser mamão com queijo!\\nSó precisa do feitiço certo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Claro.\\nDeixa eu dar uma olhada...",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

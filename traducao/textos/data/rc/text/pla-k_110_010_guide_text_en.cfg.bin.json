@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_110_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f0a675dd71bb28a09bbebc26b58177e4e857527b145c6d55b0dc3d5949886dcc",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "48f69770b737e72c825694f42e350969515f15dad413a73629da938e4bd17458",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Faça o Clarion soar por todos os Pântanos do Miasma!",
+   "refs": [
+    "TEXT_INFO:18446744071901122594:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0130/evb0130_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5a9551021d511c0871af8c7f4f5b5fe8c3be48820c1fdc10f89aed576b17a6da",
+  "bytes": 3520
+ },
+ "beta": {
+  "sha256": "052890a710c2c241517f7715aedd2c1aed1fe7ad30dbd91309a5a7433bd63110",
+  "bytes": 3584
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Hmm!\\nVocê fez bem em acalmar o Guardião da Floresta.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072246793298:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "E encontrei o que procurava...\\nMas antes, um presente, como agradecimento.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072246793298:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Puxa!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071628998545:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Você está com tudo, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072013379280:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Confio a você um dos meus companheiros mais próximos:\\na Pedra Falante.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072849510742:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Seu conhecimento do nosso mundo rivaliza até com o meu.\\nPensei que poderia ajudá-lo em sua jornada.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073299657365:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Tenho certeza de que, se pedir com educação, ela lhe dirá tudo o que quiser saber.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071964423706:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "E a outra coisa... o Medalhão—\\nfoi para isso que veio, não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:2031267611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "É um receptáculo para fragmentos do coração humano...",
+   "refs": [
+    "EVENT_TEXT_INFO:1611243098:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Para socorrer os de coração partido, você precisará do Medalhão e das magias necessárias para usá-lo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072276584971:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Também as darei a você.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072276584971:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Muito obrigado, Velho Pai Carvalho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071591164360:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Hmm! Que criança bem-educada!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071975258249:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "...Ao contrário de certas pessoas que eu poderia citar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071975258249:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "O q— Eu— Tá bom, tá bom!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073036455502:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Valeu, Cara de Casca!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073036455502:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Hmm, certas coisas são imutáveis como a floresta...\\nNão importa. É melhor irem andando.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072887103247:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Agora, garoto... venha me ver de vez em quando e me conte de suas viagens.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072887103247:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Aguardo notícias do seu progresso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072887103247:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Mm-hmm. Sim, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073270672588:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Vamos indo, que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:2069107010:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Hora de voltar a Ding Dong Dell\\ne consertar um coração partido!",
+   "refs": [
+    "EVENT_TEXT_INFO:206774740:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Tá bom!",
+   "refs": [
+    "EVENT_TEXT_INFO:1649352707:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

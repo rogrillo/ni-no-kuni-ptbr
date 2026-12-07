@@ -1,0 +1,205 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/m/evm0050/evm0050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "fdd82b867250e176531428da40662c30aa40f83675f3ff2c09ee6feb84d91a91",
+  "bytes": 3232
+ },
+ "beta": {
+  "sha256": "da60fa02f3d866853218157be7739f026f049c3fd56a5fe5e147c4f7ed32037f",
+  "bytes": 3264
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Maná...",
+   "refs": [
+    "EVENT_TEXT_INFO:777132581:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "A Magia Proibida.",
+   "refs": [
+    "EVENT_TEXT_INFO:777132581:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "O dobre de finados deste mundo decaído.",
+   "refs": [
+    "EVENT_TEXT_INFO:1498753715:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "De fato...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072263173866:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Soa de novo, como outrora soou para Nazcaä.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072263173866:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Cada vez que este mundo acaba, é impossível não recordar o nome daquela terra abandonada.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072381085611:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "O nome que recordo é \"Shadar\".",
+   "refs": [
+    "EVENT_TEXT_INFO:1624368853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Aquele a quem chamamos de \"Executor\".",
+   "refs": [
+    "EVENT_TEXT_INFO:1624368853:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Dar fim a este mundo era o dever dele.",
+   "refs": [
+    "EVENT_TEXT_INFO:1624368853:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Uma tarefa para a qual se mostrou claramente incapaz.\\nE nem falarei de sua duplicidade...",
+   "refs": [
+    "EVENT_TEXT_INFO:2043336596:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "E pensar que ele compartilhava a alma com o \"salvador\"!\\nE que escondeu isso de nós!",
+   "refs": [
+    "EVENT_TEXT_INFO:1390904407:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Parece que a humanidade decepcionou\\nVossa Radiância mais uma vez.",
+   "refs": [
+    "EVENT_TEXT_INFO:1274852630:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "No fim... o Djinn das Trevas tentou salvar este mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:915095891:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Proteger as mesmas criaturas\\nque o lançaram no desespero...",
+   "refs": [
+    "EVENT_TEXT_INFO:1099723205:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Não admitirei desafios!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073047187583:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Todos que desafiarem nossa vontade perecerão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072359121129:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "O mortal que compartilhava a alma com Shadar\\nainda respira.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072359121129:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Se ele também decidir desafiar nossa vontade...",
+   "refs": [
+    "EVENT_TEXT_INFO:837190986:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "...sua recompensa será a morte, rápida e certa.",
+   "refs": [
+    "EVENT_TEXT_INFO:1189197276:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

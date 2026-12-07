@@ -1,0 +1,213 @@
+{
+ "spread": "LR0096",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Lições para Aspirantes a Mago 10 (Pesadelos) e 11 (Toda Criatura Tem uma Fraqueza)",
+ "atlasOwn": false,
+ "skeleton": "d1961dc45cd3400b",
+ "preservadas": [
+  {
+   "id": "a3",
+   "rect": [
+    209,
+    371,
+    595,
+    75
+   ],
+   "motivo": "subtítulo e início do texto juntos pela caixa automática (texto em @x101 e @x102)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    209,
+    446,
+    596,
+    336
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    1415,
+    235,
+    261,
+    28
+   ],
+   "motivo": "borda superior da faixa do título (sem texto)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    1352,
+    307,
+    336,
+    21
+   ],
+   "motivo": "borda inferior da faixa do título (sem texto)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    316,
+    130,
+    388,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0096:ab:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    338,
+    252,
+    334,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "unit": "book:LR0096:ab:r2"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    412,
+    60,
+    268
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0096:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    40,
+    696,
+    64,
+    416
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0096:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    1363,
+    130,
+    388,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0096:ab:r7"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    1364,
+    256,
+    376,
+    52
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "xh": 12.6,
+   "residuoOk": "borda interna da faixa curva do título (preservada); sem tinta inglesa",
+   "unit": "book:LR0096:ab:r9"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1960,
+    412,
+    48,
+    268
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0096:ab:r11"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    1400,
+    683,
+    308,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0096:ab:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    1250,
+    730,
+    610,
+    612
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0096:ab:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    1960,
+    696,
+    48,
+    416
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0096:ab:r14"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    209,
+    365,
+    595,
+    38
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0096:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    209,
+    408,
+    598,
+    382
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0096:ab:rx102"
+  }
+ ]
+}

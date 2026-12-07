@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0030/evf0030_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8d01db6e84dbe5cc4cf865160c54b40af84469e86094a79d85bee25410fc5a26",
+  "bytes": 1712
+ },
+ "beta": {
+  "sha256": "2847feae45401ce33f08f5664a75d029088b1a93218921b056cee0dc7b5cf00e",
+  "bytes": 1728
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Abram caminho para o cortejo real!\\nDepressa! Liberem a passagem, ordeno!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071900611211:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Pelo amor de Deus, entrem!\\nVamos! Por aqui! Andem!!!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071783773130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Mexam-se! O Príncipe está chegando! A seus postos! Vamos! E aplaudam, se tiverem amor à vida!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072201412617:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Um cortejo real...? Aqui?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072619069768:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O que está acontecendo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073445377935:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Corram, se quiserem viver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073095894092:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Temos que ir! AGORA!",
+   "refs": [
+    "EVENT_TEXT_INFO:1559513219:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "T-Tá bom...",
+   "refs": [
+    "EVENT_TEXT_INFO:1173322178:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "O príncipe também é um porco!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071930095804:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Parece que sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071779424765:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Falem baixo, por favor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072230652478:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Mas é verdade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072615033727:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Bem-vindos ao paraíso dos porcos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073466506680:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

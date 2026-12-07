@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-f_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "357c6e19f5f37bb1ba695eb87d4b157b5fb8e3967cd867598fa7582802e6c40c",
+  "bytes": 864
+ },
+ "beta": {
+  "sha256": "100ec28e4db522be7b19276fd1c208753c7f3667bae06069af2d025df6238123",
+  "bytes": 864
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Reserve um tempo para explorar o mundo!",
+   "refs": [
+    "TEXT_INFO:635959226:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Levante âncora e zarpe para Hamelin!",
+   "refs": [
+    "TEXT_INFO:18446744073528410968:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Você finalmente chegou a Hamelin! Dê uma volta pela cidade!",
+   "refs": [
+    "TEXT_INFO:1815958242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

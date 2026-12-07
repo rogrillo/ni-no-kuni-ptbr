@@ -1,0 +1,199 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/a/eva0040/eva0040_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "36dadf475df70e52500bbcc10c3b8b05f375b7b8e7488f8e3295ae1f819af53b",
+  "bytes": 2784
+ },
+ "beta": {
+  "sha256": "3b78ae05533fff33b2b2e4d450b23f6c5dd8011143ec4fcfd6bb9e7934266f27",
+  "bytes": 2832
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ei, mamãe! Eu trouxe as compras!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071947420057:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 1,
+   "pt": "Obrigada, meu bem!\\nDeixa as compras na mesa, por favor?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072599458394:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 3,
+   "pt": "Ei, mamãe...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072179573531:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "Hã? Você disse algo, meu bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073366664668:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 5,
+   "pt": "Você está meio ocupada amanhã, hein...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073484420253:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 6,
+   "pt": "É, agora que você falou, tenho que ensaiar para o concerto amanhã de manhã.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073067403102:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 7,
+   "pt": "Ah, é?\\nEntão... você vai dormir cedinho, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072646469151:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 8,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1195031248:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 9,
+   "pt": "Sim, suponho que sim.",
+   "refs": [
+    "EVENT_TEXT_INFO:1195031248:1/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 10,
+   "pt": "Ah, você vai, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:1579256721:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 12,
+   "pt": "Você vai se atrasar para a escola.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071791021697:2/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 13,
+   "pt": "Nham, nham...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071910113216:0/2",
+    "EVENT_TEXT_INFO:18446744072208571714:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 14,
+   "pt": "E mastiga antes de engolir...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072628726787:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 15,
+   "pt": "(engole)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073336867717:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 16,
+   "pt": "Obrigado pelo café da manhã, mamãe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073454910148:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 17,
+   "pt": "Até mais tarde, mamãe!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073105516807:0/2",
+    "EVENT_TEXT_INFO:18446744071799134959:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 18,
+   "pt": "Tchau, meu bem! Se comporta, viu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072684312646:0/2",
+    "EVENT_TEXT_INFO:18446744071951772590:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 3,
+   "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 19,
+   "pt": "Vou me comportar!",
+   "refs": [
+    "EVENT_TEXT_INFO:1165755529:0/2",
+    "EVENT_TEXT_INFO:18446744072570222701:0/2"
+   ],
+   "estado": "reviewed",
+   "revisao": 4,
+   "ator": "usuário responsável pelo projeto"
+  }
+ ]
+}

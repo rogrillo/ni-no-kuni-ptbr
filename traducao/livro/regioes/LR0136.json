@@ -1,0 +1,345 @@
+{
+ "spread": "LR0136",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Terceiro Conto: A Fada que Não Parava de Chorar",
+ "atlasOwn": false,
+ "skeleton": "6895cdb5cf31adc1",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    59,
+    166,
+    892,
+    274
+   ],
+   "motivo": "faixa do título e abas juntos pela caixa automática (texto em @x100, @x101, @x102, @x103, @x104)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    53,
+    376,
+    844,
+    74
+   ],
+   "motivo": "subtítulo e aba juntos (texto em @x103 e @x100)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    52,
+    475,
+    843,
+    440
+   ],
+   "motivo": "corpo esquerdo superior e aba juntos (texto em @x105 e @x104)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    53,
+    919,
+    26,
+    14
+   ],
+   "motivo": "trecho da aba esquerda (coberto por @x104)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    53,
+    929,
+    514,
+    19
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    53,
+    972,
+    840,
+    358
+   ],
+   "motivo": "subtítulo inferior, corpo esquerdo e aba juntos (texto em @x106, @x107 e @x104)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    384,
+    408,
+    247,
+    43
+   ],
+   "motivo": "subtítulo \"The Teary Fairy\" (texto em @x103)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    344,
+    400,
+    12,
+    12
+   ],
+   "motivo": "marca residual perto do subtítulo (sem texto)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1977,
+    771,
+    26,
+    12
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1170,
+    839,
+    833,
+    141
+   ],
+   "motivo": "corpo direito inferior e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1229,
+    976,
+    768,
+    13
+   ],
+   "motivo": "faixa intermediária do corpo direito (texto em @x112)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1169,
+    984,
+    827,
+    18
+   ],
+   "motivo": "linha \"you go.\" do corpo direito (texto em @x112)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1169,
+    1015,
+    834,
+    259
+   ],
+   "motivo": "continuação do corpo direito e aba juntos (texto em @x112 e @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r9",
+   "rect": [
+    1164,
+    186,
+    782,
+    226
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0136:b:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0136:b:r10"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1164,
+    1318,
+    782,
+    38
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0136:b:r16"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0136:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    588
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0136:b:rx104"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    588
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0136:b:rx114"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    438,
+    186,
+    140,
+    54
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 10.5,
+   "firstBase": 206,
+   "pitch": 23,
+   "unit": "book:LR0136:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    246,
+    246,
+    524,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 22,
+   "arco": 14,
+   "firstBase": 292,
+   "pitch": 48,
+   "residuoOk": "voluta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0136:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    260,
+    406,
+    496,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0136:b:rx103"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    470,
+    782,
+    448
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0136:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    260,
+    968,
+    496,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0136:b:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    118,
+    1034,
+    782,
+    300
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0136:b:rx107"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1164,
+    836,
+    782,
+    444
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0136:b:rx112"
+  }
+ ]
+}

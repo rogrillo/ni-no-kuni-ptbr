@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz3060/evz3060_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ac71a00cf8023282ac1e963c0c5b057f89cc826f31489a7a739ac1eaff357424",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "b419dc3fd637ddba6cbfcd7e0d4c9f65f5c857e9fba64d865ff81c92a239d09f",
+  "bytes": 464
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah, droga... Droga, droga, droga! Estou com a sensação de que algo terrível vai acontecer, Ollie. É melhor ficar em guarda!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

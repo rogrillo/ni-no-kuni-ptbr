@@ -1,0 +1,125 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0105/evb0105_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9dacf696de2794823491093859403772f16792746d235511d3e766e5a47c08fe",
+  "bytes": 2224
+ },
+ "beta": {
+  "sha256": "4d852ee604aa545a906526113f60f2e026d7829add016ae403c8e54b0c5ef30f",
+  "bytes": 2176
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "É melhor eu avisar, Ollie—daqui pra frente está infestado de monstros. Cuidado pra não ser pego antes mesmo de chegar ao guardião, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Vai dar tudo certo, Sr. Drippy! Agora tenho um familiar pra me ajudar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Que coragem! Mas não esquece—se a coisa apertar, não tenha medo de lançar <color:#8>Toque Curativo</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Pode deixar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "E lembra do que o velho Cara de Tronco disse:\\no <color:#1>Menu de Magias</color> está a um toque de [gameplay][btn_squ]!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Aproveita e tenta se familiarizar também com o\\n<color:#1>Menu Principal</color>.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Não se preocupe—você não vai quebrar nada, não importa o que apertar, então pode fuçar à vontade, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "E, quando aprender novas habilidades, novas opções vão aparecer no Menu Principal. Então fica de olho e aproveita seus brinquedos novos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Caramba. É tanta coisa pra lembrar...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Você logo se acostuma, garoto! Sem problema! Agora, passando pelas <color:#1>Cachoeiras Sussurrantes</color>, rumo ao Guardião da Floresta!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Certo!\\nVamos ajudar ele a voltar ao normal!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

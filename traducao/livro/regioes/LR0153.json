@@ -1,0 +1,283 @@
+{
+ "spread": "LR0153",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Décimo Primeiro Conto: A Árvore e a Pedra (início)",
+ "atlasOwn": false,
+ "skeleton": "331b34d0f076ddf0",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    56,
+    166,
+    895,
+    288
+   ],
+   "motivo": "faixa do título, subtítulo e aba juntos (texto em @x100, @x101, @x102, @x103)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    257,
+    275,
+    500,
+    62
+   ],
+   "motivo": "título na faixa (texto em @x102)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    53,
+    376,
+    845,
+    73
+   ],
+   "motivo": "subtítulo e aba esquerda juntos (texto em @x103 e @x100)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    53,
+    469,
+    840,
+    218
+   ],
+   "motivo": "corpo esquerdo superior e aba juntos (texto em @x105 e @x100)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    452,
+    704,
+    122,
+    16
+   ],
+   "motivo": "filete ornamental esquerdo (arte)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    53,
+    738,
+    644,
+    43
+   ],
+   "motivo": "subtítulo inferior e aba esquerda juntos (texto em @x106 e @x104)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    60,
+    783,
+    20,
+    16
+   ],
+   "motivo": "trecho da aba esquerda (coberto por @x104)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    53,
+    795,
+    840,
+    252
+   ],
+   "motivo": "corpo esquerdo inferior e aba juntos (texto em @x107 e @x104)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    58,
+    1044,
+    298,
+    25
+   ],
+   "motivo": "linha \"retreated from the forest.\" (texto em @x107)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    53,
+    1078,
+    841,
+    251
+   ],
+   "motivo": "fim do corpo esquerdo e aba juntos (texto em @x107 e @x104)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1179,
+    1180,
+    199,
+    12
+   ],
+   "motivo": "sombra da ilustração abaixo do texto (sem texto inglês)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r11",
+   "rect": [
+    1164,
+    472,
+    624,
+    686
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     1,
+     4
+    ],
+    [
+     19,
+     22
+    ]
+   ],
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0153:b:r11"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0153:b:rx100"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    610
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0153:b:rx104"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    424,
+    186,
+    168,
+    54
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 9.2,
+   "firstBase": 206,
+   "pitch": 23,
+   "residuoOk": "voluta da cartela do título (arte); sem tinta inglesa",
+   "unit": "book:LR0153:b:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    246,
+    246,
+    524,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 24,
+   "arco": 14,
+   "firstBase": 316,
+   "residuoOk": "voluta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0153:b:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    180,
+    406,
+    656,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 14.2,
+   "residuoOk": "ponta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0153:b:rx103"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    468,
+    782,
+    222
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0153:b:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    260,
+    736,
+    496,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0153:b:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    118,
+    794,
+    782,
+    540
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0153:b:rx107"
+  }
+ ]
+}

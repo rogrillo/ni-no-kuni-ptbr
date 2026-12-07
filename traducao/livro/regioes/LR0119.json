@@ -1,0 +1,435 @@
+{
+ "spread": "LR0119",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Arcana): introdução ao gênero; Feras Lendárias 11 (O Enigma Rubro); Sunshine",
+ "atlasOwn": false,
+ "skeleton": "e2ee1bbc6b38ae3c",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    520,
+    292,
+    26,
+    37
+   ],
+   "motivo": "cabeçalho do gênero Arcana (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    370,
+    394,
+    566,
+    126
+   ],
+   "motivo": "lema e descrição dos Arcana juntos pela caixa automática (texto em @x107 e @x108)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    1739,
+    120,
+    94,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Arcana (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    1196,
+    452,
+    802,
+    33
+   ],
+   "motivo": "nomes das formas Grandsun, Wayward Sun e Godsun (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1122,
+    512,
+    874,
+    51
+   ],
+   "motivo": "(texto em @x101, @x102, @x103)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1123,
+    560,
+    880,
+    101
+   ],
+   "motivo": "(texto em @x101, @x102, @x103)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1195,
+    453,
+    117,
+    29
+   ],
+   "motivo": "nome da forma Grandsun (preservado)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1450,
+    453,
+    163,
+    35
+   ],
+   "motivo": "nome da forma Wayward Sun (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1764,
+    453,
+    93,
+    29
+   ],
+   "motivo": "nome da forma Godsun (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1132,
+    669,
+    211,
+    182
+   ],
+   "motivo": "(texto em @x104)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1404,
+    669,
+    223,
+    186
+   ],
+   "motivo": "(texto em @x105)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1692,
+    669,
+    201,
+    161
+   ],
+   "motivo": "(texto em @x106)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Arcana (preservada)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1634,
+    950,
+    163,
+    42
+   ],
+   "motivo": "nome da espécie Sunshine (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1492,
+    1028,
+    449,
+    222
+   ],
+   "motivo": "(texto em @x111, @x112, @x113)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1654,
+    1257,
+    98,
+    16
+   ],
+   "motivo": "(texto em @x113)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1492,
+    1277,
+    352,
+    25
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r3",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0119:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    40,
+    696,
+    64,
+    352
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0119:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    460,
+    790,
+    240,
+    38
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 466,
+   "unit": "book:LR0119:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    275,
+    919,
+    380,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0119:ab:r6"
+  },
+  {
+   "id": "r7-8",
+   "rect": [
+    315,
+    999,
+    297,
+    72
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0119:ab:r7-8"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    266,
+    1073,
+    407,
+    225
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0119:ab:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    710,
+    1244,
+    176,
+    67
+   ],
+   "family": "texto",
+   "align": "center",
+   "unit": "book:LR0119:ab:r10"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    370,
+    390,
+    566,
+    38
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0119:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    370,
+    440,
+    566,
+    86
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0119:ab:rx108"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0119:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0119:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0119:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    1681,
+    504,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0119:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0119:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0119:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0119:ab:rx106"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    1020,
+    452,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0119:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    1137,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0119:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0119:ab:rx113"
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0010/evb0010_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "daa416f74e2b13a4aa34943f36cea365733713c527cbae4dd2449b52411cc579",
+  "bytes": 5792
+ },
+ "beta": {
+  "sha256": "633c26d8b7d130fe0ec4b6035413356df5e8cd264468614aba504a8ecbeaa7d4",
+  "bytes": 5904
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Uhuu! Muito bem!\\nMandou bem, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:1478774060:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Minha nossa...",
+   "refs": [
+    "EVENT_TEXT_INFO:1094679661:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Ah, é, esqueci de avisar—o nosso mundo está infestado de bichos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072747442338:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Mas se continuar assim, não terá nada de que se preocupar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072747442338:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Certo, vamos andando?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072747442338:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Com certeza, Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:205018355:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Mas... pra onde a gente vai?",
+   "refs": [
+    "EVENT_TEXT_INFO:205018355:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Bem, primeiro precisamos conseguir uma varinha para você.",
+   "refs": [
+    "EVENT_TEXT_INFO:354641330:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Mas eu já tenho uma varinha.",
+   "refs": [
+    "EVENT_TEXT_INFO:1041118833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Você só pode estar brincando, né?\\nAquilo é tão mágico quanto um repolho!",
+   "refs": [
+    "EVENT_TEXT_INFO:655689520:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Talvez você consiga tirar um Portal dela,\\nmas pode esquecer qualquer coisa além disso.",
+   "refs": [
+    "EVENT_TEXT_INFO:655689520:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Sinceramente, queria que você pensasse antes de abrir a boca!",
+   "refs": [
+    "EVENT_TEXT_INFO:655689520:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Oh... Desculpa...",
+   "refs": [
+    "EVENT_TEXT_INFO:1750372855:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Bom, eu não te disse que Ding Dong Dell ficava\\nlogo ali adiante?",
+   "refs": [
+    "EVENT_TEXT_INFO:1901043894:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Bem, se tivermos muita sorte, talvez a gente encontre lá uma varinha com um pouco mais de força.",
+   "refs": [
+    "EVENT_TEXT_INFO:1516434293:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Então... as varinhas são mesmo tão difíceis de achar por aqui?",
+   "refs": [
+    "EVENT_TEXT_INFO:1132053044:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "Bem, antigamente tinha varinha pra todo lado...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072717721339:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "...mas, desde que o Shadar apareceu, a magia despencou de vez.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072717721339:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Ele proibiu as pessoas de usá-la, viu?\\nAmaldiçoou quem tentasse.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072717721339:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Ele assustou todos tanto que desistiram.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072717721339:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Então... ele é bem assustador, né...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073138794426:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Bem, ele me virou num boneco, não foi!?",
+   "refs": [
+    "EVENT_TEXT_INFO:234503876:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "Só de ouvir o nome dele, quase todo mundo já treme de medo!",
+   "refs": [
+    "EVENT_TEXT_INFO:234503876:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Mesmo assim, prefiro ser um boneco a deixar ele fuçar\\nno meu coração. Ninguém quer ficar de coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:234503876:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 27,
+   "pt": "Coração partido? Tipo... triste?",
+   "refs": [
+    "EVENT_TEXT_INFO:350293893:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 28,
+   "pt": "Pior que isso — ainda muito pior!",
+   "refs": [
+    "EVENT_TEXT_INFO:1070357574:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 29,
+   "pt": "É quando ele rouba um pedaço do coração de alguém. Os coitados nem sabem se estão vivos ou mortos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1070357574:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Isso não é jeito de viver, garoto...",
+   "refs": [
+    "EVENT_TEXT_INFO:1070357574:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 31,
+   "pt": "Então é por isso que todos têm tanto medo dele, hein?\\nNão podemos deixar ele continuar fazendo isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:651652359:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "Bem, não é uma questão de deixá-lo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1771502528:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 33,
+   "pt": "Não é que as pessoas gostem disso!\\nFoi pra isso que eu te trouxe aqui, não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:1771502528:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "Talvez você consiga detê-lo, sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:1771502528:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Você realmente acha que eu consigo...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1888340609:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "Claro que consegue!",
+   "refs": [
+    "EVENT_TEXT_INFO:1537251650:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "Você é o Puro de Coração!",
+   "refs": [
+    "EVENT_TEXT_INFO:1537251650:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "E as lendas dizem que o Puro de Coração\\nvai expulsar a escuridão!",
+   "refs": [
+    "EVENT_TEXT_INFO:1537251650:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "A gente vai te ensinar umas magias bem bacanas,\\ne rapidinho você vai estar pronto para enfrentá-lo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1537251650:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 40,
+   "pt": "Que tal?",
+   "refs": [
+    "EVENT_TEXT_INFO:1537251650:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "...Certo, vou fazer isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:1119594499:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "Vou aprender magia.",
+   "refs": [
+    "EVENT_TEXT_INFO:1119594499:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 43,
+   "pt": "Claro que vai!\\nE é por isso que precisamos achar uma varinha melhor para você!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072722035916:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 44,
+   "pt": "Isso aí! Vamos pra Ding Dong Dell!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073109276045:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:146090049:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

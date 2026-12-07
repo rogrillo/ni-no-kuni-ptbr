@@ -1,0 +1,145 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0035/evc0035_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "93a5c4cb008a31beb09e19a7b1464c83c75674adab25178bd37b0129a405dbb6",
+  "bytes": 2272
+ },
+ "beta": {
+  "sha256": "e26415e58219bb77179a4c31c588285b1e3e913fadc789c5d923eb43198c55d6",
+  "bytes": 2224
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Que alívio! Aquela criatura horrível já sumiu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Aquele não era um bicho qualquer, Ollie.\\nEra o guardião desta floresta.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "\"Guardião\"? Tipo o Guardião da Floresta?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Isso mesmo. É como eu disse, né? A força vital faz as coisas brotarem em todo canto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "E, em lugares como esta floresta, o desejo dos moradores de proteger seu lar dá origem a bichos guardiões enormes, entende?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Bichos como aquele que você enfrentou na Floresta Profunda e Escura, e esse grandalhão que a gente acabou de encontrar. Não sei se você notou, mas os olhos dele estavam bem esquisitos...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Você acha...?\\nO Shadar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Não me surpreenderia se ele tivesse o dedo nessa sujeira. Secar uma fonte é bem o tipo de golpe baixo dele.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Droga. Bom, o guardião voltou ao normal, mas o que vamos fazer com a Fonte da Vida, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Estive pensando nisso, Sr. Drippy...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "A gente curou a árvore do ovo com uma magia, não foi? Será que dá pra usar a mesma magia pra restaurar a Fonte da Vida?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Que esperto, Ollie! Acho que um pouco da minha inteligência está passando pra você! Tenta aí, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Tá bom, Sr. Drippy!\\nTomara que funcione!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

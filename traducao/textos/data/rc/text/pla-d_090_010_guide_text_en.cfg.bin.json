@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-d_090_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f55788375dd4135ba86c07fb0a3720820b25df14e3de2a07f01bc9e3ef0596f4",
+  "bytes": 784
+ },
+ "beta": {
+  "sha256": "e242146766af6d15f1e6c0673a150741e9704d73f865c99e998c94c5874d0516",
+  "bytes": 800
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Hora de zarpar! Embarque na Sea Cow quando estiver pronto!",
+   "refs": [
+    "TEXT_INFO:129065380:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Próxima parada, Hamelin! Navegue para o leste em direção ao continente de Autumnia!",
+   "refs": [
+    "TEXT_INFO:18446744072077455390:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

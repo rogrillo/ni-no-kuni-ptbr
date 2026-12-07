@@ -1,0 +1,544 @@
+{
+ "spread": "LR0086",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Bestiae): Inphant e Clubber Cub",
+ "limpar": [
+  {
+   "rect": [
+    1432,
+    754,
+    38,
+    16
+   ],
+   "motivo": "resto de letra verde no papel recuperado (itens do Adamantiger)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "26eca3731cca359f",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    180,
+    453,
+    147,
+    35
+   ],
+   "motivo": "nome da forma Psychophant (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    460,
+    453,
+    142,
+    35
+   ],
+   "motivo": "nome da forma Triumphant (preservado)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    743,
+    453,
+    134,
+    35
+   ],
+   "motivo": "nome da forma Hierophant (preservado)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    122,
+    512,
+    819,
+    101
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    402,
+    617,
+    373,
+    17
+   ],
+   "motivo": "(texto em @x105, @x106)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    136,
+    669,
+    183,
+    211
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    429,
+    669,
+    185,
+    186
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    681,
+    669,
+    260,
+    159
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Bestiae (preservada)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    644,
+    950,
+    144,
+    51
+   ],
+   "motivo": "nome da espécie Inphant (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    492,
+    1028,
+    449,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    492,
+    1108,
+    62,
+    17
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    492,
+    1143,
+    321,
+    159
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1177,
+    452,
+    821,
+    35
+   ],
+   "motivo": "nomes das formas Lubber Club, Adamantiger e Elegantiger (preservados); aba direita em @x110"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1122,
+    512,
+    881,
+    124
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1177,
+    452,
+    151,
+    30
+   ],
+   "motivo": "nome da forma Lubber Club (preservado)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1456,
+    453,
+    152,
+    35
+   ],
+   "motivo": "nome da forma Adamantiger (preservado)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1743,
+    453,
+    135,
+    35
+   ],
+   "motivo": "nome da forma Elegantiger (preservado)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1150,
+    669,
+    262,
+    183
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1416,
+    669,
+    198,
+    186
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1709,
+    669,
+    194,
+    159
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Bestiae (preservada)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1228,
+    950,
+    235,
+    41
+   ],
+   "motivo": "nome da espécie Clubber Cub (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1122,
+    1028,
+    448,
+    299
+   ],
+   "motivo": "(texto em @x111, @x112, @x113)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1124,
+    1180,
+    16,
+    15
+   ],
+   "motivo": "marcador do signo do Clubber Cub (preservado)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1122,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0086:ab:r1"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0086:ab:rx110"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0086:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0086:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0086:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0086:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0086:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0086:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0086:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0086:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0086:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    1020,
+    452,
+    112
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0086:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    1137,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0086:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0086:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0086:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0086:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0086:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0086:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0086:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0086:ab:rx119"
+  }
+ ]
+}

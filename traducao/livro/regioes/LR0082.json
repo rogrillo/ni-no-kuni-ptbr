@@ -1,0 +1,664 @@
+{
+ "spread": "LR0082",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Milites): Hurly; Feras Lendárias: O Guardião da Floresta",
+ "limpar": [
+  {
+   "rect": [
+    1186,
+    1243,
+    24,
+    24
+   ],
+   "plane": "b",
+   "motivo": "posição original do marcador ◆ (descido pelo manter acima)"
+  },
+  {
+   "rect": [
+    1533,
+    1137,
+    25,
+    24
+   ],
+   "plane": "b",
+   "motivo": "posição original do marcador ⊙ do ataque notável (movido 10 px à direita pelo manter abaixo)"
+  },
+  {
+   "rect": [
+    150,
+    752,
+    46,
+    22
+   ],
+   "motivo": "resto de palavra verde no papel recuperado (itens do Burly Hurly; todas as edições têm texto ali)"
+  },
+  {
+   "rect": [
+    708,
+    752,
+    46,
+    22
+   ],
+   "motivo": "resto de palavra verde no papel recuperado (itens do Hurlabaloo)"
+  },
+  {
+   "rect": [
+    711,
+    671,
+    10,
+    17
+   ],
+   "motivo": "resto de letra verde no papel recuperado (afinidade do Hurlabaloo)"
+  }
+ ],
+ "manter": [
+  {
+   "rect": [
+    1186,
+    1243,
+    24,
+    24
+   ],
+   "plane": "b",
+   "shift": [
+    0,
+    26
+   ],
+   "motivo": "marcador ◆ da linha dos itens do Guardião, descido junto com a linha (o habitat ocupa duas linhas); a posição original é apagada pela região @x117"
+  },
+  {
+   "rect": [
+    1533,
+    1137,
+    25,
+    24
+   ],
+   "plane": "b",
+   "shift": [
+    10,
+    0
+   ],
+   "motivo": "marcador ⊙ do ataque notável, 10 px à direita junto com o rótulo e o texto, para dar espaço a \"Tempestade ✓ Fogo ✗\""
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "f304f82ac504d9a7",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    276,
+    121,
+    47,
+    30
+   ],
+   "motivo": "cabeçalho do gênero Milites (preservado)"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    180,
+    452,
+    143,
+    37
+   ],
+   "motivo": "nome da forma Burly Hurly (preservado)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    474,
+    453,
+    114,
+    29
+   ],
+   "motivo": "nome da forma Hurlcules (preservado)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    744,
+    453,
+    131,
+    29
+   ],
+   "motivo": "nome da forma Hurlabaloo (preservado)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    661,
+    950,
+    110,
+    52
+   ],
+   "motivo": "nome da espécie Hurly (preservado)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Milites (preservada)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    122,
+    512,
+    819,
+    122
+   ],
+   "motivo": "descrições das formas do Hurly (texto em @x101–@x103)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    136,
+    669,
+    200,
+    186
+   ],
+   "motivo": "dados do Burly Hurly (texto em @x104)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    429,
+    669,
+    190,
+    161
+   ],
+   "motivo": "dados do Hurlcules (texto em @x105)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    696,
+    669,
+    170,
+    159
+   ],
+   "motivo": "dados do Hurlabaloo (texto em @x106)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    492,
+    1028,
+    449,
+    47
+   ],
+   "motivo": "descrição do Hurly (texto em @x107)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    500,
+    1142,
+    347,
+    186
+   ],
+   "motivo": "rótulos e valores do Hurly (texto em @x108 e @x109)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "rótulo Tricks do Hurly (texto em @x108)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1975,
+    720,
+    28,
+    57
+   ],
+   "motivo": "aba lateral do Guardião (texto em @x111)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1976,
+    777,
+    26,
+    12
+   ],
+   "motivo": "aba lateral do Guardião (texto em @x111)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1976,
+    796,
+    19,
+    15
+   ],
+   "motivo": "aba lateral do Guardião (texto em @x111)"
+  },
+  {
+   "id": "b20",
+   "rect": [
+    1976,
+    878,
+    26,
+    12
+   ],
+   "motivo": "aba lateral do Guardião (texto em @x111)"
+  },
+  {
+   "id": "b21",
+   "rect": [
+    1976,
+    937,
+    26,
+    12
+   ],
+   "motivo": "aba lateral do Guardião (texto em @x111)"
+  },
+  {
+   "id": "b22",
+   "rect": [
+    1976,
+    944,
+    26,
+    23
+   ],
+   "motivo": "aba lateral do Guardião (texto em @x111)"
+  },
+  {
+   "id": "b19",
+   "rect": [
+    1099,
+    814,
+    903,
+    50
+   ],
+   "motivo": "título do Guardião com os ornamentos (texto em @x112; ornamentos preservados)"
+  },
+  {
+   "id": "b23",
+   "rect": [
+    1190,
+    993,
+    806,
+    23
+   ],
+   "motivo": "topo da 1.ª linha da descrição do Guardião (texto em @24)"
+  },
+  {
+   "id": "b25",
+   "rect": [
+    1213,
+    1136,
+    305,
+    134
+   ],
+   "motivo": "rótulos e valores do Guardião (texto em @x113, @x114 e @x117–@x119; habitat em duas linhas e a linha dos itens descida)"
+  },
+  {
+   "id": "b26",
+   "rect": [
+    1544,
+    1136,
+    306,
+    124
+   ],
+   "motivo": "ataque notável do Guardião (texto em @x115 e @x116)"
+  },
+  {
+   "id": "b27",
+   "rect": [
+    1639,
+    1276,
+    39,
+    17
+   ],
+   "motivo": "última linha do ataque notável (texto em @x116)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    276,
+    121,
+    47,
+    30
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    180,
+    452,
+    143,
+    37
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    474,
+    453,
+    114,
+    29
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    744,
+    453,
+    131,
+    29
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    661,
+    950,
+    110,
+    52
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r2",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "unit": "book:LR0082:ab:r2"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "unit": "book:LR0082:b:r15"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1964,
+    714,
+    56,
+    296
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "unit": "book:LR0082:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1209,
+    806,
+    635,
+    66
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 26,
+   "unit": "book:LR0082:b:rx112"
+  },
+  {
+   "id": "r24",
+   "rect": [
+    1179,
+    998,
+    689,
+    94
+   ],
+   "family": "texto",
+   "align": "justify",
+   "unit": "book:LR0082:b:r24"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1213,
+    1134,
+    130,
+    98
+   ],
+   "family": "texto",
+   "unit": "book:LR0082:b:rx113"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1185,
+    1240,
+    158,
+    30
+   ],
+   "family": "texto",
+   "left": 1217,
+   "dy": 26,
+   "unit": "book:LR0082:b:rx117"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1345,
+    1134,
+    190,
+    62
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0082:b:rx114"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1345,
+    1204,
+    190,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "pitch": 26,
+   "unit": "book:LR0082:b:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1345,
+    1240,
+    190,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "dy": 26,
+   "unit": "book:LR0082:b:rx119"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1558,
+    1134,
+    92,
+    64
+   ],
+   "family": "texto",
+   "left": 1570,
+   "unit": "book:LR0082:b:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1636,
+    1134,
+    224,
+    170
+   ],
+   "family": "texto",
+   "xh": 9,
+   "left": 1648,
+   "unit": "book:LR0082:b:rx116"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    122,
+    498,
+    262,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0082:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    401,
+    498,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0082:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    681,
+    498,
+    262,
+    134
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0082:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    150,
+    662,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0082:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    429,
+    662,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0082:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    709,
+    662,
+    270,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0082:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    492,
+    1022,
+    452,
+    60
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0082:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    519,
+    1136,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0082:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    651,
+    1136,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0082:ab:rx109"
+  }
+ ]
+}

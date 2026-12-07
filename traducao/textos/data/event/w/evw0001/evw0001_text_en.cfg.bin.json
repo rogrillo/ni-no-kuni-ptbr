@@ -1,0 +1,27 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0001/evw0001_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "ecf24c68d888eb29e0c221d9536995aef55492ae3273c32966c34cfca216eadf",
+  "bytes": 480
+ },
+ "beta": {
+  "sha256": "20d86eb2ee0979655191b1cdcb548909d252dd190b552fee77ee455690b950af",
+  "bytes": 480
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "BURRO!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2",
+    "EVENT_TEXT_INFO:18446744073008400544:0/2",
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

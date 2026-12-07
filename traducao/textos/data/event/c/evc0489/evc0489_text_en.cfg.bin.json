@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0489/evc0489_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "7308bfb88659d3d30b6740297621d66994fd44673fd8aa3e391d34c66c6a0edb",
+  "bytes": 1440
+ },
+ "beta": {
+  "sha256": "1bf1aaa0972d868b39802fb72d7991951c75c1b2b060dda3da5ca7ab1bc5eeb7",
+  "bytes": 1456
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Quase lá, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Este parece um lugar tão bom quanto qualquer outro pra parar o relógio do velho Drippy! Vamos ver... Pronto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Mas... você não disse que só tínhamos três minutos?\\nLembro muito bem de você dizendo isso. Várias vezes, aliás.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Bom, disse, sim, mas...\\nEra mais uma estimativa, sabe?\\nPra dar um objetivo pra vocês, tipo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "O quê!? Mas—",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Acho que nos ajudou a chegar mais rápido, né, Sr. Drippy?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Exato! Foi o que eu quis dizer, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Mas você fez a gente pensar que—! Hmph!\\nDeixa pra lá. Pelo menos já estamos aqui.\\nMelhor irmos dar uma olhada na cratera.",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Vamos!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

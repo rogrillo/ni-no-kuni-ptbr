@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-c_080_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "cb906b449f83691c12a64c27b7be45eb42fee4cafc64a62e54efc13eff901fce",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "806429a2f4fe4c7c1ad801fc968c031eaa906d0d59fa8218f0a1dae8c25ceef6",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Supere as provas de mago no Templo dos Desafios.",
+   "refs": [
+    "TEXT_INFO:1093056315:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

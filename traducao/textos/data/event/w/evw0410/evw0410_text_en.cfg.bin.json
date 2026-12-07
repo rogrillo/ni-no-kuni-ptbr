@@ -1,0 +1,55 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0410/evw0410_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0d4cf2161d68cf81696102d2f04f56d977c99f01aeb7b4118c52e282aee981d1",
+  "bytes": 880
+ },
+ "beta": {
+  "sha256": "f43fe97d405aa1133936cf922fe7eb4f7e2f832397ef897ebbf7f015a37db540",
+  "bytes": 864
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Mas que desastre! Talvez eu mesmo faça dupla com o Burly. \"Surly 'n' Burly\" até soa bem... Não, esquece, ele é mais burro que você!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Minha vez!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Olá, Ollie! Fiquei sabendo da competição e resolvi participar. Deve ser divertido!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Agora você vai ver com os próprios olhos do que o Sábio das Eras é realmente capaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072890513889:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

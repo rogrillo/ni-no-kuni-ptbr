@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-k_020_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9e29baec8cc504d281a232ad76e8552232c1127a88fd424b4750d832007931ab",
+  "bytes": 784
+ },
+ "beta": {
+  "sha256": "1554ed604249392b8ef053ccedacb88a0f0baa877367f629c61c035d68545fdb",
+  "bytes": 768
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Procure pistas de como usar as pedras mágicas para reviver a Mornstar!",
+   "refs": [
+    "TEXT_INFO:18446744072450219418:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Fale com quem está de uniforme de Xanadu!",
+   "refs": [
+    "TEXT_INFO:771312672:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/l/evl0070/evl0070_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c660d053c200822f7ce5254d8229da5ee0bd98192e93484a646a29799034b178",
+  "bytes": 5056
+ },
+ "beta": {
+  "sha256": "e573d5cf05a713309fc274a9b5bec3d14638479c5dd3e2d7c4931b4ed74526f0",
+  "bytes": 5104
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Bem-vindos a Nevermore.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071585270916:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Saudações, garoto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072873024067:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Você ficou forte...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073025399554:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Mas será forte o bastante para me derrotar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073025399554:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Pode apostar que sou!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073643882689:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Com certeza você já deve ter percebido...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073257535872:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "...que se você me destruir, você também deixará de existir.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073257535872:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Afinal, você e eu...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073257535872:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "...somos um só.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073257535872:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:1654052175:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "O-O que ele disse!?",
+   "refs": [
+    "EVENT_TEXT_INFO:2072896526:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "(suspira)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072292742512:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "As almas deste mundo estão\\nligadas às do seu, garoto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072410760241:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Quem vive neste mundo\\ntambém vive naquele.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072410760241:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mas, se morrer neste mundo,\\ntambém perecerá no outro...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072410760241:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Os dois mundos estão inextricavelmente ligados.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072410760241:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Assim como nós... minha alma gêmea.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072410760241:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Ele está falando sério?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071993776114:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 19,
+   "pt": "N-Não... isso não pode ser verdade!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071572580019:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Mas não é só isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072902275188:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Como obtive a vida eterna, você renasceu muitas e muitas vezes.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072902275188:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Devia me ser grato!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072902275188:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Mas eu sou...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073021342005:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Entendo... Agora está tudo claro.\\nVocê não se lembra de nada disso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073673347830:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Aquela sábia miserável preferiu\\ncriá-lo como uma criança comum.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073673347830:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Pois saiba: fui eu quem lhe deu a vida.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073673347830:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "A escuridão insondável dentro de mim\\nexigia um contrapeso à altura.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073673347830:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Foi para isso que você foi criado,\\nó Puro de Coração.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073673347830:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Agora, diga a verdade...\\nAinda deseja me destruir?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073673347830:7/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "(geme/suspira)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073253200823:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "O que você vai fazer, Oliver?",
+   "refs": [
+    "EVENT_TEXT_INFO:1666498424:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 32,
+   "pt": "Bom, ele não pode lutar contra ele. Isso é certo.",
+   "refs": [
+    "EVENT_TEXT_INFO:2052034105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Talvez o que o Shadar diz seja verdade... mas as coisas não podem continuar assim. Tenho que pôr um fim a isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072346543093:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 34,
+   "pt": "E vou precisar da ajuda de vocês.\\nQuero vocês bem do meu lado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072346543093:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Como é que é!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072499040948:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Mas, Oliver...!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072047837559:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 37,
+   "pt": "Você quer dizer...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071661645878:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "Vou dizer mais uma vez...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072815044337:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 39,
+   "pt": "Se me destruir, será o seu fim.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072815044337:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Pretende mesmo lutar?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072815044337:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Não me importo mais!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072966494128:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "Nesse caso, deixe-me lhe dar as boas-vindas...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073585329267:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "...ao meu mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073585329267:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

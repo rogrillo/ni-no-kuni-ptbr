@@ -1,0 +1,1435 @@
+{
+ "spread": "LR0010",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 1 — Magia: Índice de Runas",
+ "limpar": [
+  {
+   "rect": [
+    136,
+    68,
+    68,
+    29
+   ],
+   "motivo": "\"Mag\" do cabeçalho é igual nas edições europeias (Magia/Magie) e ficava no papel como arte comum"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "da556693aa001fb2",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    172,
+    72,
+    30,
+    30
+   ],
+   "motivo": "parte do cabeçalho \"Magic\" (texto em @x1)"
+  },
+  {
+   "id": "a51",
+   "rect": [
+    568,
+    1206,
+    61,
+    30
+   ],
+   "motivo": "Nix (igual no português, magic_text#55)"
+  },
+  {
+   "id": "a85",
+   "rect": [
+    1578,
+    882,
+    104,
+    27
+   ],
+   "motivo": "Evenstar (igual no português, magic_text#136)"
+  },
+  {
+   "id": "a107",
+   "rect": [
+    1577,
+    1271,
+    111,
+    28
+   ],
+   "motivo": "Mornstar (igual no português, magic_text#141)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    457,
+    495,
+    29,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    838,
+    495,
+    34,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    461,
+    560,
+    27,
+    24
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    836,
+    560,
+    36,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    458,
+    625,
+    29,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    838,
+    625,
+    34,
+    24
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    459,
+    690,
+    29,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    836,
+    686,
+    36,
+    29
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    457,
+    755,
+    29,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    837,
+    755,
+    35,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    460,
+    820,
+    24,
+    24
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    836,
+    820,
+    28,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    457,
+    885,
+    29,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a32",
+   "rect": [
+    835,
+    885,
+    33,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a34",
+   "rect": [
+    458,
+    950,
+    30,
+    24
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a36",
+   "rect": [
+    834,
+    950,
+    34,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a39",
+   "rect": [
+    838,
+    1015,
+    34,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a40",
+   "rect": [
+    458,
+    1015,
+    28,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a42",
+   "rect": [
+    457,
+    1080,
+    29,
+    24
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a44",
+   "rect": [
+    835,
+    1080,
+    37,
+    24
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a46",
+   "rect": [
+    458,
+    1145,
+    28,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a48",
+   "rect": [
+    836,
+    1145,
+    36,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a50",
+   "rect": [
+    461,
+    1210,
+    27,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a52",
+   "rect": [
+    834,
+    1210,
+    34,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a54",
+   "rect": [
+    459,
+    1275,
+    28,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a56",
+   "rect": [
+    837,
+    1275,
+    35,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a58",
+   "rect": [
+    1464,
+    495,
+    28,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a60",
+   "rect": [
+    1844,
+    495,
+    36,
+    26
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a61",
+   "rect": [
+    1466,
+    560,
+    30,
+    24
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a62",
+   "rect": [
+    1842,
+    560,
+    22,
+    24
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a66",
+   "rect": [
+    1845,
+    619,
+    31,
+    31
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a67",
+   "rect": [
+    1465,
+    625,
+    27,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a71",
+   "rect": [
+    1464,
+    690,
+    31,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a73",
+   "rect": [
+    1843,
+    684,
+    37,
+    31
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a76",
+   "rect": [
+    1467,
+    754,
+    27,
+    26
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a78",
+   "rect": [
+    1844,
+    749,
+    30,
+    31
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a80",
+   "rect": [
+    1470,
+    820,
+    26,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a82",
+   "rect": [
+    1842,
+    816,
+    26,
+    28
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a84",
+   "rect": [
+    1468,
+    884,
+    27,
+    26
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a86",
+   "rect": [
+    1845,
+    879,
+    35,
+    31
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a88",
+   "rect": [
+    1468,
+    949,
+    27,
+    26
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a89",
+   "rect": [
+    1624,
+    953,
+    30,
+    20
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a90",
+   "rect": [
+    1842,
+    950,
+    22,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a92",
+   "rect": [
+    1467,
+    1015,
+    25,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a94",
+   "rect": [
+    1843,
+    1009,
+    37,
+    31
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a96",
+   "rect": [
+    1469,
+    1080,
+    27,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a98",
+   "rect": [
+    1842,
+    1074,
+    34,
+    30
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a100",
+   "rect": [
+    1467,
+    1144,
+    27,
+    26
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a102",
+   "rect": [
+    1842,
+    1144,
+    22,
+    26
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a104",
+   "rect": [
+    1468,
+    1209,
+    27,
+    26
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a108",
+   "rect": [
+    1847,
+    1275,
+    29,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  },
+  {
+   "id": "a109",
+   "rect": [
+    1467,
+    1275,
+    25,
+    25
+   ],
+   "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)"
+  }
+ ],
+ "destino": "composta",
+ "motivo": "número de página ou fragmento de nome igual no inglês e no português (p = página; Astra)",
+ "regions": [
+  {
+   "id": "rx1",
+   "rect": [
+    136,
+    68,
+    68,
+    29
+   ],
+   "family": "titulo",
+   "xh": 10,
+   "left": 141,
+   "residuoOk": "fio do cabeçalho toca a caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0010:ab:rx1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    335,
+    163,
+    347,
+    53
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0010:ab:r2"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    47,
+    598,
+    44,
+    88
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0010:ab:r11"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    40,
+    696,
+    60,
+    320
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0010:ab:r20"
+  },
+  {
+   "id": "r65",
+   "rect": [
+    1960,
+    588,
+    48,
+    92
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0010:ab:r65"
+  },
+  {
+   "id": "r74",
+   "rect": [
+    1960,
+    696,
+    60,
+    320
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0010:ab:r74"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    211,
+    486,
+    234,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#86"
+   ],
+   "unit": "book:LR0010:ab:r3"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    211,
+    551,
+    234,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#87"
+   ],
+   "unit": "book:LR0010:ab:r9"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    211,
+    616,
+    234,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#88"
+   ],
+   "unit": "book:LR0010:ab:r14"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    211,
+    681,
+    234,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#89"
+   ],
+   "unit": "book:LR0010:ab:r16"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    211,
+    746,
+    234,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#90"
+   ],
+   "unit": "book:LR0010:ab:r21"
+  },
+  {
+   "id": "r25",
+   "rect": [
+    211,
+    811,
+    234,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#91"
+   ],
+   "unit": "book:LR0010:ab:r25"
+  },
+  {
+   "id": "r29",
+   "rect": [
+    211,
+    876,
+    234,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#92"
+   ],
+   "unit": "book:LR0010:ab:r29"
+  },
+  {
+   "id": "r33",
+   "rect": [
+    211,
+    940,
+    234,
+    44
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#93"
+   ],
+   "unit": "book:LR0010:ab:r33"
+  },
+  {
+   "id": "r37",
+   "rect": [
+    211,
+    1006,
+    234,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#94"
+   ],
+   "unit": "book:LR0010:ab:r37"
+  },
+  {
+   "id": "r41",
+   "rect": [
+    211,
+    1070,
+    234,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#95"
+   ],
+   "unit": "book:LR0010:ab:r41"
+  },
+  {
+   "id": "r45",
+   "rect": [
+    211,
+    1135,
+    234,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#96"
+   ],
+   "unit": "book:LR0010:ab:r45"
+  },
+  {
+   "id": "r49",
+   "rect": [
+    211,
+    1200,
+    234,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#97"
+   ],
+   "unit": "book:LR0010:ab:r49"
+  },
+  {
+   "id": "r53",
+   "rect": [
+    211,
+    1265,
+    234,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 214,
+   "refs": [
+    "magic_text#98"
+   ],
+   "unit": "book:LR0010:ab:r53"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    587,
+    486,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#99"
+   ],
+   "unit": "book:LR0010:ab:r5"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    587,
+    550,
+    235,
+    44
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#100"
+   ],
+   "unit": "book:LR0010:ab:r10"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    587,
+    616,
+    235,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#101"
+   ],
+   "unit": "book:LR0010:ab:r15"
+  },
+  {
+   "id": "r18",
+   "rect": [
+    587,
+    680,
+    235,
+    46
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#102"
+   ],
+   "unit": "book:LR0010:ab:r18"
+  },
+  {
+   "id": "r23",
+   "rect": [
+    587,
+    746,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#103"
+   ],
+   "unit": "book:LR0010:ab:r23"
+  },
+  {
+   "id": "r27",
+   "rect": [
+    587,
+    811,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#104"
+   ],
+   "unit": "book:LR0010:ab:r27"
+  },
+  {
+   "id": "r31",
+   "rect": [
+    587,
+    876,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#105"
+   ],
+   "unit": "book:LR0010:ab:r31"
+  },
+  {
+   "id": "r35",
+   "rect": [
+    587,
+    941,
+    235,
+    42
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#106"
+   ],
+   "unit": "book:LR0010:ab:r35"
+  },
+  {
+   "id": "r38",
+   "rect": [
+    587,
+    1006,
+    235,
+    40
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#107"
+   ],
+   "unit": "book:LR0010:ab:r38"
+  },
+  {
+   "id": "r43",
+   "rect": [
+    587,
+    1071,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#108"
+   ],
+   "unit": "book:LR0010:ab:r43"
+  },
+  {
+   "id": "r47",
+   "rect": [
+    587,
+    1135,
+    235,
+    40
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#109"
+   ],
+   "unit": "book:LR0010:ab:r47"
+  },
+  {
+   "id": "r55",
+   "rect": [
+    587,
+    1265,
+    235,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 590,
+   "refs": [
+    "magic_text#110"
+   ],
+   "unit": "book:LR0010:ab:r55"
+  },
+  {
+   "id": "r57",
+   "rect": [
+    1217,
+    485,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#111"
+   ],
+   "unit": "book:LR0010:ab:r57"
+  },
+  {
+   "id": "r63",
+   "rect": [
+    1217,
+    551,
+    235,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#112"
+   ],
+   "unit": "book:LR0010:ab:r63"
+  },
+  {
+   "id": "r68",
+   "rect": [
+    1217,
+    615,
+    235,
+    44
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#113"
+   ],
+   "unit": "book:LR0010:ab:r68"
+  },
+  {
+   "id": "r70",
+   "rect": [
+    1217,
+    681,
+    235,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#114"
+   ],
+   "unit": "book:LR0010:ab:r70"
+  },
+  {
+   "id": "r75",
+   "rect": [
+    1217,
+    746,
+    235,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#115"
+   ],
+   "unit": "book:LR0010:ab:r75"
+  },
+  {
+   "id": "r79",
+   "rect": [
+    1217,
+    810,
+    235,
+    44
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#116"
+   ],
+   "unit": "book:LR0010:ab:r79"
+  },
+  {
+   "id": "r83",
+   "rect": [
+    1217,
+    876,
+    235,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#117"
+   ],
+   "unit": "book:LR0010:ab:r83"
+  },
+  {
+   "id": "r87",
+   "rect": [
+    1217,
+    940,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#118"
+   ],
+   "unit": "book:LR0010:ab:r87"
+  },
+  {
+   "id": "r91",
+   "rect": [
+    1217,
+    1006,
+    235,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#119"
+   ],
+   "unit": "book:LR0010:ab:r91"
+  },
+  {
+   "id": "r95",
+   "rect": [
+    1217,
+    1070,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#120"
+   ],
+   "unit": "book:LR0010:ab:r95"
+  },
+  {
+   "id": "r99",
+   "rect": [
+    1217,
+    1136,
+    235,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#121"
+   ],
+   "unit": "book:LR0010:ab:r99"
+  },
+  {
+   "id": "r103",
+   "rect": [
+    1217,
+    1200,
+    235,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#122"
+   ],
+   "unit": "book:LR0010:ab:r103"
+  },
+  {
+   "id": "r106",
+   "rect": [
+    1217,
+    1265,
+    235,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1220,
+   "refs": [
+    "magic_text#123"
+   ],
+   "unit": "book:LR0010:ab:r106"
+  },
+  {
+   "id": "r59",
+   "rect": [
+    1595,
+    486,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "refs": [
+    "magic_text#124"
+   ],
+   "unit": "book:LR0010:ab:r59"
+  },
+  {
+   "id": "r64",
+   "rect": [
+    1595,
+    550,
+    235,
+    40
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "refs": [
+    "magic_text#125"
+   ],
+   "unit": "book:LR0010:ab:r64"
+  },
+  {
+   "id": "r69",
+   "rect": [
+    1595,
+    616,
+    235,
+    40
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "refs": [
+    "magic_text#126"
+   ],
+   "unit": "book:LR0010:ab:r69"
+  },
+  {
+   "id": "r72",
+   "rect": [
+    1595,
+    681,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "refs": [
+    "magic_text#127"
+   ],
+   "unit": "book:LR0010:ab:r72"
+  },
+  {
+   "id": "r77",
+   "rect": [
+    1595,
+    745,
+    235,
+    44
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "refs": [
+    "magic_text#128"
+   ],
+   "unit": "book:LR0010:ab:r77"
+  },
+  {
+   "id": "r81",
+   "rect": [
+    1595,
+    811,
+    235,
+    39
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "refs": [
+    "magic_text#129"
+   ],
+   "unit": "book:LR0010:ab:r81"
+  },
+  {
+   "id": "r93",
+   "rect": [
+    1595,
+    1005,
+    235,
+    46
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "dy": -5,
+   "refs": [
+    "magic_text#138"
+   ],
+   "residuoOk": "cauda do Q inglês encosta na borda da caixa; sem tinta inglesa (inspeção 1:1)",
+   "unit": "book:LR0010:ab:r93"
+  },
+  {
+   "id": "r97",
+   "rect": [
+    1595,
+    1071,
+    235,
+    43
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "refs": [
+    "magic_text#139"
+   ],
+   "unit": "book:LR0010:ab:r97"
+  },
+  {
+   "id": "r101",
+   "rect": [
+    1595,
+    1136,
+    235,
+    38
+   ],
+   "family": "texto",
+   "xh": 12,
+   "left": 1598,
+   "refs": [
+    "magic_text#140"
+   ],
+   "unit": "book:LR0010:ab:r101"
+  },
+  {
+   "id": "r105",
+   "rect": [
+    1595,
+    1200,
+    235,
+    41
+   ],
+   "family": "texto",
+   "xh": 11.5,
+   "left": 1598,
+   "refs": [
+    "magic_text#56"
+   ],
+   "unit": "book:LR0010:ab:r105"
+  }
+ ]
+}

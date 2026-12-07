@@ -1,0 +1,543 @@
+{
+ "spread": "LR0128",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Mortui): Zombo e Eggroll",
+ "atlasOwn": false,
+ "skeleton": "148230158a72cede",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    276,
+    121,
+    44,
+    30
+   ],
+   "motivo": "cabeçalho do gênero Mortui (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    648,
+    213,
+    132,
+    41
+   ],
+   "motivo": "nome da espécie Zombo (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    492,
+    279,
+    448,
+    77
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    492,
+    395,
+    327,
+    159
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    44,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Mortui (preservada)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    168,
+    940,
+    170,
+    29
+   ],
+   "motivo": "nome da forma Zomboatswain (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    449,
+    939,
+    165,
+    36
+   ],
+   "motivo": "nome da forma Cap’n Zombo (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    718,
+    939,
+    185,
+    30
+   ],
+   "motivo": "nome da forma Mumbo Zombo (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    122,
+    996,
+    820,
+    126
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    132,
+    1155,
+    748,
+    23
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    132,
+    1188,
+    611,
+    18
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    122,
+    1208,
+    758,
+    104
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    122,
+    1155,
+    539,
+    184
+   ],
+   "motivo": "(texto em @x107, @x108)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1742,
+    120,
+    90,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Mortui (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1279,
+    213,
+    135,
+    50
+   ],
+   "motivo": "nome da espécie Eggroll (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    279,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1150,
+    394,
+    304,
+    109
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1150,
+    504,
+    341,
+    79
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1122,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Mortui (preservada)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1143,
+    939,
+    217,
+    36
+   ],
+   "motivo": "nome da forma Scrambled Eggroll (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1434,
+    940,
+    195,
+    35
+   ],
+   "motivo": "nome da forma Humpty Bumpty (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1747,
+    939,
+    121,
+    36
+   ],
+   "motivo": "nome da forma Eggyptian (preservado)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1122,
+    996,
+    819,
+    127
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1152,
+    1155,
+    656,
+    23
+   ],
+   "motivo": "(texto em @x117, @x118, @x119)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1140,
+    1188,
+    751,
+    148
+   ],
+   "motivo": "(texto em @x117, @x118, @x119)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1416,
+    1154,
+    189,
+    160
+   ],
+   "motivo": "(texto em @x118)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    412,
+    64,
+    268
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0128:ab:r5"
+  },
+  {
+   "id": "r21",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0128:ab:r21"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0128:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0128:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0128:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0128:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0128:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0128:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0128:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0128:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0128:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0128:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0128:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0128:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0128:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0128:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0128:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0128:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0128:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0128:ab:rx119"
+  }
+ ]
+}

@@ -1,0 +1,849 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/map/d50/pla-d50_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4bda73e1c03c8e575705b6c0cb9c84249cdafaa0f881f18790029d754ef13564",
+  "bytes": 13840
+ },
+ "beta": {
+  "sha256": "94b86b529fa7ee41732e8abe3864dd76c829120990e9d6e118b5c68ea8447214",
+  "bytes": 13840
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Um visitante!? Yah hah haaah!\\nA gente não recebe muitas visitas aqui...\\nNão-não-não, quase nenhuma... Se é que ALGUMA!",
+   "refs": [
+    "TEXT_INFO:1509311548:0/2",
+    "TEXT_INFO:18446744072694715382:0/2",
+    "TEXT_INFO:999199599:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Oh! O que vejo aí? Um caldeirão? Hah haaah!\\nO garoto é um MAGO! Um garoto mago em visita!",
+   "refs": [
+    "TEXT_INFO:1509311548:1/2",
+    "TEXT_INFO:999199599:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Hã? ...O senhor entende de caldeirões?",
+   "refs": [
+    "TEXT_INFO:18446744072652526982:0/2",
+    "TEXT_INFO:18446744072141390549:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Yah hah haaah! Não há nada que eu NÃO saiba sobre caldeirões, rapazinho! Você não é o único mago nesta caverna, sabe! ",
+   "refs": [
+    "TEXT_INFO:18446744072501077264:0/2",
+    "TEXT_INFO:18446744072996581955:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Me chamam de \"O Alquimista\"! Ninguém no mundo sabe mais de caldeirões e fórmulas do que eu!",
+   "refs": [
+    "TEXT_INFO:18446744072501077264:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Mas terei o maior prazer em passar meu conhecimento à próxima geração. E então, garoto? Quer aprender alquimia DE VERDADE?",
+   "refs": [
+    "TEXT_INFO:18446744072501077264:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Yah hah haaah! É assim que se fala! Muito bem!",
+   "refs": [
+    "TEXT_INFO:18446744072349952432:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Agora... por onde começar? Ah, sim! A síntese alquímica de um <color:#1>machado titânico</color> parece um bom tema para uma criança. Criança gosta de machado, não gosta?",
+   "refs": [
+    "TEXT_INFO:18446744072349952432:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Um machado titânico, é? Parece bem maneiro.\\nVai, o que a gente precisa fazer?",
+   "refs": [
+    "TEXT_INFO:939489290:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Bem... A primeira coisa é alquimizar um <color:#1>machado demoníaco</color>.",
+   "refs": [
+    "TEXT_INFO:1090013340:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Raios, esse também não parece nada mal!",
+   "refs": [
+    "TEXT_INFO:18446744073149406527:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Yah hah haaah! Você vai precisar de um <color:#1>machadão</color>, umas <color:#1>asas negras</color> e uma ou duas <color:#1>pedras-bigode</color>...",
+   "refs": [
+    "TEXT_INFO:18446744072260152745:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Quanto às quantidades exatas...\\nIsso você vai ter que descobrir sozinho! ",
+   "refs": [
+    "TEXT_INFO:18446744072260152745:1/2",
+    "TEXT_INFO:1634553265:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Hã? Você não ia ensinar a gente? Tem coisa melhor pra fazer, é?",
+   "refs": [
+    "TEXT_INFO:814922771:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Yah hah haaah! Cedo ou tarde, todo mago precisa aprender a pensar por conta própria!",
+   "refs": [
+    "TEXT_INFO:1200983173:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Pode deixar, senhor!\\nVou fazer um machado demoníaco, o senhor vai ver!",
+   "refs": [
+    "TEXT_INFO:18446744073024475412:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Yah hah haaah! Você tem coração, garoto, e esse é o ingrediente mais importante de qualquer fórmula!",
+   "refs": [
+    "TEXT_INFO:18446744072101929346:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Ah. Ah, entendo... Bem, SE mudar de ideia...\\nVocê sabe onde me encontrar.",
+   "refs": [
+    "TEXT_INFO:1040951637:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Só pode ser o destino!\\nEstá claro que nasci para lhe ensinar os caminhos da alquimia.",
+   "refs": [
+    "TEXT_INFO:18446744072694715382:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Você quer aprender alquimia, não quer?\\nAlquimia DE VERDADE, quero dizer!",
+   "refs": [
+    "TEXT_INFO:18446744072694715382:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Para fazer um <color:#1>machado demoníaco</color>, você vai precisar de um <color:#1>machadão</color>, umas <color:#1>asas negras</color> e uma ou duas <color:#1>pedras-bigode</color>!",
+   "refs": [
+    "TEXT_INFO:1634553265:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Voltei! E fiz um machado demoníaco!",
+   "refs": [
+    "TEXT_INFO:671342149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Yah hah haaah! Belo trabalho, garoto! Imagino que agora queira saber como fazer um machado titânico, não é?",
+   "refs": [
+    "TEXT_INFO:18446744072384843775:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Sim, por favor!",
+   "refs": [
+    "TEXT_INFO:18446744072737374057:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Bem, a primeira coisa de que vai precisar é aquele <color:#1>machado demoníaco</color> que você\\nacabou de fazer.",
+   "refs": [
+    "TEXT_INFO:1483287242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Vai precisar também de uns <color:#1>fósseis com as cores do arco-íris</color> e de <color:#1>escritos sobre os mistérios deste mundo</color>!",
+   "refs": [
+    "TEXT_INFO:1483287242:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "É claro que as quantidades você vai ter que descobrir\\nsozinho.",
+   "refs": [
+    "TEXT_INFO:1483287242:2/2",
+    "TEXT_INFO:18446744073581894667:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Puxa... Esses materiais parecem bem especiais, senhor...",
+   "refs": [
+    "TEXT_INFO:795744860:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Yah hah haaah! E são mesmo!\\nA questão é: você tem o que é preciso para encontrá-los?",
+   "refs": [
+    "TEXT_INFO:18446744072474807270:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Se eu tenho!? Você tá falando com o Grão-Senhor das Fadas, rapaz! Achar coisas é minha segunda natureza! Não, primeira natureza!",
+   "refs": [
+    "TEXT_INFO:18446744072658910064:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "É, eu pareço adorável e tranquilo, mas estes olhos afiados não deixam passar nada, e quando vejo o que quero,\\nnão paro até ser meu!",
+   "refs": [
+    "TEXT_INFO:18446744072658910064:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "E digo mais: tenho uma voz de deixar anjo com inveja! Tem gente que diz que eu sou só um rostinho bonito, mas—",
+   "refs": [
+    "TEXT_INFO:18446744072658910064:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "J-Já chega, Sr. Drippy!",
+   "refs": [
+    "TEXT_INFO:1373595361:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Bom... eu podia continuar, mas... não vou.\\nSou muito modesto, sabe.",
+   "refs": [
+    "TEXT_INFO:651712119:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Para fazer um <color:#1>machado titânico</color>, você vai precisar do seu <color:#1>machado demoníaco</color>, de uns <color:#1>fósseis com as cores do arco-íris</color> e de <color:#1>escritos sobre os mistérios do mundo</color>!",
+   "refs": [
+    "TEXT_INFO:18446744073581894667:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Consegui! Fiz um machado titânico!",
+   "refs": [
+    "TEXT_INFO:18446744073319896870:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Kyaaah hah haaa! Maravilha!\\nEu realmente não achei que você fosse capaz, garoto!",
+   "refs": [
+    "TEXT_INFO:1909393052:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Bom, não foi fácil...\\nMas aprendi muita coisa no caminho!",
+   "refs": [
+    "TEXT_INFO:113784330:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Yah hah haaah! É claro que aprendeu! Continue assim e um dia será um grande mago, escute o que digo!",
+   "refs": [
+    "TEXT_INFO:18446744071976035241:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Agora, quero que fique com isto.\\nConsidere uma recompensa por todo o seu esforço alquímico.",
+   "refs": [
+    "TEXT_INFO:18446744071976035241:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Também vou lhe dar umas fórmulas novas e empolgantes\\npara experimentar!",
+   "refs": [
+    "TEXT_INFO:997153914:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Continue assim e, um dia, poderá se dizer, com justiça, o segundo maior alquimista do mundo!",
+   "refs": [
+    "TEXT_INFO:997153914:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "A alquimia é mais complexa do que você imagina, garoto. Mas, com curiosidade e dedicação suficientes, ALGUNS de seus segredos TALVEZ se revelem a você!",
+   "refs": [
+    "TEXT_INFO:18446744072804771820:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "E se topar com algum material cujo uso não consiga descobrir, venha me visitar!",
+   "refs": [
+    "TEXT_INFO:18446744072804771820:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Sem dúvida poderei ensinar como transformá-lo em algo espetacular!",
+   "refs": [
+    "TEXT_INFO:18446744072804771820:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Yah hah haaah! Que bom ver você de novo!",
+   "refs": [
+    "TEXT_INFO:18446744073126975294:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Hmm? Isso aí é um <color:#1>coração da musa</color>!?",
+   "refs": [
+    "TEXT_INFO:18446744073126975294:1/2",
+    "TEXT_INFO:2088095915:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Hã, é... acho que sim. O senhor sabe o que ele faz?",
+   "refs": [
+    "TEXT_INFO:1146078852:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Yah hah hah hah hah! Mas é claro que sei, garoto!\\nEmbora deva admitir que nem eu tinha visto um antes...",
+   "refs": [
+    "TEXT_INFO:860419602:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Bem, acho melhor lhe dar isto.\\nParece que vai precisar!",
+   "refs": [
+    "TEXT_INFO:860419602:1/2",
+    "TEXT_INFO:18446744072228233300:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Puxa, obrigado!",
+   "refs": [
+    "TEXT_INFO:18446744072319951793:0/2",
+    "TEXT_INFO:203367460:0/2",
+    "TEXT_INFO:1957280623:0/2",
+    "TEXT_INFO:18446744073178295593:0/2",
+    "TEXT_INFO:18446744071884242582:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Yah hah haaah! Olá, garoto!",
+   "refs": [
+    "TEXT_INFO:1236959608:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 54,
+   "pt": "Hmm? Isso é um <color:#1>fecho do patife</color>!?",
+   "refs": [
+    "TEXT_INFO:1236959608:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Hã... acho que sim. O senhor sabe o que ele faz?",
+   "refs": [
+    "TEXT_INFO:18446744072916029634:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Yah haaah! Sei, sim!\\nEmbora nunca tenha visto um...",
+   "refs": [
+    "TEXT_INFO:18446744072228233300:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Obrigado, senhor!",
+   "refs": [
+    "TEXT_INFO:969962999:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 58,
+   "pt": "Yah hah haaah! Meu visitante favorito e único!",
+   "refs": [
+    "TEXT_INFO:2088095915:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 59,
+   "pt": "(ofegante) ...E um <color:#1>fecho do patife</color> também!?",
+   "refs": [
+    "TEXT_INFO:2088095915:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Ah, estes? É, a gente achou por aí.\\nO senhor sabe para que servem?",
+   "refs": [
+    "TEXT_INFO:18446744073264726289:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Yah hah hah hah haaah! Sei, sim!\\nPara falar a verdade, só os vi em desenhos, mas conheço sua utilidade mesmo assim.",
+   "refs": [
+    "TEXT_INFO:18446744071872164231:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "E, por falar nisso, tome isto!\\nParece que vai precisar!",
+   "refs": [
+    "TEXT_INFO:18446744071872164231:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Yah hah haaah! Que bom que veio me visitar!",
+   "refs": [
+    "TEXT_INFO:18446744073401330389:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Hmm? Oho! Isso é uma <color:#1>harpa da musa</color>, não é!?",
+   "refs": [
+    "TEXT_INFO:18446744073401330389:1/2",
+    "TEXT_INFO:171618092:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "E você conseguiu fazer sozinho...?\\nOra, ora...",
+   "refs": [
+    "TEXT_INFO:18446744073401330389:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Não creio que um mestre da alquimia em ascensão precise dessas coisas, mas quero que fique com isto mesmo assim.",
+   "refs": [
+    "TEXT_INFO:18446744073401330389:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Yah hah haaah! Você voltou!",
+   "refs": [
+    "TEXT_INFO:2036137107:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 68,
+   "pt": "(ofegante) Meus olhos me enganam? Isso é um <color:#1>canhão do patife</color>, não é!?",
+   "refs": [
+    "TEXT_INFO:2036137107:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "E isso é tudo obra sua, é?\\nOra, ora...",
+   "refs": [
+    "TEXT_INFO:2036137107:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Bem, duvido que alguém com seu evidente talento para a alquimia precise de ajuda, mas, por favor, leve isto.",
+   "refs": [
+    "TEXT_INFO:2036137107:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Kyaaah hah haaa! Que bom ver você de novo!",
+   "refs": [
+    "TEXT_INFO:171618092:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "E o que é isso? Um <color:#1>canhão do patife</color> também!?",
+   "refs": [
+    "TEXT_INFO:171618092:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 73,
+   "pt": "E você conseguiu fazer os dois sozinho...?\\nOra, ora...",
+   "refs": [
+    "TEXT_INFO:171618092:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Duvido que alguém com seu evidente talento para a alquimia precise de ajuda, mas, por favor, leve estes.",
+   "refs": [
+    "TEXT_INFO:171618092:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "O mundo da alquimia é mais profundo do que você imagina, garoto. Mas continue curioso, e ALGUNS de seus segredos TALVEZ se revelem a você!",
+   "refs": [
+    "TEXT_INFO:462614232:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "...Se bem que, devo dizer, suas habilidades alquímicas ainda precisam melhorar.",
+   "refs": [
+    "TEXT_INFO:18446744072996581955:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "Volte quando tiver aprendido a lidar com esse seu caldeirão. Aí eu lhe ensino alquimia DE VERDADE!",
+   "refs": [
+    "TEXT_INFO:18446744072996581955:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 78,
+   "pt": "Mais inspiração alquímica!\\nVá ao caldeirão para ver o que consegue criar!",
+   "refs": [
+    "TEXT_INFO:18446744073069125102:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Ahh, como é fresquinho aqui, né? Nem parece que tem um deserto fervendo lá fora! Beleza!",
+   "refs": [
+    "TEXT_INFO:18446744072420190939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 80,
+   "pt": "Não sei como alguém consegue morar aqui, rapaz, é apertado demais! Minúsculo! Até eu teria dificuldade de caber, e olha que sou miudinho!",
+   "refs": [
+    "TEXT_INFO:707574625:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "Grama crescendo debaixo dos pés? Quem é esse sujeito, hein? Algum tipo de milagreiro?",
+   "refs": [
+    "TEXT_INFO:1563134967:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 82,
+   "pt": "Olha só esse monte de potes e barris. Será que tem alguma coisa gostosa neles? Acho que vou dar uma fuçadinha...",
+   "refs": [
+    "TEXT_INFO:18446744072691326548:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "Tá fresquinho aqui dentro, né? Que relaxante. Dá até vontade de... (boceja) Ahh... Zzz...",
+   "refs": [
+    "TEXT_INFO:18446744072439213762:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

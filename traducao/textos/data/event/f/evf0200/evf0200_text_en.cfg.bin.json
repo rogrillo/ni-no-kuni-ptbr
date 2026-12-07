@@ -1,0 +1,536 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/f/evf0200/evf0200_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "06ecbfe97ed5af16f9835b1d51aabf41244149a9cfd14d25ec5c84fefc191897",
+  "bytes": 5600
+ },
+ "beta": {
+  "sha256": "7808f8d028e41af9be8cdd66a715562d7ad19a5aab09d2b6dd40db29e45429c7",
+  "bytes": 5616
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Uau!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071879131232:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Então o Príncipe é o Grande Sábio?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071763210529:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Acertou na primeira.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072112595682:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Quem é você, afinal?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072531694499:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Vossa Alteza...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073550873956:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Não precisa ter medo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073433904165:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Tem uma coisa que queremos te perguntar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073433904165:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Perguntar a mim?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072715282406:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "...Ah, entendi.\\nAgora que sabem o meu segredo, querem me chantagear!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072715282406:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Não é isso!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073133332135:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Nós viemos... Nós queríamos...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073133332135:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Precisamos da ajuda do Grande Sábio!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073133332135:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 13,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:1514113640:0/2",
+    "EVENT_TEXT_INFO:18446744072561225210:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Grande Sábio...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1514113640:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Está falando de mim?",
+   "refs": [
+    "EVENT_TEXT_INFO:1514113640:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Sim, claro.",
+   "refs": [
+    "EVENT_TEXT_INFO:1126480681:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Você foi um dos Grandes Sábios que protegeram este mundo, não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:1126480681:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Sinto muito decepcionar vocês.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071841037881:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "O Grande Sábio era meu pai.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071841037881:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Ele faleceu há quinze anos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071841037881:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Mas você herdou os poderes dele, não herdou?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071725354872:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Os poderes do Grande Sábio?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142380219:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Não acreditem em tudo o que ouvem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142380219:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Nunca fui bom o bastante.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142380219:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Como eu poderia ser um Grande Sábio?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142380219:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Logo eu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142380219:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "...Não tenho dom para a magia.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072142380219:6/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Mas você...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073521625917:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 30,
+   "pt": "Acho que vocês já ficaram tempo demais.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072752863679:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Ninguém pediu para virem.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072752863679:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Agora me deixem em paz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072752863679:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Vão!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072752863679:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Esse garoto tem algo de esquisito, viu.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073170659582:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Você acha...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1484338225:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 36,
+   "pt": "Sem dúvida. Ele está de coração partido.",
+   "refs": [
+    "EVENT_TEXT_INFO:1096942960:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Mas qual pedaço do coração dele está faltando?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071853757454:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 38,
+   "pt": "O que esse garoto perdeu foi a fé, sabe.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071704274255:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Tão certo quanto dois e dois são quatro.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071704274255:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "A fé dele?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072154822284:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 41,
+   "pt": "É exatamente isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072540358605:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 42,
+   "pt": "O pessoal pode passar o dia dizendo como ele é bonitão...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072540358605:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "...mas ele acredita?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072540358605:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Nem um pouco!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072540358605:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Perdeu a fé, ele perdeu, em si mesmo e em todo mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072540358605:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "E ainda se diz príncipe?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073525924106:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Faça-me o favor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073525924106:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Não passa de um bananinha chorão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073525924106:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Vamos!\\nVamos achar esse pedaço de coração!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073375391819:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072756949896:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Dá mais trabalho do que vale.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073141437129:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Então já vamos indo, Vossa Alteza.",
+   "refs": [
+    "EVENT_TEXT_INFO:1505451526:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Eu conheço aquele homem... mas de onde?",
+   "refs": [
+    "EVENT_TEXT_INFO:1084256071:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

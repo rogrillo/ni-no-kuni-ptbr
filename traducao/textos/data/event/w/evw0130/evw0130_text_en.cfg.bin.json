@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0130/evw0130_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f121edd875f400e5c5716c8af96f3f1f166282f2d873f681b94fd727daf68a6f",
+  "bytes": 432
+ },
+ "beta": {
+  "sha256": "c0338fe81d48600554e649878af53867af89d5ccfa1eda7d1e64f5bb3f740cba",
+  "bytes": 448
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Puxa, lidar com familiares é mais difícil do que eu pensava...\\nVocê faz parecer tão fácil, Oliver!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/menu/gui/extraMenu/ex01.0.35d_en.mnupak",
+ "membro": "NINO/build_svn/usa/menu/extraMenu/text/bin/ex01_en.cfg.bin",
+ "original": {
+  "sha256": "0b67e2e0735d9a0e95f0e5a5139ae17fc31ab9af08b12f7e900369514d501436",
+  "bytes": 2583856,
+  "membroSha256": "d021dd9ad57507ce67bb7bf210583f180e593c393511cd75cadd378231d0246e"
+ },
+ "beta": {
+  "sha256": "8d4d8b0b66bb054fb67f173d1483de1e4d0a9fb6e995304e8bdc73de73e478e9",
+  "bytes": 2583856
+ },
+ "entradas": [
+  {
+   "i": 5,
+   "pt": "Meta",
+   "refs": [
+    "TEXT_INFO:642014325:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Carimbos:",
+   "refs": [
+    "TEXT_INFO:18446744072503740886:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "[stk_l] Mover Oliver",
+   "refs": [
+    "TEXT_INFO:1693984903:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "[stk_r] Mover Esther",
+   "refs": [
+    "TEXT_INFO:18446744073675045181:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "[gameplay][key_ud] Escolher Estátua<space:32>[gameplay][stk_l] Mover Estátua<space:32>[gameplay][btn_can] Concluir",
+   "refs": [
+    "TEXT_INFO:18446744072468571607:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

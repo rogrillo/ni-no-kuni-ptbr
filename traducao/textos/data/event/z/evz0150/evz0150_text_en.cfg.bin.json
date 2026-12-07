@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz0150/evz0150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "9e319a4e6e74f0bffdee03f5b370d2bf37da27681d4a473ce51b6923c025aa83",
+  "bytes": 464
+ },
+ "beta": {
+  "sha256": "80f7276f644030b95c2df16020606a954d8a3650c2c88979a49961c3035aa061",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Olha só, Ollie! O grandalhão se cansou todo! É a sua chance de dar uma bela surra nele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

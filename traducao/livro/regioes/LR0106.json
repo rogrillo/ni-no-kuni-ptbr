@@ -1,0 +1,573 @@
+{
+ "spread": "LR0106",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Flora): Bubbud e Green Buncher",
+ "atlasOwn": false,
+ "skeleton": "9af0c9b06c6ea858",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    230,
+    120,
+    70,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Flora (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    645,
+    213,
+    136,
+    41
+   ],
+   "motivo": "nome da espécie Bubbud (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    492,
+    279,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    508,
+    394,
+    375,
+    185
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a6",
+   "rect": [
+    492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    44,
+    700,
+    40,
+    100
+   ],
+   "motivo": "aba lateral do gênero Flora (preservada)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    162,
+    939,
+    181,
+    36
+   ],
+   "motivo": "nome da forma Sponge Bubbud (preservado)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    450,
+    939,
+    164,
+    30
+   ],
+   "motivo": "nome da forma Lotus Bubbud (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    712,
+    939,
+    196,
+    36
+   ],
+   "motivo": "nome da forma Tropical Bubbud (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    122,
+    996,
+    820,
+    183
+   ],
+   "motivo": "(texto em @x104, @x105, @x106, @x107, @x108, @x109)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    132,
+    1188,
+    792,
+    148
+   ],
+   "motivo": "(texto em @x107, @x108, @x109)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    136,
+    1154,
+    217,
+    185
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    696,
+    1154,
+    153,
+    25
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    696,
+    1188,
+    233,
+    124
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1764,
+    120,
+    69,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Flora (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1206,
+    213,
+    276,
+    41
+   ],
+   "motivo": "nome da espécie Green Buncher (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    279,
+    448,
+    77
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1122,
+    395,
+    339,
+    184
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1122,
+    528,
+    86,
+    26
+   ],
+   "motivo": "(texto em @x112)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Flora (preservada)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1158,
+    939,
+    184,
+    30
+   ],
+   "motivo": "nome da forma Yellow Buncher (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1420,
+    940,
+    223,
+    35
+   ],
+   "motivo": "nome da forma Underripe Buncher (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1705,
+    939,
+    209,
+    36
+   ],
+   "motivo": "nome da forma Overripe Buncher (preservado)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1122,
+    996,
+    819,
+    123
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1152,
+    1155,
+    618,
+    23
+   ],
+   "motivo": "(texto em @x117, @x118, @x119)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1151,
+    1188,
+    607,
+    16
+   ],
+   "motivo": "(texto em @x117, @x118, @x119)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1150,
+    1210,
+    634,
+    22
+   ],
+   "motivo": "(texto em @x117, @x118, @x119)"
+  },
+  {
+   "id": "a30",
+   "rect": [
+    1176,
+    1242,
+    608,
+    16
+   ],
+   "motivo": "(texto em @x117, @x118, @x119)"
+  },
+  {
+   "id": "a31",
+   "rect": [
+    1151,
+    1262,
+    782,
+    74
+   ],
+   "motivo": "(texto em @x117, @x118, @x119)"
+  },
+  {
+   "id": "a32",
+   "rect": [
+    1416,
+    1154,
+    207,
+    185
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a33",
+   "rect": [
+    1709,
+    1154,
+    225,
+    158
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r5",
+   "rect": [
+    40,
+    408,
+    64,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0106:ab:r5"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0106:ab:r20"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0106:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0106:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0106:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0106:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    158
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0106:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0106:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0106:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0106:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0106:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0106:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0106:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0106:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0106:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0106:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0106:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0106:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0106:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0106:ab:rx119"
+  }
+ ]
+}

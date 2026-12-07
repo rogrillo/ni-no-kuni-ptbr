@@ -1,0 +1,399 @@
+{
+ "spread": "LR0083",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Bestiae): introdução ao gênero; Feras Lendárias 2 (O Grande Cervo do Bosque); Ruff",
+ "atlasOwn": false,
+ "skeleton": "5d8b2f20d2747af7",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    370,
+    394,
+    567,
+    189
+   ],
+   "motivo": "lema e descrição das Bestiae juntos pela caixa automática (texto em @x101 e @x102)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    1210,
+    452,
+    788,
+    32
+   ],
+   "motivo": "nomes das formas Ruffian, Gruffian e Scruffian (preservados)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    1209,
+    452,
+    87,
+    30
+   ],
+   "motivo": "nome da forma Ruffian (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    1482,
+    452,
+    101,
+    30
+   ],
+   "motivo": "nome da forma Gruffian (preservado)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1758,
+    452,
+    105,
+    30
+   ],
+   "motivo": "nome da forma Scruffian (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1673,
+    950,
+    87,
+    41
+   ],
+   "motivo": "nome da espécie Ruff (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1964,
+    700,
+    40,
+    104
+   ],
+   "motivo": "aba lateral do gênero Bestiae (preservada)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    1122,
+    512,
+    874,
+    51
+   ],
+   "motivo": "descrições das formas do Ruff (texto em @x104–@x106)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    1122,
+    560,
+    881,
+    77
+   ],
+   "motivo": "descrições das formas do Ruff (texto em @x104–@x106)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    1134,
+    669,
+    185,
+    186
+   ],
+   "motivo": "dados do Ruffian (texto em @x107)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    1404,
+    669,
+    250,
+    182
+   ],
+   "motivo": "dados do Gruffian (texto em @x108)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1692,
+    669,
+    223,
+    159
+   ],
+   "motivo": "dados do Scruffian (texto em @x109)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1492,
+    1028,
+    449,
+    76
+   ],
+   "motivo": "descrição do Ruff (texto em @x111)"
+  },
+  {
+   "id": "a20",
+   "rect": [
+    1520,
+    1142,
+    320,
+    185
+   ],
+   "motivo": "rótulos e valores do Ruff (texto em @x112 e @x113)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "rótulo Tricks do Ruff (texto em @x112)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "rx101",
+   "rect": [
+    370,
+    392,
+    566,
+    68
+   ],
+   "family": "titulo",
+   "xh": 10.6,
+   "unit": "book:LR0083:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    370,
+    476,
+    566,
+    110
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0083:ab:rx102"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    40,
+    408,
+    64,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0083:ab:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    40,
+    696,
+    64,
+    332
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "atlas": true,
+   "unit": "book:LR0083:ab:r3"
+  },
+  {
+   "id": "r4",
+   "rect": [
+    460,
+    790,
+    240,
+    38
+   ],
+   "family": "titulo",
+   "xh": 13,
+   "tracking": 0.08,
+   "left": 466,
+   "unit": "book:LR0083:ab:r4"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    347,
+    919,
+    440,
+    60
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 17.2,
+   "unit": "book:LR0083:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    288,
+    1000,
+    354,
+    71
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0083:ab:r6"
+  },
+  {
+   "id": "r7",
+   "rect": [
+    264,
+    1073,
+    474,
+    202
+   ],
+   "family": "texto",
+   "align": "justify",
+   "rightEn": [
+    [
+     1,
+     5
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0083:ab:r7"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    412,
+    40,
+    264
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0083:ab:rx110"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    1122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0083:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    1401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0083:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    1681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0083:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    1150,
+    664,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0083:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    1429,
+    664,
+    244,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0083:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    1709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0083:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0083:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1519,
+    1137,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0083:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0083:ab:rx113"
+  }
+ ]
+}

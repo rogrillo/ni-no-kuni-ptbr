@@ -1,0 +1,1076 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/vip_room_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "36e671103240e653e423c12159f5468dda392b161a31e395110179a487489ebb",
+  "bytes": 29968
+ },
+ "beta": {
+  "sha256": "6c6c2cf792becfcc0208b9947a6886a1e593034cd66cd1491297d88db1cb3bc4",
+  "bytes": 30048
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Compras da Loja da Leila",
+   "refs": [
+    "TEXT_INFO:18446744072722160770:0/2",
+    "NOUN_INFO:18446744073000112048:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "O Segredo na Garagem do Phil",
+   "refs": [
+    "TEXT_INFO:18446744071736396357:0/2",
+    "NOUN_INFO:18446744072014485879:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Um Teste Trágico",
+   "refs": [
+    "TEXT_INFO:651248969:0/2",
+    "NOUN_INFO:910300795:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Drippy Entra em Cena",
+   "refs": [
+    "TEXT_INFO:18446744073555514423:0/2",
+    "NOUN_INFO:18446744073277720325:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Na Praça da Cidade",
+   "refs": [
+    "TEXT_INFO:1040719423:0/2",
+    "NOUN_INFO:781929741:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Um Portal para Outro Mundo",
+   "refs": [
+    "TEXT_INFO:18446744073399966511:0/2",
+    "NOUN_INFO:18446744073661270045:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Outro Mundo!",
+   "refs": [
+    "TEXT_INFO:18446744072747043052:0/2",
+    "NOUN_INFO:18446744073008192478:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "O Primeiro Familiar do Oliver",
+   "refs": [
+    "TEXT_INFO:18446744073708638743:0/2",
+    "NOUN_INFO:18446744073430712613:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Um Novo Reino Curioso",
+   "refs": [
+    "TEXT_INFO:2041079023:0/2",
+    "NOUN_INFO:1765488605:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Uma Audiência com o Rei Gato",
+   "refs": [
+    "TEXT_INFO:18446744073263773496:0/2",
+    "NOUN_INFO:18446744073541690378:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "O Apetite Gigante da Cowlipha",
+   "refs": [
+    "TEXT_INFO:1772738294:0/2",
+    "NOUN_INFO:2033878468:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "A Procissão Real",
+   "refs": [
+    "TEXT_INFO:1847488979:0/2",
+    "NOUN_INFO:2123178721:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "A Máscara do Príncipe Cai",
+   "refs": [
+    "TEXT_INFO:18446744071917794158:0/2",
+    "NOUN_INFO:18446744071656480860:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Chegando a Nevermore",
+   "refs": [
+    "TEXT_INFO:379063280:0/2",
+    "NOUN_INFO:101406914:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Despedidas e Novos Começos",
+   "refs": [
+    "TEXT_INFO:354213790:0/2",
+    "NOUN_INFO:93293740:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Um Mundo Totalmente Diferente",
+   "refs": [
+    "TEXT_INFO:18446744073408139073:0/2",
+    "NOUN_INFO:18446744073686195315:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Philip Tem uma Grande Notícia",
+   "refs": [
+    "TEXT_INFO:742799799:0/2",
+    "NOUN_INFO:1020619397:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Hora do Café da Manhã",
+   "refs": [
+    "TEXT_INFO:18446744071889173252:0/2",
+    "NOUN_INFO:18446744071627892790:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "A Menininha Misteriosa",
+   "refs": [
+    "TEXT_INFO:18446744072506992839:0/2",
+    "NOUN_INFO:18446744072245820405:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "O Salvador",
+   "refs": [
+    "TEXT_INFO:18446744072773737544:0/2",
+    "NOUN_INFO:18446744073049722746:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Uma Premonição",
+   "refs": [
+    "TEXT_INFO:1070232584:0/2",
+    "NOUN_INFO:794371898:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "A Despedida de uma Mãe",
+   "refs": [
+    "TEXT_INFO:1455141318:0/2",
+    "NOUN_INFO:1177084660:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Conhecendo o Sr. Drippy",
+   "refs": [
+    "TEXT_INFO:18446744073437619574:0/2",
+    "NOUN_INFO:18446744073698670148:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "O Compêndio do Mago",
+   "refs": [
+    "TEXT_INFO:18446744071757521010:0/2",
+    "NOUN_INFO:18446744072018539328:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Em Busca de uma Varinha",
+   "refs": [
+    "TEXT_INFO:18446744073653014756:0/2",
+    "NOUN_INFO:18446744073377285078:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "A Orientação da Menina",
+   "refs": [
+    "TEXT_INFO:18446744072527807216:0/2",
+    "NOUN_INFO:18446744072250151362:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Rumo a Ding Dong Dell!",
+   "refs": [
+    "TEXT_INFO:18446744072260990353:0/2",
+    "NOUN_INFO:18446744072522294947:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "O Velho da Floresta",
+   "refs": [
+    "TEXT_INFO:18446744072985985492:0/2",
+    "NOUN_INFO:18446744072707904230:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Um Presente do Velho Pai Carvalho",
+   "refs": [
+    "TEXT_INFO:18446744072004353316:0/2",
+    "NOUN_INFO:18446744071743467030:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Curando um Coração Partido",
+   "refs": [
+    "TEXT_INFO:18446744073679173664:0/2",
+    "NOUN_INFO:18446744073418255122:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Oliver Sonha com a Mãe",
+   "refs": [
+    "TEXT_INFO:282698017:0/2",
+    "NOUN_INFO:4911635:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "O Coração do Rei Tom é Restaurado",
+   "refs": [
+    "TEXT_INFO:1660283895:0/2",
+    "NOUN_INFO:1919334597:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Rei Tom contra Hickory Dock!",
+   "refs": [
+    "TEXT_INFO:2049749121:0/2",
+    "NOUN_INFO:1790960563:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Os Zodiarchs se Reúnem",
+   "refs": [
+    "TEXT_INFO:18446744072497015820:0/2",
+    "NOUN_INFO:18446744072219098942:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Um Presente do Rei Tom",
+   "refs": [
+    "TEXT_INFO:18446744072344378701:0/2",
+    "NOUN_INFO:18446744072605552255:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "A Garota de Coração Fechado",
+   "refs": [
+    "TEXT_INFO:18446744073451886885:0/2",
+    "NOUN_INFO:18446744073176287767:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "O Outro Lado da Janela",
+   "refs": [
+    "TEXT_INFO:1158293352:0/2",
+    "NOUN_INFO:1436120154:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "A Coragem de Myrtle",
+   "refs": [
+    "TEXT_INFO:18446744071764559703:0/2",
+    "NOUN_INFO:18446744072040387685:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Esther Abre o Coração",
+   "refs": [
+    "TEXT_INFO:18446744072220349588:0/2",
+    "NOUN_INFO:18446744072496334758:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Uma Conversa ao Pé da Lareira",
+   "refs": [
+    "TEXT_INFO:18446744073464591122:0/2",
+    "NOUN_INFO:18446744073205538848:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "O Templo dos Desafios",
+   "refs": [
+    "TEXT_INFO:18446744072691405200:0/2",
+    "NOUN_INFO:18446744072967357090:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 45,
+   "pt": "Pega Ladrão",
+   "refs": [
+    "TEXT_INFO:652754993:0/2",
+    "NOUN_INFO:914035459:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "O Gênio no Caldeirão",
+   "refs": [
+    "TEXT_INFO:1451406526:0/2",
+    "NOUN_INFO:1175578508:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "A Comida Favorita da Leila",
+   "refs": [
+    "TEXT_INFO:737493243:0/2",
+    "NOUN_INFO:996545481:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 48,
+   "pt": "Os Desejos da Cowlipha",
+   "refs": [
+    "TEXT_INFO:1890772919:0/2",
+    "NOUN_INFO:1612821637:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "O Coração da Cowlipha é Restaurado",
+   "refs": [
+    "TEXT_INFO:18446744073410824761:0/2",
+    "NOUN_INFO:18446744073686653195:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Swaine Embarca",
+   "refs": [
+    "TEXT_INFO:1903201664:0/2",
+    "NOUN_INFO:1642323634:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Içar Velas!",
+   "refs": [
+    "TEXT_INFO:18446744073557021007:0/2",
+    "NOUN_INFO:18446744073281454717:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "A Chegada do Executor",
+   "refs": [
+    "TEXT_INFO:18446744073440305166:0/2",
+    "NOUN_INFO:18446744073699128124:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "O Olho da Tempestade",
+   "refs": [
+    "TEXT_INFO:1810013454:0/2",
+    "NOUN_INFO:2071055932:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 54,
+   "pt": "A Menina do Sonho",
+   "refs": [
+    "TEXT_INFO:816134722:0/2",
+    "NOUN_INFO:540436848:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 55,
+   "pt": "A Fada Madrinha",
+   "refs": [
+    "TEXT_INFO:1422524230:0/2",
+    "NOUN_INFO:1146793076:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Dupla de Arte Partida",
+   "refs": [
+    "TEXT_INFO:1305660935:0/2",
+    "NOUN_INFO:1564581173:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 57,
+   "pt": "Versão Original",
+   "refs": [
+    "TEXT_INFO:18446744072153143046:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 58,
+   "pt": "Versão Estendida",
+   "refs": [
+    "TEXT_INFO:976373436:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 61,
+   "pt": "Tradução da Equipe Japonesa",
+   "refs": [
+    "TEXT_INFO:18446744072275974957:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 62,
+   "pt": "Decolar!",
+   "refs": [
+    "TEXT_INFO:441058230:0/2",
+    "NOUN_INFO:182014084:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "A Fada das Lágrimas",
+   "refs": [
+    "TEXT_INFO:18446744072947468734:0/2",
+    "NOUN_INFO:18446744072669420172:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 64,
+   "pt": "A Varinha Oculta",
+   "refs": [
+    "TEXT_INFO:1702578602:0/2",
+    "NOUN_INFO:1978145432:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "O Príncipe Porcino Desmascarado",
+   "refs": [
+    "TEXT_INFO:1186461310:0/2",
+    "NOUN_INFO:1445242188:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "Gascon e Marcassin",
+   "refs": [
+    "TEXT_INFO:1838851517:0/2",
+    "NOUN_INFO:2097804943:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 68,
+   "pt": "A Magia de Marcassin",
+   "refs": [
+    "TEXT_INFO:18446744071825004097:0/2",
+    "NOUN_INFO:18446744072086308211:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 69,
+   "pt": "A Morte de um Imperador",
+   "refs": [
+    "TEXT_INFO:1879894094:0/2",
+    "NOUN_INFO:1621080956:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 70,
+   "pt": "Alvoroço no Conselho",
+   "refs": [
+    "TEXT_INFO:18446744071897100677:0/2",
+    "NOUN_INFO:18446744071619437239:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 71,
+   "pt": "O Rei dos Piratas do Céu",
+   "refs": [
+    "TEXT_INFO:1248160034:0/2",
+    "NOUN_INFO:1526086160:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 72,
+   "pt": "Os Guardiões das Pedras",
+   "refs": [
+    "TEXT_INFO:923966823:0/2",
+    "NOUN_INFO:662818389:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 73,
+   "pt": "Tengri Voa de Novo!",
+   "refs": [
+    "TEXT_INFO:919664464:0/2",
+    "NOUN_INFO:641967202:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "O Confronto de Alicia com Shadar",
+   "refs": [
+    "TEXT_INFO:18446744072299125970:0/2",
+    "NOUN_INFO:18446744072560168928:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Gallus e Shadar",
+   "refs": [
+    "TEXT_INFO:18446744072178161632:0/2",
+    "NOUN_INFO:18446744072437335250:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 76,
+   "pt": "A Bênção de Khulan",
+   "refs": [
+    "TEXT_INFO:18446744073373565223:0/2",
+    "NOUN_INFO:18446744073632616981:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 77,
+   "pt": "O Amor de Kublai Khan",
+   "refs": [
+    "TEXT_INFO:18446744073489510502:0/2",
+    "NOUN_INFO:18446744073213649748:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 78,
+   "pt": "Fugindo para o Futuro",
+   "refs": [
+    "TEXT_INFO:18446744071910722363:0/2",
+    "NOUN_INFO:18446744071635163145:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 79,
+   "pt": "Corações Levados e Doados",
+   "refs": [
+    "TEXT_INFO:18446744073451916863:0/2",
+    "NOUN_INFO:18446744073176325389:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 80,
+   "pt": "Oliver Está de Volta!",
+   "refs": [
+    "TEXT_INFO:2000474864:0/2",
+    "NOUN_INFO:1739555266:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 81,
+   "pt": "A Verdade sobre Oliver",
+   "refs": [
+    "TEXT_INFO:1086499958:0/2",
+    "NOUN_INFO:1347551044:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 82,
+   "pt": "A Ascensão do Djinn das Trevas",
+   "refs": [
+    "TEXT_INFO:18446744073143419384:0/2",
+    "NOUN_INFO:18446744072884507338:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "O Lamento de Lucien",
+   "refs": [
+    "TEXT_INFO:1090569793:0/2",
+    "NOUN_INFO:1368626547:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 84,
+   "pt": "Um Dia no Dell",
+   "refs": [
+    "TEXT_INFO:1043434589:0/2",
+    "NOUN_INFO:782425967:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 85,
+   "pt": "Como Maná do Céu",
+   "refs": [
+    "TEXT_INFO:13988227:0/2",
+    "NOUN_INFO:273031857:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 86,
+   "pt": "A Magia Proibida",
+   "refs": [
+    "TEXT_INFO:1335158596:0/2",
+    "NOUN_INFO:1594340470:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 87,
+   "pt": "O Poder Purificador de Pea",
+   "refs": [
+    "TEXT_INFO:2107803078:0/2",
+    "NOUN_INFO:1831982836:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 88,
+   "pt": "A Zodiarchy Dividida",
+   "refs": [
+    "TEXT_INFO:708462711:0/2",
+    "NOUN_INFO:984161093:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 89,
+   "pt": "Memórias da Juventude",
+   "refs": [
+    "TEXT_INFO:403450613:0/2",
+    "NOUN_INFO:144669127:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 90,
+   "pt": "A Fé de uma Jovem Rainha",
+   "refs": [
+    "TEXT_INFO:2086727665:0/2",
+    "NOUN_INFO:1827912899:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 91,
+   "pt": "A Esperança Vira Desespero",
+   "refs": [
+    "TEXT_INFO:679278126:0/2",
+    "NOUN_INFO:955229468:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 92,
+   "pt": "O Nascimento da Bruxa Branca",
+   "refs": [
+    "TEXT_INFO:288337109:0/2",
+    "NOUN_INFO:29163495:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 93,
+   "pt": "A Torre de Marfim Aparece",
+   "refs": [
+    "TEXT_INFO:137665940:0/2",
+    "NOUN_INFO:413650598:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 94,
+   "pt": "O Mundo Unido",
+   "refs": [
+    "TEXT_INFO:1186423140:0/2",
+    "NOUN_INFO:1445212758:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 95,
+   "pt": "Rumo à Torre de Marfim",
+   "refs": [
+    "TEXT_INFO:1605128229:0/2",
+    "NOUN_INFO:1329529623:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 96,
+   "pt": "O Conselho Fantasma",
+   "refs": [
+    "TEXT_INFO:584819808:0/2",
+    "NOUN_INFO:843642706:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 97,
+   "pt": "Ataque da Bruxa Branca",
+   "refs": [
+    "TEXT_INFO:1002476833:0/2",
+    "NOUN_INFO:726910483:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 98,
+   "pt": "A Bruxa Corrompida",
+   "refs": [
+    "TEXT_INFO:18446744072574503406:0/2",
+    "NOUN_INFO:18446744072313625308:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 99,
+   "pt": "O Arrependimento de Cassiopeia",
+   "refs": [
+    "TEXT_INFO:18446744072187263151:0/2",
+    "NOUN_INFO:18446744072464952221:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 100,
+   "pt": "Final",
+   "refs": [
+    "TEXT_INFO:1992801727:0/2",
+    "NOUN_INFO:1716842125:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 103,
+   "pt": "Uma Boa Risada",
+   "refs": [
+    "NOUN_INFO:18446744072428733492:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 104,
+   "pt": "Risada Maior",
+   "refs": [
+    "NOUN_INFO:715199886:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 107,
+   "pt": "A Piada Somos Nós",
+   "refs": [
+    "NOUN_INFO:18446744072537114655:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

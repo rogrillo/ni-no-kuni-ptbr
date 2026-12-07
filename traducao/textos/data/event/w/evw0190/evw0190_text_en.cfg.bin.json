@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0190/evw0190_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "824377c40f5ddb0f091560e084414c2e3bae8e95835a4b6d210c9ea40376ac9a",
+  "bytes": 656
+ },
+ "beta": {
+  "sha256": "0962760e808ef40cffd8cddae570dc6fe118687a95356cf61af3370227131a16",
+  "bytes": 656
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Posso estar de arte partida, mas sei de uma coisa que faz todo mundo rir: vocês, né! Melhor voltar pra Teeheeti e contar a piada pra todo mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

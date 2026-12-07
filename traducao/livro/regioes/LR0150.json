@@ -1,0 +1,300 @@
+{
+ "spread": "LR0150",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Nono Conto (fim) / O Décimo Conto: A Máquina Voadora (início)",
+ "atlasOwn": false,
+ "skeleton": "0263987b58f1d092",
+ "preservadas": [
+  {
+   "id": "b4",
+   "rect": [
+    1112,
+    166,
+    891,
+    272
+   ],
+   "motivo": "faixa do título do Décimo Conto e aba direita juntos (texto em @x110, @x111, @x112)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    1976,
+    433,
+    27,
+    33
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    1976,
+    461,
+    27,
+    12
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    1976,
+    468,
+    20,
+    26
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    1976,
+    502,
+    27,
+    29
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    1976,
+    526,
+    27,
+    60
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    1976,
+    590,
+    27,
+    81
+   ],
+   "motivo": "trecho da aba direita (coberto por @x110)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    1340,
+    274,
+    427,
+    58
+   ],
+   "motivo": "título na faixa direita (texto em @x112)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    1977,
+    771,
+    26,
+    12
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b13",
+   "rect": [
+    1977,
+    851,
+    26,
+    16
+   ],
+   "motivo": "trecho da aba direita (coberto por @x114)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1169,
+    922,
+    834,
+    97
+   ],
+   "motivo": "subtítulo direito, primeira linha e aba juntos (texto em @x113, @x115 e @x114)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1169,
+    1020,
+    834,
+    238
+   ],
+   "motivo": "corpo direito e aba juntos (texto em @x115 e @x114)"
+  },
+  {
+   "id": "b16",
+   "rect": [
+    1170,
+    1266,
+    114,
+    20
+   ],
+   "motivo": "linha \"quite easily.\" (texto em @x115)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1170,
+    1301,
+    771,
+    60
+   ],
+   "motivo": "parágrafo final direito (texto em @x115)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    44,
+    380,
+    52,
+    316
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0150:b:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    118,
+    610,
+    782,
+    708
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0150:b:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    44,
+    700,
+    52,
+    540
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0150:b:r3"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0150:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    540
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "residuoOk": "borda da faixa lateral da aba (arte); sem tinta inglesa",
+   "unit": "book:LR0150:b:rx114"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1484,
+    186,
+    140,
+    54
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 10.5,
+   "firstBase": 206,
+   "pitch": 23,
+   "unit": "book:LR0150:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1292,
+    246,
+    524,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 24,
+   "arco": 14,
+   "firstBase": 316,
+   "residuoOk": "voluta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0150:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1360,
+    918,
+    388,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0150:b:rx113"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1164,
+    980,
+    782,
+    386
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0150:b:rx115"
+  }
+ ]
+}

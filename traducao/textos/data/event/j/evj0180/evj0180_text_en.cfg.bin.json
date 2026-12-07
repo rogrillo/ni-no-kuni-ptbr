@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/j/evj0180/evj0180_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "edd0c5442d53508aad284c6469c36e2d8b3fc611cd2008dc5c865b963d0f574c",
+  "bytes": 672
+ },
+ "beta": {
+  "sha256": "d8e7b205975ef2e7ce09e6411bf453215eeb52d248acf0cacfa9e1ae6b54cc6a",
+  "bytes": 672
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Aaaargh!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072848321935:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

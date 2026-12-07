@@ -1,0 +1,168 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0110/eve0110_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b1ca5eb28b20d1c659ac7039e73963f77d66723787a5c41f755c88d9ddad66f4",
+  "bytes": 2608
+ },
+ "beta": {
+  "sha256": "3017f92e51b212af90a72c079eda4f924c982fa2dce31d1405f166af9dcf0a26",
+  "bytes": 2624
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ah, que hilário!",
+   "refs": [
+    "EVENT_TEXT_INFO:1080978193:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Ela está rindo! Feito um ralo! Beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:1500863056:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Drippy, rapaz, está tudo pronto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073154676383:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Certo, pessoal! Todos a bordo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072769402846:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "A bordo?",
+   "refs": [
+    "EVENT_TEXT_INFO:402040480:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "A bordo do quê?",
+   "refs": [
+    "EVENT_TEXT_INFO:402040480:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Lá vou eu, rapazes!",
+   "refs": [
+    "EVENT_TEXT_INFO:1939497892:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Que comece a missão rumo à Mamãe!",
+   "refs": [
+    "EVENT_TEXT_INFO:1939497892:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Ei, um de vocês acende aqui pra mim, rapaz?",
+   "refs": [
+    "EVENT_TEXT_INFO:1786860261:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Comando de lançamento recebido!",
+   "refs": [
+    "EVENT_TEXT_INFO:1101791526:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Entendido!",
+   "refs": [
+    "EVENT_TEXT_INFO:1488400487:0/2",
+    "EVENT_TEXT_INFO:685622504:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Segurem os chapéus!\\nIgnição!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073158995112:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Ai, ai, ai, ai!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072235785278:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "DECOLAGEM!",
+   "refs": [
+    "EVENT_TEXT_INFO:782009119:0/2",
+    "EVENT_TEXT_INFO:1593210768:0/2",
+    "EVENT_TEXT_INFO:18446744072769971754:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Eu não concordei com issooo!!!",
+   "refs": [
+    "EVENT_TEXT_INFO:1641879000:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

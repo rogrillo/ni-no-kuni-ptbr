@@ -1,0 +1,185 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0180/evb0180_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "85e12d730fedd6d5163bd286f89ec7e2a3b8a2ac72a18fb474d93c5ff1a43da5",
+  "bytes": 1952
+ },
+ "beta": {
+  "sha256": "e0049fe9d81125b202185ab84fe90379854c56e00d56c70919629a029bb05f44",
+  "bytes": 1968
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "O dia ficou lindo de novo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1823385641:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Ficou mesmo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1974835560:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Puxa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072202853496:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "É tão... diferente.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072202853496:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Para de encarar, garoto, é falta de educação!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072621829433:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas olha essas roupas ridículas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071898136314:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ridículas? Você é cego?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071782059963:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Ridículo aqui é você!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071782059963:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072675481980:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Eca, olha as roupas esquisitas dele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073093408829:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Ha ha! Roupas esquisitas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073093408829:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Eu pareço tão estranho assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073448143870:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "De onde será que ele veio?\\nNunca vi nada igual!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073331018431:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Caramba!",
+   "refs": [
+    "EVENT_TEXT_INFO:1860703856:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "É melhor arrumar uma roupa nova pra você\\nantes que te ponham no zoológico!",
+   "refs": [
+    "EVENT_TEXT_INFO:1860703856:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Vamos, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:1860703856:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "C-Certo...",
+   "refs": [
+    "EVENT_TEXT_INFO:2012423985:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

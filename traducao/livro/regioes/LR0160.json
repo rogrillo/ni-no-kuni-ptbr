@@ -1,0 +1,217 @@
+{
+ "spread": "LR0160",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "pages": [
+  318,
+  319
+ ],
+ "secao": "Regiões do Mundo",
+ "regions": [
+  {
+   "id": "abaE1",
+   "rect": [
+    44,
+    448,
+    52,
+    228
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "unit": "book:LR0160:b:abaE1"
+  },
+  {
+   "id": "abaE2",
+   "rect": [
+    44,
+    700,
+    40,
+    296
+   ],
+   "rotate": "ccw",
+   "family": "texto",
+   "unit": "book:LR0160:b:abaE2"
+  },
+  {
+   "id": "abaD1",
+   "rect": [
+    1964,
+    448,
+    44,
+    228
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "unit": "book:LR0160:b:abaD1"
+  },
+  {
+   "id": "abaD2",
+   "rect": [
+    1964,
+    700,
+    44,
+    296
+   ],
+   "rotate": "cw",
+   "family": "texto",
+   "unit": "book:LR0160:b:abaD2"
+  },
+  {
+   "id": "tit",
+   "rect": [
+    150,
+    1136,
+    700,
+    72
+   ],
+   "family": "titulo",
+   "catalogo": "Summerlands = Terras do Verão",
+   "unit": "book:LR0160:b:tit"
+  },
+  {
+   "id": "intro",
+   "rect": [
+    150,
+    1266,
+    748,
+    126
+   ],
+   "family": "texto",
+   "unit": "book:LR0160:b:intro"
+  },
+  {
+   "id": "h1",
+   "rect": [
+    1652,
+    90,
+    300,
+    48
+   ],
+   "family": "titulo",
+   "catalogo": "The Temple of Trials = O Templo dos Desafios",
+   "unit": "book:LR0160:b:h1"
+  },
+  {
+   "id": "t1",
+   "rect": [
+    1602,
+    146,
+    342,
+    132
+   ],
+   "family": "texto",
+   "maxBase": 300,
+   "unit": "book:LR0160:b:t1"
+  },
+  {
+   "id": "t2",
+   "rect": [
+    1602,
+    372,
+    342,
+    104
+   ],
+   "family": "texto",
+   "maxBase": 505,
+   "unit": "book:LR0160:b:t2"
+  },
+  {
+   "id": "h3",
+   "rect": [
+    1652,
+    520,
+    300,
+    44
+   ],
+   "family": "titulo",
+   "catalogo": "The Shipwreck Shore = Costa dos Naufrágios",
+   "unit": "book:LR0160:b:h3"
+  },
+  {
+   "id": "t3",
+   "rect": [
+    1602,
+    574,
+    342,
+    156
+   ],
+   "family": "texto",
+   "maxBase": 745,
+   "unit": "book:LR0160:b:t3"
+  },
+  {
+   "id": "h4",
+   "rect": [
+    1652,
+    765,
+    300,
+    46
+   ],
+   "family": "titulo",
+   "catalogo": "The Vault of Tears = Cofre das Lágrimas",
+   "unit": "book:LR0160:b:h4"
+  },
+  {
+   "id": "t4",
+   "rect": [
+    1602,
+    818,
+    342,
+    80
+   ],
+   "family": "texto",
+   "maxBase": 918,
+   "unit": "book:LR0160:b:t4"
+  },
+  {
+   "id": "h5",
+   "rect": [
+    1652,
+    934,
+    300,
+    46
+   ],
+   "family": "titulo",
+   "catalogo": "Castaway Cove = Enseada dos Náufragos",
+   "unit": "book:LR0160:b:h5"
+  },
+  {
+   "id": "t5",
+   "rect": [
+    1602,
+    990,
+    342,
+    104
+   ],
+   "family": "texto",
+   "maxBase": 1112,
+   "unit": "book:LR0160:b:t5"
+  },
+  {
+   "id": "h6b",
+   "rect": [
+    1652,
+    1183,
+    300,
+    42
+   ],
+   "family": "titulo",
+   "catalogo": "Old Smoky = Velho Fumegante",
+   "unit": "book:LR0160:b:h6b"
+  },
+  {
+   "id": "t6",
+   "rect": [
+    1602,
+    1236,
+    342,
+    132
+   ],
+   "family": "texto",
+   "maxBase": 1400,
+   "unit": "book:LR0160:b:t6"
+  }
+ ]
+}

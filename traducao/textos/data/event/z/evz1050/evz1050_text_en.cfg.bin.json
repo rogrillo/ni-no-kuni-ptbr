@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1050/evz1050_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4ba1b8ea9aafe58f12f44bce5dd810334e01df684da2ced27375153ed440431c",
+  "bytes": 608
+ },
+ "beta": {
+  "sha256": "27199e7625848cfe611143c67eec41aed8d0d05c2c36e27518c5613512af8b30",
+  "bytes": 576
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Que diabo...!? Tá saindo um monte de coisinha daquilo, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Mas, olha, ficou bem exausto depois de soltar aquilo tudo. É a sua chance de dar umas pancadas nele, Ollie!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073008400544:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

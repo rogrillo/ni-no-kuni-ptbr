@@ -1,0 +1,786 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/c_030_010-t03/pla-c_030_010-t03_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "5dfad79c3c468dfbe770767a9ca4366c45c7e46c06bd7ab9847be451513df75d",
+  "bytes": 18352
+ },
+ "beta": {
+  "sha256": "70199ecec3e3e864fbe5b0fbdbd0fe0904bba708af2153fa6a6598ef779c23ce",
+  "bytes": 18400
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Aqui está ela!",
+   "refs": [
+    "TEXT_INFO:613828725:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "...Hã?",
+   "refs": [
+    "TEXT_INFO:18446744072813554009:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "Beleza!\\nÉ bem como eu pensei!",
+   "refs": [
+    "TEXT_INFO:18446744072595904975:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "A gente abriu o coração dela de novo.\\nAgora você pode consertar.",
+   "refs": [
+    "TEXT_INFO:18446744072595904975:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Não se preocupa, vai levar só um momento...\\nVou te dar a <color:#1>coragem</color> da Myrtle, tá?",
+   "refs": [
+    "TEXT_INFO:603688044:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 1,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Isso, o coração dela tá bem aberto! É só mandar essa <color:#1>coragem</color> e pronto, tá resolvido!",
+   "refs": [
+    "TEXT_INFO:1425849594:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "...Você de novo? Quantas vezes preciso dizer? Eu não sou...",
+   "refs": [
+    "TEXT_INFO:18446744072870030656:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Sr. Rashaad, senhor! Trouxemos! Trouxemos o pedaço de coração que falta na sua filha!",
+   "refs": [
+    "TEXT_INFO:18446744072551062998:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Trouxeram... o quê...?",
+   "refs": [
+    "TEXT_INFO:709738567:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "O que você é, surdo!?\\nEle disse que a gente pode curar sua filha!",
+   "refs": [
+    "TEXT_INFO:1565192401:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "V-Verdade...?",
+   "refs": [
+    "TEXT_INFO:1032681780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Claro, Sr. Rashaad!\\nDeixa comigo!",
+   "refs": [
+    "TEXT_INFO:1250576802:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Mas...",
+   "refs": [
+    "TEXT_INFO:18446744072963168280:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Não sei por quê, mas... tenho a estranhíssima sensação de que está dizendo a verdade...",
+   "refs": [
+    "TEXT_INFO:18446744072963168280:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Claro que tá!\\nOlha essa carinha, rapaz: não faz mal a uma mosca!",
+   "refs": [
+    "TEXT_INFO:18446744072174708878:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "...Muito bem. Então eu lhe imploro. Traga-a de volta para mim.\\nCure o coração dela...",
+   "refs": [
+    "TEXT_INFO:987807021:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Sim, senhor!",
+   "refs": [
+    "TEXT_INFO:1307020731:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 20,
+   "pt": "Eu lhe imploro. Traga-a de volta para mim.\\nCure o coração dela...",
+   "refs": [
+    "TEXT_INFO:18446744072987008001:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "O coração dela tá bem aberto! É só mandar essa <color:#1>coragem</color> e pronto, tá resolvido!",
+   "refs": [
+    "TEXT_INFO:1507966000:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "...Quem é você?",
+   "refs": [
+    "TEXT_INFO:18446744072199835269:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 23,
+   "pt": "Saia daqui.\\nNão há nada que eu possa lhe ensinar.",
+   "refs": [
+    "TEXT_INFO:1161281237:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Bem-vindos, bem-vindos!\\nTodos os nossos produtos são fresquíssimos!",
+   "refs": [
+    "TEXT_INFO:18446744073012841669:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "São visitantes da nossa cidade, não são?\\nEntão lhes darei um desconto magnífico!",
+   "refs": [
+    "TEXT_INFO:18446744073012841669:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "(suspiro) Hoje está ferozmente quente de novo...\\nAh, quem me dera um petisco gelado de qualquer tipo!",
+   "refs": [
+    "TEXT_INFO:18446744072716329771:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Pelas barbas dos Anciões!\\nSua cabeça está descoberta, criança!",
+   "refs": [
+    "TEXT_INFO:2087765070:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "O sol do deserto é impiedoso: você precisa se proteger!",
+   "refs": [
+    "TEXT_INFO:2087765070:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Gostou do que viu?\\nÉ da mais alta qualidade, é claro!\\nFresquinho do porto da Enseada dos Náufragos, ao sul!",
+   "refs": [
+    "TEXT_INFO:1494981522:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Suas roupas são muito... singulares, forasteiro.\\nNão está com um calor terrível?",
+   "refs": [
+    "TEXT_INFO:18446744073492648729:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Veio provar nossas deliciosas babanas, amigo? Se ainda não provou, precisa! São uma verdadeira maravilha!",
+   "refs": [
+    "TEXT_INFO:18446744072290911055:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "A Esther anda muito infeliz ultimamente.\\nO que será que há de errado...",
+   "refs": [
+    "TEXT_INFO:332211242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Sabia que há uma terrível montanha de fogo a oeste daqui? Seu nome é Velho Fumegante.",
+   "refs": [
+    "TEXT_INFO:18446744073603418779:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Nós, crianças, não podemos chegar perto, para não derretermos!",
+   "refs": [
+    "TEXT_INFO:18446744073603418779:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Não é justo!\\nPor que não posso ganhar mais uma banana split de babana?",
+   "refs": [
+    "TEXT_INFO:1091628542:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Louvados sejam os Anciões!\\nLeite! Delicioso leite!",
+   "refs": [
+    "TEXT_INFO:18446744073118668103:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Bem-vindos, bem-vindos a Al Mamoooooon!\\nProvem nossas babanas e voltem logoooooo!",
+   "refs": [
+    "TEXT_INFO:1685828130:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Quando crescer, vou escrever canções famosíssimas. Vocês precisam ir a todas as minhas apresentações!",
+   "refs": [
+    "TEXT_INFO:1685828130:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Você não é deste reino, é, criança?\\nÉ um viajante, talvez?",
+   "refs": [
+    "TEXT_INFO:18446744072878193321:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "Se deseja provar nossas famosas e deliciosas babanas, siga esta estrada até o fim.",
+   "refs": [
+    "TEXT_INFO:18446744072878193321:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 41,
+   "pt": "Uau, que lindo aqui!",
+   "refs": [
+    "TEXT_INFO:783093146:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Adoro sair de férias!\\nE lugares quentes são os meus favoritos!",
+   "refs": [
+    "TEXT_INFO:783093146:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Ahh, sinto-me renovado e revigorado! Não há nada mais magnífico que uma visita ao spa depois de um dia duro de trabalho!",
+   "refs": [
+    "TEXT_INFO:335886528:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "Ai, ai... Está quente demais pra mim aqui. ...Como? Um mamooni como eu já devia estar acostumado ao calor?",
+   "refs": [
+    "TEXT_INFO:18446744072312414117:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Eu não sou mamooni! Sou da querida e velha Ding Dong Dell!",
+   "refs": [
+    "TEXT_INFO:18446744072312414117:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "Parece que o Velho Fumegante anda ainda mais perigoso ultimamente...",
+   "refs": [
+    "TEXT_INFO:18446744072603103307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 47,
+   "pt": "Rezo para que nada terrível esteja prestes a nos acontecer...",
+   "refs": [
+    "TEXT_INFO:18446744072603103307:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Se ficar muito mais quente, o leite das fontes vai coalhar.",
+   "refs": [
+    "TEXT_INFO:112236334:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 49,
+   "pt": "...Ahá! Isso me dá uma ideia!\\nVou encher garrafas com água e vendê-las!\\nCertamente ficarei riquíssimo!",
+   "refs": [
+    "TEXT_INFO:112236334:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Receio não poder deixá-los passar.\\nNo momento, não é permitido.",
+   "refs": [
+    "TEXT_INFO:18446744072021847959:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Se desejam uma audiência com Sua Mugestade, precisam obter a permissão do Mestre Abull.",
+   "refs": [
+    "TEXT_INFO:601606386:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "Sim! Se ao menos um mercador empreendedor congelasse o leite das fontes. Certamente seria delicioso.",
+   "refs": [
+    "TEXT_INFO:829318940:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "Leite! Leite! Levem o leite mais gelado e fresco da cidade! Mais fresco que o de qualquer outro mercador!",
+   "refs": [
+    "TEXT_INFO:18446744071726825593:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Um menino da sua idade obrigado a viajar pelo vasto mundo? Que sofrimento para alguém tão jovem! Tem dinheiro suficiente, criança...?",
+   "refs": [
+    "TEXT_INFO:18446744072932626479:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "Nesse caso, talvez queira comprar alguns de nossos finos tecidos enquanto está aqui?",
+   "refs": [
+    "TEXT_INFO:18446744072932626479:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "Sem o oásis, quem viaja pelo deserto certamente pereceria.",
+   "refs": [
+    "TEXT_INFO:1762490186:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 57,
+   "pt": "É por isso que ele é sagrado para o povo de nossa bela cidade.",
+   "refs": [
+    "TEXT_INFO:1762490186:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Pelos Anciões, que rapaz bonito! Somos abençoados! Por favor, não hesite em me dizer se alguma mercadoria lhe agradar!",
+   "refs": [
+    "TEXT_INFO:18446744071619533307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Se meus sentidos não me enganam, você é um mago.\\nAcertei, não?",
+   "refs": [
+    "TEXT_INFO:1003536030:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "O que significa que deve estar aqui para ver o Rashaad.\\nSinto muito, criança, receio que o Rashaad esteja... não importa.",
+   "refs": [
+    "TEXT_INFO:1003536030:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 61,
+   "pt": "Certamente quem conseguisse resfriar o leite das fontes ficaria ainda mais rico?",
+   "refs": [
+    "TEXT_INFO:18446744072200095271:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 62,
+   "pt": "Está bem, meu tesouro. Não suporto ver você infeliz.\\nTerá tudo o que desejar...",
+   "refs": [
+    "TEXT_INFO:515629378:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 63,
+   "pt": "Aquela jovem vendedora de tecidos é ferrenha nas vendas. Com as moças de Al Mamoon não se brinca!",
+   "refs": [
+    "TEXT_INFO:202264236:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 64,
+   "pt": "Ho ho ho! Não há criança mais mimada que a nossa!",
+   "refs": [
+    "TEXT_INFO:18446744072446159305:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 65,
+   "pt": "Ufa... Ufa...",
+   "refs": [
+    "TEXT_INFO:18446744073387719071:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 66,
+   "pt": "Logo vou competir na Corrida do Oásis!\\nPreciso treinar o máximo possível, ou não vou vencer!",
+   "refs": [
+    "TEXT_INFO:18446744073387719071:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 67,
+   "pt": "De onde você vem, amigo?\\nPor que está aqui em Al Mamoon?",
+   "refs": [
+    "TEXT_INFO:1416453882:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 68,
+   "pt": "Hm? Veio de Ding Dong Dell?\\nAhh, que inveja!",
+   "refs": [
+    "TEXT_INFO:1416453882:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 69,
+   "pt": "Al Mamoon lhe oferece suas mais humildes boas-vindas.",
+   "refs": [
+    "TEXT_INFO:18446744072019627360:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 70,
+   "pt": "Atravessar o deserto é muito cansativo. Aproveite nossa hospitalidade um pouco antes de seguir viagem.",
+   "refs": [
+    "TEXT_INFO:18446744072019627360:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 71,
+   "pt": "Sou o maior fã de leite de toda esta terra!\\nPor isso este é o meu lugar favorito!",
+   "refs": [
+    "TEXT_INFO:827065835:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 72,
+   "pt": "Dizem que o palácio é um lugar fresco e protegido...",
+   "refs": [
+    "TEXT_INFO:18446744071728816782:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 73,
+   "pt": "(suspiro) Que inveja da Cowlipha...",
+   "refs": [
+    "TEXT_INFO:18446744071728816782:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 74,
+   "pt": "Gosto de brincar aqui perto da fonte.\\nÉ um lugar fresco e com sombra.",
+   "refs": [
+    "TEXT_INFO:338123319:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 75,
+   "pt": "Marido! Por que não me escuta!?",
+   "refs": [
+    "TEXT_INFO:513377205:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 76,
+   "pt": "Mais uma vez você comprou mercadorias que não temos como vender!",
+   "refs": [
+    "TEXT_INFO:513377205:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 79,
+   "pt": "Rainha Lowlah",
+   "refs": [
+    "NOUN_INFO:18446744073319336390:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 98,
+   "pt": "Guarda do Palácio",
+   "refs": [
+    "NOUN_INFO:189271297:0/5",
+    "NOUN_INFO:2085567895:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 111,
+   "pt": "Guarda da Cidade",
+   "refs": [
+    "NOUN_INFO:1518300830:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

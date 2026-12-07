@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz1950/evz1950_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "222b452961cbadd5368ae90e4a5f5db4698a4bbed995f9a650a37092b11302e9",
+  "bytes": 448
+ },
+ "beta": {
+  "sha256": "7393bc49905b630a80df3c2dff23c0e463d792969da89ecbd002f0fd645a3c8f",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Até feras grandes assim têm pontos fracos, Ollie! Tenta dar a volta e atacar a cauda!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

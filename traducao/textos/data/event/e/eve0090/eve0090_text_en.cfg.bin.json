@@ -1,0 +1,155 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/e/eve0090/eve0090_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1f117b1ad134d5022f8503f1720185af41754758419e69e10f1ea3aaa989fadf",
+  "bytes": 2432
+ },
+ "beta": {
+  "sha256": "ea2e00f320a10e36a7f864d173c43428c66e147b7804c350f71c6efdca65ee34",
+  "bytes": 2480
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "E aí, rapazes? Trouxemos aquelas <color:#1>peças de arte</color> pra vocês, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Boa, Drippy!\\nVocê é uma lenda mesmo, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 2,
+   "pt": "Vocês estão falando sério, é? De fazer a Mam rir, digo. Mas que coisa, rapaz! Isso é pular direto\\nna parte funda!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ah, para de esquentar a cabeça, rapaz. Vai dar tudo certo! Muito bem, rapazes! Preparem-se pra uma dose do remédio certo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Caramba, rapaz...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "O-O que é isso, hein?\\nEstou me sentindo muito esquisito, rapaz...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Pois é, né? Parece que... acordei depois de um sono bem longo ou algo assim... Estou me sentindo... melhor, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Incrível! ...Eu acho.\\nEles não parecem tão diferentes...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Ah, a gente mudou, sim! A musa da comédia chegou! E a gente vai fazer a casa cair bem na bendita cabeça dela, rapaz!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Isso vai ser engraçado...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Eu sei! Incrível, né? Esse é o poder das\\n<color:#1>peças de arte</color>, rapaz! São milagrosas mesmo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Eu faria até parede de tijolo rir, de tão engraçado que estou, rapaz! Vamos nessa! Cadê a mamãe!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Calma, calma! Primeiro a gente precisa ensaiar, né? Queimar a largada é pouco, rapaz: você já passou voando da bendita linha de chegada!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Hã, tudo bem. Vocês precisam ensaiar.\\nA gente volta quando estiverem prontos.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

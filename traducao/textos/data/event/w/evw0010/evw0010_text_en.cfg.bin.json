@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0010/evw0010_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "059c00f86403eb4fe3e44598536d71aaf09abc24a3759a73196cfe70a92dd8fd",
+  "bytes": 432
+ },
+ "beta": {
+  "sha256": "408a0650da58976385ec26570749df1f5a4524b9b74d4a66587f1a0d70fdc15d",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Parece que seremos seus primeiros oponentes.\\nNão nos subestimem só porque somos pequenos!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

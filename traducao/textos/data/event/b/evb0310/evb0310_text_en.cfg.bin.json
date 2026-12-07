@@ -1,0 +1,375 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0310/evb0310_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "e0265fa899b3dc9d24a8be07cc001a78e0836ccee08fe157895676c2256788b4",
+  "bytes": 5392
+ },
+ "beta": {
+  "sha256": "d8b7da0e8fe31f373ed242b9ea2959053059df79a0f7739ea5db5a110ed25702",
+  "bytes": 5296
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Para onde a gente vai, Sr. Drippy? E que história é essa de um lugar que eu conheço bem?",
+   "refs": [
+    "EVENT_TEXT_INFO:61011924:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Onde você acha, sabichão?\\nMotorville, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:448382613:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Motorville? Mas o que Motorville tem a ver com achar o Rei?",
+   "refs": [
+    "EVENT_TEXT_INFO:1442336850:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Bem, a resposta nem sempre vai estar por aqui, Ollie.",
+   "refs": [
+    "EVENT_TEXT_INFO:1289969939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hã? Como assim?",
+   "refs": [
+    "EVENT_TEXT_INFO:1741566672:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Lembra daquela história de alma gêmea,\\nné? O que a gente vê neste mundo nem sempre é\\no quadro completo.",
+   "refs": [
+    "EVENT_TEXT_INFO:2127889297:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Almas gêmeas... Tá...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073178328607:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Pensa bem, Ollie. Por que você está aqui no nosso mundo, hein?",
+   "refs": [
+    "EVENT_TEXT_INFO:811007841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Hã... pra salvar minha mãe.",
+   "refs": [
+    "EVENT_TEXT_INFO:692964896:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Exatamente! E a sua mãe é a alma gêmea da\\nGrande Sábia Alicia, certo?",
+   "refs": [
+    "EVENT_TEXT_INFO:39886307:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "E a gente está tentando libertar a Alicia da Armadilha de Almas aqui pra ajudar a sua mãe lá, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1413102181:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Bem, foi isso que você me disse, Sr. Drippy...",
+   "refs": [
+    "EVENT_TEXT_INFO:1294011172:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "E não era mentira! Pois é, as pessoas do seu mundo e do meu estão ligadas. Não só a Alicia e a sua mãe,\\ntodas as pessoas.",
+   "refs": [
+    "EVENT_TEXT_INFO:1712085223:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Estão? Então...",
+   "refs": [
+    "EVENT_TEXT_INFO:2132240806:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Exatamente! Que esperto! Tem alguém no seu mundo ligado ao Rei Tom aqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:259890473:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "E quando alguém do nosso mundo está numa enrascada, às vezes dá pra descobrir como ajudar pela alma gêmea no seu mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073584735593:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Porque estão ligados, viu? Óbvio, pensando bem, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:839926072:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Então alguém no meu mundo é a alma gêmea do Rei Tom, é...",
+   "refs": [
+    "EVENT_TEXT_INFO:722169977:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Isso mesmo. Mas talvez não seja uma pessoa. E talvez não tenha uma posição tão elevada quanto a do nosso amigo, o rei gato.",
+   "refs": [
+    "EVENT_TEXT_INFO:2499514:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Hã?",
+   "refs": [
+    "EVENT_TEXT_INFO:423432955:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Bem, gato de lojista e Rei de Ding Dong Dell não têm exatamente o mesmo status, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1451000892:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Gato de lojista? Acho que eu não, hã...",
+   "refs": [
+    "EVENT_TEXT_INFO:1332196733:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Caramba, rapaz! É como arrancar dente! Tá, então\\nalmas gêmeas podem ser parecidas e até agir igual, certo?\\nIsso a gente já viu.",
+   "refs": [
+    "EVENT_TEXT_INFO:1682630334:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Então, quando viu o Rei Tom pela primeira vez, você logo pensou: \"Ora, ora! É a cara do Timmy, o gato!\"",
+   "refs": [
+    "EVENT_TEXT_INFO:2102515711:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Pensei? Hã, quer dizer que o Rei Tom é...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073622113072:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "O Rei Tom e o Timmy Toldrum são...?\\nMas... o gato da Miss Leila...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073236839025:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Que esperto! Antes tarde do que nunca!",
+   "refs": [
+    "EVENT_TEXT_INFO:869411599:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "M-Mas... o Timmy é só... um gato...",
+   "refs": [
+    "EVENT_TEXT_INFO:717822542:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Exatamente! Igual ao nosso amigo Rei Tom!\\nO que tem de tão estranho nisso?",
+   "refs": [
+    "EVENT_TEXT_INFO:31738253:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Caramba, você não é muito perspicaz pra um garoto, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:419395788:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Se duas pessoas são almas gêmeas, vai ter alguma semelhança. É só manter a mente aberta e o olho vivo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1472130571:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Ache as semelhanças e você acha a alma gêmea!",
+   "refs": [
+    "EVENT_TEXT_INFO:1319493450:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Nossa, eu nunca imaginei... Então é o Timmy, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1703447689:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "O Timmy mesmo, meu rapaz! Se acharmos aquela bola de pelo velha e gorda, talvez a gente descubra onde o Rei Tom se meteu!",
+   "refs": [
+    "EVENT_TEXT_INFO:2090057160:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Então conjura um <color:#8>Portal</color> pra gente e vamos pro seu mundo, que tal? Lembra como faz, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073626427655:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Claro que lembro! Vamos ver como está todo mundo lá em\\n<color:#1>Motorville</color>!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073207320646:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

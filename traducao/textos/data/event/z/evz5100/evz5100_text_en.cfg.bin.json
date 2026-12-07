@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz5100/evz5100_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "8dea7abc860f450cfed57402d3ee51f83fdf719585da735b069bfeb87e92d67f",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "1831002292741a3484176a4d666ad428e7d36813c6e1f88b84b1dfdb6cd07a9e",
+  "bytes": 496
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Caramba, rapaz! Viu aquelas bolotas no meio do peito dele? Parecem perigosas à beça! Mas também são vulneráveis... Vai, dá uma pancada nelas!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

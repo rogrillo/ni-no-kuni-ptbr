@@ -1,0 +1,245 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0040/evc0040_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "4e4d728abebbe5c363417370ef7c2cafd5481f362edf1f5652a11783f0f8f116",
+  "bytes": 3312
+ },
+ "beta": {
+  "sha256": "a1c9d6f066d780dd46e3ba8b1685b1dbc61e345c5dda6f71670635dd24d7c6f0",
+  "bytes": 3280
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Chegamos! Al Mamoon! Que beleza!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072108152380:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "É diferente de Ding Dong Dell, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072528308093:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Mas é claro que é!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071876310206:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Pra começar, fica bem no meio do deserto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071876310206:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Mmm!\\nQue cheirinho delicioso é esse?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071757219327:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "São as babanas, né.",
+   "refs": [
+    "EVENT_TEXT_INFO:205117744:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Al Mamoon é famosa pelas babanas, sabe?",
+   "refs": [
+    "EVENT_TEXT_INFO:205117744:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Você nunca comeu uma fruta igual.\\nUma delícia, elas são.",
+   "refs": [
+    "EVENT_TEXT_INFO:205117744:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "...Quer saber—estou morrendo de fome! Vamos de banana split de babana?",
+   "refs": [
+    "EVENT_TEXT_INFO:205117744:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Sério?",
+   "refs": [
+    "EVENT_TEXT_INFO:354609265:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "São tão boas assim? Uau!",
+   "refs": [
+    "EVENT_TEXT_INFO:354609265:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Pode apostar! Esta cidade foi construída com o comércio de babanas—olha que delícia!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072721938703:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Tá bom, vamos provar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073109309518:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Mas, antes de cair nas babanas, a gente devia procurar esse tal de Rashaad, né? Foi pra isso que viemos, afinal.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Você tem razão. Vamos perguntar por aí se alguém conhece ele.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Hã, com licença, senhor... sabe onde posso encontrar o Grande Sábio Rashaad?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "\"O Grande Sábio Rashaad\"?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 21,
+   "pt": "Faz muito tempo que ele não é chamado por esse nome.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072002668449:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Hoje em dia, é melhor perguntar por \"Rashaad, o vendedor de babanas\".",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Ele vende babanas?\\nQuer dizer que não é mais um sábio?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Mas viemos aqui justamente pra ele me ensinar magia...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Hmm, isso é preocupante... Mesmo assim, a gente ia atrás de uma babana, então dá pra passar lá e ver qual é, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Acho que sim...\\nTá bom, vamos encontrar o Rashaad!",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

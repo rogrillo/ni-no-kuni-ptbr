@@ -1,0 +1,65 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0078/evc0078_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "d63438a624ac0c108cfe6f9f306c3b6ed479ff421fd82a79d89dd167a6c62746",
+  "bytes": 736
+ },
+ "beta": {
+  "sha256": "11f826aa6063967ed2442e3940ca3f6d92e94f8dfbd2333139ce604f4065f834",
+  "bytes": 752
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Isso foi...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Pea!\\nEi, talvez...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Hã? O que foi, Ollie?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Talvez o Pea saiba alguma coisa...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "H-Hã...? Mas o que é que está acontecendo, afinal...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

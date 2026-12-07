@@ -1,0 +1,343 @@
+{
+ "spread": "LR0006",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Sumário (parte 3: Capítulo 7 — página 10) / Capítulo 1 — Magia (abertura — página 11)",
+ "atlasOwn": false,
+ "skeleton": "6bc5564c00722278",
+ "preservadas": [
+  {
+   "id": "a2",
+   "rect": [
+    636,
+    205,
+    42,
+    31
+   ],
+   "motivo": "número de página 311 (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    179,
+    271,
+    355,
+    114
+   ],
+   "motivo": "Mapa-múndi, Terras do Verão (Norte) e Ding Dong Dell juntos (texto em @x101 e @x102)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    187,
+    401,
+    344,
+    113
+   ],
+   "motivo": "Terras do Verão (Sul), Al Mamoon e Enseada dos Náufragos juntos (texto em @x103 e @x104)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    162,
+    531,
+    427,
+    153
+   ],
+   "motivo": "Lições 13 e 14 juntas (texto em @x105)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    162,
+    704,
+    293,
+    114
+   ],
+   "motivo": "Lições 15 e Autumnia juntas (texto em @x106 e @x107)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    172,
+    877,
+    287,
+    114
+   ],
+   "motivo": "Outras Ilhas, Yule e Terra das Fadas juntos (texto em @x108 e @x109)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    161,
+    1007,
+    296,
+    114
+   ],
+   "motivo": "Lições 16 e 17 juntas (texto em @x110)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    187,
+    1137,
+    170,
+    23
+   ],
+   "motivo": "subtítulo de Lições 17 (texto em @x110)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    152,
+    188,
+    460,
+    44
+   ],
+   "family": "titulo",
+   "xh": 14,
+   "atlas": true,
+   "unit": "book:LR0006:ab:r1"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    44,
+    568,
+    48,
+    112
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0006:ab:r6"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    210,
+    830,
+    410,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:r8"
+  },
+  {
+   "id": "r12",
+   "rect": [
+    186,
+    1176,
+    430,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:r12"
+  },
+  {
+   "id": "r13",
+   "rect": [
+    160,
+    1264,
+    450,
+    30
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:r13"
+  },
+  {
+   "id": "r14",
+   "rect": [
+    160,
+    1308,
+    450,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:r14"
+  },
+  {
+   "id": "r15",
+   "rect": [
+    1430,
+    526,
+    248,
+    69
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 330,
+   "donors": {
+    "es": [
+     "Capítulo uno"
+    ]
+   },
+   "unit": "book:LR0006:ab:r15"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1449,
+    687,
+    217,
+    103
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": [
+     "Magia"
+    ]
+   },
+   "atlas": true,
+   "unit": "book:LR0006:ab:r16"
+  },
+  {
+   "id": "r17",
+   "rect": [
+    1394,
+    997,
+    320,
+    125
+   ],
+   "family": "texto",
+   "align": "center",
+   "limit": 400,
+   "atlas": true,
+   "unit": "book:LR0006:ab:r17"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    186,
+    268,
+    430,
+    72
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    210,
+    356,
+    410,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    186,
+    400,
+    430,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    210,
+    442,
+    410,
+    72
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    160,
+    528,
+    460,
+    158
+   ],
+   "family": "texto",
+   "xh": 8.6,
+   "atlas": true,
+   "unit": "book:LR0006:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    160,
+    702,
+    460,
+    72
+   ],
+   "family": "texto",
+   "xh": 9,
+   "atlas": true,
+   "unit": "book:LR0006:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    186,
+    788,
+    430,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "residuoOk": "marcador espiral adjacente (arte); sem tinta inglesa",
+   "unit": "book:LR0006:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    186,
+    874,
+    430,
+    28
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    210,
+    918,
+    410,
+    72
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0006:ab:rx109"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    160,
+    1004,
+    460,
+    158
+   ],
+   "family": "texto",
+   "xh": 9,
+   "atlas": true,
+   "unit": "book:LR0006:ab:rx110"
+  }
+ ]
+}

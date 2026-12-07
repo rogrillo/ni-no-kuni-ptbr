@@ -1,0 +1,105 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0027/evc0027_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "1c472e5d10eafe7b9ff97a1a8075cca91980fabdb306bc2f1316d69a13e30004",
+  "bytes": 2048
+ },
+ "beta": {
+  "sha256": "74ac41bbf42ba8128945eeff1d1a0351f72ed02cfd98646f714543e6ae8f6a8e",
+  "bytes": 2064
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Obrigado por nos mostrar o caminho!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "O que foi...? Ele está dizendo que acha que pode ser útil pra você, Ollie. Quer ir junto na nossa jornada,\\nele quer.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "M-Mas... ele é só um bebê! É perigoso demais!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Ha! Pequeno atrevido! \"Olha quem fala\", ele diz!\\nEle quer dizer que você também é só uma criança, né?\\nE ele tem razão...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "E-Ele disse isso mesmo...?\\nMas...",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Não se preocupe, Ollie! Criaturas como ele nascem para ser familiares—e viajar com magos como você é o que os familiares fazem, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Puxa, acho que sim...\\nTá bom! Você pode vir com a gente!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Então é melhor dar um nome pro pequeno.\\nIsso fecha o acordo. Faz de você oficialmente o mestre dele.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Claro! Obrigado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

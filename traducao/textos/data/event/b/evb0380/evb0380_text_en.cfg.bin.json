@@ -1,0 +1,155 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/b/evb0380/evb0380_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "65ce525f14604bc2773b83c936f71aaf654cacecc97aac13e1dd0766b18de74f",
+  "bytes": 2000
+ },
+ "beta": {
+  "sha256": "e191087cce48cf0bb421aa56a695c94ab0a947f38a3313190cf309eca5272e0f",
+  "bytes": 2032
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Grrrau... Miiiau! Grr!",
+   "refs": [
+    "EVENT_TEXT_INFO:937825927:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1,
+   "pt": "Vossa Miaujestade!",
+   "refs": [
+    "EVENT_TEXT_INFO:2024243264:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "Miau?",
+   "refs": [
+    "EVENT_TEXT_INFO:1639756033:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Precisa de ajuda?",
+   "refs": [
+    "EVENT_TEXT_INFO:1251074754:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "São vocês dois!\\nVejam, recuperamos nossa varinha!",
+   "refs": [
+    "EVENT_TEXT_INFO:1401607043:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Hã!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072972586828:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 7,
+   "pt": "Então ele não foi sequestrado?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072972586828:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Diga \"xis\"!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072854568461:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "O bandido... nos golpeou...\\nOhhh!",
+   "refs": [
+    "EVENT_TEXT_INFO:512621341:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Isso é pra aprender a não me dar as costas,\\nseu velho gato tolo!",
+   "refs": [
+    "EVENT_TEXT_INFO:127322716:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Que roedor gigantesco!",
+   "refs": [
+    "EVENT_TEXT_INFO:750492063:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Vocês, ratinhos, trabalham pro gato gordo, é?",
+   "refs": [
+    "EVENT_TEXT_INFO:899721438:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Hã, não, nós, nós, hã...",
+   "refs": [
+    "EVENT_TEXT_INFO:2061581849:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Lento demais!",
+   "refs": [
+    "EVENT_TEXT_INFO:1677332312:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

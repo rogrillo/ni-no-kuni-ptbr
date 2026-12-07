@@ -1,0 +1,45 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-e_060_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "72345a633270e946fbec7d8fa142cf4e66f67a8463e67f1705c304ea6d822ce6",
+  "bytes": 848
+ },
+ "beta": {
+  "sha256": "4d93a27add9b6f09435f7376e9d3dfb25b96366965a7b36d7dafc90550e447f0",
+  "bytes": 832
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Encontre o Drippy e volte para o navio!",
+   "refs": [
+    "TEXT_INFO:18446744071985327993:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Deixe o Drippy e volte para o navio!",
+   "refs": [
+    "TEXT_INFO:3358403:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Levante âncora e zarpe para Hamelin!",
+   "refs": [
+    "TEXT_INFO:1999900245:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

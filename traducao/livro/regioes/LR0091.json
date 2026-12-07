@@ -1,0 +1,449 @@
+{
+ "spread": "LR0091",
+ "plane": "b",
+ "planes": [
+  "a",
+  "b"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Aquatica): Sparkee; Feras Lendárias: Royal Jelly",
+ "atlasOwn": false,
+ "skeleton": "d9c5a7a86b0bf20b",
+ "preservadas": [
+  {
+   "id": "b1",
+   "rect": [
+    230,
+    121,
+    112,
+    38
+   ],
+   "motivo": "cabeçalho do gênero Aquatica (preservado)"
+  },
+  {
+   "id": "b2",
+   "rect": [
+    53,
+    453,
+    888,
+    182
+   ],
+   "motivo": "nomes das formas Wattee, Acee e Deecee (preservados); descrições em @x104–@x106; aba esquerda em @x100"
+  },
+  {
+   "id": "b3",
+   "rect": [
+    210,
+    453,
+    87,
+    29
+   ],
+   "motivo": "nome da forma Wattee (preservado)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    500,
+    453,
+    63,
+    29
+   ],
+   "motivo": "nome da forma Acee (preservado)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    766,
+    453,
+    88,
+    29
+   ],
+   "motivo": "nome da forma Deecee (preservado)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    122,
+    669,
+    525,
+    207
+   ],
+   "motivo": "(texto em @x107, @x108)"
+  },
+  {
+   "id": "b7",
+   "rect": [
+    696,
+    669,
+    201,
+    183
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "b8",
+   "rect": [
+    44,
+    700,
+    56,
+    120
+   ],
+   "motivo": "aba lateral do gênero Aquatica (preservada)"
+  },
+  {
+   "id": "b9",
+   "rect": [
+    646,
+    950,
+    141,
+    51
+   ],
+   "motivo": "nome da espécie Sparkee (preservado)"
+  },
+  {
+   "id": "b10",
+   "rect": [
+    492,
+    1028,
+    449,
+    72
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "b11",
+   "rect": [
+    500,
+    1142,
+    422,
+    186
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "b12",
+   "rect": [
+    492,
+    1276,
+    87,
+    27
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "b14",
+   "rect": [
+    1964,
+    700,
+    40,
+    152
+   ],
+   "motivo": "aba lateral da Royal Jelly (preservada)"
+  },
+  {
+   "id": "b15",
+   "rect": [
+    1292,
+    815,
+    472,
+    62
+   ],
+   "motivo": "título Royal Jelly com ornamentos (preservado)"
+  },
+  {
+   "id": "b17",
+   "rect": [
+    1185,
+    1136,
+    307,
+    134
+   ],
+   "motivo": "(texto em @x112 e @x113)"
+  },
+  {
+   "id": "b18",
+   "rect": [
+    1544,
+    1137,
+    296,
+    160
+   ],
+   "motivo": "(texto em @x114 e @x115)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    230,
+    121,
+    112,
+    38
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    210,
+    453,
+    87,
+    29
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    500,
+    453,
+    63,
+    29
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    766,
+    453,
+    88,
+    29
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    44,
+    700,
+    56,
+    120
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    646,
+    950,
+    141,
+    51
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "criatura ainda não encontrada (plano a): página direita em escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r13",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0091:b:r13"
+  },
+  {
+   "id": "r16",
+   "rect": [
+    1179,
+    998,
+    691,
+    94
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0091:b:r16"
+  },
+  {
+   "id": "rx100",
+   "rect": [
+    44,
+    412,
+    52,
+    264
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0091:ab:rx100"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    1020,
+    452,
+    88
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0091:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    1137,
+    130,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0091:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    1137,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "lineXh": [
+    null,
+    null,
+    8.7
+   ],
+   "unit": "book:LR0091:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0091:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0091:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    504,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0091:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0091:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0091:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    664,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0091:ab:rx109"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1213,
+    1134,
+    132,
+    140
+   ],
+   "family": "texto",
+   "unit": "book:LR0091:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1347,
+    1134,
+    196,
+    140
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0091:b:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1562,
+    1134,
+    96,
+    64
+   ],
+   "family": "texto",
+   "left": 1570,
+   "unit": "book:LR0091:b:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1640,
+    1134,
+    224,
+    164
+   ],
+   "family": "texto",
+   "xh": 9,
+   "left": 1660,
+   "unit": "book:LR0091:b:rx115"
+  }
+ ]
+}

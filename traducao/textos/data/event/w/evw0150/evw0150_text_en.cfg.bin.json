@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0150/evw0150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "48ce033fc6842d567223847f46cdc11a7baf5b37e049b0b495b40d3b77644f02",
+  "bytes": 400
+ },
+ "beta": {
+  "sha256": "f6478b9b1a8bd1d1408edb4f5f15d9fe7ee320c99f9cb4b608b9bf5b1f25248f",
+  "bytes": 400
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Aqui... sem floresta. Floresta... onde?\\nQuero... voltar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

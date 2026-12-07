@@ -1,0 +1,156 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0030/evc0030_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f10f0c55d8eec2831dda84aaca0c35ae307e0922ea7192ef417ce4068a7e6a2d",
+  "bytes": 2096
+ },
+ "beta": {
+  "sha256": "ddc585f76aa9882f8535120eca0ec4a048d9513416576363039be41e84d75255",
+  "bytes": 2048
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Olha, Sr. Drippy!\\nÉ uma fonte!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Mas ela está toda seca...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Ai, ai, ai... Isso não está nada bonito, né?\\nMas pelo menos agora sabemos qual é o problema.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072838815783:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Sabemos...?",
+   "refs": [
+    "EVENT_TEXT_INFO:1427173789:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Bom, esta é a Fonte da Vida, né?\\nÉ ela que põe a \"Fartura\" em \"Floresta da Fartura\"!",
+   "refs": [
+    "EVENT_TEXT_INFO:571982091:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "As fadas deram no pé e a árvore daquele ovo de familiar murchou porque a fonte aqui secou.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072576259240:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Mas que golpe baixo... Quem faria uma coisa dessas? Que coisa despreza— Ih!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "O que houve, Sr. Drippy?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Minha lanterna está me dizendo que o culpado está\\nprestes a aparecer...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Está?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Confia em mim, garoto, é sempre assim que acontece...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "ROAAAR!",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2",
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Viu?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073138823801:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "O q—? Ohhh! Caramba...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073555816890:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

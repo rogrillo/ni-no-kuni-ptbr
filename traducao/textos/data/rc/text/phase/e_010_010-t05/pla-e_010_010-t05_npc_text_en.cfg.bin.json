@@ -1,0 +1,375 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/phase/e_010_010-t05/pla-e_010_010-t05_npc_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "c36570a46b45fb5af06479aca501c06124d2c4b316ebf576e0af93960d8dad30",
+  "bytes": 13904
+ },
+ "beta": {
+  "sha256": "17a892c1487e4a1f24e79b73180f43f2bbaa75639efd1eb20c647e2c50d8d280",
+  "bytes": 13920
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "O mar está lindo hoje, não está?\\nÉ a suave brisa do oceano que faz da vida na Enseada dos Náufragos um prazer!",
+   "refs": [
+    "TEXT_INFO:269878594:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Ufa... Hoje está um calor dos diabos, acho eu. Talvez eu deva nadar até a beira da enseada. Pode estar um pouco mais fresco lá.",
+   "refs": [
+    "TEXT_INFO:44280492:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Ha ha! Meu pai se adaptou bem à vida na Enseada dos Náufragos. Outro dia, pegou um peixe quase maior que eu!",
+   "refs": [
+    "TEXT_INFO:18446744072537230793:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Homens do mar não devem choramingar nem reclamar.\\nDevem ser fortes e firmes.",
+   "refs": [
+    "TEXT_INFO:18446744072855551327:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 6,
+   "pt": "Mas, minha nossa, que calor...",
+   "refs": [
+    "TEXT_INFO:18446744072855551327:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Hmm... Será que aquele colar é mesmo feito de flocos de \"nêve\"...?",
+   "refs": [
+    "TEXT_INFO:18446744071792836091:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Talvez eu deva comprá-lo...\\nOu talvez não... Simplesmente não consigo decidir!",
+   "refs": [
+    "TEXT_INFO:18446744071792836091:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "Somos bem liberais aqui na Enseada dos Náufragos, não somos? Nas outras cidades o povo não tem a mente tão aberta, acho eu... ",
+   "refs": [
+    "TEXT_INFO:897407646:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 10,
+   "pt": "Sempre achei o mar parecido com uma criança.\\nNum momento está calmo e agradável...",
+   "refs": [
+    "TEXT_INFO:1830701768:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "E no seguinte começa a se enfurecer com crueldade.\\nFaria bem em ficar atento, acho eu.",
+   "refs": [
+    "TEXT_INFO:1830701768:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Por que me olha assim?\\nNão está acostumado a ver gente carregando cesto na cabeça, talvez?",
+   "refs": [
+    "TEXT_INFO:18446744072998759853:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Claramente não é destas bandas!\\nÉ o único jeito de manter os pertences secos enquanto se nada!",
+   "refs": [
+    "TEXT_INFO:18446744072998759853:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Mais um navio carregado de produtos frescos chegou ao porto hoje de manhã. As despensas da Enseada dos Náufragos sempre estarão bem abastecidas, acho eu! ",
+   "refs": [
+    "TEXT_INFO:18446744071927647127:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Meu pai é um poderoso marinheiro!\\nVejo que ficou impressionado!",
+   "refs": [
+    "TEXT_INFO:762719474:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Um dia, também o seguirei pelas ondas do oceano!",
+   "refs": [
+    "TEXT_INFO:762719474:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "A posição de um marinheiro se mede pelo tom do seu bronzeado...",
+   "refs": [
+    "TEXT_INFO:1069777692:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "E você está pálido como leite mamooni!\\nDevia passar mais tempo no convés, acho eu...",
+   "refs": [
+    "TEXT_INFO:1069777692:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Oh! Viram!?\\nO peixe que acabou de passar debaixo do deque... Era enorme!",
+   "refs": [
+    "TEXT_INFO:18446744071687890041:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "(funga) Meu pai me deu uma bronca hoje.\\nDisse que eu não pegaria um peixe nem se o pusessem na minha mão, já embrulhado numa folha de babana! (soluça)",
+   "refs": [
+    "TEXT_INFO:447274176:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Meu bronzeado é bem mais forte que o seu!\\nIsso só pode significar que sou um marinheiro mais poderoso!",
+   "refs": [
+    "TEXT_INFO:18446744072133852069:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "O Capitão Sindbah tem a pele tão bronzeada...\\nÉ esse o tipo de marido que eu gostaria de ter um dia!",
+   "refs": [
+    "TEXT_INFO:18446744072377930827:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "É hora de voltar ao mar.\\nUma grande pescaria me aguarda hoje, tenho certeza!",
+   "refs": [
+    "TEXT_INFO:1350460280:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "Ah, não há lugar como a terra natal.",
+   "refs": [
+    "TEXT_INFO:18446744073319613469:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Moro aqui na Enseada dos Náufragos há mais de quarenta anos...",
+   "refs": [
+    "TEXT_INFO:18446744072944759111:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Vi muita gente ir e vir, e muita coisa mudar. Nem sempre usamos trajes de banho, sabia? ...Mas o mar continua igual.",
+   "refs": [
+    "TEXT_INFO:18446744072944759111:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Está aguentando o calor, meu jovem?",
+   "refs": [
+    "TEXT_INFO:1792431650:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Talvez um mergulho rápido lhe faça bem.\\nVai refrescá-lo, tenho certeza.",
+   "refs": [
+    "TEXT_INFO:1792431650:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Tome cuidado, por favor. Vou preparar seu prato favorito para quando voltar.",
+   "refs": [
+    "TEXT_INFO:2019817932:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Alegra-me vê-los tão cheios de coragem...\\nMas, ainda assim, devem ser cautelosos, acho eu.",
+   "refs": [
+    "TEXT_INFO:18446744072650464937:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "O mar parece de ótimo humor hoje.\\nSinto que os Anciões me concederão uma farta pescaria!",
+   "refs": [
+    "TEXT_INFO:18446744073558650523:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Hoje voltarei com uma pescaria poderosa, se os Anciões quiserem!",
+   "refs": [
+    "TEXT_INFO:1335847689:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Frutas frescas! Verduras viçosas!\\nAs melhores de todas as Terras do Verão!",
+   "refs": [
+    "TEXT_INFO:2017565499:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Vieram de Ding Dong Dell, talvez?\\nOuvi dizer que é uma bela cidade, embora um pouco sem graça.",
+   "refs": [
+    "TEXT_INFO:18446744072652455006:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 35,
+   "pt": "Ho ho! Alegra-me vê-los de traje de banho novamente!",
+   "refs": [
+    "TEXT_INFO:1130639472:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "Caem mesmo bem em vocês, meus amigos.\\nCaem mesmo!",
+   "refs": [
+    "TEXT_INFO:1130639472:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Governador",
+   "refs": [
+    "NOUN_INFO:18446744071681755989:0/5"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

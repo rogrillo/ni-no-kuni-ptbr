@@ -1,0 +1,533 @@
+{
+ "spread": "LR0124",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Bestiário (Daemonia): Shrimpaler e Relixx",
+ "atlasOwn": false,
+ "skeleton": "66dc8fa4881f2b6c",
+ "preservadas": [
+  {
+   "id": "a1",
+   "rect": [
+    330,
+    121,
+    12,
+    12
+   ],
+   "motivo": "ponto do i do cabeçalho Daemonia (preservado)"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    316,
+    128,
+    41,
+    23
+   ],
+   "motivo": "cabeçalho do gênero Daemonia (preservado)"
+  },
+  {
+   "id": "a3",
+   "rect": [
+    614,
+    213,
+    199,
+    41
+   ],
+   "motivo": "nome da espécie Shrimpaler (preservado)"
+  },
+  {
+   "id": "a4",
+   "rect": [
+    493,
+    279,
+    447,
+    76
+   ],
+   "motivo": "(texto em @x101)"
+  },
+  {
+   "id": "a5",
+   "rect": [
+    508,
+    394,
+    285,
+    189
+   ],
+   "motivo": "(texto em @x102, @x103)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    492,
+    528,
+    87,
+    26
+   ],
+   "motivo": "(texto em @x102)"
+  },
+  {
+   "id": "a8",
+   "rect": [
+    44,
+    700,
+    40,
+    124
+   ],
+   "motivo": "aba lateral do gênero Daemonia (preservada)"
+  },
+  {
+   "id": "a9",
+   "rect": [
+    205,
+    939,
+    95,
+    36
+   ],
+   "motivo": "nome da forma Impaler (preservado)"
+  },
+  {
+   "id": "a10",
+   "rect": [
+    470,
+    939,
+    124,
+    36
+   ],
+   "motivo": "nome da forma Grimpaler (preservado)"
+  },
+  {
+   "id": "a11",
+   "rect": [
+    744,
+    939,
+    133,
+    36
+   ],
+   "motivo": "nome da forma Hymnpaler (preservado)"
+  },
+  {
+   "id": "a12",
+   "rect": [
+    122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x104, @x105, @x106)"
+  },
+  {
+   "id": "a13",
+   "rect": [
+    122,
+    1154,
+    246,
+    186
+   ],
+   "motivo": "(texto em @x107)"
+  },
+  {
+   "id": "a14",
+   "rect": [
+    429,
+    1154,
+    219,
+    207
+   ],
+   "motivo": "(texto em @x108)"
+  },
+  {
+   "id": "a15",
+   "rect": [
+    681,
+    1154,
+    255,
+    158
+   ],
+   "motivo": "(texto em @x109)"
+  },
+  {
+   "id": "a16",
+   "rect": [
+    1705,
+    120,
+    128,
+    31
+   ],
+   "motivo": "cabeçalho do gênero Daemonia (preservado)"
+  },
+  {
+   "id": "a17",
+   "rect": [
+    1282,
+    213,
+    122,
+    41
+   ],
+   "motivo": "nome da espécie Relixx (preservado)"
+  },
+  {
+   "id": "a18",
+   "rect": [
+    1122,
+    279,
+    448,
+    76
+   ],
+   "motivo": "(texto em @x111)"
+  },
+  {
+   "id": "a19",
+   "rect": [
+    1140,
+    395,
+    324,
+    157
+   ],
+   "motivo": "(texto em @x112, @x113)"
+  },
+  {
+   "id": "a21",
+   "rect": [
+    1964,
+    700,
+    40,
+    124
+   ],
+   "motivo": "aba lateral do gênero Daemonia (preservada)"
+  },
+  {
+   "id": "a22",
+   "rect": [
+    1194,
+    939,
+    112,
+    30
+   ],
+   "motivo": "nome da forma Electrixx (preservado)"
+  },
+  {
+   "id": "a23",
+   "rect": [
+    1484,
+    939,
+    93,
+    30
+   ],
+   "motivo": "nome da forma Medixx (preservado)"
+  },
+  {
+   "id": "a24",
+   "rect": [
+    1753,
+    940,
+    110,
+    35
+   ],
+   "motivo": "nome da forma Angelixx (preservado)"
+  },
+  {
+   "id": "a25",
+   "rect": [
+    1122,
+    996,
+    819,
+    126
+   ],
+   "motivo": "(texto em @x114, @x115, @x116)"
+  },
+  {
+   "id": "a26",
+   "rect": [
+    1150,
+    1155,
+    186,
+    160
+   ],
+   "motivo": "(texto em @x117)"
+  },
+  {
+   "id": "a27",
+   "rect": [
+    1416,
+    1154,
+    242,
+    157
+   ],
+   "motivo": "(texto em @x118)"
+  },
+  {
+   "id": "a28",
+   "rect": [
+    1709,
+    1154,
+    75,
+    27
+   ],
+   "motivo": "(texto em @x119)"
+  },
+  {
+   "id": "a29",
+   "rect": [
+    1709,
+    1183,
+    225,
+    129
+   ],
+   "motivo": "(texto em @x119)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r6",
+   "rect": [
+    40,
+    408,
+    64,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0124:ab:r6"
+  },
+  {
+   "id": "r20",
+   "rect": [
+    1960,
+    408,
+    48,
+    272
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0124:ab:r20"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    492,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0124:ab:rx101"
+  },
+  {
+   "id": "rx102",
+   "rect": [
+    519,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0124:ab:rx102"
+  },
+  {
+   "id": "rx103",
+   "rect": [
+    651,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0124:ab:rx103"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0124:ab:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0124:ab:rx105"
+  },
+  {
+   "id": "rx106",
+   "rect": [
+    681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0124:ab:rx106"
+  },
+  {
+   "id": "rx107",
+   "rect": [
+    150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0124:ab:rx107"
+  },
+  {
+   "id": "rx108",
+   "rect": [
+    429,
+    1148,
+    248,
+    248
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0124:ab:rx108"
+  },
+  {
+   "id": "rx109",
+   "rect": [
+    709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0124:ab:rx109"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1122,
+    271,
+    452,
+    89
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0124:ab:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1149,
+    389,
+    136,
+    172
+   ],
+   "family": "texto",
+   "unit": "book:LR0124:ab:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1281,
+    389,
+    290,
+    196
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0124:ab:rx113"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1122,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0124:ab:rx114"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1401,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0124:ab:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1681,
+    988,
+    262,
+    140
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0124:ab:rx116"
+  },
+  {
+   "id": "rx117",
+   "rect": [
+    1150,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0124:ab:rx117"
+  },
+  {
+   "id": "rx118",
+   "rect": [
+    1429,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0124:ab:rx118"
+  },
+  {
+   "id": "rx119",
+   "rect": [
+    1709,
+    1148,
+    248,
+    222
+   ],
+   "family": "texto",
+   "xh": 9,
+   "unit": "book:LR0124:ab:rx119"
+  }
+ ]
+}

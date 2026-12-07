@@ -1,0 +1,42 @@
+{
+ "spread": "top_chap3",
+ "plane": "b",
+ "planes": [
+  "b",
+  "a"
+ ],
+ "secao": "Auxiliar: Índice do Capítulo 3 (Equipamento)",
+ "window": [
+  2900,
+  1500,
+  3800,
+  500
+ ],
+ "atlasOwn": false,
+ "regions": [
+  {
+   "id": "scroll",
+   "rect": [
+    3260,
+    1654,
+    800,
+    120
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 22,
+   "unit": "book:top_chap3:ab:scroll"
+  },
+  {
+   "id": "sub",
+   "rect": [
+    4977,
+    1672,
+    1020,
+    88
+   ],
+   "family": "titulo",
+   "unit": "book:top_chap3:ab:sub"
+  }
+ ]
+}

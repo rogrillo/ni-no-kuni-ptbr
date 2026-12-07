@@ -1,0 +1,215 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/k/evk0290/evk0290_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "f3d707cef22b36c2c695add4ac4c57caa23010119e33ecc337e393317ec4d018",
+  "bytes": 3104
+ },
+ "beta": {
+  "sha256": "aeab3aee55637b77b4893a881c82c27111880f688500c802071e976a7caef2e1",
+  "bytes": 3104
+ },
+ "entradas": [
+  {
+   "i": 3,
+   "pt": "Então é aqui, né? Os Pântanos do Miasma...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Não é o lugar mais acolhedor do mundo, né,\\nOllie? Mal consigo ver a luz da minha própria\\nlanterna!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Bem, vamos lá...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 6,
+   "pt": "Ahh... Estou ouvindo...",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "O chamado do Clarion...",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Oliver... Quanto tempo eu esperei?",
+   "refs": [
+    "EVENT_TEXT_INFO:945265022:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Venha, Vileheart.",
+   "refs": [
+    "EVENT_TEXT_INFO:326814397:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Sim, Mestre!",
+   "refs": [
+    "EVENT_TEXT_INFO:174193660:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 12,
+   "pt": "Confiei a verdade a você, não foi?",
+   "refs": [
+    "EVENT_TEXT_INFO:1159753019:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "Sim, Mestre. Está aqui, na Armadilha de Almas.",
+   "refs": [
+    "EVENT_TEXT_INFO:1547394170:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "O Clarion soou. O miasma não existe mais.",
+   "refs": [
+    "EVENT_TEXT_INFO:1997934521:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Não é o momento perfeito para... esclarecer as coisas?",
+   "refs": [
+    "EVENT_TEXT_INFO:1997934521:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "Sem dúvida, Mestre!",
+   "refs": [
+    "EVENT_TEXT_INFO:1846361848:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Mostre a ele!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073333449271:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Mostre a ele como a verdade pode ser cruel!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073333449271:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Seu desejo é uma ordem!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073450427254:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "\"Aquele que cura os de coração partido...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "\"O salvador deste mundo de tristeza...\"",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Você é mesmo o escolhido?",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Pois bem! Mostre-me!\\nMostre-me o verdadeiro poder que habita o seu coração!",
+   "refs": [
+    "EVENT_TEXT_INFO:546226696:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

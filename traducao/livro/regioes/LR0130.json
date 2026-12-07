@@ -1,0 +1,201 @@
+{
+ "spread": "LR0130",
+ "plane": "a",
+ "planes": [
+  "a"
+ ],
+ "secao": "Capítulo 5 — Criaturas e Familiares: Lições para Aspirantes a Mago 12 (A Cama de Gato; Sonhos Estranhos...) / Capítulo 6 — Doze Contos Maravilhosos (abertura)",
+ "manter": [
+  {
+   "rect": [
+    494,
+    166,
+    34,
+    24
+   ],
+   "motivo": "numeral \"12\" do título (arte)"
+  }
+ ],
+ "atlasOwn": false,
+ "skeleton": "ae3aec17f02a2069",
+ "preservadas": [
+  {
+   "id": "a4",
+   "rect": [
+    296,
+    544,
+    234,
+    18
+   ],
+   "motivo": "borda inferior da faixa curva do título (arte)"
+  },
+  {
+   "id": "a7",
+   "rect": [
+    285,
+    957,
+    444,
+    37
+   ],
+   "motivo": "título \"Strange Dreams...\" com volutas (texto em @x101)"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    316,
+    130,
+    388,
+    40
+   ],
+   "family": "titulo",
+   "align": "center",
+   "unit": "book:LR0130:ab:r1"
+  },
+  {
+   "id": "r2",
+   "rect": [
+    40,
+    408,
+    60,
+    272
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0130:ab:r2"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    300,
+    496,
+    330,
+    48
+   ],
+   "family": "titulo",
+   "align": "center",
+   "arco": 8,
+   "residuoOk": "borda da faixa curva (arte); sem tinta inglesa",
+   "unit": "book:LR0130:ab:r3"
+  },
+  {
+   "id": "r5",
+   "rect": [
+    195,
+    600,
+    634,
+    252
+   ],
+   "family": "texto",
+   "align": "justify",
+   "shape": [
+    [
+     8,
+     0
+    ]
+   ],
+   "maxStretch": 2.4,
+   "unit": "book:LR0130:ab:r5"
+  },
+  {
+   "id": "r6",
+   "rect": [
+    44,
+    746,
+    56,
+    370
+   ],
+   "family": "texto",
+   "align": "right",
+   "rotate": "ccw",
+   "xh": 12,
+   "residuoOk": "borda inferior do selo 12 (arte); sem tinta inglesa",
+   "unit": "book:LR0130:ab:r6"
+  },
+  {
+   "id": "rx101",
+   "rect": [
+    390,
+    954,
+    238,
+    44
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 13.5,
+   "residuoOk": "ponta da voluta lateral (arte); sem tinta inglesa",
+   "unit": "book:LR0130:ab:rx101"
+  },
+  {
+   "id": "r8",
+   "rect": [
+    218,
+    1044,
+    349,
+    226
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0130:ab:r8"
+  },
+  {
+   "id": "r9",
+   "rect": [
+    1439,
+    526,
+    230,
+    69
+   ],
+   "family": "titulo",
+   "align": "center",
+   "limit": 330,
+   "donors": {
+    "es": [
+     "Capítulo seis"
+    ]
+   },
+   "unit": "book:LR0130:ab:r9"
+  },
+  {
+   "id": "r10",
+   "rect": [
+    1334,
+    643,
+    446,
+    174
+   ],
+   "family": "titulo",
+   "align": "center",
+   "donors": {
+    "es": [
+     "Doce cuentos",
+     "prodigiosos"
+    ],
+    "fr": [
+     "Douze contes",
+     "merveilleux"
+    ]
+   },
+   "atlas": true,
+   "unit": "book:LR0130:ab:r10"
+  },
+  {
+   "id": "r11",
+   "rect": [
+    1428,
+    998,
+    350,
+    125
+   ],
+   "family": "texto",
+   "align": "center",
+   "limit": 400,
+   "atlas": true,
+   "unit": "book:LR0130:ab:r11"
+  }
+ ]
+}

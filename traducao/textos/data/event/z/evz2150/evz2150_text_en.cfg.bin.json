@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/z/evz2150/evz2150_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "035857787c618abf06181d527d682dea501ca4abf3197fb64ea2c284d65ef02b",
+  "bytes": 496
+ },
+ "beta": {
+  "sha256": "5ec933cf1d3ba142b878984f83ea1e72db33a875c8adf20b69393918eeedb5fc",
+  "bytes": 496
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Esse trapaceiro sujo não para de roubar seu HP, Ollie! Trate de acertar ele rapidinho se parecer que vai tentar de novo. É o único jeito de impedir!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

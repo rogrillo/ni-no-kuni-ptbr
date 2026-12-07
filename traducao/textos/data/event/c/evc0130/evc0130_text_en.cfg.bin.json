@@ -1,0 +1,606 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/c/evc0130/evc0130_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "af3bdfb2e554c704a2f003e0aa720774190ae06efec41cce3ff4fdc6f25f84c3",
+  "bytes": 8736
+ },
+ "beta": {
+  "sha256": "6fc037688a061d64a40fdd5c85948d1e45433272db333b3d67b894bfe138952b",
+  "bytes": 8752
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "O que é isso?",
+   "refs": [
+    "EVENT_TEXT_INFO:734329324:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 1,
+   "pt": "Onde estou?",
+   "refs": [
+    "EVENT_TEXT_INFO:853526701:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 2,
+   "pt": "O que aconteceu?",
+   "refs": [
+    "EVENT_TEXT_INFO:853526701:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 3,
+   "pt": "Foi o Shadar. Ele roubou um pedaço do seu coração.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072455967842:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 4,
+   "pt": "Meu coração...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072306353443:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 5,
+   "pt": "É você, Esther? É você mesmo?\\nAh, minha querida filha!",
+   "refs": [
+    "EVENT_TEXT_INFO:2144919603:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Pai...",
+   "refs": [
+    "EVENT_TEXT_INFO:1724109170:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 8,
+   "pt": "Ah, perdoe-me, minha filha...",
+   "refs": [
+    "EVENT_TEXT_INFO:1307476657:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 9,
+   "pt": "(Risadinha feliz.)",
+   "refs": [
+    "EVENT_TEXT_INFO:1425388528:0/2",
+    "EVENT_TEXT_INFO:464790839:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Roubaram a sua coragem, mas eu...",
+   "refs": [
+    "EVENT_TEXT_INFO:45028470:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 11,
+   "pt": "Só posso culpar a mim mesmo por ter perdido a minha.",
+   "refs": [
+    "EVENT_TEXT_INFO:45028470:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "Oliver, foi você quem me ensinou isso.\\nEu lhe agradeço.",
+   "refs": [
+    "EVENT_TEXT_INFO:45028470:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 13,
+   "pt": "De nada, Sr. Rashaad!",
+   "refs": [
+    "EVENT_TEXT_INFO:696403893:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 14,
+   "pt": "Eu me juntarei a vocês na luta contra Shadar.",
+   "refs": [
+    "EVENT_TEXT_INFO:815363828:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 15,
+   "pt": "Em breve chegará o dia em que o Clarion voltará a soar por toda a terra.",
+   "refs": [
+    "EVENT_TEXT_INFO:815363828:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 16,
+   "pt": "O Clarion?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072484907579:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 17,
+   "pt": "Ah, é uma história antiga, de muito tempo atrás.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072335547258:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Da época em que o mundo vivia em paz, sabe.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072335547258:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Os três reis do nosso mundo uniram suas habilidades e conhecimentos para criar uma flauta que simbolizava a grande paz.",
+   "refs": [
+    "EVENT_TEXT_INFO:2115668484:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "O som dessa flauta passou a representar a união das nações do mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:2115668484:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Há quanto tempo o chamado do Clarion não é ouvido...?",
+   "refs": [
+    "EVENT_TEXT_INFO:2115668484:5/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 22,
+   "pt": "Desde que os três reis entraram\\nnuma baita confusão e brigaram, ouvi dizer...",
+   "refs": [
+    "EVENT_TEXT_INFO:1728166725:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Depende da gente!",
+   "refs": [
+    "EVENT_TEXT_INFO:1278011526:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 24,
+   "pt": "O Clarion vai soar de novo,\\ne nós é que vamos tocá-lo!",
+   "refs": [
+    "EVENT_TEXT_INFO:1278011526:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 25,
+   "pt": "Muito bem, filha. Vamos dar o nosso melhor.\\nVamos ajudar o Oliver em sua luta.",
+   "refs": [
+    "EVENT_TEXT_INFO:1429723591:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 26,
+   "pt": "Muito obrigado, senhor Rashaad, senhor.",
+   "refs": [
+    "EVENT_TEXT_INFO:443961088:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "Me deixa ir com você, Oliver!\\nQuero ajudar você a lutar contra o Shadar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071833895794:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "Eu tenho um familiar pra me ajudar, igual a você! Vem, garoto!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073178527741:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 29,
+   "pt": "Uau! Você também luta com familiares, Esther?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072553926833:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Luta, sim. O talento de Esther está em treinar e conduzir familiares.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072132862448:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "Então ela é mais treinadora de familiares do que maga, é?\\nJusto. É um pessoal útil de se ter por perto.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073395255095:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Este é o meu drongo. O nome dele é Gogo.\\nDiz oi, Gogo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "Beleza! Agora que isso está resolvido, vamos ao que interessa.\\nVocê lembra por que o jovem Oliver veio até aqui,\\nné, Rashaad?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071618180832:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 34,
+   "pt": "Sr. Drippy!",
+   "refs": [
+    "EVENT_TEXT_INFO:441542490:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 35,
+   "pt": "Lembro. Você deseja aprender as artes dos sábios, não é?",
+   "refs": [
+    "EVENT_TEXT_INFO:1834375116:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 36,
+   "pt": "S-Sim, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073494774383:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 37,
+   "pt": "Então precisará destes feitiços.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071632712441:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 38,
+   "pt": "Obrigado, senhor Rashaad, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:490513219:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 39,
+   "pt": "Estou convencido de que determinação não lhe falta. Afinal, você veio de outro mundo para enfrentar Shadar.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073163396533:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 40,
+   "pt": "O-O senhor sabia? Que eu sou de outro mundo, digo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072743380212:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 42,
+   "pt": "Foram suas ações que me revelaram sua origem.\\nVocê curou Esther quando eu não pude.",
+   "refs": [
+    "EVENT_TEXT_INFO:1491749242:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 43,
+   "pt": "Isso me mostrou que você deve ter ajudado a alma gêmea dela no outro mundo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071711660036:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 44,
+   "pt": "E só alguém que chama aquele mundo de lar poderia ter feito isso.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071863118149:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 45,
+   "pt": "Uau. Então o Oliver é de um dos outros mundos de que você me falou, pai?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 46,
+   "pt": "E foi ele quem me salvou...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072162364359:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 47,
+   "pt": "É... que estranho... Sinto que já te encontrei\\nnum sonho ou algo assim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073382812928:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 48,
+   "pt": "Oliver. Parece que há coisas que só alguém como você pode fazer. Talvez possa ajudar nosso mundo. Terá o meu auxílio.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073535319105:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 49,
+   "pt": "Obrigado, senhor!\\nNão vou decepcionar! Vou derrotar o Shadar!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073150676866:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 50,
+   "pt": "Talvez. Mas antes precisará de muito treino. Sem o domínio completo das artes mágicas, não pode ter esperança de vencê-lo.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072764460739:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 51,
+   "pt": "Os Quatro Grandes Sábios não conseguiram vencer o Djinn das Trevas. Para um simples garoto, será preciso mais do que\\nentusiasmo.",
+   "refs": [
+    "EVENT_TEXT_INFO:1077088780:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 52,
+   "pt": "O que você tem em mente? Ele vai precisar acumular um caminhão de experiência em pouquíssimo tempo, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1495802701:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 53,
+   "pt": "De fato. O tipo de experiência que os Desafios dos sábios oferecem. Oliver, você deve enfrentá-los.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071741122141:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 54,
+   "pt": "Desafios? E onde eu faço esses desafios?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071892834076:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 55,
+   "pt": "No norte do deserto.\\nNo <color:#1>Templo dos Desafios</color>.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072511702239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 56,
+   "pt": "O Templo dos Desafios? Você quer dizer...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072124200350:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 57,
+   "pt": "Sim. O lar do Sábio Supremo, mestre dos familiares. Você também tem muito a aprender, Esther.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073420202841:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 58,
+   "pt": "Apenas quem tem a bênção do Sábio Supremo pode abrir as portas do Templo. Eu os acompanharei.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073572962840:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 59,
+   "pt": "Obrigada, pai! Você vai se sair muito bem nos Desafios, Oliver,\\neu sei que vai!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073121726939:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 60,
+   "pt": "Obrigado, Esther! E obrigado, senhor Rashaad, senhor!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072735273114:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

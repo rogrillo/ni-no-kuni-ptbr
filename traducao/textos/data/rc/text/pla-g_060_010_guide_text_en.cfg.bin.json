@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-g_060_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "dc644e5b307c455f7c65afff9f0ed2b91f8a810f91380539b3ea64ba3bb96dad",
+  "bytes": 640
+ },
+ "beta": {
+  "sha256": "5f5e9ae3c8a1075bb7c55082293de3d8c7977bf51d47977a62b0cc01049f284a",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Volte à Montanha da Caveira e fale com o Tengri!",
+   "refs": [
+    "TEXT_INFO:834461416:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

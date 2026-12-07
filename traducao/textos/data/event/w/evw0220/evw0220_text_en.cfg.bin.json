@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/w/evw0220/evw0220_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "89d6f864ce02c35ca170e8efdbc55ef4f74a27787c044ab5875683972aa34d5a",
+  "bytes": 432
+ },
+ "beta": {
+  "sha256": "ceca9d97db2b9ff55076c6f2a017df2cf14849781bad938c3048c79fe005018b",
+  "bytes": 432
+ },
+ "entradas": [
+  {
+   "i": 0,
+   "pt": "Ufa, está sendo muito quente aqui, sim?\\nEstamos ganhando para poder ir pra casa rápido!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073660799843:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/event/n/evn0170/evn0170_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "b0c88820238abc027f1b04b043a321f1c64f31e082652543c32b81068d7f7076",
+  "bytes": 4144
+ },
+ "beta": {
+  "sha256": "18dd765a92ad9efe721f73ed094cd30aedacabfa8403b9afe13b82374997d69f",
+  "bytes": 4208
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Como ousa!?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073172112423:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 3,
+   "pt": "Este é o santuário de Sua Radiância!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073172112423:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Não me ouviu? Saia daqui!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071626897266:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 5,
+   "pt": "Apus. Basta.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071626897266:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 7,
+   "pt": "Como você certamente deduziu, Apus era só mais um fantasma criado pela minha memória.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072140922978:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 8,
+   "pt": "Sim...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072140922978:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 9,
+   "pt": "Outra ilusão.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072140922978:3/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 10,
+   "pt": "Há quanto tempo, Pea?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072562118947:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 11,
+   "pt": "Há quanto tempo...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072562118947:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 12,
+   "pt": "(arfa/suspira)",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071842480864:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 14,
+   "pt": "Por quê...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071724463009:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 15,
+   "pt": "Por que você tem que destruir o mundo?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071724463009:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 16,
+   "pt": "Porque ele é imperfeito.",
+   "refs": [
+    "EVENT_TEXT_INFO:238415726:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 17,
+   "pt": "Imperfeito como o coração humano.",
+   "refs": [
+    "EVENT_TEXT_INFO:2033377272:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 18,
+   "pt": "Há muito tempo, o meu foi consumido pelo mais negro desespero.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073176583746:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 19,
+   "pt": "Mas então descobri algo,\\nnas mais distantes margens da solidão...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071951924948:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 20,
+   "pt": "Encontrei a verdadeira força.",
+   "refs": [
+    "EVENT_TEXT_INFO:156773239:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 21,
+   "pt": "Força suficiente para refazer o mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:156773239:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 22,
+   "pt": "Mas não precisava usar essa bendita força, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:388947503:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 23,
+   "pt": "Ele tem razão!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072714115903:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 24,
+   "pt": "Você não é a única pessoa no mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072714115903:1/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 25,
+   "pt": "O mundo pode não ser exatamente como você quer, mas isso não é motivo para simplesmente se livrar de todo mundo!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073134008958:0/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  },
+  {
+   "i": 26,
+   "pt": "Você não pode fazer isso! É errado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073134008958:3/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 27,
+   "pt": "É errado! É errado!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073552050621:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 28,
+   "pt": "SILÊNCIO!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073433221372:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 30,
+   "pt": "Cabe a mim refazer o mundo como eu bem entender!",
+   "refs": [
+    "EVENT_TEXT_INFO:359161974:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 31,
+   "pt": "E ninguém desafiará a minha vontade!",
+   "refs": [
+    "EVENT_TEXT_INFO:359161974:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 32,
+   "pt": "Humanos de coração fraco!\\nEu os condeno a sofrer...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072726556936:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 33,
+   "pt": "...para sempre.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072726556936:2/2"
+   ],
+   "estado": "ai_draft",
+   "revisao": 1,
+   "ator": "ollama:qwen3.5:9b"
+  }
+ ]
+}

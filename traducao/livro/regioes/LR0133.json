@@ -1,0 +1,225 @@
+{
+ "spread": "LR0133",
+ "plane": "b",
+ "planes": [
+  "b"
+ ],
+ "secao": "Capítulo 6 — Doze Contos Maravilhosos: O Primeiro Conto (fim) / O Segundo Conto: Os Esquilos e o Espinheiro (início)",
+ "atlasOwn": false,
+ "skeleton": "c23991f6fac9bdbd",
+ "preservadas": [
+  {
+   "id": "b2",
+   "rect": [
+    53,
+    754,
+    841,
+    448
+   ],
+   "motivo": "corpo esquerdo e aba juntos pela caixa automática (texto em @x104 e @x105)"
+  },
+  {
+   "id": "b4",
+   "rect": [
+    1112,
+    167,
+    891,
+    279
+   ],
+   "motivo": "faixa do título do Segundo Conto, subtítulo e aba direita juntos (texto em @x110, @x111, @x112, @x113)"
+  },
+  {
+   "id": "b5",
+   "rect": [
+    1170,
+    474,
+    833,
+    190
+   ],
+   "motivo": "primeiro parágrafo do Segundo Conto e aba juntos (texto em @x115)"
+  },
+  {
+   "id": "b6",
+   "rect": [
+    1169,
+    674,
+    834,
+    141
+   ],
+   "motivo": "segundo bloco do Segundo Conto e aba juntos (texto em @x116 e @x114)"
+  },
+  {
+   "id": "a1",
+   "rect": [
+    267,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  },
+  {
+   "id": "a2",
+   "rect": [
+    1316,
+    660,
+    497,
+    82
+   ],
+   "motivo": "conto bloqueado (plano a): escrita fictícia"
+  }
+ ],
+ "destino": "composta",
+ "regions": [
+  {
+   "id": "r1",
+   "rect": [
+    44,
+    380,
+    52,
+    300
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0133:b:r1"
+  },
+  {
+   "id": "r3",
+   "rect": [
+    118,
+    1248,
+    782,
+    100
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0133:b:r3"
+  },
+  {
+   "id": "rx104",
+   "rect": [
+    44,
+    700,
+    52,
+    552
+   ],
+   "family": "texto",
+   "rotate": "ccw",
+   "xh": 12,
+   "unit": "book:LR0133:b:rx104"
+  },
+  {
+   "id": "rx105",
+   "rect": [
+    118,
+    750,
+    782,
+    456
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0133:b:rx105"
+  },
+  {
+   "id": "rx110",
+   "rect": [
+    1964,
+    380,
+    40,
+    316
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0133:b:rx110"
+  },
+  {
+   "id": "rx114",
+   "rect": [
+    1964,
+    700,
+    40,
+    552
+   ],
+   "family": "texto",
+   "rotate": "cw",
+   "xh": 12,
+   "unit": "book:LR0133:b:rx114"
+  },
+  {
+   "id": "rx111",
+   "rect": [
+    1484,
+    186,
+    140,
+    54
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 10.5,
+   "firstBase": 206,
+   "pitch": 23,
+   "unit": "book:LR0133:b:rx111"
+  },
+  {
+   "id": "rx112",
+   "rect": [
+    1292,
+    246,
+    524,
+    116
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 22,
+   "arco": 14,
+   "firstBase": 292,
+   "pitch": 48,
+   "residuoOk": "voluta da faixa do título (arte); sem tinta inglesa",
+   "unit": "book:LR0133:b:rx112"
+  },
+  {
+   "id": "rx113",
+   "rect": [
+    1306,
+    406,
+    496,
+    46
+   ],
+   "family": "titulo",
+   "align": "center",
+   "xh": 16,
+   "unit": "book:LR0133:b:rx113"
+  },
+  {
+   "id": "rx115",
+   "rect": [
+    1164,
+    470,
+    782,
+    196
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "unit": "book:LR0133:b:rx115"
+  },
+  {
+   "id": "rx116",
+   "rect": [
+    1164,
+    670,
+    782,
+    150
+   ],
+   "family": "texto",
+   "align": "justify",
+   "maxStretch": 2.4,
+   "atlas": true,
+   "unit": "book:LR0133:b:rx116"
+  }
+ ]
+}
