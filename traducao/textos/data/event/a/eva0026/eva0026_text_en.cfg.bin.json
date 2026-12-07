@@ -7,8 +7,8 @@
   "bytes": 2736
  },
  "beta": {
-  "sha256": "80e03e89168bc89181eb70e39262c0d4912c93e04f678a5ff465f4b70b66b27d",
-  "bytes": 2880
+  "sha256": "7d0346b66819c8925d3b21b460ab5d39f2a03d57515042f031ff47488c1fff70",
+  "bytes": 2912
  },
  "entradas": [
   {
@@ -142,6 +142,26 @@
    "ator": "usuário responsável pelo projeto"
   },
   {
+   "i": 17,
+   "pt": "Ou pelo menos é o que diz a bola de cristal, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073497128618:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 18,
+   "pt": "Hmm... E o poder do Djinn das Trevas sozinho\\nnão será suficiente...?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073046588777:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
    "i": 19,
    "pt": "Receio que não.",
    "refs": [
@@ -160,6 +180,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 21,
+   "pt": "Oliver, Vossa Radiância.",
+   "refs": [
+    "EVENT_TEXT_INFO:1608769958:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
   }
  ]
 }

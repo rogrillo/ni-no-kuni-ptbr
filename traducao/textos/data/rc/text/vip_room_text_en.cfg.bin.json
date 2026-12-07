@@ -7,7 +7,7 @@
   "bytes": 29968
  },
  "beta": {
-  "sha256": "6c6c2cf792becfcc0208b9947a6886a1e593034cd66cd1491297d88db1cb3bc4",
+  "sha256": "58eb41b79651bc3ccc81240d50e9665bcbdb0f9edb188a208a66fdfbe4c52820",
   "bytes": 30048
  },
  "entradas": [
@@ -615,6 +615,26 @@
    "ator": "ollama:qwen3.5:9b"
   },
   {
+   "i": 59,
+   "pt": "Esquete \"Criando Magias\"",
+   "refs": [
+    "TEXT_INFO:1295349290:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 60,
+   "pt": "Esquete \"Café na Praia\"",
+   "refs": [
+    "TEXT_INFO:18446744073131420603:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
    "i": 61,
    "pt": "Tradução da Equipe Japonesa",
    "refs": [
@@ -1061,6 +1081,26 @@
    "estado": "needs_review",
    "revisao": 3,
    "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 105,
+   "pt": "Esquete Criando Magias",
+   "refs": [
+    "NOUN_INFO:1571169560:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 106,
+   "pt": "Esquete Café na Praia",
+   "refs": [
+    "NOUN_INFO:18446744072855566473:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "Claude (Opus) — Fase 4H"
   },
   {
    "i": 107,

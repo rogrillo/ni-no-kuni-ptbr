@@ -7,7 +7,7 @@
   "bytes": 1120
  },
  "beta": {
-  "sha256": "05a8736068e2d4fcd2aab6bef8a149980211e636a5135087fdfd734e9296a14d",
+  "sha256": "8b9fe2bc89e61263ab5f6c0dfb60c80cc7084d6ead5d0d4d71e95843f2c000eb",
   "bytes": 1104
  },
  "entradas": [
@@ -40,6 +40,26 @@
    "estado": "reviewed",
    "revisao": 6,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 3,
+   "pt": "Agradeço, Vossa Majestade...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073439903229:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 4,
+   "pt": "Muito bem...\\nÉ um mundo fadado a perecer.",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073557920956:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
   }
  ]
 }

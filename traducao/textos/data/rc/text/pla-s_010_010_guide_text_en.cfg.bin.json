@@ -1,0 +1,25 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-s_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "0e4da643a2021feab05e407264b43c011424acd324c4462631e5f6e7942baed1",
+  "bytes": 624
+ },
+ "beta": {
+  "sha256": "b5aa776eea60ca67a5e042f14b1d0b8d690956980e3501121b8be237e00e8d4f",
+  "bytes": 640
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Divirta-se explorando o outro mundo!",
+   "refs": [
+    "TEXT_INFO:18446744073192604059:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  }
+ ]
+}

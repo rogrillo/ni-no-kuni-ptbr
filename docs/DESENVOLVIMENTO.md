@@ -5,15 +5,16 @@ Este guia mostra como reconstruir a tradução a partir da sua cópia original d
 ## Arquitetura
 
 ```
-traducao/textos/        611 tabelas (uma por recurso de texto): só as entradas traduzidas, em português
+traducao/textos/        613 tabelas (uma por recurso de texto): só as entradas traduzidas, em português
 traducao/excecoes-tokens.json   397 exceções de tags conferidas por hash do texto
 traducao/glossario.csv  termos e decisões de terminologia
 traducao/livro/         textos e especificações de regiões do Compêndio do Mago (referência; ver limitações)
 graficos/especificacoes/  composição das texturas dos menus (motor 2)
 graficos/copias-3p.json   palavras copiadas da arte oficial em espanhol (blocos BC7)
 graficos/receitas.json    base de cada um dos 19 pacotes gráficos
-referencia/originais.json         SHA-256 dos 704 originais usados (build 4428219, inglês)
-referencia/beta-0.1.0-beta.1.manifest.json   manifesto da beta (625 arquivos)
+referencia/originais.json         SHA-256 dos 706 originais usados (build 4428219, inglês)
+referencia/beta-0.1.0-beta.2.manifest.json   manifesto da beta vigente (627 arquivos)
+referencia/beta-0.1.0-beta.1.manifest.json   manifesto da beta 1 (625 arquivos; o instalador novo atualiza a partir dela)
 ferramentas/nnk.mjs     orquestrador (etapas abaixo)
 ferramentas/lib/        TEXT_CFG, pacotes HP10, BC7, fontes, composição de glifos, payload, testes do instalador
 ferramentas/livro/lib/  ferramentas do Compêndio (BC3, papel, atlas de glifos)
@@ -61,15 +62,15 @@ cd ni-no-kuni-ptbr
 
 Se o jogo não for encontrado automaticamente: `.\nnk.ps1 -Jogo "D:\SteamLibrary\steamapps\common\Ni no Kuni Wrath of the White Witch Remastered"`. Se o Go não estiver no PATH: `-Go C:\go\bin\go.exe`.
 
-O Compêndio vem da diferença publicada na beta (ver limitações). Por padrão a etapa `livro` baixa o instalador da release `v0.1.0-beta.1` e confere o SHA-256; se você já tem o EXE, use `-Instalador <arquivo>`.
+O Compêndio vem da diferença publicada na beta 1 (ver limitações); a beta 2 não altera o livro. Por padrão a etapa `livro` baixa o instalador da release `v0.1.0-beta.1` e confere o SHA-256; se você já tem o EXE, use `-Instalador <arquivo>`.
 
-Resultado esperado sem mudanças: `Conferência com a beta 0.1.0-beta.1: 625/625 idênticos`, manifesto `272cf8aa…` e `Teste isolado: OK`.
+Resultado esperado sem mudanças: `Conferência com a beta 0.1.0-beta.2: 627/627 idênticos`, manifesto `23e0a7e9…` e `Teste isolado: OK`.
 
 ### Etapas
 
 | Comando | O que faz |
 |---|---|
-| `.\nnk.ps1 extrair` | copia e confere os 704 originais em `trabalho/originais` |
+| `.\nnk.ps1 extrair` | copia e confere os 706 originais em `trabalho/originais` |
 | `.\nnk.ps1 textos [-Recurso eva0010]` | reconstrói os recursos de texto |
 | `.\nnk.ps1 fontes` | acentos das duas fontes |
 | `.\nnk.ps1 graficos [-Pacote shopMenu]` | recompõe as texturas dos menus (cerca de 2–4 min no total) |
@@ -115,15 +116,15 @@ Os testes nunca escrevem na instalação do jogo.
 
 ## Nova versão
 
-1. Altere a constante `version` em `instalador/payload.go` e use a mesma em `-Versao`.
+1. Altere a constante `version` em `instalador/payload.go` e use a mesma em `-Versao`. Atualize `previousVersion`/`previousPin` em `instalador/upgrade.go` e as constantes de `ferramentas/lib/base.mjs` para que o instalador novo atualize a versão anterior.
 2. `.\nnk.ps1 candidato`, `payload`, `instaladores -Versao <v>` e `testar`.
 3. Teste no jogo, no Windows e no Steam Deck.
-4. Publique com uma **tag nova** (`v0.1.0-beta.2`, por exemplo) e anexe os quatro arquivos de `trabalho/dist-NN`. Não altere tags nem anexos já publicados.
+4. Publique com uma **tag nova** e anexe os cinco arquivos de `trabalho/dist-NN` (EXE, TAR.GZ, LEIA-ME, NOVIDADES e SHA256SUMS). Não altere tags nem anexos já publicados.
 
-### Reprodução byte a byte da beta 1
+### Reprodução byte a byte
 
-- **Conteúdo:** os 625 arquivos traduzidos e o manifesto (`272cf8aa…`) se reproduzem com Node 22+ e os originais da build 4428219.
-- **Instaladores:** o TAR.GZ (`86ad72a8…`) e o LEIA-ME (`499c904c…`) saem idênticos com `instaladores`; o EXE publicado (`690ca5c2…`) sai idêntico com `instaladores -Historico`, que usa a receita preservada em `instalador/receita-4abc` (menu de texto, anterior à janela gráfica). Isso exige Go 1.25.5 e o mesmo zlib do Node 24.22.1, porque o payload comprimido entra no executável.
+- **Beta 2 (vigente):** os 627 arquivos traduzidos e o manifesto (`23e0a7e9…`) se reproduzem com Node 22+ e os originais da build 4428219; os cinco anexos saem idênticos com `instaladores` (Go 1.25.5 e o zlib do Node 24.22.1, porque o payload comprimido entra no executável).
+- **Beta 1:** use um checkout da tag `v0.1.0-beta.1` do código (commit `3eec5d4`): `tudo` reproduz os 625 arquivos e o manifesto (`272cf8aa…`), o TAR.GZ (`86ad72a8…`) e o LEIA-ME (`499c904c…`); `instaladores -Historico` reproduz o EXE publicado (`690ca5c2…`) pela receita de `instalador/receita-4abc`. Na árvore atual, `-Historico` usa as fontes congeladas de `instalador/receita-beta1` e exige o payload da beta 1 (`-Payload`).
 
 ## Issues e pull requests
 

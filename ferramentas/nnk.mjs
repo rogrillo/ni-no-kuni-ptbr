@@ -4,12 +4,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { RAIZ, TRABALHO, DIR, REFERENCIA_BETA, MANIFESTO_BETA, check, sha256, fileSha, readJson, writeFile, json, original, under, log } from './lib/base.mjs';
+import { RAIZ, TRABALHO, DIR, REFERENCIA_BETA, MANIFESTO_BETA, VERSAO_BETA, VERSAO_ANTERIOR, MANIFESTO_ANTERIOR, referencia, check, sha256, fileSha, readJson, writeFile, json, original, under, log } from './lib/base.mjs';
 import { extract, findGame } from './lib/jogo.mjs';
 import { loadTables, originalText, rebuildText, tokenProblems, exportCsv, importCsv } from './lib/textos.mjs';
 import { loadSpecs, recipes, buildGraphic, graphicKey, replacePackageText, graphicBase } from './lib/graficos.mjs';
 import { buildFontRepair } from './lib/font-repair.mjs';
-import { LIVRO, download, extractDelta, applyBook } from './lib/livro.mjs';
+import { LIVRO, download, extractDelta, applyBook, sameBook } from './lib/livro.mjs';
 import { buildPayload } from './lib/payload.mjs';
 import { buildInstallers, findGo } from './lib/instaladores.mjs';
 import { testInstaller } from './lib/testar.mjs';
@@ -22,10 +22,10 @@ const AJUDA = `Etapas (cada uma pode rodar sozinha; "tudo" roda na ordem):
   graficos [--pacote <filtro>] texturas dos menus pelas especificações (incremental)
   livro [--instalador <exe> | --baixar]  Compêndio a partir da diferença publicada na beta
   candidato                    textos + fontes + graficos + livro
-  conferir                     compara o candidato com os 625 arquivos da beta
+  conferir                     compara o candidato com os arquivos da beta de referência (referencia/)
   payload                      diferenças XOR+gzip do candidato (trabalho/payload-N)
   instaladores [--go <go>] [--versao <v>]   EXE + TAR.GZ + LEIA-ME + SHA256SUMS (trabalho/dist-N)
-  instaladores --historico     só o EXE pela receita da 4ABC, para conferir o anexo publicado (trabalho/historico-N)
+  instaladores --historico --payload <payload da beta.1>   só o EXE da beta.1 pela receita da 4ABC (trabalho/historico-N)
   testar [--dist <pasta>] [--manter]   ciclo do instalador numa cópia isolada (temporária)
   tudo                         extrair, candidato, conferir, payload, instaladores, testar
   texto exportar <filtro> [--todas]      planilha inglês/português em trabalho/edicao
@@ -102,7 +102,8 @@ function graficos(a, state = loadState()) {
   saveState(state); log(`Gráficos: ${built} recompostos, ${kept} sem mudança.`);
 }
 async function livro(a, state = loadState()) {
-  const row = readJson(REFERENCIA_BETA).files.find(f => f.path === LIVRO), dest = under(filesDir, LIVRO);
+  const row = referencia().manifest.files.find(f => f.path === LIVRO), dest = under(filesDir, LIVRO);
+  check(sameBook(row), `O livro da beta ${VERSAO_BETA} difere do publicado na ${VERSAO_ANTERIOR}; esta etapa não o reconstrói.`);
   if (state[LIVRO]?.sha256 === row.modifiedSha256 && fs.existsSync(dest) && fs.statSync(dest).size === row.modifiedBytes) { log('Livro: sem mudança.'); return; }
   const exe = a.instalador ? path.resolve(a.instalador) : await download();
   const gz = await extractDelta(exe);
@@ -111,7 +112,7 @@ async function livro(a, state = loadState()) {
   saveState(state); log('Livro: conferido com a beta.');
 }
 async function conferir() {
-  const ref = readJson(REFERENCIA_BETA), state = loadState(), out = { iguais: 0, diferentes: [], ausentes: [] };
+  const ref = referencia().manifest, state = loadState(), out = { iguais: 0, diferentes: [], ausentes: [] };
   for (const f of ref.files) {
     const p = under(filesDir, f.path);
     if (!fs.existsSync(p)) { out.ausentes.push(f.path); continue; }
@@ -119,7 +120,7 @@ async function conferir() {
     if (s === f.modifiedSha256) out.iguais++; else out.diferentes.push(f.path);
   }
   writeFile(path.join(DIR.candidato, 'conferencia.json'), json(out));
-  log(`Conferência com a beta 0.1.0-beta.1: ${out.iguais}/${ref.files.length} idênticos, ${out.diferentes.length} diferentes, ${out.ausentes.length} ausentes.`);
+  log(`Conferência com a beta ${VERSAO_BETA}: ${out.iguais}/${ref.files.length} idênticos, ${out.diferentes.length} diferentes, ${out.ausentes.length} ausentes.`);
   for (const p of [...out.diferentes, ...out.ausentes].slice(0, 20)) log(`  ${out.ausentes.includes(p) ? 'ausente' : 'diferente'}: ${p}`);
   return out;
 }
@@ -127,11 +128,13 @@ async function payload() {
   const state = loadState(), paths = Object.keys(state).filter(p => fs.existsSync(under(filesDir, p)) && !p.endsWith('.p3img'));
   const out = nextDir('payload'), r = await buildPayload(paths, out);
   log(`Payload: ${out} (${r.files} diferenças, ${(r.deltaBytes / 2 ** 20).toFixed(1)} MiB, manifesto ${r.manifestSha256})`);
-  if (r.manifestSha256 === MANIFESTO_BETA) log('O manifesto é idêntico ao da beta 0.1.0-beta.1.');
+  if (r.manifestSha256 === MANIFESTO_BETA) log(`O manifesto é idêntico ao da beta ${VERSAO_BETA}.`);
   return out;
 }
 async function instaladores(a) {
   const p = a.payload ? path.resolve(a.payload) : latest('payload'); check(p, 'Rode a etapa payload antes.');
+  if (a.historico) check(sha256(fs.readFileSync(path.join(p, 'manifest.json'))) === MANIFESTO_ANTERIOR,
+    `A receita histórica monta o EXE da ${VERSAO_ANTERIOR} e exige o payload dela (manifesto ${MANIFESTO_ANTERIOR.slice(0, 8)}…). Gere-o num checkout da tag v${VERSAO_ANTERIOR} e informe --payload.`);
   const out = nextDir(a.historico ? 'historico' : 'dist'), b = buildInstallers(p, out, { go: a.go, version: a.versao, historico: a.historico });
   const sums = await b.finish();
   log(`Instaladores em ${out}:\n${sums.join('\n')}`);
@@ -172,8 +175,9 @@ async function main(argv) {
     case 'tudo': {
       ambiente(a); await extract(a.jogo); textos(a); fontes(a); graficos(a); await livro(a);
       const r = await conferir(); const p = await payload(); a.payload = p; const d = await instaladores(a); a.dist = d; await testar(a);
-      if (r.diferentes.length || r.ausentes.length) log('O candidato difere da beta 0.1.0-beta.1 (esperado quando você alterou traduções ou gráficos). Lista em trabalho/candidato/conferencia.json.');
-      else log('Reprodução da beta 0.1.0-beta.1: 625/625 arquivos idênticos.');
+      const n = referencia().manifest.files.length;
+      if (r.diferentes.length || r.ausentes.length) log(`O candidato difere da beta ${VERSAO_BETA} (esperado quando você alterou traduções ou gráficos). Lista em trabalho/candidato/conferencia.json.`);
+      else log(`Reprodução da beta ${VERSAO_BETA}: ${n}/${n} arquivos idênticos.`);
       return 0;
     }
     case 'texto':

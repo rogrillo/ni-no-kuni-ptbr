@@ -7,7 +7,7 @@
   "bytes": 3968
  },
  "beta": {
-  "sha256": "b9ea9c81c6b49fe8cd6e4f38838d592c0dd3ecbe6298053a88bc59b217596de1",
+  "sha256": "7efd0345d576119de176451af8e1f1ae7c8289130410a70a9cf572888dd42f04",
   "bytes": 3968
  },
  "entradas": [
@@ -190,6 +190,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 25,
+   "pt": "...Ai!",
+   "refs": [
+    "EVENT_TEXT_INFO:1215176097:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 26,

@@ -7,8 +7,8 @@
   "bytes": 2288
  },
  "beta": {
-  "sha256": "0e384d7c49fd827f68d75316cdc4c639b5ce888b5809855c1a192cca5da45983",
-  "bytes": 2304
+  "sha256": "e580250d4f36a9418a609c6b5023a5bf9f3df2c3ebc402e7f9ddbe0838fe4b05",
+  "bytes": 2320
  },
  "entradas": [
   {
@@ -72,6 +72,16 @@
    "ator": "usuário responsável pelo projeto"
   },
   {
+   "i": 8,
+   "pt": "O que deseja que eu faça, Vossa Radiância?",
+   "refs": [
+    "EVENT_TEXT_INFO:692964896:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
    "i": 9,
    "pt": "Não podemos permitir que esses brotos cresçam.",
    "refs": [
@@ -80,6 +90,16 @@
    "estado": "reviewed",
    "revisao": 4,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 10,
+   "pt": "Muito bem, Vossa Radiância...",
+   "refs": [
+    "EVENT_TEXT_INFO:461089954:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 11,

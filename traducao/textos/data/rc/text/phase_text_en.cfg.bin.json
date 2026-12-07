@@ -7,10 +7,34 @@
   "bytes": 17824
  },
  "beta": {
-  "sha256": "c66e99ff6ca3b72ad25a5310f665389610c9c2ef28d15d2e66700c7213a8f332",
+  "sha256": "b06a956149f0c55a210faed5c798cb4c72456bad00df334b050a35bcf3a7a597",
   "bytes": 17904
  },
  "entradas": [
+  {
+   "i": 19,
+   "pt": "O Vasto Mundo",
+   "refs": [
+    "TEXT_INFO:1568873655:0/2",
+    "TEXT_INFO:18446744073326192110:0/2",
+    "TEXT_INFO:18446744073011064342:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 20,
+   "pt": "O Berço da Indústria",
+   "refs": [
+    "TEXT_INFO:18446744072701315348:0/2",
+    "TEXT_INFO:2000875597:0/2",
+    "TEXT_INFO:1267390127:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
   {
    "i": 39,
    "pt": "Motorville, Onde Tudo Começa",

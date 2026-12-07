@@ -1,0 +1,37 @@
+NI NO KUNI REMASTERED EM PT-BR — NOVIDADES
+
+0.1.0-beta.2
+
+Correções de tradução
+- Prólogo: 27 falas que apareciam em inglês agora aparecem em português,
+  10 delas do Drippy na cena em que ele volta à vida. Tinham tradução
+  pronta, mas tinham ficado de fora dos pacotes anteriores.
+- Mais 3 falas do prólogo que vinham com texto japonês no arquivo inglês
+  agora aparecem em português.
+- Interface: nomes de fase e guias ("O Vasto Mundo", "O Berço da
+  Indústria", "Explore a cidade de Hamelin!", "Vá para o Palácio
+  Porcino!", "Divirta-se explorando o outro mundo!") e os esquetes da sala
+  VIP ("Criando Magias", "Café na Praia").
+- Nomes: 28 nomes de personagens agora seguem a forma usada nas falas,
+  como Velho Pai Carvalho, Miauprietário, Rei Tom XIV, Rainha Lowlah,
+  Corujão, Corvendedor, Sábio Supremo Solomon, Príncipe Porcino,
+  Xeique das Especiarias, A Pedra Falante e Capitão Hogarth.
+
+Instalador
+- Atualiza direto da 0.1.0-beta.1, sem restaurar antes: restaura os
+  originais pelo backup da beta.1 e instala a beta.2.
+- Também restaura uma instalação da beta.1 (Restaurar original).
+- Recusa arquivos alterados por terceiros, como antes.
+
+Garantia de cobertura
+- Cada versão passa por uma conferência automática entre o catálogo de
+  traduções e os arquivos do pacote. Uma tradução pronta que não entrou no
+  pacote bloqueia a publicação. A beta.1 não passaria nessa conferência
+  (30 falas ausentes); a beta.2 passa sem nenhuma divergência.
+
+Conhecido
+- Alguns nomes ainda aguardam decisão (por exemplo, Starey Mary e o
+  "Pit Boss" do cassino) e continuam como antes.
+
+0.1.0-beta.1
+- Primeira beta pública.

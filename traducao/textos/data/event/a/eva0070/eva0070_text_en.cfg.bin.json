@@ -7,8 +7,8 @@
   "bytes": 3536
  },
  "beta": {
-  "sha256": "142e803db1780dd1c52f07f6504577921843ba334947714f23d7144bf1fd4e32",
-  "bytes": 3600
+  "sha256": "1f6957903055c4595fb82b259087f9d2370abda6278a4c6e685cfab47b94e40e",
+  "bytes": 3632
  },
  "entradas": [
   {
@@ -160,6 +160,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 20,
+   "pt": "Uma garota, hein? Aposto que foi aquela chata da Starey Mary!\\nAh, não... Não pode ser. Ela não pode sair de casa.",
+   "refs": [
+    "EVENT_TEXT_INFO:1442336850:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "Codex"
   },
   {
    "i": 21,

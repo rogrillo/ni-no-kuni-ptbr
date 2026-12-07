@@ -1,0 +1,35 @@
+{
+ "formato": "nnk-tabela-texto-v1",
+ "recurso": "data/rc/text/pla-t_010_010_guide_text_en.cfg.bin",
+ "membro": null,
+ "original": {
+  "sha256": "3d8a838fbe3fbbcd66d7b233e17f29ea1e336cd03c605f382a898ba1c141123b",
+  "bytes": 720
+ },
+ "beta": {
+  "sha256": "76725d736228a91a7b014159a7d23081250b0ee9f4cae5791a05181eee463836",
+  "bytes": 720
+ },
+ "entradas": [
+  {
+   "i": 2,
+   "pt": "Explore a cidade de Hamelin!",
+   "refs": [
+    "TEXT_INFO:18446744072209070923:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 3,
+   "pt": "Vá para o Palácio Porcino!",
+   "refs": [
+    "TEXT_INFO:1067002609:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  }
+ ]
+}

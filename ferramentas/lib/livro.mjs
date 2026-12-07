@@ -1,18 +1,25 @@
 // Compêndio do Mago (data/book/en/BigData/gvd.dat, 1,9 GB).
 // A composição das páginas depende de transcrições inglesas do livro, que não são redistribuídas. Por isso o livro traduzido é
 // obtido da diferença XOR já publicada dentro do instalador da beta (anexo da release v0.1.0-beta.1), conferida por SHA-256.
+// A beta.2 não altera o livro: a diferença é a mesma nas duas, e a correspondência é conferida aqui.
 // Não é fonte editável: corrigir o livro exige as ferramentas de ferramentas/livro e as transcrições privadas (docs/DESENVOLVIMENTO.md).
 import fs from 'node:fs';
 import path from 'node:path';
 import { createGunzip } from 'node:zlib';
 import { pipeline } from 'node:stream/promises';
 import { createHash } from 'node:crypto';
-import { DIR, REFERENCIA_BETA, check, fileSha, readJson, under, log } from './base.mjs';
+import { DIR, REFERENCIA_ANTERIOR, MANIFESTO_ANTERIOR, check, fileSha, referencia, under, log } from './base.mjs';
 
 export const LIVRO = 'data/book/en/BigData/gvd.dat';
 export const EXE_BETA = { nome: 'ninokuni-ptbr-0.1.0-beta.1-windows-x64.exe', sha256: '690ca5c24d73ac69a8b11428086ae60569b4f959bd0763f696741eef155899b7', bytes: 81728000,
   url: 'https://github.com/rogrillo/ni-no-kuni-ptbr/releases/download/v0.1.0-beta.1/ninokuni-ptbr-0.1.0-beta.1-windows-x64.exe' };
-const bookRow = () => readJson(REFERENCIA_BETA).files.find(f => f.path === LIVRO);
+// O livro vem do EXE da beta.1, portanto a linha de referência é a do manifesto dela.
+const bookRow = () => referencia(REFERENCIA_ANTERIOR, MANIFESTO_ANTERIOR).manifest.files.find(f => f.path === LIVRO);
+/** A beta de referência tem de levar exatamente o mesmo livro (mesma base, saída e diferença). */
+export function sameBook(row) {
+  const old = bookRow();
+  return !!row && ['originalSha256', 'originalBytes', 'modifiedSha256', 'modifiedBytes', 'patchSha256', 'patchBytes'].every(k => row[k] === old[k]);
+}
 
 /** Baixa o instalador publicado (anônimo) e confere o SHA-256. */
 export async function download(dest = path.join(DIR.livro, EXE_BETA.nome)) {

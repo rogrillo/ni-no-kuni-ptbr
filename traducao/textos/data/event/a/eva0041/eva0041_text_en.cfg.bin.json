@@ -7,7 +7,7 @@
   "bytes": 1520
  },
  "beta": {
-  "sha256": "7565c563901d55e2ff383c25acea88b093360da96fbf4d4b5c1c31594bbb7299",
+  "sha256": "10c63e802481f48ffafc065fb70ab58498c507975df9bd20df6e55ffac7ae2b2",
   "bytes": 1520
  },
  "entradas": [
@@ -90,6 +90,16 @@
    "estado": "reviewed",
    "revisao": 4,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 8,
+   "pt": "E aí, ainda topa, garoto?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 9,

@@ -1,15 +1,27 @@
 NI NO KUNI REMASTERED EM PT-BR
-Beta 0.1.0-beta.1 | Sujeira Technologies | Tradução de fãs
+Beta 0.1.0-beta.2 | Sujeira Technologies | Tradução de fãs
 
 Pré-requisitos
 - Ni no Kuni: Wrath of the White Witch Remastered original na Steam
   (app 798460, build 4428219), configurado em inglês e com o jogo fechado.
-- Aproximadamente 4,1 GiB livres no volume do jogo para instalar. A
-  restauração precisa de aproximadamente 2,1 GiB livres.
-- Use uma instalação original. Instalações de desenvolvimento, versões
-  anteriores da tradução e alterações conflitantes precisam de uma cópia
-  original separada. O instalador mostra a pasta e uma simulação está
-  disponível no menu.
+- Aproximadamente 4,0 GiB livres no volume do jogo para instalar ou
+  atualizar. A restauração precisa de aproximadamente 2,1 GiB livres.
+- Use uma instalação original ou uma instalação com a beta 0.1.0-beta.1
+  feita pelo instalador oficial dela. Instalações de desenvolvimento e
+  alterações conflitantes precisam de uma cópia original separada. O
+  instalador mostra a pasta e uma simulação está disponível no menu.
+
+Quem já tem a 0.1.0-beta.1
+- Não é preciso restaurar antes. Abra o instalador novo, escolha a mesma
+  pasta e use Simular instalação: a janela deve dizer "atualizar da
+  0.1.0-beta.1 para a 0.1.0-beta.2". Depois escolha Instalar tradução.
+- O instalador novo restaura os originais pelo backup da beta.1 e instala
+  a beta.2 com um backup novo. Cada etapa é recuperável: se algo for
+  interrompido, abra o instalador novo e escolha Recuperar interrupção.
+- O backup da beta.1 fica guardado em .nnk-ptbr-beta/encerrada-<id>. Depois
+  de verificar a beta.2 (627/627), essa pasta pode ser apagada à mão para
+  liberar cerca de 1,9 GiB. A pasta .nnk-ptbr-beta/ativa não deve ser apagada.
+- Saves e configurações não são lidos nem alterados.
 
 Windows x86-64
 - Confira SHA256SUMS com Get-FileHash -Algorithm SHA256 no PowerShell.
@@ -22,7 +34,7 @@ Linux e Steam Deck x86-64
   possível abrir ninokuni-ptbr. A janela usa KDialog ou Zenity.
 - Escolha a pasta do jogo e Simular instalação. Aguarde a janela de resultado.
   Depois escolha Instalar tradução e confirme. Em Verificar arquivos,
-  aguarde a confirmação de 625/625. Feche a janela com Sair.
+  aguarde a confirmação de 627/627. Feche a janela com Sair.
 - Se o gerenciador abrir o script como texto, abra o terminal na pasta extraída
   e execute bash instalar.sh. Para usar o menu de texto, execute
   bash instalar.sh --terminal. Nesse modo, reabra o menu para cada operação.
@@ -37,7 +49,8 @@ Menu e recuperação
   escolha Recuperar interrupção para voltar aos originais.
 - Restaurar original usa o backup .nnk-ptbr-beta/ativa/originais na pasta do
   jogo. Mantenha essa pasta enquanto a tradução estiver ativa. Backups de
-  operações encerradas ficam em .nnk-ptbr-beta/encerrada-<id>.
+  operações encerradas ficam em .nnk-ptbr-beta/encerrada-<id>. O instalador
+  da beta.2 também restaura uma instalação da beta.1.
 - Se houver conflito, preserve o registro e os backups. Informe a versão,
   a etapa e a mensagem de erro. Para erros no texto, inclua tela, cena ou
   página e, se possível, uma captura sem dados pessoais.

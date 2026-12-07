@@ -43,10 +43,14 @@ type engine struct {
 	space      func(string) (uint64, error)
 	progress   func(string, int, int)
 	checkpoint func(string, int) error
+	// Versão gravada no registro. A beta anterior anexada (upgrade.go) usa a versão dela e só restaura.
+	version     string
+	restoreOnly bool
+	previous    *engine
 }
 
 func newEngine(g *game, p *payload) *engine {
-	return &engine{game: g, payload: p, running: gameRunning, space: freeSpace}
+	return &engine{game: g, payload: p, running: gameRunning, space: freeSpace, version: version}
 }
 
 func (e *engine) gameClosed() error {
@@ -157,7 +161,7 @@ func (e *engine) loadJournal() (*journal, error) {
 	if err := decodeJSON(raw, &j); err != nil {
 		return nil, fmt.Errorf("registro da beta inválido: %w", err)
 	}
-	if j.Format != "nnk-ptbr-beta-journal-v1" || j.Version != version || j.Pin != e.pin ||
+	if j.Format != "nnk-ptbr-beta-journal-v1" || j.Version != e.version || j.Pin != e.pin ||
 		j.GameID != e.id || !runIDPattern.MatchString(j.RunID) {
 		return nil, errors.New("registro de outro pacote ou instalação; use o instalador que criou o backup")
 	}
@@ -312,6 +316,9 @@ func (e *engine) planInstall() (bool, error) {
 }
 
 func (e *engine) install() (bool, error) {
+	if e.restoreOnly {
+		return false, errors.New("a beta anterior só pode ser restaurada por este instalador")
+	}
 	lock, err := e.acquire(true)
 	if err != nil {
 		return false, err
@@ -330,7 +337,7 @@ func (e *engine) install() (bool, error) {
 	if err := syncDir(e.root, storeDir); err != nil {
 		return false, err
 	}
-	j := journal{Format: "nnk-ptbr-beta-journal-v1", Version: version, Pin: e.pin, GameID: e.id, RunID: newRun()}
+	j := journal{Format: "nnk-ptbr-beta-journal-v1", Version: e.version, Pin: e.pin, GameID: e.id, RunID: newRun()}
 	if err := e.mark(&j, preparing); err != nil {
 		return false, err
 	}

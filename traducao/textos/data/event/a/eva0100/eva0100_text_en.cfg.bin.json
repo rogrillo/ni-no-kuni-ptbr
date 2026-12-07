@@ -7,7 +7,7 @@
   "bytes": 3328
  },
  "beta": {
-  "sha256": "c402644e9c8ec17ae47a8f6c312939d2f2e832475538828d697b01bb1dc48e6c",
+  "sha256": "6921f88029df9f97d3ca59f3d737538ec22d7f16bf071317335b24fbbdec836b",
   "bytes": 3392
  },
  "entradas": [
@@ -242,6 +242,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 28,
+   "pt": "Aiaiaiaiai!",
+   "refs": [
+    "EVENT_TEXT_INFO:282407437:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 29,

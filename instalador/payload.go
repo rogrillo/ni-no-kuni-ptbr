@@ -16,7 +16,7 @@ import (
 )
 
 const (
-	version = "0.1.0-beta.1"
+	version = "0.1.0-beta.2"
 	appID   = "798460"
 	buildID = "4428219"
 	exeName = "NinoKuni_WotWW_Remastered.exe"

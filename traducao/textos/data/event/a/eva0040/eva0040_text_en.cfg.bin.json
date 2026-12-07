@@ -7,7 +7,7 @@
   "bytes": 2784
  },
  "beta": {
-  "sha256": "3b78ae05533fff33b2b2e4d450b23f6c5dd8011143ec4fcfd6bb9e7934266f27",
+  "sha256": "8ead02005865bee287cb34ae8a4aebc73de5c026699a64501fb9a9fad9290ec3",
   "bytes": 2832
  },
  "entradas": [
@@ -110,6 +110,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 11,
+   "pt": "Dá pra parar de fazer mistério e\\ntomar seu café da manhã?",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744071791021697:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 12,

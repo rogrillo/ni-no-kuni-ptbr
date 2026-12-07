@@ -7,7 +7,7 @@
   "bytes": 1888
  },
  "beta": {
-  "sha256": "a63f245da78b115d1a7d45bd6db16081192b6651d508f24f6ad8d6ecdd3f9af2",
+  "sha256": "e525d88ba34aad9bd1e1b8c550ae610ea50ddd51ee2c857173a3dbc93d102058",
   "bytes": 1920
  },
  "entradas": [
@@ -60,6 +60,16 @@
    "estado": "reviewed",
    "revisao": 4,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 8,
+   "pt": "E toma cuidado com a Starey Mary, tá?",
+   "refs": [
+    "EVENT_TEXT_INFO:1106343995:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Codex (proposta editorial 3C; origem IA)"
   },
   {
    "i": 10,

@@ -1,6 +1,6 @@
 # Instalação e solução de problemas
 
-[Voltar ao passo a passo](../README.md#instalação) · [Arquivos da beta 1](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/tag/v0.1.0-beta.1)
+[Voltar ao passo a passo](../README.md#instalação) · [Arquivos da beta 2](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/tag/v0.1.0-beta.2) · [Arquivos da beta 1](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/tag/v0.1.0-beta.1)
 
 ## Conferir o download
 
@@ -9,7 +9,7 @@ Baixe o instalador da sua plataforma e `SHA256SUMS` da mesma versão. Abra o ter
 **Windows, no PowerShell**
 
 ```powershell
-Get-FileHash .\ninokuni-ptbr-0.1.0-beta.1-windows-x64.exe -Algorithm SHA256
+Get-FileHash .\ninokuni-ptbr-0.1.0-beta.2-windows-x64.exe -Algorithm SHA256
 Get-Content .\SHA256SUMS
 ```
 
@@ -34,6 +34,12 @@ Extraia os três arquivos juntos em uma pasta local. No Dolphin, abra o terminal
 ## A versão ou os arquivos são incompatíveis
 
 Confira o idioma English, a build 4428219 e se a Steam terminou de atualizar. O instalador confere cada arquivo antes da troca. Se houver outra tradução ou mod que altere os mesmos arquivos, use o procedimento de restauração dele. Se a Steam tiver mudado a build, consulte as versões compatíveis na página do projeto.
+
+## Atualizar da beta 1
+
+Use o instalador da beta 2 na mesma pasta, sem restaurar antes. A simulação mostra "atualizar da 0.1.0-beta.1 para a 0.1.0-beta.2". A atualização tem duas etapas: restaurar os originais pelo backup da beta 1 e instalar a beta 2. Se ela for interrompida, abra o instalador da beta 2 e use **Recuperar**: ele conclui a etapa que ficou pela metade e volta aos originais. Depois, instale de novo.
+
+Se a simulação acusar conflito, algum arquivo foi alterado fora do instalador (outro mod, por exemplo). Nada é gravado nesse caso. O instalador da beta 2 também restaura uma instalação da beta 1 com **Restaurar original**.
 
 ## A instalação foi interrompida
 

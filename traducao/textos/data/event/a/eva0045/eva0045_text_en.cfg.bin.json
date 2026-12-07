@@ -7,8 +7,8 @@
   "bytes": 1392
  },
  "beta": {
-  "sha256": "483e07ea5048627866f3fbc745b401c673bf7227613dd971ca4fe3423b3298cd",
-  "bytes": 1440
+  "sha256": "67589dda323e5254db94d80e6aa3fa8600523f08a99d2f6930b9469ec66844e8",
+  "bytes": 1424
  },
  "entradas": [
   {
@@ -50,6 +50,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "Assim como o Sombrio cobriu tudo de escuridão, a luz cegará a todos com seu brilho. ",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073514452598:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 5,

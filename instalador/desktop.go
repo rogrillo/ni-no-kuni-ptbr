@@ -208,7 +208,11 @@ func (u *desktopUI) execute(dir, action string) error {
 		return err
 	}
 	defer g.root.Close()
-	return u.perform(newEngine(g, p), action)
+	e, err := prepareEngine(g, p)
+	if err != nil {
+		return err
+	}
+	return u.perform(e, action)
 }
 
 func (u *desktopUI) busy(text string) {

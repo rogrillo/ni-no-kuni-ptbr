@@ -7,8 +7,8 @@
   "bytes": 14832
  },
  "beta": {
-  "sha256": "6b646dc15ac6e4267966b28e96dc6a02803a658ac453f578ac1299c146ef9924",
-  "bytes": 14864
+  "sha256": "61f62b513cdbdc55d555d474b6ccbfd9dd07e01e4fc2a6bd22bf9d2c3d93b132",
+  "bytes": 14880
  },
  "entradas": [
   {
@@ -31,6 +31,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 4,
+   "pt": "Você acabou de ver o renascimento do Drippy,\\nGrão... hã, Grão-Senhor das Fadas!",
+   "refs": [
+    "EVENT_TEXT_INFO:1183815051:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 6,
@@ -61,6 +71,16 @@
    "estado": "reviewed",
    "revisao": 4,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 9,
+   "pt": "Drippy, Grão-Senhor das Fadas, foi o que eu disse, né?",
+   "refs": [
+    "EVENT_TEXT_INFO:1958344457:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 11,
@@ -274,6 +294,16 @@
    "ator": "usuário responsável pelo projeto"
   },
   {
+   "i": 32,
+   "pt": "E eu, que sou o Grão-Senhor das Fadas...\\nBem, o motivo de eu estar aqui no seu mundo...",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073315050718:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
    "i": 33,
    "pt": "...É que tem um baita canalha tentando acabar com a paz dos nossos dois mundos, entende?",
    "refs": [
@@ -282,6 +312,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 34,
+   "pt": "O nome dele é Shadar, o Djinn das Trevas.\\n",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744073315050718:4/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 35,
@@ -332,6 +372,16 @@
    "estado": "reviewed",
    "revisao": 5,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 40,
+   "pt": "Por isso acho que você é aquele que\\nnós, fadas, chamamos de Puro de Coração!",
+   "refs": [
+    "EVENT_TEXT_INFO:560432353:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "Codex"
   },
   {
    "i": 41,
@@ -432,6 +482,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 51,
+   "pt": "Ó, Puro de Coração, será que você pode,\\npor favor, vir salvar o nosso mundo?",
+   "refs": [
+    "EVENT_TEXT_INFO:2000495463:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 4,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 52,
@@ -735,6 +795,26 @@
    "ator": "usuário responsável pelo projeto"
   },
   {
+   "i": 82,
+   "pt": "Ou seja, as pessoas daqui têm outra versão de si mesmas lá do outro lado, chamada de alma gêmea, sacou?",
+   "refs": [
+    "EVENT_TEXT_INFO:1486687254:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 83,
+   "pt": "E almas gêmeas podem até ser parecidas uma com a outra.",
+   "refs": [
+    "EVENT_TEXT_INFO:1486687254:2/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "claude:claude-opus-5-5"
+  },
+  {
    "i": 84,
    "pt": "Sua mãe... bem, ela compartilhava a alma com\\na Grande Sábia Alicia. Alicia era uma sábia de enorme talento...",
    "refs": [
@@ -763,6 +843,26 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 87,
+   "pt": "Bem, a Alicia tentou enfrentar o Djinn das Trevas.",
+   "refs": [
+    "EVENT_TEXT_INFO:1789619860:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Usuário"
+  },
+  {
+   "i": 88,
+   "pt": "Mas o poder dele era demais para ela, e ele\\na prendeu nessa joia escura chamada Armadilha de Almas.",
+   "refs": [
+    "EVENT_TEXT_INFO:1789619860:1/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "claude:claude-opus-5-5"
   },
   {
    "i": 89,

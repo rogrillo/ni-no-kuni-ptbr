@@ -4,7 +4,7 @@ Tradução de fãs de **Ni no Kuni: Wrath of the White Witch Remastered** para P
 
 Acompanhe a jornada de Oliver em português, das conversas com os moradores às histórias do **Compêndio do Mago**. Traduzimos também menus, caçadas, magias, descrições de itens e comandos de batalha. Nas páginas do livro, recompusemos o texto para acompanhar as ilustrações, as runas e as molduras originais.
 
-**[Baixar a beta 1](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/tag/v0.1.0-beta.1)** · [Instalação](#instalação) · [17 capturas do jogo](GALERIA.md) · [Relatar um problema](https://github.com/rogrillo/ni-no-kuni-ptbr/issues/new/choose)
+**[Baixar a beta 2](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/tag/v0.1.0-beta.2)** · [Novidades](instalador/NOVIDADES.txt) · [Instalação](#instalação) · [17 capturas do jogo](GALERIA.md) · [Relatar um problema](https://github.com/rogrillo/ni-no-kuni-ptbr/issues/new/choose)
 
 [![Tela inicial com Novo jogo, Continuar e Opções](imagens/previas/inicio.jpg)](imagens/inicio.png)
 
@@ -12,14 +12,20 @@ Acompanhe a jornada de Oliver em português, das conversas com os moradores às 
 
 Você precisa do [jogo original na Steam](https://store.steampowered.com/app/798460/), na build **4428219**, com o idioma configurado como **English**. Mantenha essa opção mesmo depois de instalar a tradução.
 
-| Plataforma | Instalador da versão 0.1.0-beta.1 | Testes |
+| Plataforma | Instalador da versão 0.1.0-beta.2 | Testes |
 |---|---|---|
-| Windows 64 bits | [Baixar EXE](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/download/v0.1.0-beta.1/ninokuni-ptbr-0.1.0-beta.1-windows-x64.exe) | Instalador aprovado e jogo testado |
-| Steam Deck e Linux x86-64 | [Baixar TAR.GZ](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/download/v0.1.0-beta.1/ninokuni-ptbr-0.1.0-beta.1-linux-x64-gui.tar.gz) | Instalador gráfico aprovado no Steam Deck |
+| Windows 64 bits | [Baixar EXE](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/download/v0.1.0-beta.2/ninokuni-ptbr-0.1.0-beta.2-windows-x64.exe) | Instalação e atualização testadas em cópia isolada |
+| Steam Deck e Linux x86-64 | [Baixar TAR.GZ](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/download/v0.1.0-beta.2/ninokuni-ptbr-0.1.0-beta.2-linux-x64-gui.tar.gz) | Mesma janela gráfica da beta 1, aprovada no Steam Deck |
 
-O instalador funciona offline e cria um backup dos originais. Reserve **4,1 GiB** livres na unidade do jogo. O EXE do Windows está sem assinatura digital. Para conferir o download, consulte os [hashes SHA-256](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/download/v0.1.0-beta.1/SHA256SUMS).
+O instalador funciona offline e cria um backup dos originais. Reserve **4,0 GiB** livres na unidade do jogo. O EXE do Windows está sem assinatura digital. Para conferir o download, consulte os [hashes SHA-256](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/download/v0.1.0-beta.2/SHA256SUMS). A [beta 1](https://github.com/rogrillo/ni-no-kuni-ptbr/releases/tag/v0.1.0-beta.1) continua disponível.
 
 No Steam Deck, a instalação pela janela gráfica foi aprovada. A partida e a restauração no Deck ainda aguardam relatos. Conte como foi pelas [Issues](https://github.com/rogrillo/ni-no-kuni-ptbr/issues/new/choose).
+
+## Já instalou a beta 1?
+
+Não precisa restaurar antes. Feche o jogo, abra o instalador da beta 2 e escolha **Simular instalação**: a mensagem deve dizer que vai atualizar da 0.1.0-beta.1 para a 0.1.0-beta.2. Depois escolha **Instalar** e, ao fim, **Verificar** (**627/627**). O instalador restaura os originais pelo backup da beta 1 e instala a beta 2 com um backup novo. Saves e configurações não são tocados.
+
+O backup da beta 1 fica guardado em `.nnk-ptbr-beta/encerrada-<id>` dentro da pasta do jogo. Depois de verificar a beta 2, você pode apagar essa pasta para liberar cerca de 1,9 GiB. Não apague `.nnk-ptbr-beta/ativa`.
 
 ## A tradução em jogo
 
@@ -61,7 +67,7 @@ Se o script abrir como texto, abra um terminal na pasta extraída e rode `bash i
 
 1. Escolha **Simular instalação** e confira a pasta detectada. Se precisar localizar o jogo, selecione a pasta dele dentro de `steamapps/common`. No Deck, ela também pode estar no microSD.
 2. Escolha **Instalar** e confirme. Aguarde a conclusão antes de abrir o jogo.
-3. Escolha **Verificar**. O resultado esperado é **625/625**.
+3. Escolha **Verificar**. O resultado esperado é **627/627**.
 4. Abra o jogo pela Steam. A tela inicial deve mostrar **Novo jogo**, **Continuar**, **Opções** e **Sair do jogo**.
 
 ## Como voltar ao inglês

@@ -7,7 +7,7 @@
   "bytes": 1968
  },
  "beta": {
-  "sha256": "33f115f4c682418b619232d286455cffd458f2c479520e6ce2a433abc113af8d",
+  "sha256": "682fc51487dc9d7ce618961988909b7f5ec6edf63d12477cfb8a18ccdc7d5cf7",
   "bytes": 1952
  },
  "entradas": [
@@ -80,6 +80,16 @@
    "estado": "reviewed",
    "revisao": 3,
    "ator": "usuário responsável pelo projeto"
+  },
+  {
+   "i": 10,
+   "pt": "Corre pra... Aaaaaahhh!",
+   "refs": [
+    "EVENT_TEXT_INFO:18446744072549628550:0/2"
+   ],
+   "estado": "needs_review",
+   "revisao": 3,
+   "ator": "Usuário"
   },
   {
    "i": 11,

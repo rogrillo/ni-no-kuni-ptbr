@@ -7,8 +7,8 @@
   "bytes": 443728
  },
  "beta": {
-  "sha256": "b474509bc799147381ec1380dafb4e41c4db856d5132c6a35bd5c5b00d1d72f3",
-  "bytes": 443936
+  "sha256": "1241aedf2317b9fb8fbf20dbfc48876beebc7e7e199e2cc03631e9f2308a705c",
+  "bytes": 443984
  },
  "entradas": [
   {
@@ -4194,6 +4194,220 @@
    "estado": "needs_review",
    "revisao": 2,
    "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 428,
+   "pt": "Velho Pai Carvalho",
+   "refs": [
+    "NOUN_INFO:18446744071679519138:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 429,
+   "pt": "A Pedra Falante",
+   "refs": [
+    "NOUN_INFO:450302235:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 431,
+   "pt": "Rei Tom XIV",
+   "refs": [
+    "NOUN_INFO:18446744072139535998:0/5",
+    "NOUN_INFO:18446744071806325937:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 437,
+   "pt": "Rainha Lowlah",
+   "refs": [
+    "NOUN_INFO:18446744073319336390:0/5",
+    "NOUN_INFO:18446744072035679071:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 440,
+   "pt": "Príncipe Porcino",
+   "refs": [
+    "NOUN_INFO:47998839:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 443,
+   "pt": "Miauprietário",
+   "refs": [
+    "NOUN_INFO:18446744072082907086:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 444,
+   "pt": "Mestre de Tarefas",
+   "refs": [
+    "NOUN_INFO:18446744071792685088:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 445,
+   "pt": "Corujão",
+   "refs": [
+    "NOUN_INFO:889362245:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 446,
+   "pt": "Corvendedor",
+   "refs": [
+    "NOUN_INFO:1835108115:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 450,
+   "pt": "Xeique das Especiarias",
+   "refs": [
+    "NOUN_INFO:18446744071865843135:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 455,
+   "pt": "Príncipe Ali",
+   "refs": [
+    "NOUN_INFO:1475072190:0/5",
+    "NOUN_INFO:1437429479:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 456,
+   "pt": "Sapo Arco-Íris",
+   "refs": [
+    "NOUN_INFO:1163820880:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 457,
+   "pt": "Princesa Yasmina",
+   "refs": [
+    "NOUN_INFO:1192804617:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 458,
+   "pt": "Capitão Hogarth",
+   "refs": [
+    "NOUN_INFO:396481651:0/5",
+    "NOUN_INFO:247129394:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 462,
+   "pt": "Miaufessora Tabitha",
+   "refs": [
+    "NOUN_INFO:18446744073564635575:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 463,
+   "pt": "Imperador",
+   "refs": [
+    "NOUN_INFO:18446744072577720334:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 465,
+   "pt": "Governador",
+   "refs": [
+    "NOUN_INFO:18446744071681755989:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 468,
+   "pt": "Sábio Supremo Solomon",
+   "refs": [
+    "NOUN_INFO:717356483:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 471,
+   "pt": "O Condutor",
+   "refs": [
+    "NOUN_INFO:1340122834:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 477,
+   "pt": "O Chefe",
+   "refs": [
+    "NOUN_INFO:18446744073243644196:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
+   "i": 484,
+   "pt": "Brigadeiro Bellicosiano",
+   "refs": [
+    "NOUN_INFO:18446744072300742160:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
   },
   {
    "i": 486,
@@ -8864,6 +9078,16 @@
    "ator": "claude:claude-opus-5-5"
   },
   {
+   "i": 860,
+   "pt": "Capitão Crossbones",
+   "refs": [
+    "NOUN_INFO:436278082:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
+  },
+  {
    "i": 867,
    "pt": "<TC>Djinn das <TC>Trevas",
    "refs": [
@@ -8923,6 +9147,16 @@
    "estado": "needs_review",
    "revisao": 2,
    "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 883,
+   "pt": "Comodoro Crossbones",
+   "refs": [
+    "NOUN_INFO:1430291845:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
   },
   {
    "i": 888,
@@ -11185,6 +11419,16 @@
    "estado": "needs_review",
    "revisao": 2,
    "ator": "claude:claude-opus-5-5"
+  },
+  {
+   "i": 1968,
+   "pt": "Capitão",
+   "refs": [
+    "NOUN_INFO:677960939:0/5"
+   ],
+   "estado": "needs_review",
+   "revisao": 2,
+   "ator": "Claude (Opus) — Fase 4H"
   },
   {
    "i": 2552,

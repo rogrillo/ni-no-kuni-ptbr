@@ -98,6 +98,12 @@ func operateWithApproval(e *engine, action string, out io.Writer, approve func()
 			fmt.Fprintf(out, "%s: %d/%d\n", label, i, total)
 		}
 	}
+	e.syncPrevious()
+	var prior *journal
+	_ = e.observe(func() error { prior = e.previousJournal(); return nil })
+	if prior != nil {
+		return e.operatePrevious(prior, action, out, approve)
+	}
 	switch action {
 	case "verify":
 		err := e.observe(func() error {
@@ -209,6 +215,9 @@ func run(args []string, in *bufio.Reader, out io.Writer) (int, error) {
 	}
 	if *info {
 		fmt.Fprintf(out, "Ni no Kuni PT-BR %s — manifesto %s\n", version, manifestPin)
+		if packagedPrevious() != nil {
+			fmt.Fprintf(out, "Atualiza a partir da %s — manifesto %s\n", previousVersion, previousPin)
+		}
 		return 0, nil
 	}
 	fmt.Fprintln(out, "Ni no Kuni PT-BR | Sujeira Technologies | Tradução de fãs")
@@ -241,7 +250,11 @@ func run(args []string, in *bufio.Reader, out io.Writer) (int, error) {
 		return 1, err
 	}
 	defer g.root.Close()
-	return operate(newEngine(g, p), selected, *yes, in, out)
+	e, err := prepareEngine(g, p)
+	if err != nil {
+		return 1, err
+	}
+	return operate(e, selected, *yes, in, out)
 }
 
 func main() {

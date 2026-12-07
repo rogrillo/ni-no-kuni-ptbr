@@ -1,6 +1,6 @@
 {
  "formato": "nnk-excecoes-tokens-v1",
- "motivo": "Exceções herdadas da beta 0.1.0-beta.1, validadas no projeto privado: slots gramaticais do NOUN_INFO (artigos e classificadores), marca <-> levada ao fim do nome e percentuais literais. Valem só para o texto exato (ptSha256); uma alteração volta a ser validada.",
+ "motivo": "Exceções herdadas das betas publicadas, validadas no projeto privado: slots gramaticais do NOUN_INFO (artigos e classificadores), marca <-> levada ao fim do nome e percentuais literais. Valem só para o texto exato (ptSha256); uma alteração volta a ser validada.",
  "itens": [
   {
    "recurso": "data/rc/text/chara_text_en.cfg.bin",
