@@ -1,0 +1,21 @@
+# Somente documentação, modelos de relatos e capturas selecionadas.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/GALERIA.md
+!/AVISO.md
+!/docs/
+!/imagens/
+!/.github/
+docs/*
+!docs/INSTALACAO.md
+.github/*
+!.github/ISSUE_TEMPLATE/
+.github/ISSUE_TEMPLATE/*
+!.github/ISSUE_TEMPLATE/*.yml
+imagens/*
+!imagens/*.png
+!imagens/previas/
+imagens/previas/*
+!imagens/previas/*.jpg

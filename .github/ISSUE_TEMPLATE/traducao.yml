@@ -1,0 +1,30 @@
+name: "Correção de tradução"
+description: "Fala, termo, acento, texto cortado ou página do Compêndio."
+title: "[Tradução] "
+body:
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      placeholder: "Ex. 0.1.0-beta.1"
+  - type: textarea
+    id: detalhe1
+    attributes:
+      label: "Onde aparece?"
+      description: "Indique cena, personagem, menu ou página."
+    validations:
+      required: true
+  - type: textarea
+    id: detalhe2
+    attributes:
+      label: "O que apareceu na tela?"
+      description: "Transcreva o trecho ou arraste uma captura para cá. Se houver spoiler, avise no título."
+    validations:
+      required: true
+  - type: textarea
+    id: detalhe3
+    attributes:
+      label: "Como você sugere corrigir?"
+      description: "Explique o contexto se puder."
+    validations:
+      required: false

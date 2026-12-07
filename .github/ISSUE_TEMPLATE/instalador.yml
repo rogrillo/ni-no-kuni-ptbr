@@ -1,0 +1,30 @@
+name: "Problema com a instalação"
+description: "Erro ao instalar, verificar, restaurar ou abrir o jogo."
+title: "[Instalação] "
+body:
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      placeholder: "Ex. 0.1.0-beta.1"
+  - type: textarea
+    id: detalhe1
+    attributes:
+      label: "Sistema e instalação"
+      description: "Windows, Linux ou SteamOS? Informe a versão e se o jogo está no SSD ou microSD."
+    validations:
+      required: true
+  - type: textarea
+    id: detalhe2
+    attributes:
+      label: "Em qual etapa ocorreu?"
+      description: "Conte o que fez e o resultado esperado."
+    validations:
+      required: true
+  - type: textarea
+    id: detalhe3
+    attributes:
+      label: "Mensagem ou captura"
+      description: "Copie a mensagem removendo nomes pessoais e caminhos privados. Informe a build do jogo, se souber."
+    validations:
+      required: false
